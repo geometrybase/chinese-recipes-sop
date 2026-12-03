@@ -12,7 +12,7 @@
 | 26–31 秒 | 煮好的豆荚过凉，捞入托盘。30.50 秒的托盘图归档作沥干参考。 |
 | 约 31–45 秒 | 原片倒糟卤、冷藏浸泡、浇汁装盘。家庭版把沥干的毛豆直接装盘。 |
 
-第 5 步使用 Daderot 拍摄的蓝盘毛豆实拍，供帮手对照装盘效果。整张方图按比例缩小；剪口和用量仍依第 1 步及配料表。[原图与出处](https://commons.wikimedia.org/wiki/File:Edamame_-_Massachusetts.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+第 5 步用 AI 写实图示意把整份沥干的毛豆堆在一个公盘里。份量以剪角前称取的 500 g 带荚鲜毛豆为准。豆荚外观参考原视频 30.50 秒的画面，盘子参考上一版 Daderot 拍摄的蓝盘照片。原图和生成提示均归档。[蓝盘原图](https://commons.wikimedia.org/wiki/File:Edamame_-_Massachusetts.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ## 试做用量
 

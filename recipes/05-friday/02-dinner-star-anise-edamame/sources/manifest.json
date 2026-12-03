@@ -9,7 +9,7 @@
   ],
   "source_fps": 30,
   "origin": "User-supplied cooking video. Burned-in Chinese captions and actions were reviewed.",
-  "edit": "The first four steps use direct square crops from the original video. Uncropped frames and the former tray photo are retained. Step 5 uses a separate plating reference.",
+  "edit": "Steps 1–4 use direct square video crops. The plating illustration in step 5 uses the earlier blue-plate reference and the video frame of drained pods.",
   "frames": [
     {
       "time_seconds": 5.6,
@@ -90,6 +90,18 @@
   "unused_segment": "The opening preview and the finish from about 31 seconds show the zao lu version. The household method uses the cooling and draining sequence at 26–31 s, then transfers the pods to a serving plate.",
   "plating_reference": {
     "step": 5,
+    "kind": "ai_illustration",
+    "display_image": "images/plated-family-serving.png",
+    "input_images": [
+      "images/plated-edamame.png",
+      "images/drained.png"
+    ],
+    "tool": "Built-in image_gen",
+    "prompt": "Precise object edit for a square household recipe-card serving illustration. First image is the edit target: retain the blue ceramic serving plate with thin radial lines and the wooden table, but replace the sparse snack portion with the full family batch. Second image is only the reference for cooked pods, short snipped tips, colour and texture, not for the tray or amount. Show a generous 500 g raw-in-pod batch after cooking and draining, all on ONE ordinary dinner-sized Chinese serving plate (about 24 cm). Many dozens of small plump natural edamame pods, densely overlapping in several layers, visibly heaped high in the center and filled almost to the rim. A pod should be about one fifth of the plate width, with natural variation; do not make giant pods to fill the space. Show the entire plate and a small margin of tabletop at a 40-degree three-quarter angle so the mound has clear height and the plate's full edge is visible. Cooked green, subtle pod fuzz, lightly moist rather than glossy. Simple honest home kitchen photograph style, sharp at small print size. Only in-shell edamame on the plate, no garnish, salt crystals, star anise, chili, loose beans, utensils, brine, pooled water, captions, typography or watermark. 1:1 square, opaque image.",
+    "description": "Illustrates the 500 g in-pod starting batch as a shared plate. The pictured amount is illustrative. For cooking, weigh fresh pods before snipping."
+  },
+  "archived_plating_reference": {
+    "step": 5,
     "title": "Edamame - Massachusetts",
     "author": "Daderot",
     "source_page": "https://commons.wikimedia.org/wiki/File:Edamame_-_Massachusetts.jpg",
@@ -100,6 +112,7 @@
     "original_file": "images/source-photos/Edamame_-_Massachusetts.jpg",
     "original_sha256": "5cddc750a3e7d8d761758d75fadec5a4daa224123c5afd9995731fbd7f2343de",
     "display_image": "images/plated-edamame.png",
-    "edit": "Entire square photo resized to 800 × 800 and converted to PNG. Plating reference only."
+    "edit": "Entire square photo resized to 800 × 800 and converted to PNG. Plating reference only.",
+    "use": "Plate reference for the family-serving illustration; shown directly in v0.1.1."
   }
 }

@@ -2,7 +2,7 @@
   "id": "star-anise-edamame",
   "weekday": "friday",
   "meal": "dinner",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "status": "draft",
   "title_zh": "八角煮毛豆",
   "short_name_zh": "八角煮毛豆",
@@ -139,7 +139,7 @@
       "heat": "off",
       "seconds": 60,
       "timer_start": "The cooked pods enter the cold water.",
-      "action": "Cool the pods in clean cold water for 1 min. Drain well and remove the spices. Put the pods on a serving plate. Open the pods and eat the beans inside.",
+      "action": "Cool the pods in clean cold water for 1 min. Drain well and remove the spices. Pile all the drained pods on one serving plate. Open the pods and eat the beans inside.",
       "cue": "The pods are drained and ready to serve on the plate.",
       "uses": []
     }
@@ -254,24 +254,24 @@
       "timing": "1 min in cold water",
       "lines": [
         "Cool the pods in clean cold water. After 1 min, drain well and remove the spices.",
-        "Put the pods on a serving plate."
+        "Pile all the drained pods on one serving plate."
       ],
       "state": "Open the pods and eat the beans inside.",
       "photo": {
-        "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/plated-edamame.png",
-        "width": 800,
-        "height": 800,
-        "kind": "photo",
+        "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/plated-family-serving.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
         "crop": {
           "x": 0,
           "y": 0,
-          "width": 800,
-          "height": 800
+          "width": 1254,
+          "height": 1254
         }
       }
     }
   ],
-  "image_note": "Steps 1–4 from the video · Plating photo by Daderot (CC0)",
+  "image_note": "Steps 1–4 from the video · Step 5 plating: AI illustration / 示意",
   "seasoning_note": "Total salt handled: 20 g. The 8 g rub is rinsed off and the 12 g pot salt stays mainly in discarded cooking water. The amount eaten was not measured.",
   "recovery_note": "If the center of a bean from a large pod is firm after 8 minutes, boil another minute and check again.",
   "safety_source": {
@@ -279,9 +279,9 @@
     "url": "https://www.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-454/spes-454.html"
   },
   "image": {
-    "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/plated-edamame.png",
-    "kind": "photo",
-    "alt": "Serving reference: green edamame pods on a blue ceramic plate."
+    "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/plated-family-serving.png",
+    "kind": "ai_illustration",
+    "alt": "Illustration of the full family batch of drained edamame pods piled on one blue serving plate."
   },
   "approval": null
 }
