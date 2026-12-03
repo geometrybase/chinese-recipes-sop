@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "image_type": "AI-edited video-frame illustration; not an unaltered screenshot or evidence of cooked weight/doneness",
+  "tool": "built-in image_gen.imagegen",
+  "generated_on": "2026-12-03",
+  "scope": "Square centered food/utensil composition; text/platform overlay removal; preserve originals.",
+  "assets": [
+    {
+      "output": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v1/toss-together.png",
+      "source": "recipes/05-friday/02-dinner-bell-pepper-pork/images/source-frames/08-toss-together.png",
+      "time_seconds": 19.5,
+      "source_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "2f909777fe9433730ea9ad54f4fde0029c57965b1e305cd445992b0fddc68365",
+      "prompt": "Use case: precise-object-edit. Asset type: square cooking instruction photograph. Edit the supplied original video frame (the only edit target). Make a square 1:1 photo with the food centered in its black wok and the metal spatula at the right clearly retained. Preserve the source's actual cooked thin pork slices, red/yellow/green sweet bell pepper strips, glossy light sauce, black wok, metal spatula stirring action, viewpoint, lighting, and current cooking stage. Adjust framing naturally without stretching, retain the food and necessary tool action, extending the background only where needed for a square. Remove every Chinese subtitle, Xiaohongshu logo, watermark, avatar, author information and UI overlay; reconstruct the real background beneath them. No added text, no labels, no numbers, no logo. Keep a natural video-photograph look. Do not add ingredients, chili peppers, pepper powder, black pepper flecks, garnish, extra tools or decorative items. This represents sweet bell pepper pork (250 g pork and 250 g bell peppers); the photo must not depict measuring or claims of verified weight. Output one clean square image.",
+      "tool": "built-in image_gen.imagegen",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "f0d238ea3fd63ec04762405351c66c1899f135e4abf700a2e2f93e8e880c9406",
+      "qc": {
+        "status": "passed",
+        "method": "Visual inspection of source and saved output; PNG header dimensions and SHA-256",
+        "checks": [
+          "1:1 square",
+          "food and wok centered",
+          "cooked pork with red/yellow/green bell pepper strips retained",
+          "black wok and metal spatula action retained",
+          "no visible text, logo, watermark, author avatar or UI",
+          "no added chili peppers or pepper powder",
+          "source original preserved"
+        ],
+        "notes": "Square reframing required AI reconstruction of peripheral wok/kitchen area. Food layout and tool action visually match source stage; output is AI-edited, not weight or doneness evidence."
+      }
+    },
+    {
+      "output": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v1/final-plated.png",
+      "source": "recipes/05-friday/02-dinner-bell-pepper-pork/images/source-frames/10-final-plated.png",
+      "time_seconds": 3.5,
+      "source_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "bc6d6b8eef343a2fb74e1b0ae893f59d5f1c4c1748eee8c33e4c003905a7a46f",
+      "prompt": "Use case: precise-object-edit. Asset type: square finished-dish photograph for a cooking instruction card. Edit the supplied original video frame (the only edit target). Make a square 1:1 photo with the white serving plate and its cooked food centered; retain the supporting hand at the lower left and the natural kitchen/wok backdrop. Preserve the source's actual cooked thin pork slices, red/yellow/green sweet bell pepper strips, glossy light sauce, white plate, viewpoint, lighting, and plated finished stage. Fit the whole dish clearly with natural square framing, without stretching or chopping off the main food; extend peripheral kitchen background only if necessary. Remove every Chinese subtitle, Xiaohongshu logo, watermark, avatar, author information and UI overlay; reconstruct the background beneath them. No added text, no labels, no numbers, no logo. Keep a natural video-photograph look. Do not add ingredients, chili peppers, pepper powder, black pepper flecks, garnish, extra tools or decorative items. This represents sweet bell pepper pork (250 g pork and 250 g bell peppers); the photo must not depict measuring or claims of verified weight. Output one clean square image.",
+      "tool": "built-in image_gen.imagegen",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "99bdbbafe1dc1dcc37415690fd46fd38f8a72cc33887989a893fd43d8b88f209",
+      "qc": {
+        "status": "passed",
+        "method": "Visual inspection of source and saved output; PNG header dimensions and SHA-256",
+        "checks": [
+          "1:1 square",
+          "whole plated dish centered",
+          "cooked pork with red/yellow/green bell pepper strips retained",
+          "white plate, supporting hand, and wok backdrop retained",
+          "no visible text, logo, watermark, author avatar or UI",
+          "no added chili peppers or pepper powder",
+          "source original preserved"
+        ],
+        "notes": "Square reframing required AI reconstruction of peripheral plate/kitchen area. Natural finished-dish appearance preserved; output is AI-edited, not weight or doneness evidence."
+      }
+    }
+  ]
+}

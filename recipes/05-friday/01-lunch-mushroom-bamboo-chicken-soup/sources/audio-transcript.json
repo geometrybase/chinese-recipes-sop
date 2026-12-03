@@ -1,0 +1,286 @@
+{
+  "source": "original-video.mp4",
+  "source_sha256": "56257ed9bf465f0dd1f84c36c601cf21e0a6ed7a3494d469ab009f6858769195",
+  "created_at_utc": "2026-12-02T17:14:26.682683+00:00",
+  "method": "Local automatic speech recognition; no external API; video/audio not uploaded.",
+  "model": "Systran/faster-whisper-small",
+  "engine": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "zh",
+  "duration_after_vad_seconds": 62.509,
+  "parameters": {
+    "beam_size": 5,
+    "temperature": 0,
+    "vad_filter": true,
+    "condition_on_previous_text": true,
+    "initial_prompt": null
+  },
+  "verification": "Machine transcription, not verified by human listening. No screenshot or subtitle input was provided to the ASR.",
+  "segments": [
+    {
+      "id": 1,
+      "start_seconds": 0.14,
+      "end_seconds": 3.3,
+      "text": "想燉出金黃透亮鮮香不腥的雞湯",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 2,
+      "start_seconds": 3.3,
+      "end_seconds": 4.9,
+      "text": "其安萬別焯水",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 3,
+      "start_seconds": 5.46,
+      "end_seconds": 7.26,
+      "text": "今天教你零失敗做法",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 4,
+      "start_seconds": 7.82,
+      "end_seconds": 9.66,
+      "text": "新鮮的雞肉沖洗乾淨",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 5,
+      "start_seconds": 10.22,
+      "end_seconds": 11.18,
+      "text": "不用焯水",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 6,
+      "start_seconds": 11.18,
+      "end_seconds": 13.42,
+      "text": "鍋裡不放油直接把雞肉倒進去",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 7,
+      "start_seconds": 13.98,
+      "end_seconds": 15.66,
+      "text": "開中火慢慢翻炒",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 8,
+      "start_seconds": 16.1,
+      "end_seconds": 17.54,
+      "text": "一開始會出很多水",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 9,
+      "start_seconds": 17.98,
+      "end_seconds": 18.7,
+      "text": "繼續炒",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 10,
+      "start_seconds": 18.7,
+      "end_seconds": 20.78,
+      "text": "一定要把雞肉的水分徹底炒乾",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 11,
+      "start_seconds": 21.34,
+      "end_seconds": 23.82,
+      "text": "炒到雞油滲出來變得微微清亮",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 12,
+      "start_seconds": 23.82,
+      "end_seconds": 25.26,
+      "text": "這就是雞肉不腥",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 13,
+      "start_seconds": 25.26,
+      "end_seconds": 26.82,
+      "text": "越燉越香的秘訣",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 14,
+      "start_seconds": 27.42,
+      "end_seconds": 28.46,
+      "text": "放入薑片",
+      "avg_logprob": -0.25370897361618316,
+      "no_speech_probability": 0.035458218306303024
+    },
+    {
+      "id": 15,
+      "start_seconds": 28.62,
+      "end_seconds": 30.38,
+      "text": "小火繼續把薑片炒香",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 16,
+      "start_seconds": 31.06,
+      "end_seconds": 33.34,
+      "text": "炒好的雞肉轉入砂鍋或燉鍋",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 17,
+      "start_seconds": 34.02,
+      "end_seconds": 35.14,
+      "text": "加足量熱水",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 18,
+      "start_seconds": 35.14,
+      "end_seconds": 37.18,
+      "text": "超過雞肉放兩顆紅棗",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 19,
+      "start_seconds": 37.82,
+      "end_seconds": 39.86,
+      "text": "煮開後先不蓋蓋子煮10分鐘",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 20,
+      "start_seconds": 39.86,
+      "end_seconds": 40.98,
+      "text": "把腥味再散散",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 21,
+      "start_seconds": 41.66,
+      "end_seconds": 42.62,
+      "text": "再蓋上蓋子",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 22,
+      "start_seconds": 42.62,
+      "end_seconds": 44.58,
+      "text": "轉小火慢燉1.5小時",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 23,
+      "start_seconds": 45.34,
+      "end_seconds": 46.22,
+      "text": "時間到",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 24,
+      "start_seconds": 46.22,
+      "end_seconds": 48.5,
+      "text": "超級香加一點鹽即可",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 25,
+      "start_seconds": 49.18,
+      "end_seconds": 51.18,
+      "text": "只靠雞肉本身燉出的湯",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 26,
+      "start_seconds": 51.98,
+      "end_seconds": 54.62,
+      "text": "色澤金黃油亮鮮純不膩",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 27,
+      "start_seconds": 55.3,
+      "end_seconds": 57.22,
+      "text": "做法簡單卻超級好喝",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 28,
+      "start_seconds": 57.22,
+      "end_seconds": 58.42,
+      "text": "非常值得試試",
+      "avg_logprob": -0.1858881044100566,
+      "no_speech_probability": 0.0013544742250815034
+    },
+    {
+      "id": 29,
+      "start_seconds": 58.94,
+      "end_seconds": 60.38,
+      "text": "記得點贊關注哦",
+      "avg_logprob": -0.49645678997039794,
+      "no_speech_probability": 0.3580873906612396
+    },
+    {
+      "id": 30,
+      "start_seconds": 61.9,
+      "end_seconds": 62.7,
+      "text": "小紅書",
+      "avg_logprob": -0.49645678997039794,
+      "no_speech_probability": 0.3580873906612396
+    }
+  ],
+  "uncertainties": "Raw ASR output retained. Cooking-term corrections and any unclear quantities require cross-checking against the original video/subtitles.",
+  "engine_version": "1.2.1",
+  "audio_preprocessing": "ffmpeg decoded original-video.mp4 to 16 kHz mono signed 16-bit PCM; converted to float32 [-1, 1] and passed directly to ASR.",
+  "annotations": [
+    {
+      "start_seconds": 3.3,
+      "end_seconds": 4.9,
+      "raw_text": "其安萬別焯水",
+      "subtitle_confirmed_text": "千万别焯水",
+      "basis": "Root agent visually checked the original-video subtitles at 0–4.5 s: 想炖出金黄透亮 鲜香不腥的鸡汤 千万别焯水. This corrects the ASR text; raw segment text retained. Not verified by human listening.",
+      "status": "asr_error_corrected_by_subtitle"
+    },
+    {
+      "start_seconds": 21.34,
+      "end_seconds": 23.82,
+      "raw_text": "炒到雞油滲出來變得微微清亮",
+      "subtitle_confirmed_text": "炒到鸡油渗出来 变得微微清亮",
+      "basis": "Root agent visually checked original-resolution frame-046.jpg at 22.5 s. The subtitle reads: 炒到鸡油渗出来 变得微微清亮 这就是鸡肉不腥. The suspected phrase 微微清亮 matches the subtitle; the ASR-error flag is cleared. Not verified by human listening.",
+      "status": "matches_subtitle"
+    }
+  ],
+  "audio_duration_seconds": 62.653,
+  "video_duration_seconds": 63.633333,
+  "timestamp_note": "ASR timestamps are approximate and retained unmodified. Last segment ends at 62.70 s, 0.047 s past the decoded audio duration (62.653 s), still within the video duration (63.633333 s)."
+}

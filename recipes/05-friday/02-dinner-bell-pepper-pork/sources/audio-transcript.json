@@ -1,0 +1,64 @@
+{
+  "source": "original-video.mp4",
+  "source_sha256": "efd70241e69d7e6c73152457789e5f441cd3672fdb44cf40ed3bfcde158d34e6",
+  "created_at_utc": "2026-12-02T18:05:24.174172+00:00",
+  "method": "Local automatic speech recognition; no external API; video/audio not uploaded.",
+  "model": "Systran/faster-whisper-small",
+  "engine": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "zh",
+  "duration_seconds": 23.626,
+  "duration_after_vad_seconds": 9.69,
+  "parameters": {
+    "beam_size": 5,
+    "temperature": 0,
+    "vad_filter": true,
+    "condition_on_previous_text": true,
+    "initial_prompt": null
+  },
+  "verification": "Machine transcription, not verified by human listening. No screenshot or subtitle input was provided to the ASR.",
+  "segments": [
+    {
+      "id": 1,
+      "start_seconds": 0.69,
+      "end_seconds": 2.69,
+      "text": "I go in all the way",
+      "avg_logprob": -0.4267229684969274,
+      "no_speech_probability": 0.30756956338882446
+    },
+    {
+      "id": 2,
+      "start_seconds": 2.69,
+      "end_seconds": 4.69,
+      "text": "Don't step on the brakes",
+      "avg_logprob": -0.4267229684969274,
+      "no_speech_probability": 0.30756956338882446
+    },
+    {
+      "id": 3,
+      "start_seconds": 4.69,
+      "end_seconds": 6.69,
+      "text": "I take my drama straight",
+      "avg_logprob": -0.4267229684969274,
+      "no_speech_probability": 0.30756956338882446
+    },
+    {
+      "id": 4,
+      "start_seconds": 6.69,
+      "end_seconds": 10.03,
+      "text": "I'll make up up to you on my way",
+      "avg_logprob": -0.4267229684969274,
+      "no_speech_probability": 0.30756956338882446
+    },
+    {
+      "id": 5,
+      "start_seconds": 10.03,
+      "end_seconds": 13.18,
+      "text": "Take my corner",
+      "avg_logprob": -0.4267229684969274,
+      "no_speech_probability": 0.30756956338882446
+    }
+  ],
+  "uncertainties": "Raw ASR output retained. Cooking-term corrections and any unclear quantities require cross-checking against the original video/subtitles."
+}

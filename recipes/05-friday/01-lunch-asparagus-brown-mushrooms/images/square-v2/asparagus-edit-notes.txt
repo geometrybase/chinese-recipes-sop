@@ -1,0 +1,36 @@
+芦笋两张步骤图：方形编辑记录
+记录时间：2026-12-02 17:46:02 UTC
+工具：内置 image_gen.imagegen（functions 中工具名 image_gen__imagegen）；未使用 CLI/API fallback。
+技能：/home/cjl/.codex/skills/.system/imagegen/SKILL.md
+流程：分别通过 view_image 查看两个本地原帧；以各自 referenced_image_paths 独立编辑；并行调用；生成后视觉检查并复制到项目。
+输出性质：AI-edited source frames / 源帧 AI 编辑图，并非未经修改的原片或已验证试做照片。英文说明由后续排版放在图片旁，图内不生成文字。
+图像处理：直接复制工具生成 PNG，无代码裁切、重采样或缩放。目标为 1:1；实际两图均为 1254 × 1254 像素，宽高相等。
+源帧保持原路径且未被覆盖；复制前后源帧 SHA-256 一致。未修改配方、模板或 context。
+
+文件：blanch-asparagus.png
+源帧：/home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/source-frames/05-blanch-asparagus.png
+源帧尺寸：720 × 1278
+源帧 SHA-256：40897d660869518d30b23efa795921967dd507eb1e3f7e502d037c4d3bec520d
+工具原始输出：/home/cjl/.codex/generated_images/01a23717-def7-78d1-b511-2bb2421aa642/exec-cf64ce69-0121-4160-9171-86ee836e6279.png
+项目输出：/home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/blanch-asparagus.png
+输出尺寸：1254 × 1254
+输出 SHA-256：1d1342512fc1a2a4ef05c005203aff74bc5f7587f7f23b6a78495d2607101141
+工具参数：referenced_image_paths=["/home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/source-frames/05-blanch-asparagus.png"]; transparent_background=false
+完整最终提示词（逐字记录）：
+Use case: precise-object-edit. Edit the supplied video frame into one square 1:1 photographic cooking-step image, ideally 1024 x 1024 pixels. The supplied image is the edit target, not merely a recipe suggestion. Preserve the same pale light-gray speckled shallow pan, its recognizable rim and interior, and the green cut asparagus stalks and tips in clear water. Preserve the original food appearance, cooking vessel, camera perspective and photographic texture. The water must visibly be actively boiling around the asparagus. Center the pan and its contents in a clean square composition; preserve natural proportions without stretching or squeezing. Keep the complete important cooking area and all visible asparagus inside the frame; reframe with only minimal natural edge extension if needed rather than cutting off food. Remove the excess person/apron and surrounding background. Remove every platform logo, author name, watermark, Chinese and English subtitle, and every printed character on the induction cooker. No text, labels, captions, borders or graphic panels anywhere; the English instructions will be placed beside this image separately. Do not add salt, oil, a pouring/sprinkling action, hands, mushrooms, new ingredients or extra utensils. This must remain a faithful edited image of asparagus blanching in visibly boiling water, not a plated or finished dish.
+助手视觉检查：正方形主体居中；浅色斑点锅及锅内芦笋保留；水面有清晰沸腾气泡；未见盐、油的撒入动作；未见蘑菇、人物、平台标识、作者字、字幕或电磁炉文字；关键锅内食材没有因方形构图被裁掉。
+限制：画面经过生成式编辑，可能包含合成细节；不以照片证明精确份量、加盐量或熟度。
+
+文件：fry-asparagus.png
+源帧：/home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/source-frames/10b-asparagus-before-return.png
+源帧尺寸：720 × 1278
+源帧 SHA-256：c6117e57b714ec510c73504252259200eef8fbaa4b8d89bac38b9ba9e300a3cf
+工具原始输出：/home/cjl/.codex/generated_images/01a23717-def7-78d1-b511-2bb2421aa642/exec-379093c8-422d-4f0d-8354-1ca8bb880d6b.png
+项目输出：/home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/fry-asparagus.png
+输出尺寸：1254 × 1254
+输出 SHA-256：34dd8f3c016f646e9297edd7a07f25d08c41239bafe85308b91dec546a6e642e
+工具参数：referenced_image_paths=["/home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/source-frames/10b-asparagus-before-return.png"]; transparent_background=false
+完整最终提示词（逐字记录）：
+Use case: precise-object-edit. Edit the supplied video frame into one square 1:1 photographic cooking-step image, ideally 1024 x 1024 pixels. The supplied image is the edit target. This is specifically the moment BEFORE any mushrooms return to the pan: show ONLY the source's bright green asparagus pieces and chopped garlic in the same pale light-gray speckled pan. Preserve the asparagus cut shapes, garlic pieces, light pan surface, original cooking-stage appearance, camera perspective and photographic texture. Keep the food as food being stir-fried in a pan, not arranged as a finished serving. Center the asparagus-and-garlic subject in a natural square composition with enough recognizable pan interior and rim. Preserve the complete important cooking area and all visible food; use only minimal natural edge extension if needed, never stretch/squeeze the scene or crop away key food. Remove platform logos, the author name, all Chinese and English subtitles, every induction-cooker printed character, and unnecessary surrounding background. No text, labels, captions, borders or graphic panels anywhere; English instructions will be placed beside the image separately. The source subtitle mentions adding cooked mushrooms, but that is a subsequent action: do NOT depict it. Absolutely NO mushrooms, no bowl pouring mushrooms, no extra ingredients, no sauce added, no new hands or utensils, no plated finished dish. Retain a faithful edited photograph of asparagus and chopped garlic alone in the pan.
+助手视觉检查：正方形主体居中；浅色斑点锅内只有可辨认的芦笋和蒜末；未出现蘑菇、回倒蘑菇的碗或成品摆盘；未见平台标识、作者字、字幕或电磁炉文字；关键食材完整可见，没有压扁拉伸。
+限制：画面经过生成式编辑，可能包含合成细节；不以照片证明精确份量、加盐量或熟度。

@@ -1,0 +1,10 @@
+音频机器转写（未经人耳验证）
+源文件：original-video.mp4
+模型：Systran/faster-whisper-small；faster-whisper，CPU int8，本地执行。
+未上传视频或音轨；未向 ASR 提供画面或字幕；以下保留原始识别文本，烹饪词和数量需与原视频核对。
+
+[000.69–002.69] I go in all the way
+[002.69–004.69] Don't step on the brakes
+[004.69–006.69] I take my drama straight
+[006.69–010.03] I'll make up up to you on my way
+[010.03–013.18] Take my corner

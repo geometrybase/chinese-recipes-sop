@@ -1,0 +1,75 @@
+Dish: 西蓝苔炒褐蘑菇 / Broccolini with brown button mushrooms.
+Selected steps asset: steps-edited-v2.png (targeted bowl-pour correction); retain steps-edited.png as the superseded bottle-pour version. Selected finished asset remains finished-edited.png, unchanged.
+Recipe context: 250 g broccolini and ten button-sized brown/cremini mushrooms. Food quantities and cut sizes are textual targets, not verified image evidence.
+Original sources: images/source-screenshots/steps.png and finished-dish.png; visually inspected before editing and retained unchanged.
+Original steps photograph bounds: x=12,y=102,width=740,height=662. Preserve complete six-photo collage in original order (two columns, short upper/lower rows, taller middle row).
+Original finished photograph bounds: x=14,y=34,width=740,height=662. Preserve complete two-photo vertical collage, white serving dish and blue-edged white spoon.
+Requested edits: large broccoli to slender broccolini pieces; white button mushrooms to 5 mm brown button/cremini slices with brown caps and pale cut faces; remove black pepper; retain garlic; thin modest sauce; remove exterior screenshot text/UI.
+Additional necessary consistency edit: the source bottom-right black object resembles a pepper mill. Replace it with an unlabelled sauce bottle pouring a small thin stream to preserve the intended final seasoning action without depicting pepper addition.
+Evidence status: AI-edited reference illustration based on user source photos. Exact food identity, dimensions, weights, counts, doneness and taste are not independently verified by the image. AI edits can resynthesize pixels; no claim of pixel-identical preservation.
+Generation mode: built-in image_gen__imagegen with local referenced_image_paths; no CLI/API fallback; transparent_background=false.
+Generation date: 2026-12-02.
+
+Saved and visually inspected at: 2026-12-02T16:39:18+00:00.
+Output handling: decoded built-in PNG data URLs unchanged; no local image transformations.
+Model/version and seed: not exposed by the built-in tool.
+steps output: steps-edited.png; 1327 x 1186 px; 3163856 bytes; full-image crop/viewBox=0 0 1327 1186.
+steps output SHA-256: 09c4b322eca5aafa651f048196f27e505cc1869011aa0649c0e5b4f38c10a2a9.
+steps source SHA-256: d634681bfd6a10704b3ca9a2adef2b449bcff271522f10bdbac65d219ca3c638.
+steps tool cache path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-de03efcb-12ec-46db-9638-c422ad362a12.png.
+finished output: finished-edited.png; 1326 x 1187 px; 2618967 bytes; full-image crop/viewBox=0 0 1326 1187.
+finished output SHA-256: 1ab3c00371418500e8c6b74acc69ed5334c0472cec4f150f37d48a3c0e1df8e1.
+finished source SHA-256: fba90492e6b5a25efb927939b72e62f26424bdd3503ddbfc12a6cf33db9ca7ae.
+finished tool cache path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-6fb5a795-30b3-4382-b437-2448aff53dfa.png.
+Visual check steps: all six cooking views retained in original reading order: blanching slender broccolini in bubbling water; pale chopped garlic in oil; brown-cap/cream-faced mushroom slices entering pan; softened mushroom slices; combined broccolini and mushrooms; thin brown sauce poured from a plain bottle. No readable text, pepper flecks or extra ingredients apparent. The two-column/three-row collage remains complete. AI adjusted the relative row heights slightly; exact original pixel layout is not claimed.
+Visual check finished: both original views retained, with handled white dish above and blue-rimmed white spoon below. Broccolini has slender stems and small loose heads; mushrooms have brown cap skins and pale cut faces. Original visible pepper flecks removed. Juices appear thin and modest rather than a thick coating. Source framing/objects remain recognizable but AI synthesized the substituted food; texture, cut thickness and amounts are illustrative, not verified.
+Use complete output images at preserved aspect ratio. No layout crop is required or recommended; original page heading/body UI has already been removed.
+
+Exact steps prompt:
+Use case: precise-object-edit
+Input image is the EDIT TARGET: the supplied recipe screenshot steps.png.
+Return ONE complete six-photo cooking collage from the screenshot, removing only the external white page surround, Chinese heading and paragraph. The source collage rectangle is x=12,y=102,width=740,height=662, approximately 740:662 overall width:height. Preserve ALL SIX photographs, in the original reading order and original layout: two columns, short top row, taller middle row, short bottom row. Keep the original full photographic field within every panel, original black-speckled wok, angle, lighting, stove/background and process stage. Do not merge or omit panels, make equal-size new panels, or crop to a wide strip. No text anywhere in the result.
+Make these local ingredient replacements consistently:
+- Replace ordinary broccoli with BROCCOLINI (西蓝苔): long, slim tender green stems ending in small loose florets, some slender cut stems, cut into roughly 5 cm lengths. The stems must be visibly slender and longer than the small heads. This is broccolini, not a large broccoli head divided into thick tree-like florets, not asparagus, and not cauliflower.
+- Replace the white button mushrooms with SLICED BROWN BUTTON / CREMINI MUSHROOMS: small button-mushroom size, medium brown curved cap skin and pale cream cut faces, small pale stems, approximately 5 mm-thick slices. These are cremini/Agaricus bisporus brown buttons, NOT shiitake, portobello slabs or whole large caps. Preserve each panel's appropriate amount and distribution.
+- Preserve the chopped pale garlic in its original panel and through cooking. No added ingredients or garnish.
+The six original process states must remain clear:
+1 TOP LEFT: broccolini pieces blanching in actively bubbling water, not oil frying. Keep boiling water visible around the slender stems and small florets.
+2 TOP RIGHT: the original pale chopped garlic in the pool of oil in the empty wok, no vegetable or mushroom yet.
+3 MIDDLE LEFT: the cremini slices just added, pale cut faces and brown cap skins, with garlic in the wok.
+4 MIDDLE RIGHT: same sliced mushrooms cooking and softening slightly in the wok.
+5 BOTTOM LEFT: the broccolini added to the mushrooms and garlic, combine-cooking stage.
+6 BOTTOM RIGHT: combined broccolini and mushrooms receiving a SMALL AMOUNT OF THIN BROWN SEASONING SAUCE. The source's black object resembles a pepper mill; minimally change only that object into a plain unlabelled small sauce bottle tilted to pour a short thin stream of brown sauce. No pepper mill, no pepper falling, no pepper flecks. Preserve the original position and framing of this action.
+Remove all visible black-pepper particles. No Sichuan peppercorns or black pepper. Sauce is light and thin with modest sheen, not a thick glossy gravy or starch coating. Recipe context is 250 g broccolini and ten small brown button mushrooms; the photo must not claim to verify exact amounts or cut dimensions.
+Preserve the everyday source photo character rather than restyling the dish. No Chinese/English lettering, numbers, arrows, icons, watermark, extra food or decorative props. This is an AI-edited reference illustration of ingredient substitutions, not a real trial photo.
+
+Exact finished prompt:
+Use case: precise-object-edit
+Input image is the EDIT TARGET: supplied finished-dish.png screenshot containing TWO photographic views stacked vertically.
+Return ONE full two-photo collage, keeping BOTH original photographs complete and stacked top/bottom in their existing proportions and order. The source photo collage rectangle is x=14,y=34,width=740,height=662, approximately 740:662 overall width:height. Remove only the exterior screenshot text and white webpage surround. Do not discard either photo, crop into the actual photos, make a banner strip, or invent a new composition.
+Preserve the original white serving dish with its handles, the exact upper-view camera angle, background and food photography framing. Preserve the lower close-up with the SAME blue-edged white spoon in its same diagonal position and the white dish behind it. Keep spoon shape, rim and camera angle.
+Change only the food to the user's selected ingredients:
+1 Replace every ordinary large thick-stem broccoli floret with BROCCOLINI: long slender tender green stems and SMALL loose green floret heads, cut into pieces about 5 cm long. In both views, show elongated thin stems clearly, not bulky tree-like broccoli florets. The spoon should hold a few slender broccolini stem pieces with small heads alongside mushrooms.
+2 Replace white button mushrooms with brown button/CREMINI mushroom SLICES about 5 mm thick: small button-sized mushrooms with medium brown curved cap skin, pale cream cut surfaces and pale stems. NOT shiitake, not huge portobello slices, not thick halves or whole caps. Keep recognizable thin mushroom slices in both the dish and spoon.
+3 Remove ALL black-pepper flecks visible on mushrooms, greens and sauce. Do not add Sichuan peppercorns, seeds, herbs or garnish. Retain any existing small garlic pieces.
+4 Keep only a modest amount of THIN, light brown cooking juices, lightly coating the food and lightly visible at the bottom. Reduce the source's thick sticky glossy sauce and large dark pools: no starch-thickened gravy, syrupy coating or heavy sauce. The food should still look like ordinary moist stir-fried vegetables and mushrooms, not dry.
+Recipe context is 250 g broccolini and ten small brown button mushrooms; no depiction or guarantee of exact weights, count after slicing, or cut sizes.
+Keep the original source photographic field, objects, perspective, image layout, simple lighting and realistic home-cooking textures. No new text, labels, symbols, numbers, captions, watermark, other ingredients or props. This is an AI-edited substitution reference, not an original photo or actual trial of this recipe.
+
+Targeted v2 update: recipe instructions premix light soy sauce 5 ml, oyster sauce 5 g, salt 1 g and water 15 ml in one small bowl before cooking. Replace the final-panel direct bottle pour with this small-bowl pour to match the instruction. The quantities are recipe text, not verified by the picture.
+V2 input/edit target: images/steps-edited.png, visually inspected before the edit.
+Exact v2 correction prompt:
+Use case: precise-object-edit
+Edit target: supplied steps-edited.png, the existing six-panel cooking collage.
+Make ONE targeted change only in the BOTTOM-RIGHT panel: replace the dark sauce BOTTLE with a SMALL PLAIN WHITE CERAMIC BOWL tilted to pour a small amount of premixed, thin light-brown sauce into the wok. The bowl should occupy approximately the old bottle's area, entering partly from the left edge of this bottom-right panel. Its open rim and shallow interior should be visible so it is unmistakably a little mixing bowl, not a bottle, cup, ladle, or pouring jug. A short thin stream falls from the bowl's rim onto the existing mushrooms and broccolini.
+This final cooking action is pouring all the sauce that was already mixed in a separate small bowl. Do not depict adding soy sauce straight from a bottle. The mixture is light soy sauce, oyster sauce, salt and water; do not write ingredients, amounts or any labels in the photo. Sauce remains thin, modest and fluid, not thick gravy.
+Everything else must stay as close to exactly unchanged as possible: the other FIVE panels, original six-panel order, current row heights and panel boundaries, complete collage 1327:1186 aspect ratio, wok surfaces, camera angle, all broccolini and mushroom pieces and their shapes/positions, garlic, lighting, color, background, and existing food in the bottom-right panel. Do not re-layout, crop, beautify, recolor, or regenerate the dish. Keep the first panel clearly blanching in water.
+No text, numbers, extra objects, hands, garnish, pepper or new ingredients. Retain all six panels in one complete image. This is a minimal AI reference edit, not evidence of actual measured sauce or a real kitchen trial.
+
+
+V2 saved and visually inspected at: 2026-12-02T16:42:25+00:00.
+Selected v2 output: steps-edited-v2.png; 1327 x 1186 pixels; 2814886 bytes; full-image viewBox 0 0 1327 1186.
+V2 output SHA-256: a6a52d0442e80453f8e0c70c0580edb68357cd4ce4fde4323a841ecee4c66d27.
+V2 built-in output path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-57ffd787-f50a-4a3f-8fb8-1d0cb5d65125.png.
+V2 saved by decoding built-in PNG data URL unchanged. steps-edited.png and finished-edited.png left untouched.
+V2 inspection: final panel now shows a small white open bowl with visible shallow light-brown liquid pouring a thin stream, with no bottle. All six panels and their row boundaries remain visible; other five cooking scenes, broccolini, mushrooms and garlic retain their prior appearance. No new text, garnish or pepper visible. Exact pixel identity is not asserted for an AI edit.

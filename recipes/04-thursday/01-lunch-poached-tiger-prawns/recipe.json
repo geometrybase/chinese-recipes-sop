@@ -1,0 +1,264 @@
+{
+  "id": "poached-tiger-prawns",
+  "weekday": "thursday",
+  "meal": "lunch",
+  "version": "0.1.1",
+  "status": "draft",
+  "title_zh": "白灼虾 · 九节虾／斑节虾",
+  "title_en": "Poached Tiger Prawns",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish with the other Thursday lunch dishes. The user specified 250 g; do not scale this up for the household.",
+  "equipment": "Gas stove; approximately 18–20 cm saucepan with space for 1000 ml water and 250 g shrimp; slotted spoon; clean plate; small dipping bowl; knife; scale; ml measure; timer.",
+  "heat_guide": "HIGH: bring water to a full boil before adding shrimp, then return to a boil and maintain a steady boil without overflow. Flame stays under the pot.",
+  "assumptions": [
+    "250 g is treated as whole raw shrimp including heads and shells, before any trimming; the user did not specify weighing state. Use fresh chilled or fully refrigerator-thawed shrimp, not frozen shrimp.",
+    "Water 1000 ml, salt 5 g, ginger 13 g total, vinegar 30 ml, light soy sauce 10 ml and sugar 2 g are trial quantities. The source specifies vinegar:soy sauce about 3:1, but gives no measured bowl size, salt, ginger, sugar or time.",
+    "Light soy sauce is the available household choice for the source's unspecified soy sauce. Vinegar type, acidity, soy sauce brand, taste preference, scale resolution and liquid measures remain unconfirmed.",
+    "The pot must let 1000 ml water cover the shrimp with room to move. For 250 g medium, whole, fresh or fully thawed shrimp, this draft sets one normal cooking time: 4 min after water returns to a boil, keeping it boiling. This is an untested, conservative working time, not a universal minimum or a guarantee of doneness. Household allergies remain unknown; the image is not evidence of cooked results."
+  ],
+  "ingredients": [
+    {
+      "id": "shrimp",
+      "name": "Medium tiger prawns",
+      "print_label": "Shrimp (heads + shells on)",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh raw, heads and shells on. Use medium-size fresh or fully thawed shrimp; rinse in cool running water and drain."
+    },
+    {
+      "id": "water",
+      "name": "Water for boiling",
+      "quantity": 1000,
+      "unit": "ml",
+      "kind": "water"
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "print_label": "Ginger (peeled)",
+      "quantity": 13,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger",
+      "prep": "Peeled weight: slice 10 g about 2 mm thick for boiling; finely mince 3 g for the sauce."
+    },
+    {
+      "id": "salt",
+      "name": "Salt for boiling",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt"
+    },
+    {
+      "id": "vinegar",
+      "name": "Vinegar for dip",
+      "quantity": 30,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "vinegar"
+    },
+    {
+      "id": "light_soy_sauce",
+      "name": "Light soy sauce for dip",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar for dip",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar"
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 300,
+      "action": "First rinse 250 g whole shrimp in cool running water, gently to avoid splashing, and drain. Use fresh or fully thawed shrimp, keeping chilled until cooking. Peel ginger; slice 10 g about 2 mm thick and finely mince 3 g. Wash hands and tools after raw shrimp. No cooking wine."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Boil the seasoned water",
+      "heat": "high",
+      "seconds": 300,
+      "timer_start": "Flame on; this is an estimate only. Wait for a full boil.",
+      "action": "Add water 1000 ml, salt 5 g and sliced ginger 10 g to the saucepan. Bring to a full boil. Use a pot in which this water covers the shrimp and allows them to move.",
+      "cue": "Water at a full boil before shrimp go in.",
+      "uses": [
+        {
+          "ingredient_id": "water",
+          "quantity": 1000
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "ginger",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Add shrimp and cook",
+      "heat": "high",
+      "seconds": 240,
+      "timer_start": "Water returns to a boil after all shrimp are added.",
+      "action": "Add all 250 g rinsed shrimp to the boiling water and turn gently once for even heating. When the water boils again, start a 4-minute timer. Keep the water boiling for the full 4 min.",
+      "cue": "4-minute timer complete; shrimp have stayed in boiling water.",
+      "uses": [
+        {
+          "ingredient_id": "shrimp",
+          "quantity": 250
+        }
+      ]
+    },
+    {
+      "title": "Drain, plate and check once",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "The 4-minute timer finishes; this 30 sec entry is estimated handling time, not extra boiling time.",
+      "action": "At 4 min, turn off, lift shrimp out immediately, drain and place on a clean plate. Before serving, peel and split one large shrimp through its thickest part: flesh must be firm, white and opaque throughout. If still clear inside, return the shrimp to boiling water and cook until opaque throughout. No routine 30-second checking loop.",
+      "cue": "Flesh firm, white and opaque throughout; no clear centre.",
+      "uses": []
+    },
+    {
+      "title": "Mix one small dipping bowl",
+      "heat": "off",
+      "seconds": 60,
+      "timer_start": "Vinegar, soy, minced ginger and sugar are together in the small bowl.",
+      "action": "Mix vinegar 30 ml, light soy sauce 10 ml, minced ginger 3 g and sugar 2 g in one small dipping bowl. Stir until sugar dissolves. Vinegar:soy sauce is 3:1 by volume.",
+      "cue": "Sugar dissolved; minced ginger mixed through the sauce.",
+      "uses": [
+        {
+          "ingredient_id": "vinegar",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "light_soy_sauce",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "ginger",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "title": "Serve",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "Shrimp are plated and sauce is mixed.",
+      "action": "Serve the small sauce bowl beside the shrimp. For the child, remove heads, shells and tails, cut the meat into small pieces and cool the portion before serving.",
+      "cue": "Shrimp served promptly; child's portion peeled, cut and cooled.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "No cooking wine. Salt 5 g is for boiling water, which is drained, not a direct serving-salt estimate. One small dip: vinegar 30 ml, light soy sauce 10 ml, ginger 3 g, sugar 2 g. No extra salt in dip.",
+  "recovery_note": "Before serving, peel and split one large shrimp at the thickest part. If the centre is still clear, return the shrimp to boiling water and cook until opaque throughout. The normal procedure is one 4-minute timer after water reboils, followed by immediate draining. Use medium, fresh or fully thawed whole shrimp and keep the measured water boiling; larger or frozen shrimp need a different cooking plan.",
+  "safety_source": {
+    "title": "FDA: Selecting and Serving Fresh and Frozen Seafood Safely",
+    "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely"
+  },
+  "image": {
+    "path": "recipes/04-thursday/01-lunch-poached-tiger-prawns/images/source-screenshots/step-02.png",
+    "alt": "User-provided source photograph of cooked tiger prawns in a pot; photo is not a doneness test.",
+    "kind": "photo"
+  },
+  "image_note": "Steps 1–2: source photos · Step 3: AI illustration / 示意",
+  "visual_layout": "rows",
+  "visual_page_sizes": [
+    3
+  ],
+  "visual_cards": [
+    {
+      "source_key": "prep:1",
+      "title": "RINSE & PREP",
+      "timing": "RINSE FIRST · NO COOKING WINE",
+      "lines": [
+        "Use fresh or fully thawed medium shrimp. Rinse 250 g in cool running water; drain. Keep chilled until cooking.",
+        "Ginger: slice 10 g (2 mm); finely mince 3 g.",
+        "Wash hands and tools after raw shrimp."
+      ],
+      "state": "Clean shrimp, drained; ginger divided.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-poached-tiger-prawns/images/source-screenshots/step-01.png",
+        "width": 794,
+        "height": 898,
+        "kind": "photo",
+        "crop": {
+          "x": 26,
+          "y": 83,
+          "width": 740,
+          "height": 662
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2",
+        "step:3"
+      ],
+      "title": "BOIL 4 MIN → DRAIN",
+      "timing": "4 MIN · START WHEN WATER BOILS AGAIN",
+      "lines": [
+        "Boil water 1000 ml + salt 5 g + ginger slices 10 g. Water must cover the shrimp.",
+        "Add shrimp; turn gently once. When water boils again, start a 4-minute timer. Keep boiling.",
+        "At 4 min, turn off. Lift out, drain and plate."
+      ],
+      "state": "Peel and split one large shrimp: firm and white inside, no clear centre. If clear, boil again until opaque.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-poached-tiger-prawns/images/source-screenshots/step-02.png",
+        "width": 756,
+        "height": 1192,
+        "kind": "photo",
+        "crop": {
+          "x": 12,
+          "y": 100,
+          "width": 740,
+          "height": 662
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4",
+        "step:5"
+      ],
+      "title": "MIX ONE SMALL DIP",
+      "timing": "VINEGAR : SOY = 3 : 1",
+      "lines": [
+        "Mix vinegar 30 ml + light soy sauce 10 ml + minced ginger 3 g + sugar 2 g in a small bowl.",
+        "Stir until sugar dissolves. Serve beside the shrimp.",
+        "Child: remove head, shell and tail. Cut meat into small pieces; cool before serving."
+      ],
+      "state": "One small dipping bowl; sugar dissolved.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-poached-tiger-prawns/images/dipping-sauce-ai.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ],
+  "approval": null,
+  "short_name_zh": "白灼虾"
+}

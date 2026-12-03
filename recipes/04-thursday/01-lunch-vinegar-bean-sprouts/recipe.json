@@ -1,0 +1,288 @@
+{
+  "id": "vinegar-bean-sprouts",
+  "weekday": "thursday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "醋溜绿豆芽",
+  "title_en": "Bean Sprouts with Vinegar",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared side dish, with rice and other dishes. Use the specified 250 g; do not scale again.",
+  "equipment": "Gas stove; 2.5 litre pot; 28–30 cm wok; colander; spatula; strainer for peppercorns; scale able to weigh 0.5 g; ml measure; timer.",
+  "heat_guide": "LOW: gentle bubbling around peppercorns. MEDIUM-HIGH: steady sizzling while stirring. Keep flames under the pan; oil must not smoke.",
+  "assumptions": [
+    "User specified 250 g mung bean sprouts and Thursday lunch. Weighing state was not specified; use 250 g before removing damaged sprouts, and cook all retained sprouts.",
+    "The source provides no exact seasoning quantities or cooking times. All oil, scallion, peppercorn, vinegar, sugar, salt and timing values are draft trial parameters.",
+    "The user confirmed white vinegar and whole Sichuan peppercorns are available. Vinegar brand and acidity remain unknown; 10 ml is the first-trial amount, to be calibrated to the household product.",
+    "Cooking oil, a scale that can weigh 0.5 g, ml measures and the stated pan sizes are not confirmed. Allergies remain unknown.",
+    "The household salt spoon is estimated at 1 g, not calibrated. Check the actual amount once; salt target is 1 g.",
+    "Blanching and frying times are starting points, not official safety thresholds. Cook sprouts thoroughly; rinse with drinking water and fry immediately after draining."
+  ],
+  "ingredients": [
+    {
+      "id": "sprouts",
+      "name": "Mung bean sprouts",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "print_label": "Mung bean sprouts",
+      "prep": "Weight before sorting; discard damaged or slimy sprouts. Wash under running drinking water."
+    },
+    {
+      "id": "scallions",
+      "name": "Scallions",
+      "quantity": 8,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Cleaned and trimmed weight. Cut into 1 cm pieces. Keep all whites and all greens separate.",
+      "portions": [
+        "whites",
+        "greens"
+      ]
+    },
+    {
+      "id": "cooking_oil",
+      "name": "Cooking oil",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "sichuan_peppercorns",
+      "name": "Sichuan peppercorns",
+      "quantity": 0.5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sichuan_peppercorns",
+      "prep": "Whole peppercorns; infuse the oil, then remove completely."
+    },
+    {
+      "id": "white_vinegar",
+      "name": "White vinegar",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "vinegar"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "print_label": "Salt (~1 home salt spoon)",
+      "prep": "Weigh 1 g. Home salt spoon is only an estimate; check once."
+    },
+    {
+      "id": "water",
+      "name": "Water (blanch; discard)",
+      "quantity": 1500,
+      "unit": "ml",
+      "kind": "water"
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 240,
+      "action": "Sort and wash sprouts under running drinking water. Wash scallions 8 g; cut into 1 cm pieces and separate whites from greens. Measure all seasonings. Bring water 1500 ml to a full boil."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Blanch the sprouts",
+      "heat": "high",
+      "seconds": 60,
+      "timer_start": "Water returns to a full boil after all sprouts are added.",
+      "action": "Add all prepared sprouts from the 250 g weighed before sorting to boiling water 1500 ml. Once the water boils again, blanch for 60 sec.",
+      "cue": "Keep water boiling; blanching is followed by thorough stir-frying.",
+      "uses": [
+        {
+          "ingredient_id": "sprouts",
+          "quantity": 250
+        },
+        {
+          "ingredient_id": "water",
+          "quantity": 1500
+        }
+      ]
+    },
+    {
+      "title": "Rinse and drain",
+      "heat": "off",
+      "seconds": 60,
+      "timer_start": "Begin draining after the cold-water rinse.",
+      "action": "Drain, briefly rinse under cold drinking water, then drain for 60 sec. Stir-fry immediately.",
+      "cue": "Sprouts drained, with no pooled water.",
+      "uses": []
+    },
+    {
+      "title": "Infuse and remove peppercorns",
+      "heat": "low",
+      "seconds": 30,
+      "timer_start": "Gentle bubbles appear around the peppercorns.",
+      "action": "Warm the empty wok on MEDIUM for about 20 sec. Turn to LOW; add oil 10 ml and whole Sichuan peppercorns 0.5 g. When gentle bubbles appear, stir for a target 30 sec. Remove every peppercorn with a small strainer.",
+      "cue": "Fragrant oil; peppercorns removed before adding scallion whites.",
+      "uses": [
+        {
+          "ingredient_id": "cooking_oil",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "sichuan_peppercorns",
+          "quantity": 0.5
+        }
+      ]
+    },
+    {
+      "title": "Fry scallion whites",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All scallion whites are in the wok.",
+      "action": "Add all scallion whites; stir for 15 sec.",
+      "cue": "Fragrant, not brown.",
+      "uses": [
+        {
+          "ingredient_id": "scallions",
+          "portion": "whites"
+        }
+      ]
+    },
+    {
+      "title": "Stir-fry the sprouts",
+      "heat": "medium-high",
+      "seconds": 120,
+      "timer_start": "All drained sprouts are in the wok.",
+      "action": "Add all drained sprouts. Stir-fry on MEDIUM-HIGH for a target 2 min, turning constantly. Cook thoroughly until steaming hot throughout. If not hot throughout, cook 30 sec more and recheck before seasoning.",
+      "cue": "Fully cooked and steaming hot throughout; time alone is not proof of doneness.",
+      "uses": []
+    },
+    {
+      "title": "Sugar, salt, then vinegar",
+      "heat": "medium-high",
+      "seconds": 30,
+      "timer_start": "Sugar is added.",
+      "action": "Add sugar 2 g; toss 10 sec. Add salt 1 g; toss 10 sec. Add white vinegar 10 ml; toss 10 sec. Turn off the heat.",
+      "cue": "Seasonings evenly mixed; whole dish hot.",
+      "uses": [
+        {
+          "ingredient_id": "sugar",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "white_vinegar",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Finish with scallion greens",
+      "heat": "off",
+      "seconds": 5,
+      "timer_start": "Heat is off.",
+      "action": "Add all scallion greens; toss for 5 sec and plate immediately.",
+      "cue": "Serve hot; cool the child's portion.",
+      "uses": [
+        {
+          "ingredient_id": "scallions",
+          "portion": "greens"
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Salt 1 g, sugar 2 g, white vinegar 10 ml. Add in this order. The salt spoon estimate is approximate; do not add soy sauce.",
+  "recovery_note": "If the sprouts are not hot throughout after 2 min, stir-fry for another 30 sec and recheck before seasoning. If the peppercorns burn, discard the oil and peppercorns and restart with freshly measured amounts.",
+  "safety_source": {
+    "title": "Health Canada: Sprouts — food safety tips",
+    "url": "https://www.canada.ca/en/health-canada/services/food-safety-fruits-vegetables/sprouts.html"
+  },
+  "image": {
+    "path": "recipes/04-thursday/01-lunch-vinegar-bean-sprouts/images/source-screenshots/finished-dish.png",
+    "kind": "photo",
+    "alt": "User-provided finished mung bean sprouts dish; reference photo, not a photograph of the measured household recipe."
+  },
+  "reference_photo": {
+    "path": "recipes/04-thursday/01-lunch-vinegar-bean-sprouts/images/source-screenshots/finished-dish.png",
+    "width": 836,
+    "height": 806,
+    "kind": "photo",
+    "crop": {
+      "x": 16,
+      "y": 0,
+      "width": 820,
+      "height": 658
+    }
+  },
+  "image_note": "User source photo · No process photos supplied",
+  "approval": null,
+  "visual_page_sizes": [
+    4
+  ],
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1",
+        "step:1",
+        "step:2"
+      ],
+      "title": "WASH → BLANCH → DRAIN",
+      "timing": "BOIL 60 SEC → COLD RINSE → DRAIN 60 SEC",
+      "lines": [
+        "Wash and sort sprouts. Wash scallions; cut to 1 cm. Separate whites / greens.",
+        "Water 1500 ml: start 60 sec at re-boil. Cold drinking-water rinse; drain 60 sec."
+      ],
+      "state": "Drained; fry immediately."
+    },
+    {
+      "source_keys": [
+        "step:3",
+        "step:4"
+      ],
+      "title": "FRY PEPPERCORNS → REMOVE",
+      "timing": "LOW · PEPPERCORNS 30 SEC → WHITES 15 SEC",
+      "lines": [
+        "Warm wok: MEDIUM 20 sec. LOW: oil 10 ml + peppercorns 0.5 g.",
+        "Start 30 sec at gentle bubbling. Remove ALL peppercorns; fry scallion whites 15 sec."
+      ],
+      "state": "Fragrant; no burnt spices."
+    },
+    {
+      "source_keys": [
+        "step:5"
+      ],
+      "title": "ADD SPROUTS · STIR-FRY",
+      "timing": "MED-HIGH · 2 MIN FROM ALL SPROUTS IN",
+      "lines": [
+        "Turn constantly. Still not hot throughout? Cook 30 sec more and recheck."
+      ],
+      "state": "Cooked through and steaming hot throughout."
+    },
+    {
+      "source_keys": [
+        "step:6",
+        "step:7"
+      ],
+      "title": "SUGAR → SALT → VINEGAR",
+      "timing": "SUGAR 2 g → SALT 1 g → VINEGAR 10 ml",
+      "lines": [
+        "Toss 10 sec after EACH addition. Heat OFF; add scallion greens, toss 5 sec."
+      ],
+      "state": "Serve hot; cool the child's portion."
+    }
+  ],
+  "short_name_zh": "醋溜豆芽"
+}

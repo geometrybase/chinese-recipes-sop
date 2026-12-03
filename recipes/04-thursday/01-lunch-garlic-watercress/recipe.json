@@ -1,0 +1,215 @@
+{
+  "id": "garlic-watercress",
+  "weekday": "thursday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "清炒西洋菜 · 蒜炒",
+  "title_en": "Garlic Watercress",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared side dish for 3 adults + 1 child, with rice and other dishes.",
+  "equipment": "Gas stove; 28–30 cm wok or wide pan; spatula; colander; scale; 5 ml measure; timer.",
+  "heat_guide": "MEDIUM: oil flows easily, no smoke. LOW: garlic sizzles gently. MEDIUM-HIGH: keep greens sizzling while stirring; flame stays under pan.",
+  "assumptions": [
+    "The user specified 250 g without a weighing state. This draft uses 250 g before trimming so it does not increase the stated purchase quantity; cook all retained leaves and tender stems.",
+    "Confirm cooking oil, pan size, accurate 1 g salt weighing and measures. Household allergies remain unknown.",
+    "Garlic 8 g, oil 10 ml, salt 1 g and cooking times are trial values, not measurements from the source. Cook watercress thoroughly; time and appearance alone do not prove pathogen control.",
+    "Home salt spoon is reported as about 1 g, not calibrated; fill level is unknown. The printed spoon hint is approximate; the measured salt target remains 1 g."
+  ],
+  "ingredients": [
+    {
+      "id": "watercress",
+      "name": "Watercress",
+      "print_label": "Watercress (before trimming)",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh before trimming. Discard tough stems and yellow leaves; wash, drain and use all remaining greens."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "quantity": 8,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Peeled weight; crush and roughly chop."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "1 g is the recipe amount. The user estimates one home salt spoon at about 1 g; check its actual amount once, then use the same fill level.",
+      "print_label": "Salt (~1 home salt spoon)"
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 360,
+      "action": "Weigh 250 g before trimming. Remove tough stems and yellow leaves. Wash thoroughly under running water; drain 2 min. Cut long stems to 5 cm. Peel and crush garlic 8 g. Measure oil 10 ml and salt 1 g."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Warm the oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Flame on.",
+      "action": "Add oil 10 ml to the cold pan. Heat on MEDIUM for about 30 sec; swirl.",
+      "cue": "Oil flows easily; no smoke.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Warm the garlic",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All garlic is in.",
+      "action": "Turn to LOW. Add crushed garlic 8 g; stir for 15 sec.",
+      "cue": "Garlic fragrant and pale, not brown.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "title": "Stir-fry the watercress",
+      "heat": "medium-high",
+      "seconds": 180,
+      "timer_start": "All prepared watercress is in the pan.",
+      "action": "Add all prepared watercress from the 250 g weighed before trimming. Raise to MEDIUM-HIGH. Turn and stir continuously for a target 3 min; cook thoroughly.",
+      "cue": "All leaves wilted; stems tender. These cues support cooking, not a guarantee based only on color.",
+      "uses": [
+        {
+          "ingredient_id": "watercress",
+          "quantity": 250
+        }
+      ]
+    },
+    {
+      "title": "Season and serve",
+      "heat": "medium-high",
+      "seconds": 30,
+      "timer_start": "Salt is added.",
+      "action": "Add salt 1 g. Toss for 30 sec. Check the thickest stem: if firm, cook 30 sec more and recheck, at most twice. If still not cooked through, do not serve; ask for help. Once cooked through, turn off and serve. No ginger, Weijixian or other soy sauce.",
+      "cue": "Greens fully cooked; leaves wilted and stems tender. Child: cut long stems smaller and cool the portion.",
+      "uses": [
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Salt 1 g only. No ginger or soy sauce; do not substitute light soy sauce for Weijixian.",
+  "recovery_note": "If stems remain firm, stir-fry 30 sec more; recheck, maximum twice. Still not cooked through: do not serve; ask for help. If garlic starts browning, lower the heat; burnt garlic needs a fresh batch.",
+  "safety_source": {
+    "title": "Hong Kong CFS: Parasites in Food",
+    "url": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_27_02.html"
+  },
+  "image": {
+    "path": "recipes/04-thursday/01-lunch-garlic-watercress/images/step-03-garlic-only.png",
+    "kind": "edited_photo",
+    "alt": "Source-based reference photograph of cooked garlic watercress with the visible ginger slices removed; not a photograph of the measured household recipe."
+  },
+  "approval": null,
+  "visual_page_sizes": [
+    3
+  ],
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "WASH & PREP",
+      "timing": "250 g → TRIM → WASH",
+      "lines": [
+        "Remove tough stems and yellow leaves. Wash well under running water; drain 2 min.",
+        "Cut long stems to 5 cm. Crush peeled garlic 8 g; measure oil and salt."
+      ],
+      "state": "Greens clean and drained; garlic ready.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-garlic-watercress/images/source-screenshots/step-01.png",
+        "width": 768,
+        "height": 924,
+        "kind": "photo",
+        "crop": {
+          "x": 14,
+          "y": 96,
+          "width": 740,
+          "height": 662
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2",
+        "step:3"
+      ],
+      "title": "GARLIC → GREENS",
+      "timing": "OIL 30 SEC → GARLIC 15 SEC\nSTIR-FRY 3 MIN",
+      "lines": [
+        "MEDIUM: warm oil 10 ml, no smoke. LOW: stir garlic 8 g; keep pale.",
+        "Add all greens. MED-HIGH: stir continuously; start 3 min when all greens are in."
+      ],
+      "state": "Leaves wilted; stems getting tender.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-garlic-watercress/images/step-02-garlic-only.png",
+        "width": 1326,
+        "height": 1187,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 14,
+          "y": 182,
+          "width": 1298,
+          "height": 941
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "SALT → SERVE",
+      "timing": "SALT 1 g · TOSS 30 SEC",
+      "lines": [
+        "Salt 1 g is about 1 home salt spoon (check once). Toss well. No ginger or soy sauce.",
+        "Cook thoroughly: all leaves wilted; thick stems tender. Still firm? +30 sec, recheck; max twice. Still not ready: do not serve; ask for help.",
+        "Heat OFF. Serve. Child: cut long stems smaller; cool the portion."
+      ],
+      "state": "Cooked through; stems tender.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-garlic-watercress/images/step-03-garlic-only.png",
+        "width": 1326,
+        "height": 1186,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1326,
+          "height": 1186
+        }
+      }
+    }
+  ],
+  "short_name_zh": "蒜炒西洋菜"
+}

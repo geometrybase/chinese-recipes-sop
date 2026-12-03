@@ -1,0 +1,520 @@
+{
+  "source": "original-video.mp4",
+  "source_sha256": "c33dd4c20b73f4bb3cf1be6911c29cc6520369ecbf2971e42f36dc784906c0f9",
+  "created_at_utc": "2026-12-02T17:42:48.120191+00:00",
+  "method": "Local automatic speech recognition; no external API; video/audio not uploaded.",
+  "model": "Systran/faster-whisper-small",
+  "engine": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "zh",
+  "duration_seconds": 134.82,
+  "duration_after_vad_seconds": 117.316,
+  "parameters": {
+    "beam_size": 5,
+    "temperature": 0,
+    "vad_filter": true,
+    "condition_on_previous_text": true,
+    "initial_prompt": null
+  },
+  "verification": "Machine transcription, not verified by human listening. No screenshot or subtitle input was provided to the ASR.",
+  "segments": [
+    {
+      "id": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 2.64,
+      "text": "很多人鱿鱼买回来只会爆炒",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 2,
+      "start_seconds": 2.64,
+      "end_seconds": 4.32,
+      "text": "但是作为一个广东人",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 3,
+      "start_seconds": 4.32,
+      "end_seconds": 8.36,
+      "text": "我认为这才是鱿鱼最鲜甜最好吃的做法",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 4,
+      "start_seconds": 8.36,
+      "end_seconds": 10.28,
+      "text": "所以嫩爽口又弹牙",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 5,
+      "start_seconds": 10.28,
+      "end_seconds": 11.52,
+      "text": "原汁原味的",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 6,
+      "start_seconds": 11.52,
+      "end_seconds": 14.56,
+      "text": "每次上桌不到两分钟就被强光了",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 7,
+      "start_seconds": 16.16,
+      "end_seconds": 18.0,
+      "text": "一定要收藏起来试试哦",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 8,
+      "start_seconds": 18.0,
+      "end_seconds": 20.48,
+      "text": "鱿鱼肚子里的内脂要清理干净",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 9,
+      "start_seconds": 20.48,
+      "end_seconds": 22.28,
+      "text": "这些东西会影响口感",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 10,
+      "start_seconds": 22.28,
+      "end_seconds": 23.64,
+      "text": "吃着也不健康",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 11,
+      "start_seconds": 25.48,
+      "end_seconds": 27.8,
+      "text": "表面这层皮腥味也是很重的",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 12,
+      "start_seconds": 27.8,
+      "end_seconds": 29.0,
+      "text": "给它撕下来",
+      "avg_logprob": -0.19942148262365705,
+      "no_speech_probability": 0.0041546751745045185
+    },
+    {
+      "id": 13,
+      "start_seconds": 29.64,
+      "end_seconds": 32.28,
+      "text": "这样处理就能减少八成的腥味了",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 14,
+      "start_seconds": 33.6,
+      "end_seconds": 35.28,
+      "text": "接着给它改一下花刀",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 15,
+      "start_seconds": 40.14,
+      "end_seconds": 42.18,
+      "text": "然后再切成这种小块",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 16,
+      "start_seconds": 42.18,
+      "end_seconds": 44.54,
+      "text": "等我焯水的时候就会卷起来",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 17,
+      "start_seconds": 44.54,
+      "end_seconds": 46.78,
+      "text": "不但好看还更入味哦",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 18,
+      "start_seconds": 46.78,
+      "end_seconds": 49.02,
+      "text": "再把这个鱿鱼虚也切成小段",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 19,
+      "start_seconds": 49.98,
+      "end_seconds": 50.74,
+      "text": "姐妹们",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 20,
+      "start_seconds": 50.74,
+      "end_seconds": 53.14,
+      "text": "做法和细节都分享给你们了",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 21,
+      "start_seconds": 53.14,
+      "end_seconds": 54.9,
+      "text": "能不能给水里点个小信心",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 22,
+      "start_seconds": 54.9,
+      "end_seconds": 56.14,
+      "text": "支持一下呢",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 23,
+      "start_seconds": 56.14,
+      "end_seconds": 57.46,
+      "text": "非常感谢大家了",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 24,
+      "start_seconds": 58.74,
+      "end_seconds": 60.18,
+      "text": "锅里水烧开以后",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 25,
+      "start_seconds": 60.18,
+      "end_seconds": 62.18,
+      "text": "我们先放豆芽进去焯熟",
+      "avg_logprob": -0.21986098380278277,
+      "no_speech_probability": 0.00038193282671272755
+    },
+    {
+      "id": 26,
+      "start_seconds": 62.22,
+      "end_seconds": 69.34,
+      "text": "捞出来煸在盘底",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 27,
+      "start_seconds": 69.34,
+      "end_seconds": 71.34,
+      "text": "然后水里放葱姜去腥",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 28,
+      "start_seconds": 71.34,
+      "end_seconds": 72.1,
+      "text": "煮开后啊",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 29,
+      "start_seconds": 72.1,
+      "end_seconds": 74.62,
+      "text": "把鱿鱼倒进去烫个一分钟",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 30,
+      "start_seconds": 74.62,
+      "end_seconds": 78.82,
+      "text": "这里提醒大家",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 31,
+      "start_seconds": 78.82,
+      "end_seconds": 80.7,
+      "text": "鱿鱼千万别烫太久",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 32,
+      "start_seconds": 80.7,
+      "end_seconds": 81.3,
+      "text": "烫久了",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 33,
+      "start_seconds": 81.3,
+      "end_seconds": 82.46,
+      "text": "蛋白质收缩",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 34,
+      "start_seconds": 82.46,
+      "end_seconds": 83.42,
+      "text": "油质容易变老",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 35,
+      "start_seconds": 83.42,
+      "end_seconds": 85.02,
+      "text": "就咬不动了",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 36,
+      "start_seconds": 85.02,
+      "end_seconds": 86.5,
+      "text": "看到像这样卷起来了",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 37,
+      "start_seconds": 86.5,
+      "end_seconds": 87.86,
+      "text": "马上给它捞出来",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 38,
+      "start_seconds": 87.86,
+      "end_seconds": 92.45,
+      "text": "铺到豆芽上面",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 39,
+      "start_seconds": 92.45,
+      "end_seconds": 93.65,
+      "text": "然后放点葱丝",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 40,
+      "start_seconds": 94.93,
+      "end_seconds": 95.97,
+      "text": "还有这个蒜末",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 41,
+      "start_seconds": 97.53,
+      "end_seconds": 98.37,
+      "text": "另几个锅",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 42,
+      "start_seconds": 98.37,
+      "end_seconds": 99.45,
+      "text": "多倒点油",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 43,
+      "start_seconds": 99.45,
+      "end_seconds": 101.21,
+      "text": "油热后放葱头进去",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 44,
+      "start_seconds": 101.21,
+      "end_seconds": 102.45,
+      "text": "小火炸一下",
+      "avg_logprob": -0.1820009205858786,
+      "no_speech_probability": 0.0007311356603167951
+    },
+    {
+      "id": 45,
+      "start_seconds": 102.45,
+      "end_seconds": 103.85,
+      "text": "把香味炸出来",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 46,
+      "start_seconds": 103.85,
+      "end_seconds": 108.98,
+      "text": "炸到葱从微黄就捞出来",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 47,
+      "start_seconds": 108.98,
+      "end_seconds": 109.66,
+      "text": "趁热呢",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 48,
+      "start_seconds": 109.66,
+      "end_seconds": 111.46,
+      "text": "把这个葱油直接浇上去",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 49,
+      "start_seconds": 111.46,
+      "end_seconds": 112.86,
+      "text": "增加葱香味",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 50,
+      "start_seconds": 112.86,
+      "end_seconds": 114.54,
+      "text": "最后淋一圈保颜生抽",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 51,
+      "start_seconds": 114.54,
+      "end_seconds": 116.02,
+      "text": "或者蒸鱼豉油啊",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 52,
+      "start_seconds": 116.02,
+      "end_seconds": 118.14,
+      "text": "一道饭店同款的葱油百洲鱿鱼",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 53,
+      "start_seconds": 118.14,
+      "end_seconds": 119.3,
+      "text": "就搞定了",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 54,
+      "start_seconds": 119.3,
+      "end_seconds": 121.06,
+      "text": "做法是不是很简单呢",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 55,
+      "start_seconds": 121.06,
+      "end_seconds": 122.46,
+      "text": "鱿鱼鲜味十足",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 56,
+      "start_seconds": 122.46,
+      "end_seconds": 124.38,
+      "text": "吃着爽脆又弹牙",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 57,
+      "start_seconds": 124.38,
+      "end_seconds": 126.54,
+      "text": "当然孩子都是非常喜欢吃的",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 58,
+      "start_seconds": 127.7,
+      "end_seconds": 129.14,
+      "text": "喜欢这个做法的姐妹",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 59,
+      "start_seconds": 129.14,
+      "end_seconds": 130.34,
+      "text": "赶紧收藏起来",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 60,
+      "start_seconds": 130.34,
+      "end_seconds": 131.58,
+      "text": "下次家里买了鱿鱼",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 61,
+      "start_seconds": 131.58,
+      "end_seconds": 132.78,
+      "text": "一定要去试一试哦",
+      "avg_logprob": -0.2031598232534467,
+      "no_speech_probability": 0.00039826141437515616
+    },
+    {
+      "id": 62,
+      "start_seconds": 132.78,
+      "end_seconds": 134.78,
+      "text": "小红书",
+      "avg_logprob": -0.4384286031126976,
+      "no_speech_probability": 0.8735259771347046
+    }
+  ],
+  "uncertainties": "Raw ASR output retained. Cooking-term corrections and any unclear quantities require cross-checking against the original video/subtitles."
+}

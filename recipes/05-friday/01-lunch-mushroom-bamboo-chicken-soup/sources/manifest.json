@@ -1,0 +1,314 @@
+{
+  "source_type": "user-provided downloaded video",
+  "source_page": "https://www.rednote.com/discovery/item/69a53707000000001503b708",
+  "original_basename_without_query": "01e9a535412f05d2010370039caeeeddc4_4610.mp4",
+  "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/sources/original-video.mp4",
+  "bytes": 14105202,
+  "sha256": "56257ed9bf465f0dd1f84c36c601cf21e0a6ed7a3494d469ab009f6858769195",
+  "received_on": "2026-12-02",
+  "note": "Moved without transcoding; removed download URL query text from the filename. No credentials or share signatures retained in this manifest.",
+  "video": {
+    "duration_seconds_approx": 63.633,
+    "width": 720,
+    "height": 1280,
+    "fps": 30
+  },
+  "source_frames": [
+    {
+      "path": "images/source-frames/01-rinse-chicken.jpg",
+      "timestamp_seconds_approx": 8.5,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/02-no-blanch-no-added-oil.jpg",
+      "timestamp_seconds_approx": 11.5,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/03-stir-fry-dry.jpg",
+      "timestamp_seconds_approx": 18.5,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/04-render-chicken-fat.jpg",
+      "timestamp_seconds_approx": 23.0,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/05-add-ginger.jpg",
+      "timestamp_seconds_approx": 28.0,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/06-transfer-to-stew-pot.jpg",
+      "timestamp_seconds_approx": 32.0,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/07-add-hot-water.jpg",
+      "timestamp_seconds_approx": 35.0,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/08-add-two-red-dates.jpg",
+      "timestamp_seconds_approx": 36.5,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/09-boil-uncovered-ten-minutes.jpg",
+      "timestamp_seconds_approx": 39.0,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/10-cover-simmer-ninety-minutes.jpg",
+      "timestamp_seconds_approx": 43.0,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/11-add-salt.jpg",
+      "timestamp_seconds_approx": 46.5,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/12-finished-soup.jpg",
+      "timestamp_seconds_approx": 54.5,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    }
+  ],
+  "print_frames": [
+    {
+      "path": "images/source-frames/01-rinse-chicken.png",
+      "source": "images/source-frames/01-rinse-chicken.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/02-no-blanch-no-added-oil.png",
+      "source": "images/source-frames/02-no-blanch-no-added-oil.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/03-stir-fry-dry.png",
+      "source": "images/source-frames/03-stir-fry-dry.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/04-render-chicken-fat.png",
+      "source": "images/source-frames/04-render-chicken-fat.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/05-add-ginger.png",
+      "source": "images/source-frames/05-add-ginger.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/06-transfer-to-stew-pot.png",
+      "source": "images/source-frames/06-transfer-to-stew-pot.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/07-add-hot-water.png",
+      "source": "images/source-frames/07-add-hot-water.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/08-add-two-red-dates.png",
+      "source": "images/source-frames/08-add-two-red-dates.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/09-boil-uncovered-ten-minutes.png",
+      "source": "images/source-frames/09-boil-uncovered-ten-minutes.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/10-cover-simmer-ninety-minutes.png",
+      "source": "images/source-frames/10-cover-simmer-ninety-minutes.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/11-add-salt.png",
+      "source": "images/source-frames/11-add-salt.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    },
+    {
+      "path": "images/source-frames/12-finished-soup.png",
+      "source": "images/source-frames/12-finished-soup.jpg",
+      "transformation": "PNG format conversion only; same 720 x 1280 pixels, no crop or resize"
+    }
+  ],
+  "printed_step_references": [
+    {
+      "card_number": 1,
+      "title": "PREPARE INGREDIENTS",
+      "source_keys": [
+        "prep:1"
+      ],
+      "frame": "images/source-frames/01-rinse-chicken.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 120,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 2,
+      "title": "BLANCH BAMBOO",
+      "source_keys": [
+        "step:1"
+      ],
+      "frame": "images/square-v2/02-blanch-bamboo.png",
+      "kind": "ai_illustration",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1254,
+        "height": 1254
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 3,
+      "title": "FRY CHICKEN",
+      "source_keys": [
+        "step:2"
+      ],
+      "frame": "images/source-frames/04-render-chicken-fat.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 180,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 4,
+      "title": "ADD GINGER",
+      "source_keys": [
+        "step:3"
+      ],
+      "frame": "images/source-frames/05-add-ginger.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 180,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 5,
+      "title": "TRANSFER & ADD WATER",
+      "source_keys": [
+        "step:4"
+      ],
+      "frame": "images/source-frames/07-add-hot-water.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 250,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 6,
+      "title": "BOIL WITHOUT LID",
+      "source_keys": [
+        "step:5"
+      ],
+      "frame": "images/source-frames/09-boil-uncovered-ten-minutes.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 260,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 7,
+      "title": "SIMMER & ADD VEGETABLES",
+      "source_keys": [
+        "step:6",
+        "step:7"
+      ],
+      "frame": "images/source-frames/10-cover-simmer-ninety-minutes.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 280,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 8,
+      "title": "CHECK, SEASON & SERVE",
+      "source_keys": [
+        "step:8"
+      ],
+      "frame": "images/source-frames/11-add-salt.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 280,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    }
+  ],
+  "printed_step_note": "v0.1.2: Seven source video frames displayed with square SVG crop viewports, without changing source pixels; platform/creator logos and captions outside view. Step 2 retains its labelled AI bamboo-blanching illustration. Source-based AI variants from v0.1.1 remain archived but are not used in the current PDF.",
+  "square_image_provenance_files": [
+    "images/square-v2/provenance-a.json",
+    "images/square-v2/provenance-b.json",
+    "images/square-v2/provenance-bamboo.json"
+  ],
+  "current_crop_manifest": "images/crop-v3.json"
+}

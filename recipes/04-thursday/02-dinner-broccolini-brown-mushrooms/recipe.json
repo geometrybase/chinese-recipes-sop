@@ -1,0 +1,291 @@
+{
+  "id": "broccolini-brown-mushrooms",
+  "weekday": "thursday",
+  "meal": "dinner",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "西蓝苔炒褐蘑菇",
+  "title_en": "Broccolini & Brown Mushrooms",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish with rice and the other Thursday dinner dishes. Use the specified 250 g broccolini and 10 whole mushrooms; do not scale by household size again.",
+  "equipment": "Gas stove; 2.5 litre pot; 28–30 cm wok; colander; spatula; knife; small sauce bowl; scale and ml measure; timer.",
+  "heat_guide": "HIGH for boiling. MEDIUM: oil flows without smoke. LOW: garlic gently sizzles. MEDIUM-HIGH: steady sizzling while stir-frying; keep the flame under the wok.",
+  "assumptions": [
+    "The user specified broccolini 250 g and 10 brown mushrooms about the size of white button mushrooms. This draft interprets them as broccolini and cultivated brown button mushrooms / cremini, not broccoli or shiitake.",
+    "Broccolini 250 g is weighed before trimming to preserve the purchase quantity. Mushrooms are counted as 10 whole pieces before slicing; their weight is unknown and is not inferred. Use all retained ingredients after trimming.",
+    "Source quantities are reference only. Garlic 6 g, oil 15 ml, light soy 5 ml, oyster sauce 5 g, salt 1 g, sauce water 15 ml, blanch water 1500 ml and times are trial parameters, not exact source measurements or household trial results.",
+    "Black pepper from the source is omitted because it is not confirmed in the household pantry and the user allows a simplified adaptation. Do not add it by default.",
+    "Oil type, scale resolution, ml measures, pot/wok sizes, sauce brands and sodium levels, and allergies remain unknown. Home salt spoon is an uncalibrated estimate of about 1 g; check its actual amount once.",
+    "Cutting and cooking targets assume tender broccolini with thick stems split to at most 1 cm and button-size mushrooms sliced 5 mm. Time alone does not prove the desired tenderness; check one thick stem and cooked mushroom at the end."
+  ],
+  "ingredients": [
+    {
+      "id": "broccolini",
+      "name": "Broccolini",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh before trimming. Rinse well, remove dry ends, cut into 5 cm lengths, split thick stems lengthwise to at most 1 cm thick."
+    },
+    {
+      "id": "mushrooms",
+      "name": "Brown button mushrooms",
+      "quantity": 10,
+      "unit": "pieces",
+      "kind": "fresh",
+      "print_label": "Brown mushrooms (whole)",
+      "prep": "Count 10 whole button-size mushrooms before slicing; do not substitute an estimated gram weight. Rinse briefly, trim dry ends and slice 5 mm thick."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic (peeled)",
+      "quantity": 6,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Mince finely."
+    },
+    {
+      "id": "cooking_oil",
+      "name": "Cooking oil",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "light_soy_sauce",
+      "name": "Light soy sauce",
+      "quantity": 5,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "oyster_sauce",
+      "name": "Oyster sauce",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "oyster_sauce"
+    },
+    {
+      "id": "salt",
+      "name": "Salt (~1 home salt spoon)",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "Measure 1 g; the household spoon estimate is approximate, not calibrated."
+    },
+    {
+      "id": "sauce_water",
+      "name": "Water for sauce",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "water"
+    },
+    {
+      "id": "blanch_water",
+      "name": "Water for blanching",
+      "quantity": 1500,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Discard after blanching; not absorbed water in the plated dish."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 360,
+      "action": "Wash broccolini and mushrooms. Remove dry ends. Cut broccolini into 5 cm lengths; split thick stems lengthwise to at most 1 cm. Slice all 10 mushrooms 5 mm thick. Mince peeled garlic 6 g. Measure all seasonings."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mix the sauce",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "All measured sauce ingredients are in the small bowl.",
+      "action": "Mix light soy sauce 5 ml, oyster sauce 5 g, salt 1 g and water 15 ml. Stir until the salt dissolves.",
+      "cue": "Sauce mixed; salt dissolved.",
+      "uses": [
+        {
+          "ingredient_id": "light_soy_sauce",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "oyster_sauce",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "sauce_water",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Blanch broccolini",
+      "heat": "high",
+      "seconds": 90,
+      "timer_start": "Water boils again after all prepared broccolini is added.",
+      "action": "Bring water 1500 ml to a full boil. Add all prepared broccolini from the 250 g weighed before trimming. After the water boils again, cook 90 sec, lift out and drain well. Discard blanching water.",
+      "cue": "Green, partly softened broccolini; no water pooled in the colander.",
+      "uses": [
+        {
+          "ingredient_id": "broccolini",
+          "quantity": 250
+        },
+        {
+          "ingredient_id": "blanch_water",
+          "quantity": 1500
+        }
+      ]
+    },
+    {
+      "title": "Warm oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Flame on.",
+      "action": "Add oil 15 ml to the wok. Heat on MEDIUM for about 30 sec; swirl.",
+      "cue": "Oil flows easily, no smoke.",
+      "uses": [
+        {
+          "ingredient_id": "cooking_oil",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Fry garlic",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All garlic is in the wok.",
+      "action": "Turn to LOW. Add garlic 6 g and stir 15 sec. Immediately add mushrooms next.",
+      "cue": "Garlic fragrant and pale, not burnt.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "title": "Cook the mushrooms",
+      "heat": "medium-high",
+      "seconds": 240,
+      "timer_start": "All sliced mushrooms are in the wok.",
+      "action": "Add the slices from all 10 mushrooms. Turn to MEDIUM-HIGH and stir-fry for a target 4 min. Cook until mushrooms soften and most released water cooks off; continue cooking if they are still firm or the wok is watery.",
+      "cue": "Mushrooms soft; most released water evaporated.",
+      "uses": [
+        {
+          "ingredient_id": "mushrooms",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Combine, check and serve",
+      "heat": "medium-high",
+      "seconds": 60,
+      "timer_start": "All drained broccolini and all premixed sauce are in the wok.",
+      "action": "Add all drained broccolini and all premixed sauce; toss on MEDIUM-HIGH for 1 min. Check one thick stem with a fork: it should enter easily, and mushrooms should be soft. If stems remain firm, turn to MEDIUM and stir for 1 min more, then recheck. Once tender and hot throughout, turn off and serve.",
+      "cue": "Fork enters thick stems easily; mushrooms soft; dish hot throughout. Cool the child's portion.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "Mix salt 1 g + light soy 5 ml + oyster sauce 5 g + water 15 ml before cooking; add the entire mixture once at the end. Sauces already contain salt; this is not a low-sodium claim. No black pepper in this draft.",
+  "recovery_note": "If mushroom liquid remains after 4 min, keep frying until most cooks off before adding the greens. If the thickest broccolini stem is firm after combining, lower to MEDIUM, stir 1 min more and recheck; serve only when tender and hot throughout.",
+  "image": {
+    "path": "recipes/04-thursday/02-dinner-broccolini-brown-mushrooms/images/finished-edited.png",
+    "kind": "edited_photo",
+    "alt": "Source-based AI-edited reference of broccolini with sliced brown button mushrooms; not a photograph of the measured household recipe."
+  },
+  "image_note": "Source-based ingredient edits · AI 示意",
+  "visual_layout": "overview",
+  "visual_page_sizes": [
+    4
+  ],
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1",
+        "step:1"
+      ],
+      "title": "PREP & MIX SAUCE",
+      "timing": "STEMS 5 cm · SLICES 5 mm",
+      "lines": [
+        "Wash and trim both. Split thick stems to ≤1 cm. Mince garlic 6 g.",
+        "Mix soy 5 ml + oyster sauce 5 g + salt 1 g + water 15 ml."
+      ],
+      "state": "All 10 mushrooms sliced; sauce ready.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-broccolini-brown-mushrooms/images/steps-edited-v2.png",
+        "width": 1327,
+        "height": 1186,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1327,
+          "height": 1186
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:2"
+      ],
+      "title": "BLANCH & DRAIN",
+      "timing": "BOIL 90 SEC",
+      "lines": [
+        "Boil water 1500 ml; add broccolini. Start 90 sec when boiling resumes. Drain well."
+      ],
+      "state": "Green stems, starting to soften."
+    },
+    {
+      "source_keys": [
+        "step:3",
+        "step:4",
+        "step:5"
+      ],
+      "title": "GARLIC → MUSHROOMS",
+      "timing": "GARLIC 15 SEC · MUSHROOMS 4 MIN",
+      "lines": [
+        "MED: oil 15 ml, 30 sec. LOW: garlic 6 g, 15 sec; keep pale.",
+        "Add mushrooms. MED-HIGH: stir 4 min from all slices in."
+      ],
+      "state": "Soft mushrooms; most water cooked off."
+    },
+    {
+      "source_keys": [
+        "step:6"
+      ],
+      "title": "COMBINE & SERVE",
+      "timing": "MED-HIGH · TOSS 1 MIN",
+      "lines": [
+        "Add drained broccolini + ALL sauce. Start 1 min when both are in.",
+        "Stem still firm? MED: stir 1 min more; recheck. Turn off and serve when ready."
+      ],
+      "state": "Fork enters thick stems easily; mushrooms soft. Cool child's portion.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-broccolini-brown-mushrooms/images/finished-edited.png",
+        "width": 1326,
+        "height": 1187,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1326,
+          "height": 1187
+        }
+      }
+    }
+  ],
+  "short_name_zh": "西蓝苔炒蘑菇"
+}

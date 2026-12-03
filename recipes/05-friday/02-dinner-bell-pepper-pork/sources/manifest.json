@@ -1,0 +1,123 @@
+{
+  "source_type": "user-provided local downloaded video",
+  "original_basename_without_query": "01ea1fd1b13e94a6010370039f88871513_4610.mp4",
+  "path": "recipes/05-friday/02-dinner-bell-pepper-pork/sources/original-video.mp4",
+  "bytes": 8674263,
+  "sha256": "efd70241e69d7e6c73152457789e5f441cd3672fdb44cf40ed3bfcde158d34e6",
+  "received_on": "2026-12-02",
+  "note": "Moved unchanged into the corresponding Friday dinner recipe directory; no transcoding. Download query/signature omitted from archive filename and manifest.",
+  "video": {
+    "duration_seconds_approx": 24.5961,
+    "width": 720,
+    "height": 1280,
+    "fps": 58.261269062981526,
+    "audio_streams": 1
+  },
+  "inspection": {
+    "method": "Reviewed full timeline at 0.5-second sampling; read key hard subtitles at full resolution. Local ASR yielded probable music lyrics only, no cooking narration evidence.",
+    "sampling_frames": 50,
+    "source_frames": "Unedited, full-frame PNGs; original 720 x 1280 aspect ratio. Display crops/edits are not made at this analysis stage.",
+    "timestamp_note": "Video timestamps locate source evidence; they are not cooking durations."
+  },
+  "reference_frames": [
+    {
+      "file": "images/source-frames/00-title.png",
+      "requested_seconds": 0,
+      "actual_seconds": 0.0,
+      "width": 720,
+      "height": 1280,
+      "sha256": "0bbe92f71555e0a4c2c09c364f23ee04f37142777c0ec82ff20b7e685ac7b14d",
+      "note": "开头标题彩椒炒瘦肉"
+    },
+    {
+      "file": "images/source-frames/10-final-plated.png",
+      "requested_seconds": 3.5,
+      "actual_seconds": 3.506467,
+      "width": 720,
+      "height": 1280,
+      "sha256": "bc6d6b8eef343a2fb74e1b0ae893f59d5f1c4c1748eee8c33e4c003905a7a46f",
+      "note": "片头成品展示：后续独立 FINAL 参考"
+    },
+    {
+      "file": "images/source-frames/01-fry-garlic.png",
+      "requested_seconds": 5,
+      "actual_seconds": 5.014078,
+      "width": 720,
+      "height": 1280,
+      "sha256": "03550dc234c5d8d88dd08139251f2d9588ba9b9934f126b604097582c07f81bb",
+      "note": "炒蒜蓉；字幕包含腌肉配料"
+    },
+    {
+      "file": "images/source-frames/02-add-marinated-pork.png",
+      "requested_seconds": 6,
+      "actual_seconds": 6.013511,
+      "width": 720,
+      "height": 1280,
+      "sha256": "56cd5985b95cb0ddd62a59633512b8df2889bc9897c8866107ffde8e013427c7",
+      "note": "下已腌肉片"
+    },
+    {
+      "file": "images/source-frames/03-remove-cooked-pork.png",
+      "requested_seconds": 8.5,
+      "actual_seconds": 8.503611,
+      "width": 720,
+      "height": 1280,
+      "sha256": "d0bf536e2874d8de4bfd7d4878e8bc4a21c65fd3d292cb7ea608b877a1d824d7",
+      "note": "炒熟后盛出肉片"
+    },
+    {
+      "file": "images/source-frames/04-fry-peppers.png",
+      "requested_seconds": 10.5,
+      "actual_seconds": 10.502467,
+      "width": 720,
+      "height": 1280,
+      "sha256": "00f84264700347f15287d877b04b309c707308460933297dc7387c06e2c33c99",
+      "note": "单炒甜椒；字幕要求加蒜蓉"
+    },
+    {
+      "file": "images/source-frames/05-add-salt-to-peppers.png",
+      "requested_seconds": 13,
+      "actual_seconds": 13.009511,
+      "width": 720,
+      "height": 1280,
+      "sha256": "80aa3a8c2dfbe83c98470b592e4b52500a8188cf1136f3d4f857e29327d90342",
+      "note": "甜椒断生后加盐"
+    },
+    {
+      "file": "images/source-frames/06-return-pork.png",
+      "requested_seconds": 16.5,
+      "actual_seconds": 16.499033,
+      "width": 720,
+      "height": 1280,
+      "sha256": "54f81e169dd0b4d0507faf7a74e6d02a19f6f9aee6a49ee6b9e5ef04b205d923",
+      "note": "倒回肉片"
+    },
+    {
+      "file": "images/source-frames/07-add-oyster-sauce.png",
+      "requested_seconds": 17.5,
+      "actual_seconds": 17.5154,
+      "width": 720,
+      "height": 1280,
+      "sha256": "8869bca5492cf7d892bebd195766166bb8e6354d162af35b6f35e4294a425f02",
+      "note": "合炒阶段加入蚝油"
+    },
+    {
+      "file": "images/source-frames/08-toss-together.png",
+      "requested_seconds": 19.5,
+      "actual_seconds": 19.514267,
+      "width": 720,
+      "height": 1280,
+      "sha256": "2f909777fe9433730ea9ad54f4fde0029c57965b1e305cd445992b0fddc68365",
+      "note": "翻匀合炒"
+    },
+    {
+      "file": "images/source-frames/09-cooked-in-wok.png",
+      "requested_seconds": 21,
+      "actual_seconds": 21.004933,
+      "width": 720,
+      "height": 1280,
+      "sha256": "b97084d73c56df815dd0c688e10c1736569fa589f32ab03551d7a78b4e6c5d72",
+      "note": "锅内完成状态"
+    }
+  ]
+}

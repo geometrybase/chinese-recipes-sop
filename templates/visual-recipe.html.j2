@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ recipe.title_en }} · {{ recipe.title_zh }}</title>
+<style>
+@page { size: A4 portrait; margin: 8mm; }
+* { box-sizing: border-box; }
+body { margin:0; background:#e9ece6; color:#24382d; font-family:Arial,"Noto Sans CJK SC",sans-serif; }
+.assets { position:absolute; width:0; height:0; overflow:hidden; }
+.sheet { width:194mm; min-height:277mm; margin:20px auto; background:white; display:flex; flex-direction:column; break-after:page; }
+.sheet:last-child { break-after:auto; }
+header { border-top:3px solid #2f523c; padding:5px 0 8px; }
+.meta { display:flex; justify-content:space-between; font-size:10.5pt; font-weight:bold; }
+h1 { margin:5px 0 4px; font-size:25pt; line-height:1.1; }
+.chinese { font-size:15pt; margin:0 0 4px; }
+.serves { margin:0; font-size:12pt; }
+.continuation h1 { font-size:19pt; margin-bottom:2px; }
+.ingredients { margin:1mm 0 5mm; }
+.ingredients h2 { font-size:19pt; margin:0 0 6px; }
+.ingredient-grid { display:grid; grid-template-columns:1fr 1fr; column-gap:7mm; }
+.ingredient { display:flex; align-items:baseline; justify-content:space-between; gap:8px; padding:3px 0; border-bottom:1px solid #dde3d9; font-size:13.5pt; }
+.quantity { white-space:nowrap; font-weight:bold; }
+.ingredient small { font-size:11pt; }
+.prep-note { font-size:12.5pt; line-height:1.3; margin:8px 0 0; }
+.cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5mm; align-content:start; }
+.card { min-width:0; break-inside:avoid; }
+.card h2 { display:flex; align-items:center; gap:7px; margin:0 0 6px; font-size:18pt; line-height:1.1; }
+.number { flex:0 0 27px; height:27px; line-height:27px; text-align:center; border-radius:50%; background:#2f523c; color:white; font-size:14pt; }
+.photo { width:100%; background:#edf0e9; }
+.photo svg { display:block; width:100%; height:auto; }
+.photo text { font-family:Arial,sans-serif; font-size:38px; font-weight:bold; fill:#20392b; }
+.timing { margin:7px 0 4px; font-size:14pt; line-height:1.15; white-space:pre-line; font-weight:bold; color:#745126; }
+.instructions { margin:0; padding:0; list-style:none; font-size:11pt; line-height:1.22; }
+.instructions li { margin:0 0 3px; }
+.compact .photo { width:82mm; max-width:100%; margin:0 auto; }
+.compact .cards { gap:4mm 5mm; }
+.has-final.compact .cards .photo { width:var(--visual-photo-width, 74mm); }
+.final-panel { display:grid; grid-template-columns:58mm minmax(0,1fr); gap:5mm; align-items:center; margin:3mm 0 0; padding-top:3mm; border-top:1px solid #a5b99c; break-inside:avoid; }
+.final-panel .photo { width:58mm; margin:0; }
+.final-panel h2 { font-size:20pt; margin:0 0 5px; }
+.final-panel .final-state { font-size:14pt; line-height:1.25; margin:0 0 5px; }
+.final-panel .attribution { font-size:10pt; color:#596257; margin:0; }
+.three-step .photo { width:82mm; max-width:100%; margin:0 auto; }
+.three-step .card:last-child { grid-column:1 / -1; display:grid; grid-template-columns:82mm 1fr; column-gap:5mm; align-items:start; }
+.three-step .card:last-child h2 { grid-column:1 / -1; }
+.three-step .card:last-child .timing { margin-top:0; }
+.row-layout .cards { grid-template-columns:1fr; gap:4mm; }
+.row-layout .card { display:grid; grid-template-columns:var(--visual-photo-width, 54mm) minmax(0,1fr); grid-template-rows:min-content 1fr; column-gap:5mm; align-items:start; }
+.row-layout .card h2 { grid-column:2; grid-row:1; margin-bottom:3px; }
+.row-layout .photo { grid-column:1; grid-row:1 / span 2; width:var(--visual-photo-width, 54mm); max-width:100%; margin:0; }
+.row-layout .copy { grid-column:2; grid-row:2; }
+.row-layout .timing { margin-top:2px; }
+.row-layout .instructions { font-size:12pt; line-height:1.2; }
+.row-layout .ready { font-size:11pt; }
+.row-layout.compact .card { grid-template-columns:var(--visual-photo-width, 82mm) minmax(0,1fr); grid-template-rows:min-content 1fr; }
+.row-layout.compact .photo { width:var(--visual-photo-width, 82mm); }
+.row-layout .final-panel .photo { width:58mm; }
+{% if recipe.visual_layout|default('grid') == 'rows' and recipe.visual_photo_width_mm is defined %}.row-layout { --visual-photo-width:{{ recipe.visual_photo_width_mm|number }}mm; }{% endif %}
+.text-layout .ingredients { display:grid; grid-template-columns:minmax(0,1fr) 80mm; gap:0 7mm; align-items:start; margin-bottom:4mm; }
+.text-layout .ingredients h2 { grid-column:1 / -1; font-size:18pt; }
+.text-layout .ingredient-grid { grid-template-columns:1fr; }
+.text-layout .ingredient { font-size:12.5pt; padding:4px 0; }
+.reference { margin:0; }
+.reference figcaption { margin-top:4px; font-size:10pt; color:#596257; }
+.text-layout .cards { grid-template-columns:1fr; gap:3mm; }
+.text-layout .card { padding:2mm 4mm; border-left:3px solid #a5b99c; background:#f4f6ef; }
+.text-layout .card h2 { font-size:18pt; margin-bottom:4px; }
+.text-layout .timing { margin:3px 0 4px; font-size:14pt; }
+.text-layout .instructions { font-size:12.5pt; line-height:1.25; }
+.text-layout .ready { font-size:11pt; margin-top:3px; }
+.ready { margin:4px 0 0; font-size:10.5pt; line-height:1.2; color:#3b5642; }
+footer { margin-top:auto; padding-top:7px; font-size:9pt; line-height:1.2; display:flex; justify-content:space-between; gap:12px; color:#596257; }
+
+.overview-body { display:grid; grid-template-columns:88mm minmax(0,1fr); gap:6mm; align-items:start; }
+.overview-art figure { margin:0 0 4mm; }
+.overview-art figcaption { font-size:9pt; margin-top:3px; color:#596257; }
+.overview-layout .cards { grid-template-columns:1fr; gap:3mm; }
+.overview-layout .card { border-bottom:1px solid #dde3d9; padding-bottom:2mm; }
+.overview-layout .card:last-child { border-bottom:0; padding-bottom:0; }
+.overview-layout .ingredients { margin-bottom:4mm; }
+.overview-layout .card h2 { font-size:17pt; }
+.overview-layout .instructions { font-size:12pt; line-height:1.23; }
+.overview-layout .timing { font-size:13.5pt; }
+.overview-layout .ready { font-size:11pt; }
+@media print { body { background:white; } .sheet { margin:0; } * { print-color-adjust:exact; -webkit-print-color-adjust:exact; } }
+@media screen and (max-width:740px) { .sheet { width:100%; margin:0 0 20px; padding:12px; } .cards { grid-template-columns:1fr; } .ingredient-grid { grid-template-columns:1fr; } .three-step .card:last-child { display:block; } .row-layout .card { display:block; } .row-layout .photo { margin:0 auto 7px; } }
+</style>
+</head>
+<body>
+<svg class="assets" xmlns="http://www.w3.org/2000/svg"><defs>
+{% for asset in photo_assets %}<image id="{{ asset.id }}" href="{{ asset.uri }}" width="{{ asset.width }}" height="{{ asset.height }}"/>{% endfor %}
+</defs></svg>
+{% macro step_photo(photo, asset_id, label) %}{% set crop=photo.crop %}
+<div class="photo">
+<svg xmlns="http://www.w3.org/2000/svg" width="{{ crop.width }}" height="{{ crop.height }}" viewBox="{{ crop.x }} {{ crop.y }} {{ crop.width }} {{ crop.height }}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="{{ label }} {% if photo.kind == 'ai_illustration' %}AI illustration{% else %}photo reference{% endif %}">
+<use href="#{{ asset_id }}"/>
+{% for label in photo.overlays|default([]) %}{% set text_lines=label.text.split('\n') %}
+<rect x="{{ crop.x+label.x }}" y="{{ crop.y+label.y }}" width="{{ label.width }}" height="{{ label.height }}" fill="#f8f8ed"/>
+<text x="{{ crop.x+label.x+label.width/2 }}" y="{{ crop.y+label.y+label.height/2-(text_lines|length-1)*21 }}" text-anchor="middle" dominant-baseline="central">{% for line in text_lines %}<tspan x="{{ crop.x+label.x+label.width/2 }}" dy="{{ 0 if loop.first else 42 }}">{{ line }}</tspan>{% endfor %}</text>
+{% endfor %}
+</svg>
+</div>
+{% endmacro %}
+{% set numbering=namespace(step=0) %}
+{% for page in pages %}
+<section class="sheet{% if not loop.first %} compact{% endif %}{% if loop.last and final_photo %} has-final{% endif %}{% if recipe.visual_layout|default('grid') == 'overview' %} overview-layout{% elif recipe.visual_cards|selectattr('photo', 'defined')|list|length == 0 %} text-layout{% elif recipe.visual_layout|default('grid') == 'rows' %} row-layout{% elif pages|length == 1 and page|length == 3 %} three-step{% endif %}">
+<header{% if not loop.first %} class="continuation"{% endif %}>
+<div class="meta"><span>{{ recipe.weekday|upper }}{% if recipe.meal is defined %} · {{ recipe.meal|upper }}{% endif %} · {{ recipe.status|upper }}</span><span>{{ loop.index }} / {{ pages|length }}</span></div>
+<h1>{{ recipe.title_en }}</h1>
+{% if loop.first %}<p class="chinese">{{ recipe.title_zh }}</p><p class="serves">{{ recipe.serving_label|default(recipe.servings ~ ' servings') }} · One shared dish</p>{% endif %}
+</header>
+{% if loop.first %}
+<section class="ingredients">
+<h2>INGREDIENTS · Measure first</h2>
+<div class="ingredient-grid">
+{% for ingredient in recipe.ingredients %}
+<div class="ingredient"><span>{{ ingredient.print_label|default(ingredient.name) }}{% if ingredient.optional|default(false) %} <small>(optional)</small>{% endif %}</span><span class="quantity">{{ ingredient.quantity|number }} {{ 'piece' if ingredient.unit == 'pieces' and ingredient.quantity == 1 else ingredient.unit }}</span></div>
+{% endfor %}
+</div>
+{% if reference_photo %}{% set crop=reference_photo.crop %}
+<figure class="reference"><div class="photo">
+<svg xmlns="http://www.w3.org/2000/svg" width="{{ crop.width }}" height="{{ crop.height }}" viewBox="{{ crop.x }} {{ crop.y }} {{ crop.width }} {{ crop.height }}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Finished dish reference">
+<use href="#{{ reference_photo.asset_id }}"/>
+</svg></div><figcaption>Finished dish · source photo</figcaption></figure>
+{% elif recipe.show_prep_note|default(true) and recipe.visual_layout|default('grid') != 'overview' and not (pages|length == 1 and page|length == 3) %}<p class="prep-note">{% for prep in recipe.prep_steps %}{{ prep.action }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
+</section>
+{% endif %}
+{% if recipe.visual_layout|default('grid') == 'overview' %}
+<div class="overview-body"><aside class="overview-art">
+{% for card in page %}{% if card.photo is defined %}
+<figure>{{ step_photo(card.photo, card.asset_id, 'Cooking sequence' if loop.first else 'Finished dish') }}<figcaption>{% if loop.first %}Cooking sequence{% else %}Finished dish{% endif %} · {% if card.photo.kind == 'edited_photo' %}AI-edited / 示意{% elif card.photo.kind == 'ai_illustration' %}AI illustration / 示意{% else %}Source photo{% endif %}</figcaption></figure>
+{% endif %}{% endfor %}
+</aside>
+{% endif %}
+<div class="cards">
+{% for card in page %}
+{% set numbering.step=numbering.step+1 %}
+<article class="card" data-sources="{{ card.source_keys|join(',') }}">
+<h2><span class="number">{{ numbering.step }}</span>{{ card.title }}</h2>
+{% if card.photo is defined and recipe.visual_layout|default('grid') != 'overview' %}
+{{ step_photo(card.photo, card.asset_id, card.title) }}
+{% endif %}
+<div class="copy"><p class="timing">{{ card.timing }}</p>
+<ul class="instructions">{% for line in card.lines %}<li>{{ line }}</li>{% endfor %}</ul>
+<p class="ready"><strong>READY:</strong> {{ card.state }}</p></div>
+</article>
+{% endfor %}
+</div>
+{% if recipe.visual_layout|default('grid') == 'overview' %}</div>{% endif %}
+{% if loop.last and final_photo %}
+<figure class="final-panel">
+{{ step_photo(final_photo, final_photo.asset_id, 'FINAL — finished dish reference') }}
+<figcaption><h2>FINAL</h2><p class="final-state">{{ recipe.final_state }}</p><p class="attribution">Finished dish reference · {% if final_photo.kind == 'edited_photo' %}AI-edited / 示意{% elif final_photo.kind == 'ai_illustration' %}AI illustration / 示意{% else %}Source photo{% endif %}</p></figcaption>
+</figure>
+{% endif %}
+<footer><span>{% if recipe.image_note is defined %}{{ recipe.image_note }}{% else %}Source photo references{% if recipe.visual_cards|selectattr('photo', 'defined')|selectattr("photo.kind", "equalto", "edited_photo")|list|length %} · Ingredient edits / AI 示意{% endif %}{% endif %}</span><span>v{{ recipe.version }} · Trial recipe</span></footer>
+</section>
+{% endfor %}
+</body>
+</html>

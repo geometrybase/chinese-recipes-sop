@@ -1,0 +1,77 @@
+Dish: 芦笋炒褐蘑菇 / Asparagus with Brown Mushrooms.
+Task context: asparagus 250 g before trimming; ten small brown button/cremini mushrooms; mushrooms sliced, fried first and removed, then asparagus cooked before mushrooms return; total added salt 1 g; keep light soy sauce, omit black pepper. Recipe data and PDF handled by the parent agent.
+Original video frames visually inspected and preserved unchanged:
+  source-frames/03-cut-mushrooms-original-chunks.png
+  source-frames/08-mushrooms-soft-release-juice.png
+  source-frames/13-final-dish.png
+  source-frames/11-return-mushrooms.png (additional requested return-to-pan state; inspected before editing)
+Requested output files:
+  prep-mushroom-slices.png
+  fry-mushroom-slices.png
+  final-mushroom-slices.png
+  return-mushroom-slices.png
+Requested edits: convert chunky mushrooms to approximately 5 mm flat brown-button/cremini slices; preserve source board/knife/hand or pan/spatula or finished plate as applicable, and the original stage/angle; omit visible black-pepper flecks; remove all subtitles, platform logos and irrelevant surroundings; landscape 4:3 with key food/action intact.
+Generation mode: built-in image_gen__imagegen reference editing with local referenced_image_paths; no CLI/API fallback; transparent_background=false.
+Evidence status: AI-edited / 示意; source-based illustrations of the user's sliced-mushroom variation, not original frame crops or trial photographs of the adjusted quantitative recipe. Exact 5 mm thickness, counts, weights, salt, cooked texture and safety cannot be verified from generated pixels. AI may resynthesize details, and new edge/background areas needed for a 4:3 frame are illustrative.
+Generation date: 2026-12-02.
+
+Exact preparation prompt:
+Use case: precise-object-edit
+Edit target: supplied video frame 03-cut-mushrooms-original-chunks.png.
+Create ONE landscape 4:3 instructional PHOTO derived from this actual frame, preserving the same wooden cutting board, textured metal Chinese cleaver, person's hand, camera angle and ordinary kitchen-video appearance. Remove all Chinese and English subtitles, platform badges, creator logo, heart graphics and all other text. Reframe away irrelevant empty lower-board/background areas, with enough natural board context at the sides to make a 4:3 frame without cutting off the important knife, hand, mushroom or slicing action. Do not make a strip or collage.
+The local recipe change is mushroom CUT SIZE: show the small brown button/cremini mushroom being cut into approximately 5 mm-thick FLAT SLICES instead of thick chunks or quarters. Preserve the existing knife and hand position as closely as practical while making the slicing action physically coherent. Place a few already-cut 5 mm slices beside the knife so their pale cream cut faces, small stem cross-sections and light-to-medium brown outer cap skins are plainly visible. The remaining whole mushrooms in the upper background may stay as waiting ingredients, but they must be small brown button mushrooms, not shiitake, giant portobello or oyster mushrooms.
+Keep these mushrooms RAW at this preparation stage, with matte pale fresh cut faces. No cooked mushrooms or sauce. Do not add asparagus, garlic, pepper, other ingredients, measuring tools or decorative props. Do not change the person or add extra hands. Keep the source lighting and composition recognizable; this is a minimal cut-shape adaptation, not a newly styled scene.
+No text, watermark, captions, logos or labels. This will be labelled AI-edited reference; pictured slices do not independently verify exact millimetres or ingredient count.
+
+Exact frying prompt:
+Use case: precise-object-edit
+Edit target: supplied video frame 08-mushrooms-soft-release-juice.png.
+Return ONE landscape 4:3 instructional PHOTO based closely on the source, preserving its same pale speckled frying pan/wok, white spatula at the left, original overhead-oblique angle, mushroom cooking action and source lighting. Remove all original Chinese/English subtitles, platform/creator logos, graphic overlays and visible unrelated appliance text. Reframe to the complete meaningful pan interior and food/action, excluding irrelevant distant background and excess stove, without cutting off mushrooms or the important spatula action. No narrow strip or collage.
+Change only the mushroom cut form: replace the chunky/quartered small brown button/cremini mushrooms with approximately 5 mm-thick FLAT SLICES, with brown curved cap skins and pale tan cut faces, small stem sections and natural mushroom gills. This is brown button/cremini, not shiitake or large portobello. Preserve the source's amount and distribution of food.
+The stage is mushrooms being sautéed FIRST, on their own, becoming SOFT and releasing moisture. Make slices look gently shrunken and moist, warm beige/light brown with light golden surface patches, clearly cooking rather than a pile of dry raw white slices. Preserve a modest sheen and small amount of released mushroom juice in the pan; do not turn it into a deep liquid or thick gravy.
+Keep asparagus, garlic and other ingredients OUT of this frame because asparagus is cooked later after these mushrooms are removed. Remove any distinct black-pepper specks; retain genuine mushroom gills, browned mushroom patches and original pan speckle. No herbs, garnish, chili, seeds or new food.
+Preserve original pan, spatula, angle, kitchen-photo style and current cooking stage. No text, logos, labels, numbers or watermark. AI-edited reference only, not trial evidence.
+
+Exact finished-dish prompt:
+Use case: precise-object-edit
+Edit target: supplied final-dish video frame 13-final-dish.png.
+Return ONE landscape 4:3 complete dish photograph based on the original, keeping the SAME plain white shallow plate, its existing food arrangement, asparagus pieces, camera angle, lighting and clean kitchen-video look. Reframe the meaningful whole dish into landscape 4:3 with some existing neutral surface around it; do not crop the food into a horizontal strip or invent a new plate, viewpoint or collage. Remove all Chinese/English subtitles, platform and creator badges, heart drawing and other graphic text.
+Make only the required mushroom change: replace chunky/quartered brown button mushrooms with approximately 5 mm-thick FLAT brown-button/cremini mushroom SLICES. Preserve natural brown cap edges, pale-to-tan cut faces, small stem sections and mushroom gill structure. They are small button-sized cremini, not shiitake, portobello slabs or whole large caps.
+This is the FINISHED fully-cooked-looking stir-fry. The mushroom slices must be softened, lightly shrunken and golden-brown with natural sautéed brown patches and a modest soy-sauce gloss, not white dry raw slices. Keep the source's cooked bright-green asparagus stems and tips in their original roughly short lengths, including their cut ends and tender surface, with the existing small pale garlic bits. Do not replace asparagus with broccoli/broccolini or change the vegetable amount. Retain the source's modest sauce sheen; do not add a sauce pool, thick gravy or starch coating.
+Remove visible discrete black-pepper flecks, while KEEPING natural mushroom gills, golden/brown sautéed patches and garlic. No pepper, chili, sesame, herb garnish or additional ingredients. Do not brighten mushrooms back to a raw appearance, burn the food, redesign the dish or beautify it beyond source style.
+No words, numbers, logos, labels, borders or watermark. This is an AI-edited reference image illustrating the user's sliced-mushroom variation; it does not verify cooking safety, exact weight, salt or millimetres.
+
+Additional return-to-pan prompt:
+Use case: precise-object-edit
+Edit target: supplied cooking video frame 11-return-mushrooms.png.
+Return ONE landscape 4:3 process PHOTO based closely on this frame. Preserve the same pale speckled frying pan/wok, original slightly overhead angle, bright-green asparagus pieces, small garlic bits, lighting, and the COOKING-IN-THE-PAN state. This is the moment the previously cooked mushrooms have been RETURNED to the asparagus in the pan. It MUST stay a process picture in that pan, not a serving plate or finished plated dish. A source bowl rim partly visible at the top may remain if needed to preserve the returning-food action, but do not add any new vessel.
+Change only the mushroom form: replace the chunky/quartered small brown cremini mushrooms with approximately 5 mm-thick FLAT brown-button mushroom slices. The slices must look ALREADY COOKED: moist, softened, lightly shrunken and warm beige/light brown, with natural tan/brown cap edges, pale tan cut faces, gill patterns and light golden cooking marks. Do not make them raw/dry white slices. Keep the source's overall amount, distribution, modest juice and gloss.
+Preserve the cooked asparagus stalk pieces and tips with their original cut lengths and vivid green, and preserve the original small garlic bits. No broccoli/broccolini, extra vegetables or garnish. Remove distinct black-pepper specks only; natural mushroom gills, browned patches and speckled pan coating remain.
+Remove all Chinese/English subtitles, platform/creator logos, overlay graphics and unrelated appliance text. Reframe into 4:3 around the complete key food and pan action, using natural existing pan/background context rather than a narrow crop; do not cut off key ingredients or rearrange into a different dish. Keep the original source photographic character.
+No text, labels, numbers, watermark, herbs, chili or additional ingredients. This is an AI-edited source reference, not actual trial evidence.
+
+
+Saved and visually inspected at: 2026-12-02T17:34:45+00:00.
+Output handling: selected built-in PNG files copied unchanged to the project. No local crop, resize or image editing; all landscape reframing performed by the referenced image edit.
+Model/version and seed: not exposed by the built-in tool.
+prep selected output: prep-mushroom-slices.png; 1448 x 1086 pixels; 2407601 bytes; complete output viewBox 0 0 1448 1086.
+prep output SHA-256: 7b99086e4e646d937073e734b06bac52dc7ef6eabdbfc5f74a29cea91a9f5352.
+prep original frame SHA-256: 18dbe7176601e89e745b1aa6a7cf710052583c26141c4f285ea8124e2493c755.
+prep built-in output path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-05a1cc00-9e31-4f48-97b9-c7fffb4a7263.png.
+fry selected output: fry-mushroom-slices.png; 1448 x 1086 pixels; 2357021 bytes; complete output viewBox 0 0 1448 1086.
+fry output SHA-256: 990c85aacb6a2dafa2d64b1668f31531d4913e04bb3769ab0b8e6e6b31f73ecf.
+fry original frame SHA-256: f1cd246fb5b950a6b2bb47f04d1e8522a0775b2eddeee22eab943c76e4a1bbda.
+fry built-in output path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-0fb45a50-6f94-4339-b167-be837274ed8d.png.
+return selected output: return-mushroom-slices.png; 1448 x 1086 pixels; 2632111 bytes; complete output viewBox 0 0 1448 1086.
+return output SHA-256: c3c6d4f223a84d5a76398fcb0087a26974c989d3152e444d2cdc08d86f68c19b.
+return original frame SHA-256: 2e2e448a44f16940fb8fd676adfba1e7e76f6df5e6f90ec182b0128e3eec3070.
+return built-in output path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-a9ebeb30-9d6a-4a11-8f4e-a2a8a66ad850.png.
+final selected output: final-mushroom-slices.png; 1448 x 1086 pixels; 2586614 bytes; complete output viewBox 0 0 1448 1086.
+final output SHA-256: 1ab6eea7b8ac58f681df617655996242f311258cf0138ab969a1b86a03e711a8.
+final original frame SHA-256: f7f68c5dc402235efa683010e9d55cb8b595f6c9aecb44b9dfcd6f1c8ac573db.
+final built-in output path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-06a341b6-2e2d-4ab1-b6bb-85eb698cad1a.png.
+Preparation visual check: original-style wooden board, hammered cleaver and hand retained; several thin pale raw mushroom slices with light brown cap skin show the changed cut, with waiting whole mushrooms behind. The frame shows the full key slicing action without subtitle/logo.
+Frying visual check: sliced mushrooms alone in the source-style pale speckled pan, white spatula visible; mushrooms appear softened/moist and lightly golden with released juices. No asparagus added prematurely; no obvious distinct pepper specks.
+Return visual check: mushroom slices and bright-green asparagus with small garlic pieces are together in the original-style pale speckled pan; mushrooms look already softened, with pale tan/golden cooked surfaces. It remains a wok/pan process view and is distinct from the plated final image.
+Final visual check: source-style plain white serving plate with cooked bright-green asparagus, browned softened mushroom slices and small garlic pieces. No raw-looking dry mushroom pile, heavy sauce pool, subtitle/logo or obvious pepper specks.
+All four outputs are landscape 4:3 and contain no readable text. Ingredient and frame textures were resynthesized by the AI edit; exact original pixels, food weights, piece counts and 5 mm thickness are not claimed. Key food/action was checked visually; use complete images at native aspect without further crop.

@@ -1,0 +1,16 @@
+Purpose: Supplementary photorealistic instructional illustration showing removal of the hard squid beak from the central mouth of a detached tentacle cluster.
+Evidence status: AI-created supplementary illustration, NOT a video frame, NOT a user photograph, NOT a tested recipe result. The user-supplied video lacks a clear beak-removal view; this image supplies that missing visual only.
+Mode: built-in image_gen__imagegen; new generation with no reference image; transparent_background=false.
+Output: remove-beak-illustration.png
+Saved unchanged from: /home/cjl/.codex/generated_images/01a23786-b8ce-7ef3-823d-cb7460ca070d/exec-19ff2701-6db2-4b72-9c3e-2e3d467d7af5.png
+Dimensions: 1254 x 1254 px (1:1 square).
+Bytes: 2469373.
+SHA-256: 54c51673807203036498777086e2366254d6e624bde60adc74ab3f1b620bc441.
+Generation date: 2026-12-02.
+Model/version and seed: not exposed by the built-in tool.
+Visual review: central mouth opening and two-part dark curved beak are clearly visible amid the radial tentacle bases. Supporting fingers remain beside the opening. No head, eyes, viscera, blood, cooking, other food, or in-image text. The image illustrates the beak location and removal action, not exact size, food weight, or a complete anatomical diagram. The large-squid recipe should retain written instructions and source imagery for the separate visceral-removal step.
+Generation note: initial detailed prompt was rejected by the tool's output moderation; a simpler non-graphic cookbook preparation prompt succeeded. No rejected image was saved or used.
+
+Exact successful prompt:
+Create a square photorealistic cookbook instructional photograph of preparing squid for cooking. On a clean pale cutting board, show one washed squid tentacle cluster separated from the rest of the squid. The suction-cup side faces upward and the tentacles spread naturally outward, making the central opening at their base easy to see. A cook's clean fingers gently support and press from behind the cluster, demonstrating how to push out the little hard dark brown squid beak from this central opening. The small two-piece curved beak is partly emerging and clearly visible. It is about the size of a small pea, with realistic culinary squid anatomy and proportions. Keep the cook's fingertips to the sides so they do not conceal this central detail. Tight natural-light food photography, close enough to explain the action clearly but include the surrounding tentacle bases. Clean, ordinary, non-graphic kitchen preparation. No text, no captions, no arrows, no watermarks, no other food or props.
+

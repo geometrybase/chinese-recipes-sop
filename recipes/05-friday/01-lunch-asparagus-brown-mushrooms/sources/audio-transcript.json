@@ -1,0 +1,32 @@
+{
+  "source": "original-video.mp4",
+  "source_sha256": "7bfadade0ae507470a96bf6e70594e6ba863ec0e04c97a07803cccd3e59af453",
+  "created_at_utc": "2026-12-02T17:25:36.545816+00:00",
+  "method": "Local automatic speech recognition; no external API; video/audio not uploaded.",
+  "model": "Systran/faster-whisper-small",
+  "engine": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "zh",
+  "duration_seconds": 44.1529375,
+  "duration_after_vad_seconds": 0.8729375,
+  "parameters": {
+    "beam_size": 5,
+    "temperature": 0,
+    "vad_filter": true,
+    "condition_on_previous_text": true,
+    "initial_prompt": null
+  },
+  "verification": "Machine transcription, not verified by human listening. No screenshot or subtitle input was provided to the ASR.",
+  "segments": [
+    {
+      "id": 1,
+      "start_seconds": 43.28,
+      "end_seconds": 44.28,
+      "text": "小红书",
+      "avg_logprob": -0.3560049459338188,
+      "no_speech_probability": 0.11144082993268967
+    }
+  ],
+  "uncertainties": "Raw ASR output retained. Cooking-term corrections and any unclear quantities require cross-checking against the original video/subtitles."
+}

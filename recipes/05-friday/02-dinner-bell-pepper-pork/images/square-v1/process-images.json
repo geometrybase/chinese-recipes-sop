@@ -1,0 +1,67 @@
+{
+  "generated_on": "2026-12-03",
+  "asset_class": "AI-edited source-frame illustrations",
+  "preserve_originals": true,
+  "entries": [
+    {
+      "source": "../source-frames/02-add-marinated-pork.png",
+      "source_video_time_seconds": 6,
+      "output": "fry-pork.png",
+      "prompt": "Use case: precise-object-edit. Asset type: square cooking-process photo for a printed recipe. Image 1 is the edit target: the supplied video frame showing marinated pork just added to hot oil and minced garlic in a black wok, with the broad round metal ladle pushing the pinkish marinated pork. Change only framing and remove all overlaid Chinese subtitles, top corner platform logo, author text and avatar. Make a natural 1:1 square photograph, food and wok cooking area centered, retain the full pork heap, visible garlic/oil and working end of the ladle, preserving their realistic proportions. Reframe by preserving the source perspective and expanding surrounding wok only as necessary; never stretch or squash. Preserve the same wok material, utensils, ingredient shapes/colors, lighting, and the actual early frying stage with pork still pinkish as in the source. No bell peppers at this stage, no chilies, no pepper powder, no new ingredients, no garnish, no text, numbers, symbols, logos, borders or watermark. This is an edit of a source frame, not a finished dish image.",
+      "tool": "built-in image_gen.imagegen",
+      "use_case": "precise-object-edit",
+      "mode": "edit",
+      "cache_output": "/home/cjl/.codex/generated_images/01a239e1-5672-7bd3-8ba4-3cccabfd942a/exec-c18e5a14-b963-4bd5-a030-21c07ee278b9.png",
+      "qc": {
+        "visual_review": "pass",
+        "square": true,
+        "overlays_removed": true,
+        "food_and_wok_centered": true,
+        "stage": "Marinated pork just added to oil and minced garlic; pinkish early-frying state retained. No peppers.",
+        "tools": "Original broad metal ladle working end retained.",
+        "limitations": "AI reframing reconstructs surrounding wok, not an untouched video frame. Does not establish weights or doneness.",
+        "issues": []
+      },
+      "output_dimensions_px": [
+        1254,
+        1254
+      ],
+      "output_sha256": "97802d69be876bb2d6d0c847027a6c8d8d629483b799c30a0de23afca298a349",
+      "source_dimensions_px": [
+        720,
+        1280
+      ],
+      "source_sha256": "56cd5985b95cb0ddd62a59633512b8df2889bc9897c8866107ffde8e013427c7"
+    },
+    {
+      "source": "../source-frames/04-fry-peppers.png",
+      "source_video_time_seconds": 10.5,
+      "output": "fry-peppers.png",
+      "prompt": "Use case: precise-object-edit. Asset type: square cooking-process photo for a printed recipe. Image 1 is the edit target: supplied video frame with red, yellow and green sweet bell pepper strips frying with tiny minced garlic pieces and oil in a black wok; the pork has already been removed and there is no meat in the wok at this stage. Edit only framing and clean off all overlaid Chinese subtitle lettering, top platform logo, author text and avatar. Produce a natural 1:1 square composition, center the pepper strips and wok cooking area, preserve all key food and the visible active utensil at the right edge. Preserve the same source camera perspective, black wok shape/material, pepper cutting shape and bright colors, natural oily surface, and active early pepper-only cooking stage. Reframe without stretching, squashing, or cutting away key ingredients or tool action; expand surrounding wok only as needed. No pork, no chilies, no pepper powder, no garnish, no new ingredients. No text, numbers, labels, logos, avatars, borders or watermark. Preserve the source cooking-stage appearance; do not turn it into a finished plated dish.",
+      "tool": "built-in image_gen.imagegen",
+      "use_case": "precise-object-edit",
+      "mode": "edit",
+      "cache_output": "/home/cjl/.codex/generated_images/01a239e1-5672-7bd3-8ba4-3cccabfd942a/exec-c8c008ec-bdcc-459d-8e48-ed0747a1e0c7.png",
+      "qc": {
+        "visual_review": "pass",
+        "square": true,
+        "overlays_removed": true,
+        "food_and_wok_centered": true,
+        "stage": "Red, yellow and green sweet bell pepper strips frying with garlic, after pork removed; no pork visible.",
+        "tools": "Right-side moving spatula retained with motion blur.",
+        "limitations": "AI reframing reconstructs surrounding wok, not an untouched video frame. Does not establish weights or doneness.",
+        "issues": []
+      },
+      "output_dimensions_px": [
+        1254,
+        1254
+      ],
+      "output_sha256": "05f486a01f5eda9388fd35fda9c45f36521ce1cb6390ea4772b9ce77ea57c9df",
+      "source_dimensions_px": [
+        720,
+        1280
+      ],
+      "source_sha256": "00f84264700347f15287d877b04b309c707308460933297dc7387c06e2c33c99"
+    }
+  ]
+}

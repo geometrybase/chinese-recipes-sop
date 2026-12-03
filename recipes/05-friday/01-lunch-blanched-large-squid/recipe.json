@@ -1,0 +1,407 @@
+{
+  "id": "blanched-large-squid",
+  "weekday": "friday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "short_name_zh": "白灼大鱿鱼",
+  "title_zh": "白灼大鱿鱼 · 葱丝葱油",
+  "title_en": "Blanched Squid & Scallion Oil",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish with rice and other dishes. User specified approximately 500 g squid. This draft measures 500 g cleaned raw body, fins and tentacles combined; the weighing basis is a working assumption.",
+  "equipment": "Gas stove; pot holding 2000 ml water with safe headspace; small pan; slotted spoon; knife and stable board; clean serving plate; scale; ml measure; timer; thin-tip food probe. Equipment is required, not confirmed household stock.",
+  "heat_guide": "HIGH: full boil for squid. LOW: gentle bubbles around scallion bases in oil, no smoke. Turn OFF before pouring infused oil.",
+  "assumptions": [
+    "User specified Friday lunch, approximately 500 g large squid, no bean-sprout bed, and corrected garlic/oil to scallion shreds and scallion oil. They explicitly requested detailed crosshatch scoring and removal of viscera and mouthparts.",
+    "500 g is a working cleaned raw net weight of body, fins and tentacles after removing waste; user did not explicitly distinguish whole purchase weight from cleaned weight. It is not an exact user-weighed measurement.",
+    "Scallions 25 g split into 5 g blanching greens, 15 g white/light-green oil aromatics and 5 g fine green garnish; ginger 10 g, cooking oil 20 ml, light soy 10 ml, water 2000 ml and added salt 0 g are untested household quantities. Soy contributes salt; sodium is unknown.",
+    "After the correction this simplified draft uses scallion shreds and scallion oil; original-video garlic and red garnish are omitted. The user did not separately confirm a ban on garlic or chili. Light soy is retained from the original video; no wine is added.",
+    "Inside-surface crosshatch scoring is supported by external culinary references. About 5 mm spacing, half-flesh depth, 3 x 4 cm body pieces and 3 cm tentacle sections are assistant trial parameters, not dimensions stated in the video.",
+    "The video says about one minute in boiling water but gives no precise timing origin, weight or thickness. Here two 250 g batches and 60 seconds from reboiling are first-check targets, not a guarantee of doneness. Check thick body and tentacle core at least 75 C for 30 seconds and continue heating until passed.",
+    "Cleaning details for quill, ink sac, eye/head separation, beak and sucker hard rings supplement omissions in the video. Removing skin follows this recipe; skin is not claimed poisonous or universally inedible.",
+    "Oil is warmed with dry scallion bases from a cool pan on LOW; first inspect after 2 min, target 2-3 min until pale gold. This adapts the source hot-oil start for easier heat control, not a tested household time.",
+    "Cooking oil type, probe availability, scale precision and seafood allergies remain unconfirmed. Use a thin-tip probe suitable for small pieces; photographs do not prove weight, temperature or tenderness.",
+    "Source video and complete frames are retained. Direct square crops preserve relevant actions; beak-removal illustration is AI supplementary; oil/final images are AI edits. Superseded garlic artwork is retained but not used."
+  ],
+  "ingredients": [
+    {
+      "id": "squid",
+      "name": "Large squid",
+      "quantity": 500,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Cleaned raw net weight: body + fins + tentacles; thaw fully in fridge at 4 C or below.",
+      "print_label": "Squid (cleaned net weight)"
+    },
+    {
+      "id": "scallions",
+      "name": "Spring onions / scallions",
+      "quantity": 25,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Wash, trim and dry. Separate 5 g greens for water, 15 g white/light-green bases for oil and 5 g green shreds for garnish.",
+      "print_label": "Spring onions (total)"
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "quantity": 10,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger",
+      "prep": "Clean; cut 2 mm slices. Blanch-water aromatic; discard after cooking."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "soy",
+      "name": "Light soy sauce",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "salt",
+      "name": "Added salt",
+      "quantity": 0,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "No added salt; light soy contains salt."
+    },
+    {
+      "id": "water",
+      "name": "Blanching water",
+      "quantity": 2000,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Process water; discard after both batches. Not part of the serving sauce."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 600,
+      "action": "Thaw completely in the fridge at 4 C or below. Hold the body and gently pull out the head and attached guts. Remove all viscera without rupturing the ink sac; pull out the clear plastic-like quill. Peel coloured skin, keep edible fins, rinse body and fins inside and out in cold water, and drain. Clean hands, board and knife."
+    },
+    {
+      "seconds": 240,
+      "action": "Cut between the eyes and tentacles; keep the tentacles and discard head, eyes and attached viscera. Push out and discard the hard beak in the centre of the tentacle cluster. Rub or gently scrape off hard sucker rings; rinse away debris and drain. This completes cleaning before cutting."
+    },
+    {
+      "seconds": 120,
+      "action": "Slit the cleaned body lengthwise and open flat; pat dry so it does not slip. Place the smooth INNER face, which faced the guts, upwards. Make parallel diagonal score lines about 5 mm apart, cutting only halfway through flesh. Keep the bottom intact and fingertips away from the blade."
+    },
+    {
+      "seconds": 120,
+      "action": "Turn the board 90 degrees and score a second set of shallow parallel lines across the first set. Keep the same spacing and half-depth. Do not cut through while scoring. Only after both directions are complete, cut all the way through into about 3 x 4 cm pieces; cut fins into similar-size pieces."
+    },
+    {
+      "seconds": 240,
+      "action": "Separate cleaned tentacles at the base; cut into 3 cm sections, splitting thick bases lengthwise. Weigh cleaned body, fins and tentacles together to 500 g; divide into two 250 g batches and keep chilled. Wash and dry spring onions 25 g; reserve greens 5 g for water, bases 15 g in 3 cm lengths for oil, and greens 5 g in fine 1 mm shreds. Slice ginger 10 g; measure water 2000 ml, oil 20 ml and light soy 10 ml."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Boil the blanching water",
+      "heat": "high",
+      "phase": "cook",
+      "seconds": 600,
+      "timer_start": "Start heating the filled pot.",
+      "action": "Add water 2000 ml, ginger 10 g and spring-onion greens 5 g to a pot with safe headspace. Bring to a full boil on HIGH. Add no salt, oil or bean sprouts.",
+      "cue": "Water at a full boil; aromatics immersed.",
+      "uses": [
+        {
+          "ingredient_id": "water",
+          "quantity": 2000
+        },
+        {
+          "ingredient_id": "ginger",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "scallions",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "title": "Blanch in two batches and check",
+      "heat": "high",
+      "phase": "cook",
+      "seconds": 120,
+      "timer_start": "For each batch, begin the 60-second first-check timer when the water returns to a boil after loading.",
+      "action": "Cook squid 500 g as two 250 g batches. Add the first batch to boiling aromatic water and separate pieces gently. After water reboils, cook 60 sec then check a thick body piece and thick tentacle piece with a clean thin-tip probe: each core at least 75 C for 30 sec. Cut open a thick piece: opaque throughout. Curling alone does not prove doneness. If below target, keep boiling 30 sec more and retest; repeat until passed. Clean probe before and after each use. Drain thoroughly onto a clean warm plate. Return water to a full boil and repeat the second batch. Do not leave the first batch in the pot while cooking the second. Discard water, ginger and blanching onion. No bean-sprout bed.",
+      "cue": "Both batches pass the core-temperature check and are drained.",
+      "uses": [
+        {
+          "ingredient_id": "squid",
+          "quantity": 500
+        }
+      ]
+    },
+    {
+      "title": "Make the scallion oil",
+      "heat": "low",
+      "phase": "cook",
+      "seconds": 180,
+      "timer_start": "Start the first 2-minute check when the pan is placed on LOW heat.",
+      "action": "In a cool small pan add cooking oil 20 ml and dry spring-onion white/light-green bases 15 g. Heat on LOW, turning occasionally. Check after 2 min; aim for pale gold and a fragrant smell in about 2-3 min, without smoke. If still pale, continue in 30-sec intervals until pale gold. Turn OFF and remove the onion solids. If burnt or smoking, stop; do not pour burnt oil onto the squid.",
+      "cue": "Fragrant oil; onion bases pale gold before removal; heat OFF.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "scallions",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Add shreds, pour oil and dress",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 60,
+      "timer_start": "Start dressing as soon as the oil is ready.",
+      "action": "Put spring-onion green shreds 5 g on the well-drained cooked squid. With heat OFF, carefully pour all hot scallion oil over the shreds. Add light soy sauce 10 ml and toss lightly; serve immediately. For the child, cut squid into short thin strips and serve only pieces soft enough to chew; do not serve long chewy tentacles.",
+      "cue": "Squid with fine green shreds and light dressing; no sprouts.",
+      "uses": [
+        {
+          "ingredient_id": "scallions",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "soy",
+          "quantity": 10
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Added salt 0 g because the source uses soy dressing without extra salt; this is not salt-free. Spring onions total 25 g = water 5 g + oil 15 g + garnish 5 g. All oil 20 ml is infused and poured over; light soy 10 ml is added once.",
+  "recovery_note": "60 sec after reboiling is a first-check point. If core is below 75 C for 30 sec, boil another 30 sec and retest; repeat until passed. Do not treat curl or hot oil as proof of cooking. Split thick tentacle bases, drain well and serve promptly. Stop if oil smokes or burns; do not pour burnt oil over food.",
+  "safety_source": {
+    "title": "Hong Kong CFS Safe Kitchen: Cooking and reheating",
+    "url": "https://www.cfs.gov.hk/english/trade_zone/safe_kitchen/Cooking_and_reheating.html"
+  },
+  "image": {
+    "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/final-scallion-squid.png",
+    "kind": "edited_photo",
+    "alt": "AI-edited source final: crosshatched blanched squid with scallion shreds, scallion oil and light soy, with no bean sprouts."
+  },
+  "image_note": "Video crops + AI edits / 示意 · Beak close-up: AI illustration",
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 60,
+  "visual_page_sizes": [
+    2,
+    3,
+    2
+  ],
+  "show_prep_note": false,
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "CLEAN THE BODY",
+      "timing": "REMOVE GUTS + CLEAR QUILL",
+      "lines": [
+        "Thaw in fridge ≤4°C. Pull head and guts out; keep the ink sac intact.",
+        "Remove all inner tissue. Pull out the clear plastic-like quill.",
+        "Peel coloured skin; keep fins. Rinse inside and outside; drain.",
+        "Wash hands, knife and board after cleaning."
+      ],
+      "state": "Empty clean body; no guts or quill.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/027-peel-skin.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 170,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:2"
+      ],
+      "title": "REMOVE THE BEAK",
+      "timing": "HARD MOUTH IN THE CENTRE",
+      "lines": [
+        "Cut between eyes and tentacles. Keep tentacles; discard head, eyes and guts.",
+        "Push the hard dark beak out from the centre of the tentacles; discard it.",
+        "Rub or gently scrape off hard sucker rings. Rinse away debris; drain."
+      ],
+      "state": "No beak or hard rings. Picture: AI illustration.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/remove-beak-illustration.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:3"
+      ],
+      "title": "FIRST SHALLOW CUTS",
+      "timing": "INSIDE UP · 5 mm APART",
+      "lines": [
+        "Slit the body lengthwise; open flat and pat dry. Smooth INSIDE face up: the side that faced the guts.",
+        "Make one set of parallel diagonal cuts, about 5 mm apart.",
+        "Cut only HALFWAY into the flesh. Keep the bottom intact and fingers clear."
+      ],
+      "state": "Parallel shallow lines; one intact sheet.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/036-score-first-clear.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 280,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:4"
+      ],
+      "title": "CROSS, THEN CUT",
+      "timing": "TURN BOARD 90° → CROSS CUTS",
+      "lines": [
+        "Make a second set of shallow lines across the first. Keep 5 mm spacing and HALF depth.",
+        "Do NOT cut through while scoring. The crossed lines make small diamonds.",
+        "Only now cut right through: pieces about 3 × 4 cm. Cut fins to similar size."
+      ],
+      "state": "Small pieces with crossed grooves.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/039-score-crosshatch.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 280,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:5"
+      ],
+      "title": "CUT TENTACLES",
+      "timing": "3 cm SECTIONS · 2 × 250 g",
+      "lines": [
+        "Separate cleaned arms at the base; cut 3 cm long. Split thick bases lengthwise.",
+        "Weigh body + fins + tentacles AFTER cleaning: 500 g. Divide into 2 × 250 g; keep chilled.",
+        "Wash and dry onions: greens 5 g for water; bases 15 g in 3 cm lengths for oil; green shreds 5 g.",
+        "Slice ginger 10 g; measure water, oil and soy."
+      ],
+      "state": "All squid cleaned, scored and portioned.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/049-cut-tentacles-clear.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 420,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2"
+      ],
+      "title": "BLANCH & CHECK",
+      "timing": "HIGH · 60 SEC → CHECK",
+      "lines": [
+        "Boil water 2000 ml + ginger 10 g + onion greens 5 g. Cook one 250 g batch at a time.",
+        "Start 60 sec when water BOILS AGAIN. Stir pieces apart.",
+        "Clean probe: thick body + tentacle centres each ≥75°C for 30 sec. Cut open: opaque inside.",
+        "Below target? Boil 30 sec more; retest until passed. Clean probe before/after use.",
+        "Drain well. Reboil water; repeat second batch. Discard water, ginger and onion."
+      ],
+      "state": "Both batches cooked. NO bean sprouts.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/072-add-squid.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 170,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:3",
+        "step:4"
+      ],
+      "title": "SCALLION OIL & FINISH",
+      "timing": "LOW 2–3 MIN → HEAT OFF",
+      "lines": [
+        "Cool pan: oil 20 ml + dry onion bases 15 g. Heat LOW; check at 2 min.",
+        "Turn until pale gold; if needed, check every 30 sec. No smoke or burnt onion.",
+        "Heat OFF; remove onion solids. Put green shreds 5 g on drained squid; pour hot oil over.",
+        "Add light soy 10 ml; toss and serve. Child: short thin strips, soft enough to chew."
+      ],
+      "state": "Fragrant scallion oil; no added salt.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/scallion-oil.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ],
+  "final_photo": {
+    "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/final-scallion-squid.png",
+    "width": 1254,
+    "height": 1254,
+    "kind": "edited_photo",
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 1254,
+      "height": 1254
+    }
+  },
+  "final_state": "Cooked squid curls with green scallion shreds and a light soy dressing. No bean-sprout bed."
+}

@@ -1,0 +1,653 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Household recipe with optional visual step cards",
+  "type": "object",
+  "additionalProperties": false,
+  "dependentRequired": {
+    "final_photo": [
+      "visual_cards",
+      "final_state"
+    ],
+    "final_state": [
+      "final_photo"
+    ],
+    "visual_page_sizes": [
+      "visual_cards"
+    ]
+  },
+  "required": [
+    "id",
+    "weekday",
+    "version",
+    "status",
+    "title_zh",
+    "title_en",
+    "servings",
+    "serving_note",
+    "equipment",
+    "heat_guide",
+    "assumptions",
+    "ingredients",
+    "prep_steps",
+    "steps",
+    "seasoning_note",
+    "recovery_note",
+    "image",
+    "approval"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "weekday": {
+      "enum": [
+        "unassigned",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ]
+    },
+    "meal": {
+      "$ref": "#/$defs/text"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "trial",
+        "approved"
+      ]
+    },
+    "title_zh": {
+      "$ref": "#/$defs/text"
+    },
+    "short_name_zh": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[^/\\\\\\x00-\\x1f\\x7f-\\x9f]+$"
+    },
+    "title_en": {
+      "$ref": "#/$defs/text"
+    },
+    "servings": {
+      "type": "number",
+      "minimum": 0.5,
+      "multipleOf": 0.5
+    },
+    "serving_label": {
+      "$ref": "#/$defs/text"
+    },
+    "serving_note": {
+      "$ref": "#/$defs/text"
+    },
+    "equipment": {
+      "$ref": "#/$defs/text"
+    },
+    "heat_guide": {
+      "$ref": "#/$defs/text"
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/text"
+      }
+    },
+    "ingredients": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/ingredient"
+      }
+    },
+    "prep_steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "seconds",
+          "action"
+        ],
+        "properties": {
+          "seconds": {
+            "$ref": "#/$defs/seconds"
+          },
+          "action": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/step"
+      }
+    },
+    "visual_cards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/visual_card"
+      }
+    },
+    "reference_photo": {
+      "$ref": "#/$defs/photo"
+    },
+    "final_photo": {
+      "$ref": "#/$defs/photo"
+    },
+    "final_state": {
+      "$ref": "#/$defs/text"
+    },
+    "visual_page_sizes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "visual_layout": {
+      "enum": [
+        "grid",
+        "rows",
+        "overview"
+      ]
+    },
+    "visual_photo_width_mm": {
+      "type": "number",
+      "minimum": 30,
+      "maximum": 90
+    },
+    "image_note": {
+      "$ref": "#/$defs/text"
+    },
+    "seasoning_note": {
+      "$ref": "#/$defs/text"
+    },
+    "recovery_note": {
+      "$ref": "#/$defs/text"
+    },
+    "process_water": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "initial_ml",
+        "top_up_ml",
+        "max_top_ups",
+        "minimum_depth_cm"
+      ],
+      "properties": {
+        "initial_ml": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "top_up_ml": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_top_ups": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "minimum_depth_cm": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "safety_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "url"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "alt",
+        "kind"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/text"
+        },
+        "alt": {
+          "$ref": "#/$defs/text"
+        },
+        "kind": {
+          "enum": [
+            "diagram",
+            "photo",
+            "ai_illustration",
+            "edited_photo"
+          ]
+        },
+        "captions": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      }
+    },
+    "approval": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "recipe_version",
+            "trial_log",
+            "confirmed_by"
+          ],
+          "properties": {
+            "recipe_version": {
+              "$ref": "#/$defs/text"
+            },
+            "trial_log": {
+              "$ref": "#/$defs/text"
+            },
+            "confirmed_by": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        }
+      ]
+    },
+    "show_prep_note": {
+      "type": "boolean",
+      "description": "Show the repeated preparation note above visual cards. Set false only when the cards already show all preparation actions."
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seconds": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "photo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "width",
+        "height",
+        "crop",
+        "kind"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/text"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "kind": {
+          "enum": [
+            "photo",
+            "edited_photo",
+            "ai_illustration"
+          ]
+        },
+        "overlays": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "$ref": "#/$defs/photo_overlay"
+          }
+        },
+        "crop": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "x",
+            "y",
+            "width",
+            "height"
+          ],
+          "properties": {
+            "x": {
+              "type": "number",
+              "minimum": 0
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0
+            },
+            "width": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "height": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        }
+      }
+    },
+    "visual_card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "lines",
+        "timing",
+        "state"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "source_key"
+          ],
+          "not": {
+            "required": [
+              "source_keys"
+            ]
+          }
+        },
+        {
+          "required": [
+            "source_keys"
+          ],
+          "not": {
+            "required": [
+              "source_key"
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "source_key": {
+          "type": "string",
+          "pattern": "^(prep|step):[1-9][0-9]*$"
+        },
+        "source_keys": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^(prep|step):[1-9][0-9]*$"
+          }
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "lines": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "timing": {
+          "$ref": "#/$defs/text"
+        },
+        "state": {
+          "$ref": "#/$defs/text"
+        },
+        "photo": {
+          "$ref": "#/$defs/photo"
+        }
+      }
+    },
+    "photo_overlay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height",
+        "text"
+      ],
+      "properties": {
+        "x": {
+          "type": "number",
+          "minimum": 0
+        },
+        "y": {
+          "type": "number",
+          "minimum": 0
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "text": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "ingredient": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "quantity",
+        "unit",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "print_label": {
+          "$ref": "#/$defs/text"
+        },
+        "optional": {
+          "type": "boolean"
+        },
+        "quantity": {
+          "type": "number",
+          "minimum": 0
+        },
+        "unit": {
+          "enum": [
+            "g",
+            "ml",
+            "pieces"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "fresh",
+            "pantry",
+            "water"
+          ]
+        },
+        "pantry_id": {
+          "$ref": "#/$defs/text"
+        },
+        "prep": {
+          "$ref": "#/$defs/text"
+        },
+        "portions": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "pantry"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "pantry_id"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "unit": {
+                "const": "pieces"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "kind": {
+                "const": "fresh"
+              },
+              "quantity": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "use": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ingredient_id"
+      ],
+      "properties": {
+        "ingredient_id": {
+          "$ref": "#/$defs/text"
+        },
+        "quantity": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "portion": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "quantity"
+          ],
+          "not": {
+            "required": [
+              "portion"
+            ]
+          }
+        },
+        {
+          "required": [
+            "portion"
+          ],
+          "not": {
+            "required": [
+              "quantity"
+            ]
+          }
+        }
+      ]
+    },
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "heat",
+        "seconds",
+        "timer_start",
+        "action",
+        "cue",
+        "uses"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "heat": {
+          "enum": [
+            "off",
+            "low",
+            "medium",
+            "medium-high",
+            "high"
+          ]
+        },
+        "phase": {
+          "enum": [
+            "cook",
+            "marinate",
+            "steam"
+          ]
+        },
+        "seconds": {
+          "$ref": "#/$defs/seconds"
+        },
+        "timer_start": {
+          "$ref": "#/$defs/text"
+        },
+        "action": {
+          "$ref": "#/$defs/text"
+        },
+        "cue": {
+          "$ref": "#/$defs/text"
+        },
+        "uses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/use"
+          }
+        }
+      }
+    }
+  }
+}

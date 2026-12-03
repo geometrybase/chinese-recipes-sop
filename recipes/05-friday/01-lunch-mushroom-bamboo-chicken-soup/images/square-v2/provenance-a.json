@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "mode": "built-in image_gen",
+  "edit_type": "precise-object-edit",
+  "records": [
+    {
+      "source": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/source-frames/01-rinse-chicken.png",
+      "output": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/square-v2/01-prep.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a23779-6def-7182-966a-91f41405014c/exec-2904f090-8193-4439-b242-2fe17366fc73.png",
+      "width": 1254,
+      "height": 1254,
+      "source_sha256": "daac3137cb80d96b8b851e66862aa54e2177da6d2b1533068ae47feabb2a8448",
+      "output_sha256": "48fac0fc2a0a725604983e1ed052537f46d36cb2a199018bce45b3ec1b3a395f",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied cooking-video frame. Make only a composition and text-removal edit, not a new recipe scene. Output a true 1:1 square photograph, tightly centered on the existing raw chicken in the shallow rectangular metal tray and the existing hand handling it. Preserve exactly the same pink raw chicken, yellow skin, wet texture, tray, hand position, camera angle and natural lighting. Reframe/crop the tall image around the tray and chicken so the chicken is central and prominent, without large areas of empty counter. Remove every Xiaohongshu/platform logo, watermark, author name, avatar, Chinese caption, subtitle and visible text, seamlessly repairing their background only when they remain inside the square. Do not add a faucet or water stream. Do not alter the chicken into cooked chicken. Do not add or remove ingredients, no mushrooms, bamboo shoots, garnish, labels or text. Preserve this source frame's genuine cooking action and food state; change only framing and remove markings.",
+      "inspection": {
+        "square": true,
+        "food_centered": true,
+        "visible_platform_marks_or_text": false,
+        "mushrooms_or_bamboo_added": false,
+        "food_state_preserved": true
+      },
+      "note": "AI-edited composition and removal of platform/caption markings; source PNG retained. Visual reference only, not evidence of cooked weight or doneness."
+    },
+    {
+      "source": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/source-frames/04-render-chicken-fat.png",
+      "output": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/square-v2/03-fry-chicken.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a23779-6def-7182-966a-91f41405014c/exec-ef582cd8-e0d9-49a2-a341-c155f6024371.png",
+      "width": 1254,
+      "height": 1254,
+      "source_sha256": "9f071ee7a8ceb87ae8b6988e2a7ddfb5f12c903b63517f35254d84197c3776d0",
+      "output_sha256": "3deff14516560a1fdf29dc9847617dddce97397e858ac11bc42e2f1b54689baf",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied cooking-video frame. Make only a composition and text-removal edit, not a new recipe scene. Output a true 1:1 square photograph centered tightly on the existing chicken pieces in the black wok. Preserve the real source chicken pieces, including visible skin and chicken foot, the lightly cooked pale yellow-brown state, existing small pool of rendered chicken fat, metal spatula/stirring action, black wok, source perspective and natural lighting. Reframe/crop the tall frame to show the wok and chicken as the central prominent subject with minimal surrounding stove or countertop; keep the meaningful cooking action visible. Remove all platform/Xiaohongshu logos, author name, avatar, watermarks, Chinese captions, subtitles, appliance lettering and any other text within frame. Repair only the background exposed by removed markings. Do not change food quantity or doneness; do not darken to golden fried chicken, do not add broth, ginger that is not in the source, mushrooms, bamboo shoots or garnish. No text or labels. Preserve source photographic realism; change only framing and remove markings.",
+      "inspection": {
+        "square": true,
+        "food_centered": true,
+        "visible_platform_marks_or_text": false,
+        "mushrooms_or_bamboo_added": false,
+        "food_state_preserved": true
+      },
+      "note": "AI-edited composition and removal of platform/caption markings; source PNG retained. Visual reference only, not evidence of cooked weight or doneness."
+    },
+    {
+      "source": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/source-frames/05-add-ginger.png",
+      "output": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/square-v2/04-add-ginger.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a23779-6def-7182-966a-91f41405014c/exec-9a0ba9b7-ba33-43c3-b375-1564e55f88c1.png",
+      "width": 1254,
+      "height": 1254,
+      "source_sha256": "17929d2f3ab89018b005e261c38646a5cc616ff2c1c8095aaa29a3bf3d43d4eb",
+      "output_sha256": "1ee3cb946599a703b5c89fcab4d864a21a045c2f418b5b511c5e78625fb20033",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied cooking-video frame. Make only a composition and text-removal edit, not a new recipe scene. Output a true 1:1 square photograph, tightly centered on the original chicken pieces and already-present yellow ginger slices in the black wok. Preserve the same lightly cooked yellow-skinned chicken pieces and visible chicken foot, same actual ginger slices, same stirring metal spatula entering from the right, wok, cooking motion, camera viewpoint, texture and light. Reframe/crop the original tall frame around the wok and its contents so food is centered and prominent, with minimal empty stove/counter. Remove all platform/Xiaohongshu logos, watermark, author text/avatar, Chinese captions, subtitles, appliance lettering and all other text. Seamlessly restore only the background where removed markings were. Do not change ingredient amount, food arrangement more than required by framing, or doneness. Do not add mushrooms, bamboo shoots, broth, garnishes, labels or text. Preserve the source food state and action; change only framing and remove markings.",
+      "inspection": {
+        "square": true,
+        "food_centered": true,
+        "visible_platform_marks_or_text": false,
+        "mushrooms_or_bamboo_added": false,
+        "food_state_preserved": true
+      },
+      "note": "AI-edited composition and removal of platform/caption markings; source PNG retained. Visual reference only, not evidence of cooked weight or doneness."
+    }
+  ]
+}

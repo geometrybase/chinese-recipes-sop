@@ -1,0 +1,41 @@
+Garlic-oil squid adaptation images — 2026-12-02
+SUPERSEDED / UNUSED: The user corrected the earlier wording to 葱丝 and 葱油. final-garlic-squid.png and garlic-oil.png are retained solely as unused reference variants; they must not be used in the current recipe/PDF. Current replacements are final-scallion-squid.png and scallion-oil.png; see scallion-edit-notes.txt.
+Recipe: recipes/05-friday/01-lunch-blanched-large-squid/
+Mode: built-in image_gen__imagegen; precise-object-edit; referenced local images inspected with view_image first.
+Status: AI-edited / 示意. These depict the requested adaptation, not original video screenshots or a household cooking trial.
+Original video has a bean-sprout base and scallion oil; requested version removes bean sprouts and uses garlic oil.
+Source frames remain unchanged. Selected tool outputs copied unchanged into images/; no local image edits, resizing, or cropping.
+Output composition: square 1:1, 1254 x 1254 px, natural photograph style.
+Model name/version and seed: not exposed by the built-in tool.
+
+Output 1: final-garlic-squid.png
+Source: images/source-frames/118-original-final.png
+Source SHA-256: c8180e39b14d059b5e1d7d51701e74677fedfaf8cd443474bc5536e527c9cb3c
+Output SHA-256: db4ce0ee9edb051e8a6b7a9d32856db5e0e068ba637941e76c2aee09e4aab7b7
+Tool cache filename: exec-85d31eed-f263-4cee-9a6f-ab658565d792.png
+Visual inspection: centered white plate, crosshatched ivory squid curls and pink-purple tentacles preserved; bean sprouts, green scallion ribbons, red chili threads, platform/creator marks and Chinese title removed. Modest pale to lightly golden minced garlic and light brown glossy dressing added. No new food ingredients visible. Source camera and kitchen-photo style remain recognizable, but this is resynthesized imagery, not pixel-identical evidence.
+Exact prompt:
+Use case: precise-object-edit
+Asset type: final dish photograph for a home recipe card, edited from supplied video frame.
+Input image: 118-original-final.png is the edit target.
+Primary request: adapt this same plate of blanched large squid to the user's garlic-oil version. Preserve the original white ceramic plate, naturally curled ivory squid pieces with clearly crosshatched diamond cuts, pink-purple squid tentacles, wooden table, photographic lighting, close slightly oblique camera angle, and homemade food-photo appearance.
+REMOVE EVERY bean sprout underneath and around the squid, ALL green spring-onion ribbons and ALL red chili threads. There must be no vegetable bed or any garnish. Place the squid directly on the white plate. Keep a modest amount of pale to lightly golden finely minced garlic distributed over the squid, with a light glossy coating of garlic-infused oil and a small shallow amount of light brown soy dressing on the plate. The only visible food ingredients are cooked squid, minced garlic and a little light brown oil/soy dressing. The squid must remain ivory and naturally cooked, not fried or browned.
+Composition: output ONE square 1:1 photo with the food and plate centered; expand the field of view as needed to show the complete pile of squid and a comfortable white rim. Do not stretch the original into a square. Remove the top platform logo, creator name/avatar, all Chinese text, decorative title graphics and any subtitles. No new labels, text, watermark, hands, utensils or extra ingredients. Preserve the source food identity and photograph style while making these explicit ingredient changes.
+This is an AI-edited adaptation, not a record of an actual trial. Do not put any measurements or claims in the image.
+
+Output 2: garlic-oil.png
+Source: images/source-frames/102-original-fry-scallions.png
+Source SHA-256: d9d7cecf7adceab214c2f25f755b3e3006ff49604f82ac69eb3f5ab856d54f55
+Output SHA-256: 6eeaf27e1c0d7b0c89b864c5bf776bca9056ad955a8a241d7bb08c2a5e3e4a02
+Tool cache filename: exec-076264eb-b019-4dc6-b56d-3207ae48955a.png
+Visual inspection: same pale shallow pan, dark stovetop and chopstick action; scallion stalks replaced by finely minced pale garlic in a shallow pool of oil with gentle bubbles. No green scallion remnants, burnt garlic or smoke. Platform/creator marks, Chinese subtitle and background cookware lettering removed. Pan interior and stirring action are clear.
+Exact prompt:
+Use case: precise-object-edit
+Asset type: cooking-step photograph for a home recipe card, adapted from supplied video frame.
+Input image: 102-original-fry-scallions.png is the edit target.
+Primary request: change the scallion-oil cooking step into a GARLIC-oil step. Keep the same pale ivory shallow pan on the black stovetop, similar camera angle, warm indoor lighting and simple real kitchen-photo style. Replace ALL green and white scallion stalks with a small mound of FINELY MINCED GARLIC gently sizzling in a SMALL SHALLOW pool of cooking oil at the centre of the pan. The garlic pieces should be pale cream to just lightly golden, visibly chopped small, with a few gentle bubbles. It must look like gently warming minced garlic in a little oil, not deep frying, not whole cloves, not browned or burnt. Keep the dark chopsticks gently stirring the minced garlic where they naturally enter from upper right.
+Composition: return ONE square 1:1 photograph with the pale pan and cooking action centered, leaving the complete important pan interior and chopstick tips visible. Remove the platform logo, creator name/avatar, Chinese subtitle and any visible lettering on background cookware; no new text or watermarks. No scallions, no green ingredients, no chili, no dark garlic, no smoke, no large quantities of oil, no extra garnish.
+This image illustrates the user's garlic-oil adaptation rather than the original scallion-oil step. Recipe amounts are context only: garlic 20 g and cooking oil 15 ml; do not put any numbers or text in the image, and do not imply the picture verifies these amounts.
+
+Limitations: images cannot verify exact ingredient weights, oil volume, temperature, food safety, cooking time or actual trial results. Parent recipe retains quantitative instructions as editable text rather than generated-image text.
+

@@ -1,0 +1,523 @@
+{
+  "id": "black-bean-ribs-pumpkin",
+  "weekday": "thursday",
+  "version": "0.3.2",
+  "status": "draft",
+  "title_zh": "豉汁蒸排骨 · 南瓜底",
+  "title_en": "Black Bean Ribs",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish for 3 adults + 1 child. Serve with rice and other dishes.",
+  "equipment": "Gas steamer + lid/rack; 26 cm shallow heatproof plate; heatproof sauce bowl; small pan; scale; measuring spoon/jug; food probe; timer.",
+  "heat_guide": "LOW: warm oil, no smoke. HIGH: boil water. MEDIUM-HIGH: keep steady steam under a closed lid.",
+  "assumptions": [
+    "Confirm cooking oil, flour for the source washing method, steamer/plate fit, food probe and accurate measures; check ingredient allergies.",
+    "Scallions 3 g are an optional inferred finish from the source photo, not confirmed household stock.",
+    "Trial quantities and times have not been tested in this kitchen. Washing follows the supplied source; FDA advises against washing raw meat because of cross-contamination."
+  ],
+  "ingredients": [
+    {
+      "id": "ribs",
+      "name": "Pork spare ribs",
+      "quantity": 500,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Thawed, bone-in; 2.5–3 cm pieces.",
+      "print_label": "Ribs (bone-in)"
+    },
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "quantity": 300,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Round pumpkin; peeled, seeds removed; 1.5 cm thick crescent slices.",
+      "print_label": "Pumpkin (peeled, seeded)"
+    },
+    {
+      "id": "douchi",
+      "name": "Fermented black beans",
+      "quantity": 10,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "douchi",
+      "prep": "Douchi: weigh dry; chop finely.",
+      "print_label": "Dry black beans (douchi)"
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Peeled; mince to 2 mm."
+    },
+    {
+      "id": "soy",
+      "name": "Light soy sauce",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "oyster",
+      "name": "Oyster sauce",
+      "quantity": 10,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "oyster_sauce"
+    },
+    {
+      "id": "starch",
+      "name": "Starch (生粉)",
+      "quantity": 10,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "starch",
+      "print_label": "Starch"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 3,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar"
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "salt",
+      "name": "Added salt",
+      "quantity": 0,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "Do not add; sauces contain salt."
+    },
+    {
+      "id": "flour",
+      "name": "Plain flour for washing only",
+      "print_label": "Flour (washing only)",
+      "quantity": 10,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "flour",
+      "prep": "Discard all wash water; flour is not part of the marinade."
+    },
+    {
+      "id": "scallions",
+      "name": "Scallions",
+      "quantity": 3,
+      "unit": "g",
+      "kind": "fresh",
+      "optional": true,
+      "prep": "Wash; finely slice. Add the full 3 g only if using."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 360,
+      "action": "Cut ribs: 2.5–3 cm. Round pumpkin: 1.5 cm thick crescents. Mince garlic; chop beans."
+    },
+    {
+      "seconds": 120,
+      "action": "Keep raw meat separate; remove bone chips. Need: steamer + food probe."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare the ribs",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 240,
+      "timer_start": "Start rubbing after adding flour and water.",
+      "action": "In a bowl, add flour 10 g to thawed bone-in ribs 500 g. Add cold water to cover; rub gently for 2 min. Drain; rinse in the bowl twice with fresh cold water, then drain well. Avoid splashes; wash hands and clean sink, board and utensils.",
+      "cue": "Ribs drained; no flour left.",
+      "uses": [
+        {
+          "ingredient_id": "ribs",
+          "quantity": 500
+        },
+        {
+          "ingredient_id": "flour",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Make the sauce",
+      "heat": "low",
+      "phase": "cook",
+      "seconds": 165,
+      "timer_start": "Start 45 sec when pan goes on LOW; start 2 min cooling after mixing.",
+      "action": "Put minced garlic 15 g and chopped dry douchi 10 g in a heatproof bowl. Warm oil 10 ml on LOW for 45 sec: no smoke. Turn off; pour onto garlic and beans. Add light soy 15 ml, oyster sauce 10 g and sugar 3 g; mix. Cool 2 min. Added salt 0 g.",
+      "cue": "Sauce mixed; garlic fragrant; oil not smoking.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "douchi",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "oil",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "soy",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "oyster",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "title": "Mix and chill",
+      "heat": "off",
+      "phase": "marinate",
+      "seconds": 1800,
+      "timer_start": "Covered bowl enters the fridge.",
+      "action": "Pour all cooled sauce onto drained ribs. Add starch 10 g; mix to coat all ribs. Cover and refrigerate at 4°C or colder for 30 min. Do not taste raw marinade.",
+      "cue": "Ribs evenly coated and chilled.",
+      "uses": [
+        {
+          "ingredient_id": "starch",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Layer the plate",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 120,
+      "timer_start": "Start layering.",
+      "action": "Spread peeled, seeded round pumpkin 300 g, cut into 1.5 cm thick crescent slices, in a 26 cm shallow heatproof plate. Add all marinated ribs in ONE layer; pour all marinade over.",
+      "cue": "Pumpkin below; ribs above, not piled up.",
+      "uses": [
+        {
+          "ingredient_id": "pumpkin",
+          "quantity": 300
+        }
+      ]
+    },
+    {
+      "title": "Boil, load and steam",
+      "heat": "high",
+      "phase": "cook",
+      "seconds": 300,
+      "timer_start": "Start heating steamer water.",
+      "action": "Add 1,000 ml water below the steamer rack. Cover and bring to a full boil on HIGH. Put plate on rack, close lid and switch to MEDIUM-HIGH.",
+      "cue": "Water below plate; steady steam returns.",
+      "uses": []
+    },
+    {
+      "title": "Steam the ribs",
+      "heat": "medium-high",
+      "phase": "steam",
+      "seconds": 1500,
+      "timer_start": "Steady steam returns after loading.",
+      "action": "Start 25 min when steady steam returns after loading. Keep lid closed; pause timer if steam stops. At 15 min and before extra steaming check water. Below 1 cm: add 250 ml boiling water below the rack, at most twice. Low again: stop and ask for help; do not let pot boil dry.",
+      "cue": "25 steaming minutes completed; check meat before serving.",
+      "uses": []
+    },
+    {
+      "title": "Check, garnish and serve",
+      "heat": "medium-high",
+      "phase": "cook",
+      "seconds": 180,
+      "timer_start": "After 25 min steaming.",
+      "action": "Probe the thick meat of 2 large ribs away from bone: each at least 75°C for 30 sec; clean probe after each test. Meat and pumpkin must be fork-tender. If not, steam 5 min more and retest, at most twice; still not ready, do not serve and ask for help. Pass: turn off, sprinkle washed sliced scallions 3 g if using. Remove ALL bones/fragments for the child; cut meat into thin strips and cool.",
+      "cue": "Temperature passed, meat tender, garnish added if using.",
+      "uses": [
+        {
+          "ingredient_id": "scallions",
+          "quantity": 3
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Added salt 0 g; soy 15 ml; oyster sauce 10 g; douchi 10 g. Not salt-free.",
+  "process_water": {
+    "initial_ml": 1000,
+    "top_up_ml": 250,
+    "max_top_ups": 2,
+    "minimum_depth_cm": 1
+  },
+  "recovery_note": "Below 75°C or not tender: steam 5 min more; recheck, max twice. Still not ready: do not serve; ask for help.",
+  "safety_source": {
+    "title": "FEHD Food Hygiene Code 4.4.2",
+    "url": "https://www.fehd.gov.hk/english/publications/code/allc_4.html"
+  },
+  "image": {
+    "path": "recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/images/full-step-05.png",
+    "kind": "edited_photo",
+    "alt": "Edited source photograph of black bean ribs in the steamer, with pumpkin replacing the potato beneath the ribs."
+  },
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1",
+        "prep:2",
+        "step:1"
+      ],
+      "title": "PREP THE RIBS",
+      "timing": "RUB 2 MIN → RINSE → DRAIN",
+      "lines": [
+        "Use a bowl; avoid splashes. Rinse twice with fresh cold water.",
+        "Drain well. Wash hands; clean sink and tools."
+      ],
+      "state": "No flour left; ribs drained.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/images/source-steps-v2/step-01.png",
+        "width": 778,
+        "height": 978,
+        "kind": "photo",
+        "crop": {
+          "x": 26,
+          "y": 111,
+          "width": 740,
+          "height": 662
+        },
+        "overlays": [
+          {
+            "x": 0,
+            "y": 240,
+            "width": 370,
+            "height": 90,
+            "text": "Ribs 500 g"
+          },
+          {
+            "x": 370,
+            "y": 240,
+            "width": 370,
+            "height": 90,
+            "text": "Flour 10 g"
+          },
+          {
+            "x": 0,
+            "y": 590,
+            "width": 370,
+            "height": 72,
+            "text": "Add cold water"
+          },
+          {
+            "x": 370,
+            "y": 590,
+            "width": 370,
+            "height": 72,
+            "text": "Rub for 2 min"
+          }
+        ]
+      }
+    },
+    {
+      "source_keys": [
+        "step:2"
+      ],
+      "title": "MAKE THE SAUCE",
+      "timing": "LOW 45 SEC → COOL 2 MIN",
+      "lines": [
+        "Warm oil, no smoke. Heat OFF; pour over garlic + beans.",
+        "Mix in soy, oyster sauce + sugar."
+      ],
+      "state": "Sauce mixed; garlic fragrant.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/images/source-steps-v2/step-02.png",
+        "width": 770,
+        "height": 924,
+        "kind": "photo",
+        "crop": {
+          "x": 18,
+          "y": 110,
+          "width": 740,
+          "height": 662
+        },
+        "overlays": [
+          {
+            "x": 0,
+            "y": 237,
+            "width": 445,
+            "height": 93,
+            "text": "Garlic + beans\nWarm oil 10 ml"
+          },
+          {
+            "x": 445,
+            "y": 237,
+            "width": 295,
+            "height": 93,
+            "text": "Soy 15 ml"
+          },
+          {
+            "x": 0,
+            "y": 574,
+            "width": 445,
+            "height": 88,
+            "text": "Sugar 3 g\nNo added salt"
+          },
+          {
+            "x": 445,
+            "y": 574,
+            "width": 295,
+            "height": 88,
+            "text": "Oyster sauce\n10 g"
+          }
+        ]
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "MIX & CHILL",
+      "timing": "FRIDGE ≤4°C · 30 MIN",
+      "lines": [
+        "Add all cooled sauce + starch; mix.",
+        "Cover; time from fridge entry."
+      ],
+      "state": "All ribs coated. No raw tasting.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/images/source-steps-v2/step-03.png",
+        "width": 782,
+        "height": 936,
+        "kind": "photo",
+        "crop": {
+          "x": 32,
+          "y": 103,
+          "width": 740,
+          "height": 662
+        },
+        "overlays": [
+          {
+            "x": 0,
+            "y": 242,
+            "width": 370,
+            "height": 69,
+            "text": "Mix sauce"
+          },
+          {
+            "x": 370,
+            "y": 242,
+            "width": 370,
+            "height": 69,
+            "text": "Pour over ribs"
+          },
+          {
+            "x": 0,
+            "y": 590,
+            "width": 370,
+            "height": 72,
+            "text": "Starch 10 g"
+          },
+          {
+            "x": 370,
+            "y": 590,
+            "width": 370,
+            "height": 72,
+            "text": "Mix well"
+          }
+        ]
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "LAYER THE PLATE",
+      "timing": "PUMPKIN → RIBS (1 LAYER)",
+      "lines": [
+        "26 cm shallow plate: spread crescents.",
+        "Add ribs in ONE layer + all marinade."
+      ],
+      "state": "Ribs spread out, not piled up.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/images/full-step-04-crescents.png",
+        "width": 1327,
+        "height": 1186,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1327,
+          "height": 1186
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:5",
+        "step:6"
+      ],
+      "title": "BOIL & STEAM",
+      "timing": "HIGH → MED-HIGH · 25 MIN",
+      "lines": [
+        "Boil 1 L below rack. Add plate; cover.",
+        "Time from steady steam. Pause if steam stops.",
+        "At 15 min + before extra steaming: check water. Below 1 cm? Add 250 ml boiling water; max twice. Keep below rack.",
+        "Low again: stop; ask for help."
+      ],
+      "state": "25 min done → check meat.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/images/full-step-05.png",
+        "width": 1326,
+        "height": 1187,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1326,
+          "height": 1187
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:7"
+      ],
+      "title": "CHECK & GARNISH",
+      "timing": "≥75°C FOR 30 SEC\nOFF → SCALLIONS 3 g*",
+      "lines": [
+        "Clean probe: test thick meat in 2 large ribs; avoid bone. Clean after each test.",
+        "Fork-test meat + pumpkin. Fail: steam 5 min; retest, max twice. Still failing: do not serve; ask for help.",
+        "*Scallions optional: wash, slice; add after heat OFF. Child: remove ALL bones/fragments; cut meat thin; cool."
+      ],
+      "state": "Temperature passed; meat + pumpkin tender.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/images/source-steps-v2/step-06.png",
+        "width": 774,
+        "height": 876,
+        "kind": "photo",
+        "crop": {
+          "x": 14,
+          "y": 96,
+          "width": 740,
+          "height": 662
+        }
+      }
+    }
+  ],
+  "visual_page_sizes": [
+    2,
+    4
+  ],
+  "meal": "lunch",
+  "short_name_zh": "豉汁蒸排骨"
+}

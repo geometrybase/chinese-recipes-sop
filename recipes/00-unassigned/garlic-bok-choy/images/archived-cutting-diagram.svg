@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="170" viewBox="0 0 1060 170" role="img" aria-labelledby="title desc">
+  <title id="title">Bok choy preparation and cooking order</title>
+  <desc id="desc">Cut stalks to 1 cm and leaves to 4 cm. Weigh 1.5 g salt separately. Cook stalks first, then leaves.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#304939"/></marker></defs>
+  <g font-family="Arial,sans-serif" fill="#263c30" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="340" height="168" rx="12" fill="#f1f4eb" stroke="#ced8c9"/>
+    <rect x="354" y="1" width="308" height="168" rx="12" fill="#f1f4eb" stroke="#ced8c9"/>
+    <rect x="675" y="1" width="384" height="168" rx="12" fill="#f1f4eb" stroke="#ced8c9"/>
+    <text x="17" y="29" font-size="19" font-weight="bold">1 / CUT &amp; KEEP SEPARATE</text>
+    <g stroke="#3b5843" stroke-width="2">
+      <rect x="23" y="62" width="23" height="42" rx="4" fill="#c5d9ad"/><rect x="54" y="62" width="23" height="42" rx="4" fill="#c5d9ad"/><rect x="85" y="62" width="23" height="42" rx="4" fill="#c5d9ad"/>
+      <path d="M185 101Q167 55 195 51Q218 40 228 72Q254 39 272 60Q295 88 264 111Q224 124 185 101Z" fill="#7f9f68"/>
+      <path d="M190 99 267 65" fill="none"/>
+      <path d="M24 115H108M185 127H280" stroke-dasharray="3 4" fill="none"/>
+    </g>
+    <text x="20" y="148" font-size="19">Stalks: 1 cm</text><text x="181" y="150" font-size="19">Leaves: 4 cm</text>
+    <text x="371" y="29" font-size="19" font-weight="bold">2 / WEIGH SALT</text>
+    <g stroke="#3b5843" stroke-width="2"><path d="M449 62H563L550 86H462Z" fill="#fff"/><path d="M478 59 505 44 534 59" fill="#fff"/><rect x="443" y="91" width="128" height="44" rx="8" fill="#d8e2cf"/><rect x="465" y="99" width="85" height="27" rx="3" fill="#fff"/></g>
+    <text x="482" y="119" font-size="22" font-weight="bold">1.5 g</text><text x="396" y="155" font-size="18">Use a scale reading 0.1 g</text>
+    <text x="692" y="29" font-size="19" font-weight="bold">3 / STALKS BEFORE LEAVES</text>
+    <g stroke="#3b5843" stroke-width="3"><path d="M705 89Q719 130 780 130Q826 128 837 89Z" fill="#e0e4dd"/><path d="M913 89Q928 130 978 130Q1027 127 1037 89Z" fill="#e0e4dd"/><path d="M836 90 852 81M1037 90 1049 82"/><path d="M855 103H896" marker-end="url(#arrow)"/><path d="M734 76V101M750 71V100M768 78V105M784 73V104" stroke="#74915e" stroke-width="9"/><path d="M940 94Q930 56 960 67Q967 51 980 76Q1009 52 1019 80Q1005 103 940 94Z" fill="#7f9f68"/></g>
+    <text x="723" y="155" font-size="19">Steps 3–4</text><text x="939" y="155" font-size="19">Step 5</text>
+  </g>
+</svg>

@@ -1,0 +1,83 @@
+Dish: 醋溜白菜 / Vinegar Napa Cabbage, 250 g with sugar and no dried chili.
+Additional separate finished photo: source-screenshots/final.png; final-no-chili.png is the chili-removed AI edit. This is a final-dish reference in addition to all six process cards. Step 06 remains the sauce-addition process view.
+Sources: source-screenshots/step-03.png, step-04.png, step-05.png and step-06.png visually inspected before image work; original screenshots retained unchanged.
+Source photo rectangles: step 03 = x764,y93,w600,h480; step 04 = x714,y25,w600,h480; step 05 = x780,y59,w600,h480; step 06 = x762,y41,w600,h480.
+Step 05 decision: no clearly visible red chili or identifiable chili seed found in the original photo; no AI edit needed. Use its complete original photograph rectangle without changing cabbage or spatula.
+Edits requested for steps 03, 04, 06: remove visible dried red chili, red chili fragments and identifiable seeds; preserve pale garlic, full original photo field, pan texture/angle, cabbage shapes and each cooking stage. Remove exterior webpage text and white margins, with output approximately 5:4.
+Step 04 must retain early-stage opaque crisp white stalk pieces; step 06 must retain the original brown sauce marks and source stage. Do not make these into finished-dish photos.
+Generation mode: built-in image_gen__imagegen with local referenced_image_paths; no CLI/API fallback; transparent_background=false.
+Evidence status: AI-edited / 示意. Source-based visual reference, not a kitchen trial of this recipe. Exact ingredient amount, doneness and food safety are not established by the image. Image edits can resynthesize pixels; exact pixel preservation is not claimed.
+Generation date: 2026-12-02.
+
+Saved and visually inspected at: 2026-12-02T17:06:40+00:00.
+Output handling: selected built-in PNG files copied unchanged into the project; no local image edits, crop, resize or format conversion.
+Model/version and seed: not exposed by the built-in tool.
+Step 3 selected output: step-03-no-chili.png; 1402 x 1122 pixels; 2842393 bytes; complete output viewBox 0 0 1402 1122.
+Step 3 output SHA-256: 69a5d0ad1ae3b33d3ab77a223aa4260245b126054e8d336438f969f64d2d00dd.
+Step 3 original source SHA-256: 2f91a0850e7ef27e0007c0c86f491a81fa44aee65e850b2f0b0bfafa50199429.
+Step 3 built-in output path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-a3c8de38-fcec-4180-a951-2ef8156c2d9a.png.
+Step 4 selected output: step-04-no-chili.png; 1402 x 1122 pixels; 2024175 bytes; complete output viewBox 0 0 1402 1122.
+Step 4 output SHA-256: 36180c23ed9388055f1be470346a0674809a3533d189fafc74a63d02419a944d.
+Step 4 original source SHA-256: 675dd84c326a051ea8ef0dccd990841c7a5ba221e385547ff229663d490ae865.
+Step 4 built-in output path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-4bebc9c3-8366-4f52-8117-1bcd022e41ad.png.
+Step 6 selected output: step-06-no-chili.png; 1402 x 1122 pixels; 2239553 bytes; complete output viewBox 0 0 1402 1122.
+Step 6 output SHA-256: 8e5132a80c04c9e736aa9745c629041d9a7ea26820e0096899951110fbe4acd9.
+Step 6 original source SHA-256: 72df0f56babc1a27c02072d3f5ebcfefeefe9f8adc8cc8547728a53f34447fc5.
+Step 6 built-in output path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-10dd209d-6023-4f79-995c-d5436770be90.png.
+Visual check step 03: pale chopped garlic and oil remain on the original-style speckled pan; no red chili segments, red fragments or identifiable seeds visible; no cabbage added.
+Visual check step 04: full source view remains recognizable, with firm opaque white cabbage stalk pieces and pale-yellow leaf edges, no added brown sauce or finished-dish appearance. Visible red chili removed; pale garlic remains between cabbage pieces.
+Visual check step 06: full source view retains white/pale-yellow cabbage and original brown sauce streaks/spots. The prominent top and bottom red chili pieces are removed, with no apparent red fragments remaining. Pale garlic remains.
+All three outputs omit Chinese text and outer webpage margins, with no new text/props or additional ingredients. The source image content was inspected visually, not verified as pixel-identical; removal fill and finer textures may be synthesized. Keep the full output images at their native aspect ratio.
+Step 05 remains the original source photo; no step-05-no-chili.png was generated. Its complete source photo bounds are x780,y59,w600,h480.
+
+Exact step 03 prompt:
+Use case: precise-object-edit
+The supplied recipe screenshot is the edit target. Make a minimal local removal, not a new food photo.
+Return ONLY the COMPLETE right-hand photograph specified below, with its entire original field of view and approximately 5:4 width:height aspect ratio. Exclude all left-side Chinese paragraphs, step numbers, white webpage margins and unrelated neighboring photo fragments. Do NOT make a panorama, collage, close crop, new viewpoint or redesigned dish.
+Remove all visible dried red chili pieces, red chili fragments and identifiable chili seeds. Fill just the removed areas naturally using the existing nearby pan surface or cabbage texture. Keep pale minced garlic: it is not chili seed. Preserve the original black-speckled nonstick pan texture, camera angle, food positions, original lighting, ordinary source-photo character and current cooking stage. Do not beautify, add ingredients, alter cooking progress or turn the scene into a plated finished dish.
+No text, arrows, labels, logos, watermark, hands or new objects.
+This is an AI-edited reference illustration to match a no-chili recipe, not actual trial evidence.
+Specific target: step-03.png; original photograph bounds x=764,y=93,width=600,height=480.
+The photo shows the garlic-frying stage BEFORE any cabbage is added. Remove every bright/dark red dried chili segment scattered across the pan, plus identifiable chili seeds and red fragments. Preserve ALL of the existing pale finely minced garlic in its original scattered clusters and the original small sheen/pool of oil. Do not add cabbage or any other food. Keep garlic pale, not browned. Preserve the complete photograph rectangle and the same pan extent.
+
+Exact step 04 prompt:
+Use case: precise-object-edit
+The supplied recipe screenshot is the edit target. Make a minimal local removal, not a new food photo.
+Return ONLY the COMPLETE right-hand photograph specified below, with its entire original field of view and approximately 5:4 width:height aspect ratio. Exclude all left-side Chinese paragraphs, step numbers, white webpage margins and unrelated neighboring photo fragments. Do NOT make a panorama, collage, close crop, new viewpoint or redesigned dish.
+Remove all visible dried red chili pieces, red chili fragments and identifiable chili seeds. Fill just the removed areas naturally using the existing nearby pan surface or cabbage texture. Keep pale minced garlic: it is not chili seed. Preserve the original black-speckled nonstick pan texture, camera angle, food positions, original lighting, ordinary source-photo character and current cooking stage. Do not beautify, add ingredients, alter cooking progress or turn the scene into a plated finished dish.
+No text, arrows, labels, logos, watermark, hands or new objects.
+This is an AI-edited reference illustration to match a no-chili recipe, not actual trial evidence.
+Specific target: step-04.png; original photograph bounds x=714,y=25,width=600,height=480.
+This is an EARLY frying stage with crisp, opaque WHITE napa-cabbage stalk/rib pieces just added, and a few pale-yellow leaf edges. Preserve this early, mostly raw-looking state EXACTLY: broad firm white pieces, original cut shapes and positions, same light yellow parts, same amount of food. Do not wilt, brown, soften or glaze the cabbage and do not add dark sauce.
+Remove only the few visible RED chili bits partly exposed near the RIGHT-CENTER and lower-right spaces between cabbage pieces, plus any other clearly visible chili fragments/seeds. Preserve the pale garlic near those bits. Replace removed chili with the nearby pan/garlic/background as appropriate, without redesigning or cooking the cabbage further.
+
+Exact step 06 prompt:
+Use case: precise-object-edit
+The supplied recipe screenshot is the edit target. Make a minimal local removal, not a new food photo.
+Return ONLY the COMPLETE right-hand photograph specified below, with its entire original field of view and approximately 5:4 width:height aspect ratio. Exclude all left-side Chinese paragraphs, step numbers, white webpage margins and unrelated neighboring photo fragments. Do NOT make a panorama, collage, close crop, new viewpoint or redesigned dish.
+Remove all visible dried red chili pieces, red chili fragments and identifiable chili seeds. Fill just the removed areas naturally using the existing nearby pan surface or cabbage texture. Keep pale minced garlic: it is not chili seed. Preserve the original black-speckled nonstick pan texture, camera angle, food positions, original lighting, ordinary source-photo character and current cooking stage. Do not beautify, add ingredients, alter cooking progress or turn the scene into a plated finished dish.
+No text, arrows, labels, logos, watermark, hands or new objects.
+This is an AI-edited reference illustration to match a no-chili recipe, not actual trial evidence.
+Specific target: step-06.png; original photograph bounds x=762,y=41,width=600,height=480.
+The photo shows napa cabbage leaves and white stalk pieces after the prepared sauce has just been added. Preserve the exact original stage, original white/pale-yellow cabbage shapes and positions, and the existing BROWN sauce streaks and spots on the cabbage. Brown sauce is NOT chili and must remain.
+Remove the dark red chili segment near the TOP-CENTER of the food, the large dark red segment near the BOTTOM-CENTER/RIGHT edge of the pan, and any other clearly visible red dried-chili fragments or identifiable seeds. Keep white garlic particles. Do not add a sauce bowl, change the sauce color or amount, make the food more cooked, change it into a serving plate, or add garnish. Keep the full photograph field.
+
+Final-photo original provenance: user's newest input_image PNG, message timestamp 2026-12-02T17:16:15.541Z, parent session 01a23717-04c6-7372-b27e-740520c4a830. Original PNG bytes decoded unchanged from the local session image data URL into source-screenshots/final.png; no image transformation. The original is 832 x 688 pixels; SHA-256 987f7eae7d70daca5cf29b872dfcd0708d812253b2703c6c1bc766873c957af6.
+Final-photo source visual check: wooden chopsticks lifting translucent white cabbage ribs and soft wilted yellow leaves, with a visible red chili ring above the lifted bite. Thin exterior black left edge and white upper/lower bands are not part of the food photograph. Approximate full interior photo bounds x10,y16,w822,h662.
+Final-photo edit mode: built-in image_gen__imagegen with referenced_image_paths pointing to the saved local original; no CLI/API fallback. Source inspected before editing. Other six process images unchanged.
+Exact final-photo prompt:
+Use case: precise-object-edit
+Edit target: the supplied original finished napa-cabbage photograph final.png. This is an actual source photograph, NOT a request for a new generic cabbage dish.
+Make only this local food edit: remove ALL visible RED DRIED CHILI pieces. In particular remove the dark red chili RING resting on top of the lifted translucent cabbage near the upper center. Also remove any clearly visible small dark-red chili fragment partly peeking between leaves below the chopsticks or at the bottom of the dish. Preserve the natural amber/brown sauce stains and yellow cooked leaf color; those are not chili. Fill the small removed chili regions with the adjoining original cabbage leaf/stalk or sauce texture.
+Keep EVERYTHING ELSE as close to exactly unchanged as possible: the wooden chopsticks entering diagonally from the right and lifting a bite, their position and shape, the lifted bite's translucent white cabbage ribs and soft wilted golden-yellow leaves, all cabbage and sauce in the plate behind and beneath, glossy moisture, focus, original photo softness and texture, lighting, colors, perspective and complete composition. Do not add garlic, ingredients, garnish, utensils or objects. Do not redesign or beautify the dish, make the cabbage raw, brown it further, or alter how cooked it looks.
+Return the COMPLETE photograph without the thin exterior black/white frame. The original attachment is 832 x 688 pixels; only the very narrow black band at the left and white bands at the top/bottom are exterior. The photo itself is approximately x=10,y=16,width=822,height=662. Keep that entire photographic field at its native approximately 822:662 aspect ratio; do not crop further into any food or chopsticks and do not make a wide strip.
+No text, numbers, labels, watermark, graphics, borders or added UI.
+This image will be labelled AI-edited reference / 示意. The edit illustrates chili omission; it is not evidence that this exact quantitative recipe was cooked or that food safety was tested.
+
+
+Final-photo saved and visually inspected at: 2026-12-02T17:19:16+00:00.
+Final-photo selected output: final-no-chili.png; 1397 x 1126 pixels; 2012474 bytes; complete output viewBox 0 0 1397 1126.
+Final-photo output SHA-256: f1932bea6ec8dd3636b76b50abe53c2de98110c62bf0d0a18373b26b0697a676.
+Final-photo built-in output path: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-cca05ca1-343e-4d94-a372-d44738ff911a.png.
+Final-photo saved by copying the selected built-in PNG unchanged. Original source-screenshots/final.png retained unchanged. No previous process image, recipe, template or PDF edited by this task.
+Final-photo visual check: prominent red chili ring removed, and no clearly identifiable remaining red chili segment apparent. The wooden chopsticks, lifted translucent white ribs, wilted golden leaves, dish/background and moist cooked texture remain recognizable in the same composition. Thin exterior black/white bands removed; complete interior photo framing and aspect retained. The AI output renders finer detail than the original low-resolution image, so pixel-identical fidelity is not claimed. The image is an AI-edited source reference, not a newly verified kitchen trial.

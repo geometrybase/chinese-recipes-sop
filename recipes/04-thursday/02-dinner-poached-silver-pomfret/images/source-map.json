@@ -1,0 +1,89 @@
+{
+  "received_on": "2026-12-02",
+  "user_requirements": {
+    "weekday": "thursday",
+    "meal": "dinner",
+    "fish_count": "2 or 3; do not fix one count",
+    "size": "Slightly larger than the source fish",
+    "covered_residual_heat_seconds": 300,
+    "instruction_style": "Simple; fixed normal timer",
+    "total_purchase_weight_g_approx": 400,
+    "origin": "wild-caught",
+    "finishing_sauce": "steamed-fish soy sauce"
+  },
+  "source_screenshots": [
+    {
+      "file": "ingredients.png",
+      "content": "银鲳3–5条；葱姜适量。"
+    },
+    {
+      "file": "step-01.png",
+      "content": "每条约150g的小银鲳；源例5条供2人，1人2–3条；去内脏，背部可以划一刀；新鲜优先，冰鲜次之，源作者认为冷冻不适合；葱姜。",
+      "photo_crop": {
+        "x": 12,
+        "y": 108,
+        "width": 740,
+        "height": 662
+      }
+    },
+    {
+      "file": "step-02.png",
+      "content": "水烧开，下葱姜煮2分钟；再下一勺料酒。",
+      "photo_crop": {
+        "x": 36,
+        "y": 103,
+        "width": 740,
+        "height": 662
+      }
+    },
+    {
+      "file": "step-03.png",
+      "content": "下银鲳，关火，盖盖，余温焖4分钟；稍大的鱼焖5分钟。",
+      "photo_crop": {
+        "x": 28,
+        "y": 116,
+        "width": 740,
+        "height": 662
+      }
+    },
+    {
+      "file": "step-04.png",
+      "content": "捞出浸熟的鱼，摆盘，放葱丝。",
+      "photo_crop": {
+        "x": 16,
+        "y": 111,
+        "width": 740,
+        "height": 662
+      }
+    },
+    {
+      "file": "step-05.png",
+      "content": "锅中烧油。",
+      "photo_crop": {
+        "x": 18,
+        "y": 118,
+        "width": 740,
+        "height": 662
+      }
+    },
+    {
+      "file": "step-06.png",
+      "content": "热油淋葱丝激香，再淋一圈蒸鱼豉油。",
+      "photo_crop": {
+        "x": 30,
+        "y": 123,
+        "width": 740,
+        "height": 662
+      }
+    }
+  ],
+  "source_url": null,
+  "source_distinctions": [
+    "Source serving suggestion is not the household serving target.",
+    "Source fish size does not confirm the user's actual weight.",
+    "Five minutes is the user's fixed residual-heat setting, not a validated doneness guarantee.",
+    "The source images show five smaller fish; retain them as method references, not a count specification.",
+    "Cooking wine is not automatically added: prior child-related request and pantry rules apply.",
+    "Oil and steamed-fish soy sauce occur in steps even though absent from the ingredient screenshot."
+  ]
+}

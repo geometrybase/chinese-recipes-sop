@@ -1,0 +1,184 @@
+{
+  "id": "garlic-bok-choy",
+  "weekday": "unassigned",
+  "version": "0.2.1",
+  "status": "draft",
+  "title_zh": "蒜蓉小白菜",
+  "title_en": "Garlic Bok Choy",
+  "servings": 3.5,
+  "serving_note": "One shared side dish for 3 adults + 1 child. Serve with rice and other dishes.",
+  "equipment": "Gas stove; 30 cm wok with lid; scale; 5 ml measuring spoon; timer.",
+  "heat_guide": "Low = small flame. Medium = steady flame under the base. Medium-high = stronger flame, still under the base.",
+  "assumptions": [
+    "Confirm: oil; 30 cm wok + lid; 5 ml measure; scale reading 0.1 g; food allergies.",
+    "Salt and times are trial values. This recipe has not been kitchen-tested."
+  ],
+  "ingredients": [
+    {
+      "id": "bok_choy",
+      "name": "Bok choy",
+      "quantity": 400,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Net weight: trimmed, washed, drained.",
+      "portions": [
+        "stalks",
+        "leaves"
+      ]
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "quantity": 6,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Peeled weight; mince to 2 mm."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "Type to confirm; 3 level 5 ml measures."
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "4 level 5 ml measures."
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 1.5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "Weigh separately. Add all in step 6."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 240,
+      "action": "Trim roots; wash bok choy. Drain 60 sec; shake off drops. Weigh 400 g. Separate stalks and leaves. Cut stalks to 1 cm, leaves to 4 cm."
+    },
+    {
+      "seconds": 90,
+      "action": "Peel and weigh 6 g garlic. Chop into 2 mm pieces."
+    },
+    {
+      "seconds": 90,
+      "action": "Measure oil 15 ml, water 20 ml and salt 1.5 g into separate cups."
+    },
+    {
+      "seconds": 60,
+      "action": "Set all prepared food, cups, lid and timer beside the stove. Keep stalks and leaves separate."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Warm the oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Flame on.",
+      "action": "Put all 15 ml oil in the cold wok. Set medium heat; swirl.",
+      "cue": "Oil flows easily, with no smoke.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Add garlic",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All garlic is in.",
+      "action": "Set low heat. Add all 6 g garlic. Stir without stopping.",
+      "cue": "Garlic smells fragrant and stays pale.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "title": "Cook stalks",
+      "heat": "medium-high",
+      "seconds": 60,
+      "timer_start": "All stalks are in.",
+      "action": "Add all stalks. Set medium-high heat. Keep stirring.",
+      "cue": "Stalks look glossy; garlic is not brown.",
+      "uses": [
+        {
+          "ingredient_id": "bok_choy",
+          "portion": "stalks"
+        }
+      ]
+    },
+    {
+      "title": "Soften stalks",
+      "heat": "medium",
+      "seconds": 60,
+      "timer_start": "Lid on.",
+      "action": "Set medium heat. Add all 20 ml water. Cover.",
+      "cue": "A fork enters a stalk with a little resistance. If hard, cover 30 sec more once; check again.",
+      "uses": [
+        {
+          "ingredient_id": "water",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "title": "Add leaves",
+      "heat": "medium-high",
+      "seconds": 90,
+      "timer_start": "All leaves are in.",
+      "action": "Uncover. Add all leaves from the 400 g batch. Set medium-high heat; keep turning the greens.",
+      "cue": "All leaves wilt and stay green.",
+      "uses": [
+        {
+          "ingredient_id": "bok_choy",
+          "portion": "leaves"
+        }
+      ]
+    },
+    {
+      "title": "Salt & serve",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "All salt is in.",
+      "action": "Set medium heat. Add all 1.5 g salt evenly; mix. Turn off gas. Move the greens to a plate.",
+      "cue": "Stalks are tender with a light bite. Serve at once.",
+      "uses": [
+        {
+          "ingredient_id": "salt",
+          "quantity": 1.5
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Salt: 1.5 g total. Light soy sauce: 0 ml. Do not add extra salt during this first trial.",
+  "recovery_note": "Smoking oil: turn off gas, cool the wok; never add water. Dark brown garlic: restart with fresh garlic and oil. If a target is still missed, turn off gas and ask for help before continuing this trial.",
+  "image": {
+    "path": "recipes/00-unassigned/garlic-bok-choy/images/photoreal-guide.png",
+    "alt": "AI-generated photo-style reference: separate chopped bok choy stalks, leaves and minced garlic; cook the stalks first; finish with green leaves and pale garlic.",
+    "kind": "ai_illustration",
+    "captions": [
+      "1 / Prep stalks, leaves & garlic",
+      "2 / Cook the stalks first",
+      "3 / Finished dish reference"
+    ]
+  },
+  "approval": null,
+  "serving_label": "3 adults + 1 child",
+  "short_name_zh": "蒜蓉小白菜"
+}

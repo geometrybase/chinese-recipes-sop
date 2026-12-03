@@ -1,0 +1,47 @@
+{
+  "recurrence": "weekly",
+  "days": [
+    {
+      "weekday": "monday",
+      "directory": "recipes/01-monday",
+      "recipes": []
+    },
+    {
+      "weekday": "tuesday",
+      "directory": "recipes/02-tuesday",
+      "recipes": []
+    },
+    {
+      "weekday": "wednesday",
+      "directory": "recipes/03-wednesday",
+      "recipes": []
+    },
+    {
+      "weekday": "thursday",
+      "directory": "recipes/04-thursday",
+      "recipes": [
+        "recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/recipe.json",
+        "recipes/04-thursday/01-lunch-garlic-watercress/recipe.json",
+        "recipes/04-thursday/01-lunch-poached-tiger-prawns/recipe.json",
+        "recipes/04-thursday/01-lunch-vinegar-bean-sprouts/recipe.json",
+        "recipes/04-thursday/02-dinner-poached-silver-pomfret/recipe.json",
+        "recipes/04-thursday/02-dinner-broccolini-brown-mushrooms/recipe.json",
+        "recipes/04-thursday/02-dinner-vinegar-napa-cabbage/recipe.json"
+      ]
+    },
+    {
+      "weekday": "friday",
+      "directory": "recipes/05-friday",
+      "recipes": [
+        "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/recipe.json",
+        "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/recipe.json",
+        "recipes/05-friday/01-lunch-blanched-large-squid/recipe.json"
+      ]
+    },
+    {
+      "weekday": "saturday",
+      "directory": "recipes/06-saturday",
+      "recipes": []
+    }
+  ]
+}

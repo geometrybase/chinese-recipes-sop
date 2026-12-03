@@ -1,0 +1,79 @@
+Purpose: 1:1 square composition updates for the four existing AI-edited asparagus/mushroom images, following video_frame_workflow.
+Inputs: ../prep-mushroom-slices.png, ../fry-mushroom-slices.png, ../return-mushroom-slices.png, ../final-mushroom-slices.png. Each input visually inspected before editing.
+Boundary: composition only; preserve 5 mm-style mushroom slices, no black pepper, source utensil/action/angle and the distinct cooking states. Extend matching background where needed instead of cropping away key action or food. Original 4:3 assets retained unchanged.
+Tool mode: built-in image_gen__imagegen with local referenced_image_paths; transparent_background=false; no CLI/API fallback.
+Evidence status: AI-edited / 示意. Square derivatives of already edited source-video references, not original video frames or actual trial evidence. Extended backgrounds are synthetic; exact source pixels, measured dimensions, quantities and doneness are not claimed.
+Generation date: 2026-12-02.
+
+Square-v2 final verification:
+prep output: /home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/prep-mushroom-slices.png
+prep dimensions: 1254 x 1254 pixels; true 1:1; full-image viewBox 0 0 1254 1254.
+prep bytes: 2644139.
+prep output SHA-256: e1712cb5efd4fabe058c2b897785650683c537922268ea450d7576d9b132f4f7.
+prep built-in generation output: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-5b528cde-8e48-45f1-b355-423121047ef5.png
+Visual inspection: raw pale mushroom slices, existing hand and textured cleaver retained; key slicing action and sliced pieces remain visible. Matching board/background expanded for square; no pepper/text/extra ingredients.
+fry output: /home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/fry-mushroom-slices.png
+fry dimensions: 1254 x 1254 pixels; true 1:1; full-image viewBox 0 0 1254 1254.
+fry bytes: 2396022.
+fry output SHA-256: 6674842252dcd78fce32a1debcc61a921d682f722e1aebd51e50fd3d632ef0c6.
+fry built-in generation output: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-594e9261-f667-45a6-ba62-bf1ea44ece09.png
+Visual inspection: softened light-golden mushroom slices alone in pale speckled pan with white spatula; modest released juices and cooking state retained. Matching pan and rim expanded; key food and action remain visible.
+return output: /home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/return-mushroom-slices.png
+return dimensions: 1254 x 1254 pixels; true 1:1; full-image viewBox 0 0 1254 1254.
+return bytes: 2650397.
+return output SHA-256: b646e73bf54e25ce23581fd537eb773bddf2503a4419668b17fad86cbbb0c93a.
+return built-in generation output: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-015af664-6ee3-4741-8516-3ab3678d49b5.png
+Visual inspection: cooked tan mushroom slices, bright-green asparagus and existing garlic remain inside the source-style pan; full main food group retained, and this remains distinct from the plated final. Matching pan rim/context expanded.
+final output: /home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/final-mushroom-slices.png
+final dimensions: 1254 x 1254 pixels; true 1:1; full-image viewBox 0 0 1254 1254.
+final bytes: 2683888.
+final output SHA-256: 55e378b5f8442856bd3b8f3887fb469f3eabd2ea6a2cb7910e5c27230a88cf2c.
+final built-in generation output: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-c87f4226-93e0-4da1-a2f0-cf40d7a3797c.png
+Visual inspection: complete main cooked food mound centered on white plate; softened golden-brown mushroom slices and cooked green asparagus retained. White plate rim and neutral fabric expanded above/below; no raw-state change or new garnish.
+All four selected outputs were copied as original PNG bytes from built-in generation output after verifying PNG header width equals height. No local image transforms. No original 4:3 file modified. One reference edit call per selected square image. Extended background and any resynthesized fine details are AI illustration; exact pixel identity is not claimed.
+
+Exact prep prompt:
+Use case: precise-object-edit
+Edit target: the supplied existing AI-edited recipe image. Reframe this SAME image into an actual SQUARE 1:1 photograph with identical pixel width and height.
+Change ONLY canvas composition. Keep the entire existing 4:3 image's important subject content, geometry, perspective, objects, food, ingredient count, color, lighting and cooking state as unchanged as possible. To reach square, naturally extend matching photograph background mainly above and below the existing image; do not chop off its side edges, shrink one axis, stretch, squeeze or zoom into the food. The key subject should remain centered and large enough to teach the action, with no excessive blank margin. Extended areas must seamlessly match existing surfaces, not form white bars or borders.
+Preserve the approximately 5 mm flat brown-button/cremini mushroom slices already shown. No black pepper. Do not replace the slices with chunks, add ingredients, change how cooked anything looks, rearrange the dish, change the utensils, or create a different photograph. No text, labels, logos, watermarks, border, collage or decorative props.
+Output must be truly square, width=height, NOT 4:3 with a square object inside. This is an AI-edited reference, not a real trial photograph.
+Specific image: preparation on the wooden cutting board. Preserve the RAW pale mushroom slices, waiting whole mushrooms, hammered/textured cleaver, existing hand and exact slicing action. Keep the important fingers, blade edge, mushroom being sliced and all visible sliced pieces intact and legible. Extend the same wooden board naturally above/below as needed. Do not create extra hands/fingers, change knife pose, or cook the mushrooms.
+
+Exact fry prompt:
+Use case: precise-object-edit
+Edit target: the supplied existing AI-edited recipe image. Reframe this SAME image into an actual SQUARE 1:1 photograph with identical pixel width and height.
+Change ONLY canvas composition. Keep the entire existing 4:3 image's important subject content, geometry, perspective, objects, food, ingredient count, color, lighting and cooking state as unchanged as possible. To reach square, naturally extend matching photograph background mainly above and below the existing image; do not chop off its side edges, shrink one axis, stretch, squeeze or zoom into the food. The key subject should remain centered and large enough to teach the action, with no excessive blank margin. Extended areas must seamlessly match existing surfaces, not form white bars or borders.
+Preserve the approximately 5 mm flat brown-button/cremini mushroom slices already shown. No black pepper. Do not replace the slices with chunks, add ingredients, change how cooked anything looks, rearrange the dish, change the utensils, or create a different photograph. No text, labels, logos, watermarks, border, collage or decorative props.
+Output must be truly square, width=height, NOT 4:3 with a square object inside. This is an AI-edited reference, not a real trial photograph.
+Specific image: sliced mushrooms being cooked ALONE in the pale speckled pan, with the white spatula entering from the left. Preserve the spatula and its contact/action, all visible mushroom slices, their softened moist light-golden state and modest released juices. Keep this first mushroom-frying stage; do not add asparagus or garlic or turn it into a serving plate. Extend matching pan interior/rim and plain existing surroundings as needed to make square; retain the food group and spatula without a tighter crop.
+
+Exact return prompt:
+Use case: precise-object-edit
+Edit target: the supplied existing AI-edited recipe image. Reframe this SAME image into an actual SQUARE 1:1 photograph with identical pixel width and height.
+Change ONLY canvas composition. Keep the entire existing 4:3 image's important subject content, geometry, perspective, objects, food, ingredient count, color, lighting and cooking state as unchanged as possible. To reach square, naturally extend matching photograph background mainly above and below the existing image; do not chop off its side edges, shrink one axis, stretch, squeeze or zoom into the food. The key subject should remain centered and large enough to teach the action, with no excessive blank margin. Extended areas must seamlessly match existing surfaces, not form white bars or borders.
+Preserve the approximately 5 mm flat brown-button/cremini mushroom slices already shown. No black pepper. Do not replace the slices with chunks, add ingredients, change how cooked anything looks, rearrange the dish, change the utensils, or create a different photograph. No text, labels, logos, watermarks, border, collage or decorative props.
+Output must be truly square, width=height, NOT 4:3 with a square object inside. This is an AI-edited reference, not a real trial photograph.
+Specific image: the return-to-pan process, with already-softened mushroom slices, bright-green asparagus pieces and existing small garlic bits together in the pale speckled pan. Preserve all existing ingredient types, shapes, arrangement, amount and lightly cooked tan state. Keep it visibly INSIDE THE PAN, not on a plate, and keep the whole food group intact. Extend matching pan rim/interior and plain surrounding context to make square rather than cutting away side mushrooms or asparagus. Do not darken it into the final browner dish.
+
+Exact final prompt:
+Use case: precise-object-edit
+Edit target: the supplied existing AI-edited recipe image. Reframe this SAME image into an actual SQUARE 1:1 photograph with identical pixel width and height.
+Change ONLY canvas composition. Keep the entire existing 4:3 image's important subject content, geometry, perspective, objects, food, ingredient count, color, lighting and cooking state as unchanged as possible. To reach square, naturally extend matching photograph background mainly above and below the existing image; do not chop off its side edges, shrink one axis, stretch, squeeze or zoom into the food. The key subject should remain centered and large enough to teach the action, with no excessive blank margin. Extended areas must seamlessly match existing surfaces, not form white bars or borders.
+Preserve the approximately 5 mm flat brown-button/cremini mushroom slices already shown. No black pepper. Do not replace the slices with chunks, add ingredients, change how cooked anything looks, rearrange the dish, change the utensils, or create a different photograph. No text, labels, logos, watermarks, border, collage or decorative props.
+Output must be truly square, width=height, NOT 4:3 with a square object inside. This is an AI-edited reference, not a real trial photograph.
+Specific image: FINISHED cooked mushroom slices and asparagus on the plain white serving plate. Preserve the entire food mound, asparagus pieces, small garlic bits, softened golden-brown mushrooms, natural browned patches and modest sauce sheen. Keep the plate and source angle, with the dish centered. Naturally complete/extend the white plate rim and existing neutral fabric surface above/below if needed for a square frame. Do not cut off food or the important plate edge, turn mushrooms pale/raw, add sauce or garnish, or change this into a pan process shot.
+
+
+prep full source path: /home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/prep-mushroom-slices.png.
+prep source dimensions: 1448 x 1086.
+prep source SHA-256: 7b99086e4e646d937073e734b06bac52dc7ef6eabdbfc5f74a29cea91a9f5352.
+fry full source path: /home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/fry-mushroom-slices.png.
+fry source dimensions: 1448 x 1086.
+fry source SHA-256: 990c85aacb6a2dafa2d64b1668f31531d4913e04bb3769ab0b8e6e6b31f73ecf.
+return full source path: /home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/return-mushroom-slices.png.
+return source dimensions: 1448 x 1086.
+return source SHA-256: c3c6d4f223a84d5a76398fcb0087a26974c989d3152e444d2cdc08d86f68c19b.
+final full source path: /home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/final-mushroom-slices.png.
+final source dimensions: 1448 x 1086.
+final source SHA-256: 1ab6eea7b8ac58f681df617655996242f311258cf0138ab969a1b86a03e711a8.

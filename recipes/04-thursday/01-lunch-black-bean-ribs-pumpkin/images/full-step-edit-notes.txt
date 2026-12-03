@@ -1,0 +1,57 @@
+Purpose: Full original photo rectangles for steps 4-6, without narrow cropping or screenshot UI.
+Sources: source-steps-v2/step-04.png, source-steps-v2/step-05.png, source-steps-v2/step-06.png.
+Mode: built-in image_gen__imagegen reference edits for steps 4 and 5; step 6 pure boundary crop of the source screenshot, without AI changes.
+Constraints: preserve each photo's complete original field of view and approximate 740:662 photo aspect ratio. Original plate boundaries may already be clipped in the source; do not clip them further for layout.
+Evidence status: steps 4 and 5 are AI ingredient edits derived from user screenshots, not trial photographs of this quantitative pumpkin recipe. Step 6 preserves the original source dish and scallion garnish; it is source reference imagery, not a household trial or a demonstration of a new garnish addition.
+Generation date: 2026-12-02.
+
+Saved and inspected at: 2026-12-02T15:29:47+00:00.
+Output handling: decoded the built-in tool PNG data URL unchanged into each workspace file. No local resizing or image alteration.
+Model/version and seed: not exposed by the built-in tool.
+Step 4 output: full-step-04.png; 1327 x 1186 px; 2104261 bytes.
+Step 4 output SHA-256: 0ae7244820a1da507c36a7533a2bc1787d74450b1fbcfa2f08cc0032e512dd06.
+Step 4 source SHA-256: 993a2d08036a57de31adf269482dc4cd0614161d87e5080051939003ad7cf3a6.
+Step 4 corresponding tool cache filename: exec-29a508d3-cbab-43bb-9874-3a6b293d3e39.png.
+Step 5 output: full-step-05.png; 1326 x 1187 px; 2294740 bytes.
+Step 5 output SHA-256: 123ba80b7625bdfff3dea6d73a78ed4925af2ec08bf731be9414a8ed161637e2.
+Step 5 source SHA-256: 477df0ae74c5d9e79bedea87fd28003ab09cd335cf2309ac746d8fa9067bcda3.
+Step 5 corresponding tool cache filename: exec-2df19558-356f-424a-a8fc-d61c91f4bded.png.
+Visual inspection step 4: source blue-rimmed white plate and wood setting retained; eight orange peeled pumpkin slices in a single layer replace potato. Full photo-shaped frame remains, with no external heading, instruction, UI or text. The source already met the plate boundaries; the output is not claimed to reveal plate areas absent from the source. Pumpkin appearance is illustrative and cannot verify 300 g or 1.5 cm.
+Visual inspection step 5: original rectangular rib shapes, arrangement, blue-rimmed plate and metal support below remain recognizable; orange pumpkin replaces exposed under-layer potato. Full photo aspect retained, not a horizontal strip. No text or new garnish visible. AI editing resynthesizes pixels, so exact pixel identity is not claimed.
+Step 6: no AI call. Parent agent will preserve the original screenshot through an SVG viewBox of the complete photo area: x=14, y=96, width=740, height=662. Keep the existing scallion garnish and photo content unchanged. No new full-step-06.png created by this agent.
+
+Exact step 4 prompt:
+Use case: precise-object-edit
+Input image: source screenshot step-04.png is the edit target.
+Make one local ingredient edit and remove only the webpage surround. Return ONE standalone complete rectangular photograph, preserving the ENTIRE photo rectangle inside this screenshot and its original approximately 740:662 width:height aspect ratio. Do NOT make a triptych, a wide banner, a collage, or a tighter crop. Remove all outer white screenshot margins, the Chinese heading above the photo, and the Chinese instruction below the photo. Do not include any text. Preserve the original photo's entire field of view, same overhead camera angle, same blue-rimmed white plate, same wooden background, original composition and simple real kitchen photo style; do not crop further into the plate or food. The source photo already reaches some plate edges; do not invent a different plate.
+Change ONLY the pale potato slices on the plate into peeled, seeded orange PUMPKIN pieces about 1.5 cm thick. Replace in the same locations and keep the single-layer arrangement, with flat cut surfaces and natural pumpkin flesh texture. These are thick slices/chunks of pumpkin, not carrot coins or sweet potato. Preserve the plate, rim, shadows, lighting, background, focus, framing, and photo texture. There are no ribs on this preparation plate. Recipe quantity is 300 g pumpkin, but do not generate weights or numbers and do not claim that the picture verifies grams.
+No UI, headings, Chinese text, English text, captions, labels, logos, watermark, hands, utensils, garnish, or new ingredients. This is a minimal source-photo edit, not a newly styled photograph.
+
+Exact step 5 prompt:
+Use case: precise-object-edit
+Input image: source screenshot step-05.png is the edit target.
+Return ONE standalone COMPLETE photograph by removing only the exterior white screenshot surround: the Chinese heading above the photo and the Chinese instruction below it. Preserve the ENTIRE photo rectangle in the source, approximately 740:662 width:height aspect ratio, including all visible blue-rimmed plate, original rectangular pork ribs, dark metal steamer background, and support ring below. Do NOT crop into the photograph, cut the plate further, make a strip, make a collage, or change the camera angle. Keep the original food appearance, photo texture, arrangement, shadows and lighting; no beautification or a different dish.
+Make just this local ingredient replacement: wherever PALE POTATO slices are visible UNDER the rib pieces, replace those potato portions with orange peeled seeded PUMPKIN about 1.5 cm thick, in the same underneath locations. Keep the ribs exactly as in the source: rectangular chunks with broad pale flat bone faces, existing marinade, garlic and small black beans, same count and arrangement. Do NOT reshape ribs into round-bone cubes, do not change ribs to a new cooking state, and do not add anything on top. Pumpkin quantity is 300 g recipe context only, with no text or exact-quantity claim in the image.
+No added garnish, scallions, chili, sesame, probe, hands, people, labels, captions, logos, watermark, numbers or any text. Return only the entire original photo field with the local potato-to-pumpkin replacement.
+
+Step 4 crescent revision — 2026-12-02, recipe v0.3.2
+User requirement: LAYER THE PLATE should show crescent slices cut from a round pumpkin.
+Mode: built-in image_gen__imagegen, precise-object-edit.
+Edit target: full-step-04.png, retained unchanged; source SHA-256: 0ae7244820a1da507c36a7533a2bc1787d74450b1fbcfa2f08cc0032e512dd06.
+Original source lineage: source-steps-v2/step-04.png -> full-step-04.png -> full-step-04-crescents.png.
+Current output: full-step-04-crescents.png; 1327 x 1186 px.
+Output SHA-256: 0dbac636d16c80cd0922de2ec8964edcd91e5ea82f3f03bef3045c1e89b53997.
+Tool cache filename: exec-bd032521-13e9-4844-acbe-555410de2d3e.png.
+Handling: copied built-in output unchanged into the recipe images directory; no local cropping, resizing or image alteration.
+Visual inspection: eight peeled orange crescent slices with convex outside edges and concave seed-cavity edges, laid flat in one layer. Same blue-rimmed plate, wood background, camera angle and complete frame. No text, skin, seeds, ribs or garnish. This image illustrates the cut shape; it does not verify grams, physical thickness or cooking results. All prior source/reference/step images remain available.
+Recipe consistency: shape wording updated to round pumpkin / crescent slices. Existing 300 g peeled/seeded weight, 1.5 cm thickness, all seasoning amounts and timings, draft status and two-page layout retained. Only the user-confirmed pumpkin type/cut is recorded as new recipe fact.
+
+Exact crescent edit prompt:
+Use case: precise-object-edit
+Asset type: photograph for the "LAYER THE PLATE" step of a printed home recipe.
+Input image: full-step-04.png is the edit target.
+Primary request: change ONLY the orange pumpkin pieces into natural CRESCENT-SHAPED slices cut from a ROUND pumpkin (圆南瓜切成月牙片). The current pieces incorrectly look like solid round disks. Replace every disk with a curved crescent wedge: convex outer arc, clearly concave inner arc from the scooped-out seed cavity, tapering toward both ends. Each slice should be unmistakably a thick crescent, NOT a disk, oval coin, rectangle, cube, or solid semicircle. Realistic peeled orange pumpkin flesh, all skin, seeds and stringy pith removed; approximately 1.5 cm even thickness. Arrange the crescent pieces flat, side by side in a SINGLE layer on the plate, with small gaps and visible natural cut texture. This is the pumpkin base BEFORE adding ribs.
+Preserve the SAME shallow white blue-rimmed plate, wooden board background, overhead/slightly oblique camera angle, lighting, shadows, original simple kitchen-photo style, and complete photo field of view. Keep the image's original approximately 1327:1186 landscape aspect ratio. Do not tighten the crop, squeeze the image, or add margins. Only change the pumpkin geometry and the arrangement needed to fit the curved slices.
+No ribs, sauce, garnish, green rind, whole pumpkin, tools, hands, labels, captions, numbers, text, logos, watermark, collage, or illustration. Return one photorealistic image. This is an illustrative ingredient edit; don't imply that the photograph proves weight or actual cooking results.
+
+Delivery verification (v0.3.2): existing build_recipe.py --pdf passed ingredient totals, action mapping, image dimensions and menu checks; exported exactly two portrait A4 pages. Both rendered PDF pages were visually inspected: complete crescent image at original aspect ratio, readable cut wording, no text overlap or page overflow. Only shape wording, step-4 image reference and version changed in recipe data. Temporary full-page inspection PNGs were removed; no full-page PNG is archived or delivered. Recipe remains an untested draft.

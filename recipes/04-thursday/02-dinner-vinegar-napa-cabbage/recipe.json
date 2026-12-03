@@ -1,0 +1,398 @@
+{
+  "id": "vinegar-napa-cabbage",
+  "weekday": "thursday",
+  "meal": "dinner",
+  "short_name_zh": "醋溜白菜",
+  "version": "0.1.1",
+  "status": "draft",
+  "title_zh": "醋溜白菜 · 无辣椒",
+  "title_en": "Vinegar Napa Cabbage",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared side dish with other Thursday dinner dishes. Use the specified 250 g; do not scale it again.",
+  "equipment": "Gas stove; 28–30 cm wok or wide pan; spatula; knife; two bowls for white cabbage parts and leaves; small sauce bowl; scale able to measure 0.5 g; ml measure; timer.",
+  "heat_guide": "MEDIUM: warm oil without smoking, or gently cook leaves. LOW: garlic sizzles gently. MEDIUM-HIGH: white cabbage parts sizzle as you stir. HIGH: bring sauce to bubbling briefly; keep flames under the pan.",
+  "assumptions": [
+    "The user specified 250 g cabbage, a little sugar, no dried chili because a child is eating, Thursday dinner, and Chinese aged vinegar. Cabbage is interpreted as napa / Chinese cabbage from the photographs.",
+    "250 g is weighed before trimming; use all remaining cabbage after discarding the core and damaged leaves. This weighing basis is a draft choice, not confirmed by the user.",
+    "Garlic 6 g, oil 10 ml, aged vinegar 10 ml, light soy sauce 5 ml, sugar 2 g, starch 2 g, salt 0.5 g, sauce water 20 ml and conditional hot water 15 ml are trial amounts. The source has no defined spoon size; these are not exact spoon conversions. The user did not specify sugar grams.",
+    "The user confirmed aged vinegar is available in addition to white vinegar. Aged vinegar acidity and brand, soy brand and sodium content, and starch type remain unknown. Household starch is used; do not claim cornstarch has been specifically confirmed.",
+    "Oil type, pan size, scale precision, liquid measures and household allergies remain unknown. A scale able to measure 0.5 g is required for the salt target. Home salt spoon is estimated at 1 g and uncalibrated; a half spoon is only an approximate hint.",
+    "Cooking times are starting points for 3 mm diagonal white slices and 4 cm leaves. Finish cooking the cabbage before adding starch sauce; cook until tender and hot throughout, then briefly bubble the sauce to coat. Pictures do not prove food amounts or doneness."
+  ],
+  "ingredients": [
+    {
+      "id": "cabbage",
+      "name": "Napa cabbage",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "print_label": "Cabbage (before trimming)",
+      "prep": "Weigh before trimming. Discard core and damaged leaves, wash and drain. Separate thick white parts from leaves; slice white parts diagonally 3 mm thick, tear leaves into 4 cm pieces.",
+      "portions": [
+        "white_parts",
+        "leaves"
+      ]
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic (peeled)",
+      "quantity": 6,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Mince finely."
+    },
+    {
+      "id": "cooking_oil",
+      "name": "Cooking oil",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "aged_vinegar",
+      "name": "Chinese aged vinegar",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "aged_vinegar"
+    },
+    {
+      "id": "light_soy_sauce",
+      "name": "Light soy sauce",
+      "quantity": 5,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar"
+    },
+    {
+      "id": "starch",
+      "name": "Starch",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "starch"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "Weigh 0.5 g with a suitable scale. This is only approximately half of the uncalibrated household salt spoon."
+    },
+    {
+      "id": "sauce_water",
+      "name": "Water for sauce",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "water"
+    },
+    {
+      "id": "reserve_water",
+      "name": "Hot water (only if dry)",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "water",
+      "optional": true,
+      "prep": "Keep separate from the sauce. Use once only if the pan dries while cooking leaves; discard if unused."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 360,
+      "action": "Weigh cabbage 250 g before trimming. Discard the core and damaged leaves; wash and drain well. Separate thick white parts from leaves. Slice white parts diagonally 3 mm thick; tear leaves into 4 cm pieces. Mince peeled garlic 6 g. Measure sauce ingredients and keep 15 ml hot water separate. No chili."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mix the sauce",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "All measured sauce ingredients are in the small bowl.",
+      "action": "Mix Chinese aged vinegar 10 ml, light soy sauce 5 ml, sugar 2 g, salt 0.5 g, starch 2 g and room-temperature water 20 ml. Stir until evenly mixed. Reserve hot water 15 ml separately; do not put it in the sauce.",
+      "cue": "No dry starch lumps; stir again immediately before adding to the wok.",
+      "uses": [
+        {
+          "ingredient_id": "aged_vinegar",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "light_soy_sauce",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 0.5
+        },
+        {
+          "ingredient_id": "starch",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "sauce_water",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "title": "Warm oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Flame on.",
+      "action": "Add oil 10 ml to the wok and heat on MEDIUM for about 30 sec. Swirl; do not let it smoke.",
+      "cue": "Oil flows easily without smoke.",
+      "uses": [
+        {
+          "ingredient_id": "cooking_oil",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Fry garlic, no chili",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All minced garlic is in the wok.",
+      "action": "Turn to LOW; add garlic 6 g and stir for 15 sec. Immediately add the white cabbage parts next. Do not add dried chili or chili powder.",
+      "cue": "Garlic fragrant and pale, not brown.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "title": "White parts first",
+      "heat": "medium-high",
+      "seconds": 60,
+      "timer_start": "All prepared white cabbage parts are in the wok.",
+      "action": "Add all prepared white parts. Stir-fry on MEDIUM-HIGH for a target 1 min; edges should start turning translucent and pieces begin to bend. The leaves are added next.",
+      "cue": "White parts starting to soften; no need to cook them completely before adding leaves.",
+      "uses": [
+        {
+          "ingredient_id": "cabbage",
+          "portion": "white_parts"
+        }
+      ]
+    },
+    {
+      "title": "Add leaves and cook through",
+      "heat": "medium",
+      "seconds": 120,
+      "timer_start": "All prepared leaves are in the wok.",
+      "action": "Add all leaves and turn to MEDIUM. Stir for a target 2 min. If the pan dries, add the separate hot water 15 ml once. Check a thick white piece: it should bend easily; leaves must be wilted and the cabbage hot throughout. If still firm, stir for 1 min more and recheck before adding sauce.",
+      "cue": "Leaves wilted; white parts tender and easy to bend; hot throughout.",
+      "uses": [
+        {
+          "ingredient_id": "cabbage",
+          "portion": "leaves"
+        },
+        {
+          "ingredient_id": "reserve_water",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Stir sauce again, add and coat",
+      "heat": "high",
+      "seconds": 30,
+      "timer_start": "Sauce is bubbling after it is added and mixed through the hot cabbage.",
+      "action": "Stir the sauce bowl again to lift settled starch. Pour in all the sauce and toss on HIGH. When it bubbles, cook for a target 30 sec, stirring until a thin glossy sauce coats the cabbage. Do not boil dry. Turn off and serve promptly. Cool the child's portion.",
+      "cue": "Thin glossy coating, no chalky starch; cabbage tender and hot.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "No chili. Sugar 2 g is the small first-trial amount. Salt 0.5 g is added to the sauce; light soy sauce also contains salt. Use Chinese aged vinegar, not the household white vinegar for this dish.",
+  "recovery_note": "If the pan dries while cooking the leaves, add the separate hot water 15 ml once. If white parts remain firm after 2 min with leaves, cook 1 min more and recheck before adding starch sauce. Stir the sauce immediately before pouring; stop when it thinly coats the cabbage, without boiling dry.",
+  "image": {
+    "path": "recipes/04-thursday/02-dinner-vinegar-napa-cabbage/images/final-no-chili.png",
+    "kind": "edited_photo",
+    "alt": "User-supplied finished cabbage photograph with red chili removed using AI; soft yellow leaves, tender translucent white parts and chopsticks preserved. Reference only, not a household cooking trial."
+  },
+  "image_note": "Source photos · 3, 4, 6 & FINAL: chili removed / AI 示意",
+  "show_prep_note": false,
+  "visual_page_sizes": [
+    2,
+    4
+  ],
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "WASH & SEPARATE",
+      "timing": "WHITE PARTS 3 mm · LEAVES 4 cm",
+      "lines": [
+        "Weigh 250 g before trimming. Remove core and damaged leaves; wash and drain.",
+        "Slice thick white parts diagonally. Tear leaves; keep the two parts separate.",
+        "Mince garlic 6 g. NO CHILI."
+      ],
+      "state": "Two separate bowls: white parts and leaves.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-vinegar-napa-cabbage/images/source-screenshots/step-01.png",
+        "width": 1416,
+        "height": 570,
+        "kind": "photo",
+        "crop": {
+          "x": 756,
+          "y": 49,
+          "width": 600,
+          "height": 480
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1"
+      ],
+      "title": "MIX ONE SAUCE BOWL",
+      "timing": "SUGAR 2 g · SALT 0.5 g",
+      "lines": [
+        "Mix aged vinegar 10 ml + light soy 5 ml + sugar 2 g + salt 0.5 g.",
+        "Add starch 2 g + water 20 ml; stir smooth.",
+        "Keep extra hot water 15 ml separate, for a dry pan only."
+      ],
+      "state": "Evenly mixed; stir again before pouring.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-vinegar-napa-cabbage/images/source-screenshots/step-02.png",
+        "width": 1440,
+        "height": 566,
+        "kind": "photo",
+        "crop": {
+          "x": 810,
+          "y": 51,
+          "width": 600,
+          "height": 480
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:2",
+        "step:3"
+      ],
+      "title": "GARLIC · NO CHILI",
+      "timing": "OIL 30 SEC → GARLIC 15 SEC",
+      "lines": [
+        "MEDIUM: warm oil 10 ml for 30 sec; no smoke.",
+        "LOW: add garlic 6 g; stir 15 sec. Add white parts next."
+      ],
+      "state": "Garlic fragrant and pale.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-vinegar-napa-cabbage/images/step-03-no-chili.png",
+        "width": 1402,
+        "height": 1122,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1402,
+          "height": 1122
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "WHITE PARTS FIRST",
+      "timing": "MED-HIGH · 1 MIN",
+      "lines": [
+        "Add ALL white parts. Start 1 min when all are in; keep turning."
+      ],
+      "state": "Edges turn translucent; pieces start bending.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-vinegar-napa-cabbage/images/step-04-no-chili.png",
+        "width": 1402,
+        "height": 1122,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1402,
+          "height": 1122
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:5"
+      ],
+      "title": "ADD THE LEAVES",
+      "timing": "MEDIUM · 2 MIN",
+      "lines": [
+        "Add ALL leaves; start 2 min when all are in.",
+        "Pan dry? Add hot water 15 ml, once. White parts still firm? Cook 1 min more; recheck before sauce."
+      ],
+      "state": "Leaves wilted; white parts tender; hot throughout.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-vinegar-napa-cabbage/images/source-screenshots/step-05.png",
+        "width": 1410,
+        "height": 572,
+        "kind": "photo",
+        "crop": {
+          "x": 780,
+          "y": 59,
+          "width": 600,
+          "height": 480
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:6"
+      ],
+      "title": "ADD SAUCE & TOSS",
+      "timing": "HIGH · 30 SEC FROM BUBBLING",
+      "lines": [
+        "Stir the sauce AGAIN, then add it ALL. Toss until a thin glossy sauce coats the cabbage.",
+        "Do not boil dry. Heat OFF; serve. Cool the child's portion."
+      ],
+      "state": "Tender cabbage with a thin, glossy coating.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-vinegar-napa-cabbage/images/step-06-no-chili.png",
+        "width": 1402,
+        "height": 1122,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1402,
+          "height": 1122
+        }
+      }
+    }
+  ],
+  "final_photo": {
+    "path": "recipes/04-thursday/02-dinner-vinegar-napa-cabbage/images/final-no-chili.png",
+    "width": 1397,
+    "height": 1126,
+    "kind": "edited_photo",
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 1397,
+      "height": 1126
+    }
+  },
+  "final_state": "Soft leaves, tender white parts. A thin, glossy sauce coats the cabbage."
+}

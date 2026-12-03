@@ -1,0 +1,41 @@
+Scallion-oil squid adaptation images — 2026-12-02
+User correction: 葱丝 and 葱油, not garlic; about 500 g squid. No bean-sprout bed.
+Recipe: recipes/05-friday/01-lunch-blanched-large-squid/
+Mode: built-in image_gen__imagegen; precise-object-edit; both local source frames inspected using view_image before editing.
+Status: AI-edited / 示意. Current images adapt the original video to the no-beansprout version and clean up platform marks; they are not unedited source frames or household trial photographs.
+Old final-garlic-squid.png and garlic-oil.png remain as unused superseded variants, not current recipe assets; garlic-edit-notes.txt is marked accordingly.
+Handling: selected built-in outputs copied unchanged into images/; no local cropping, resizing or image edits.
+Composition: both square 1:1, 1254 x 1254 px.
+Model/version and seed: not exposed by the built-in tool.
+
+Current output: final-scallion-squid.png
+Source: images/source-frames/118-original-final.png
+Source SHA-256: c8180e39b14d059b5e1d7d51701e74677fedfaf8cd443474bc5536e527c9cb3c
+Output SHA-256: 1aca5288f1a850655cc59bdf1742caae8832ce528d8a7beccf96b6d318068c37
+Tool cache filename: exec-a23c84ed-063c-40bd-b92e-02c46e9eac52.png
+Visual inspection: ivory curled crosshatched squid pieces and pink-purple tentacles remain recognizable, centered on white plate with fine green scallion shreds and light oil/soy dressing. Bean sprouts, red chili threads and minced garlic removed. No logo, creator name/avatar, title, subtitles or other text.
+Exact prompt:
+Use case: precise-object-edit
+Asset type: finished-dish photograph for a home recipe card, adapted from the supplied video frame.
+Input image: 118-original-final.png is the edit target.
+Primary request: keep the same white plate of blanched large squid, with the same naturally curled ivory crosshatched squid mantle pieces, pink-purple tentacles, fine GREEN SCALLION SHREDS, wooden table, slightly oblique close camera angle and natural food-photo lighting. This is SCALLION-OIL squid.
+Remove EVERY bean sprout underneath or around the squid so the squid sits directly on the plate; there must be no vegetable bed. Remove every RED chili thread and every small piece of MINCED GARLIC. Retain a modest scattering of delicate thin green scallion ribbons, a light glossy coating of scallion-infused oil, and a small amount of light brown soy dressing. The visible food should only be blanched ivory squid and tentacles, fine green scallion shreds and light oil/soy dressing. No garlic, no beansprouts, no chili or other garnish. Do not brown or fry the squid.
+Composition: ONE square 1:1 photo, food and white plate centered, show the complete pile with a comfortable white rim. Expand framing naturally rather than stretching or cutting off food. Remove top platform logo, creator name/avatar, all Chinese title graphics, captions and text. No watermark, new lettering, utensils or hands. Preserve the source food identity, crosshatch cut, natural textures, color and kitchen-photo style while making the specified ingredient changes.
+This is an AI-edited illustration of the user's no-beansprout adaptation, not a photograph of a household trial. No measurements or claims in the image.
+
+Current output: scallion-oil.png
+Source: images/source-frames/104-original-scallion-oil.png
+Source SHA-256: bd6375eebd4cb6c694b81a83296e9803a3e4d43efa511be4c95a3787a7cdba23
+Output SHA-256: 72c6f4314c33d6a674bf86062d6ef701d390434f04125e5cdf753ea41a04e74f
+Tool cache filename: exec-abb11ca5-bd38-4b76-81ac-d40b63186696.png
+Visual inspection: pale shallow pan and dark chopsticks preserved; short white/pale-green scallion bases gently frying in shallow oil, a few bases lightly golden. No minced garlic, burnt scallions or smoke. The source's long dark-green tops were replaced by shorter pale sections for visibility of the bases; this is an explicit illustration change, not an original frame. Platform marks, Chinese subtitle and background cookware lettering removed.
+Exact prompt:
+Use case: precise-object-edit
+Asset type: scallion-oil cooking-step photograph for a home recipe card.
+Input image: 104-original-scallion-oil.png is the edit target.
+Primary request: preserve the original SCALLION-OIL cooking stage in the same pale ivory shallow pan on the dark stovetop, similar camera angle, chopsticks and natural warm indoor lighting. Show scallion white bases and short pale-green scallion sections gently frying in a SMALL SHALLOW pool of oil in the centre of the pan. Keep recognizable scallion fibres and tubular/white bases rather than minced pieces. White bases should be just lightly golden, with gentle bubbles; no dark brown or burnt parts and no smoke. Use white and pale-green sections instead of the long dark-green tops, so the light golden bases are clearly visible. Keep the dark chopsticks gently turning the scallion sections.
+Composition: output ONE square 1:1 photograph with the pan interior and cooking action centered, showing the important pan interior and chopstick tips clearly. Remove platform logo, creator name/avatar, the Chinese subtitle and any background cookware lettering. No new text, watermark or labels. No garlic, chili, other ingredients, deep oil, smoking oil or burnt scallions.
+The image remains a source-based AI-edited cooking illustration, not evidence of a precise oil volume or cooking temperature; do not generate any numbers or measurements.
+
+Limitations: images do not verify weight, oil volume, cooking temperature/time or food safety. No source files, recipe, menu, notes.md or PDF were changed by this image task.
+

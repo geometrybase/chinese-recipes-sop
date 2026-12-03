@@ -1,0 +1,333 @@
+{
+  "id": "poached-silver-pomfret",
+  "weekday": "thursday",
+  "meal": "dinner",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "水浸银鲳",
+  "title_en": "Poached Silver Pomfret",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish for Thursday dinner. The user specified wild-caught silver pomfret, 2 or 3 fish totalling about 400 g. Fish count is flexible, not exactly two.",
+  "equipment": "Gas stove; wide heavy pot or wok with a close-fitting lid, large enough for 2000 ml water and 2–3 fish laid flat without stacking; timer; fish slice; clean heatproof serving plate; small dry pan for oil; scale and ml measure. Probe thermometer if available.",
+  "heat_guide": "HIGH for boiling the water and aromatics. OFF for the covered 5-minute fish soak; no flame and do not open the lid. MEDIUM for the oil until shimmering, not smoking. LOW simmer is only a recovery if fish is not cooked through.",
+  "assumptions": [
+    "The user confirmed 2–3 wild-caught fish total about 400 g, not 400 g each. Record 400 g as the nominal approximate purchase weight with heads and bones, before gutting; exact weighing state was not specified. Cook all cleaned fish; do not force an exact count.",
+    "The source uses fresh fish around 150 g each. Use fresh chilled fish for this draft. The user's 5-minute covered residual-heat soak starts after the fish are in, the flame is off and the lid is closed. The timing is not verified for this home pot; larger, frozen, stacked or partly uncovered fish are outside this procedure.",
+    "Water 2000 ml, ginger 15 g, spring onion 20 g, oil 15 ml and steamed-fish soy sauce 15 ml are trial quantities, not source measurements. Added salt is 0 g because the source seasons with the finishing sauce. Sauce already contains salt.",
+    "Steamed-fish soy sauce was explicitly selected by the user. Cooking wine is omitted as a working continuation of the child-related no-wine instruction earlier in this conversation, not a new global household rule. Oil, suitable lid, pot capacity, scale accuracy and household allergies remain unconfirmed; spring onions are a fresh ingredient to obtain.",
+    "Fresh fish cleaning, one cut on each side at the thick flesh, dry spring-onion garnish, a clean dry oil pan, bone check and child deboning are practical prep/serving details. Internal doneness check remains necessary for residual-heat cooking."
+  ],
+  "ingredients": [
+    {
+      "id": "fish",
+      "name": "Wild silver pomfret",
+      "print_label": "Silver pomfret (2–3 fish; approx.)",
+      "quantity": 400,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Approximate total whole purchase weight including heads and bones, before cleaning. Gut, remove gills, rinse inside and outside, drain; use all prepared fish. Fresh chilled fish."
+    },
+    {
+      "id": "water",
+      "name": "Water for poaching",
+      "quantity": 2000,
+      "unit": "ml",
+      "kind": "water"
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger (peeled)",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger",
+      "prep": "Peeled weight; slice about 2 mm thick."
+    },
+    {
+      "id": "spring_onion",
+      "name": "Spring onion (trimmed)",
+      "quantity": 20,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Trimmed weight: 10 g white/light-green parts cut to 4 cm for the water; 10 g green parts cut into thin strips for the plated fish. Wash and dry garnish well."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "steamed_fish_soy_sauce",
+      "name": "Steamed-fish soy sauce",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "steamed_fish_soy_sauce"
+    },
+    {
+      "id": "salt",
+      "name": "Added salt (none)",
+      "quantity": 0,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt"
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 480,
+      "action": "Fish: about 400 g total, heads and bones included. Keep chilled until cooking. Clean and prepare as in step 1; no cooking wine."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Bring water to a boil",
+      "heat": "high",
+      "seconds": 480,
+      "timer_start": "Flame on; estimated heating time only. Wait for a full boil.",
+      "action": "Add water 2000 ml to the wide pot. Bring to a full boil. The fish must fit flat without stacking and be fully under this water.",
+      "cue": "Water boiling strongly; enough room for all fish.",
+      "uses": [
+        {
+          "ingredient_id": "water",
+          "quantity": 2000
+        }
+      ]
+    },
+    {
+      "title": "Boil ginger and spring onion",
+      "heat": "high",
+      "seconds": 120,
+      "timer_start": "Water returns to a boil after ginger and spring-onion whites are added.",
+      "action": "Add ginger slices 15 g and spring-onion white/light-green pieces 10 g. Boil for 2 min after boiling resumes. No cooking wine.",
+      "cue": "Aromatic water still boiling at the end of 2 min.",
+      "uses": [
+        {
+          "ingredient_id": "ginger",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "spring_onion",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Cover and soak off heat",
+      "heat": "off",
+      "seconds": 300,
+      "timer_start": "All fish are in, the heat is off and the lid is fully closed.",
+      "action": "Slide all prepared fish from about 400 g whole purchase weight into the boiling aromatic water. Lay flat, do not stack, and keep fully submerged. Turn off immediately and cover. Leave covered for exactly 5 min; do not open the lid. This is residual-heat poaching, not 5 min of boiling.",
+      "cue": "5-minute timer finished; check doneness before plating.",
+      "uses": [
+        {
+          "ingredient_id": "fish",
+          "quantity": 400
+        }
+      ]
+    },
+    {
+      "title": "Check, plate and add spring onion",
+      "heat": "off",
+      "seconds": 60,
+      "timer_start": "The 5-minute covered soak ends. This is handling time, not a second cooking timer.",
+      "action": "Open the thickest part beside the backbone of the largest fish. Flesh must be opaque and separate easily from the bone; if a probe is available, target at least 63 C in the thickest flesh without touching bone. If still clear or sticking, gently simmer until opaque and easy to flake. Once cooked, lift out, drain and plate; discard poaching water and aromatics. Put dry spring-onion green strips 10 g on the fish.",
+      "cue": "Fish cooked through beside the backbone; plated with dry spring-onion strips.",
+      "uses": [
+        {
+          "ingredient_id": "spring_onion",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Heat the oil",
+      "heat": "medium",
+      "seconds": 45,
+      "timer_start": "Flame on beneath a small dry pan containing the measured oil.",
+      "action": "Add oil 15 ml to a clean, dry small pan. Heat on MEDIUM for about 45 sec, until the oil flows easily and shimmers. Do not let it smoke. Turn off before pouring.",
+      "cue": "Hot, shimmering oil; no smoke.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Pour oil, then soy sauce; serve",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "Hot oil is ready and heat has been turned off.",
+      "action": "Carefully pour all the hot oil from the previous step over the spring-onion strips. Then drizzle steamed-fish soy sauce 15 ml around the fish. Serve promptly. For the child, remove all bones carefully, flake the fish and cool the portion.",
+      "cue": "Spring onion fragrant; fish finished with sauce. Child portion checked for bones.",
+      "uses": [
+        {
+          "ingredient_id": "steamed_fish_soy_sauce",
+          "quantity": 15
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "No cooking wine. Added salt 0 g; the 15 ml steamed-fish soy sauce supplies seasoning and contains salt. Hot oil goes onto spring-onion strips first, then add the soy sauce. Quantities are trial values for about 400 g whole fish.",
+  "recovery_note": "If the thickest flesh beside the backbone is still translucent or will not separate easily, gently simmer in the poaching water until opaque and easy to flake. If available, check for at least 63 C in the thickest flesh away from bone. A 5-minute residual-heat soak alone is not proof of doneness. The normal process still uses one fixed 5-minute covered timer.",
+  "safety_source": {
+    "title": "FoodSafety.gov — Safe Minimum Internal Temperatures",
+    "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  },
+  "image": {
+    "path": "recipes/04-thursday/02-dinner-poached-silver-pomfret/images/source-screenshots/step-06.png",
+    "kind": "photo",
+    "alt": "Source photograph of silver pomfret with spring onion and soy sauce; the source shows five fish, not the required batch count."
+  },
+  "image_note": "Source photos show the method; use 2–3 fish, about 400 g total.",
+  "visual_layout": "rows",
+  "visual_page_sizes": [
+    3,
+    3
+  ],
+  "visual_cards": [
+    {
+      "source_key": "prep:1",
+      "title": "CLEAN & PREP",
+      "timing": "2–3 FISH · ABOUT 400 g TOTAL",
+      "lines": [
+        "Remove guts and gills. Rinse inside and outside; drain. Score the thick flesh on both sides.",
+        "Slice ginger 15 g. Cut onion whites 10 g into pieces; shred greens 10 g and dry well."
+      ],
+      "state": "Fish cleaned; garnish dry. Keep fish chilled.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-poached-silver-pomfret/images/source-screenshots/step-01.png",
+        "width": 762,
+        "height": 1094,
+        "crop": {
+          "x": 12,
+          "y": 108,
+          "width": 740,
+          "height": 662
+        },
+        "kind": "photo"
+      }
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2"
+      ],
+      "title": "BOIL GINGER & ONION",
+      "timing": "HIGH HEAT · BOIL 2 MIN",
+      "lines": [
+        "Bring water 2000 ml to a full boil.",
+        "Add ginger 15 g + onion whites 10 g. Once boiling again, boil 2 min. No cooking wine."
+      ],
+      "state": "Water still boiling; fish must fit flat and fully under water.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-poached-silver-pomfret/images/source-screenshots/step-02.png",
+        "width": 794,
+        "height": 928,
+        "crop": {
+          "x": 36,
+          "y": 103,
+          "width": 740,
+          "height": 662
+        },
+        "kind": "photo"
+      }
+    },
+    {
+      "source_key": "step:3",
+      "title": "HEAT OFF → COVER",
+      "timing": "COVERED · 5 MIN · NO FLAME",
+      "lines": [
+        "Slide in all fish; lay flat, fully under water.",
+        "Turn off at once. Cover and start a 5-minute timer. Keep the lid closed."
+      ],
+      "state": "Leave covered for the full 5 min.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-poached-silver-pomfret/images/source-screenshots/step-03.png",
+        "width": 776,
+        "height": 934,
+        "crop": {
+          "x": 28,
+          "y": 116,
+          "width": 740,
+          "height": 662
+        },
+        "kind": "photo"
+      }
+    },
+    {
+      "source_key": "step:4",
+      "title": "CHECK → PLATE → ONION",
+      "timing": "ONE CHECK · THEN LIFT OUT",
+      "lines": [
+        "Check the thickest flesh beside the backbone: opaque and easy to separate. If still clear, gently simmer until cooked through.",
+        "Lift out, drain and plate. Add dry onion greens 10 g."
+      ],
+      "state": "Cooked beside the bone. With a probe: at least 63°C.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-poached-silver-pomfret/images/source-screenshots/step-04.png",
+        "width": 770,
+        "height": 870,
+        "crop": {
+          "x": 16,
+          "y": 111,
+          "width": 740,
+          "height": 662
+        },
+        "kind": "photo"
+      }
+    },
+    {
+      "source_key": "step:5",
+      "title": "HEAT THE OIL",
+      "timing": "OIL 15 ml · MEDIUM · ABOUT 45 SEC",
+      "lines": [
+        "Use a clean, dry small pan. Add oil 15 ml.",
+        "Heat until it shimmers; no smoke. Turn off."
+      ],
+      "state": "Oil hot and ready to pour.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-poached-silver-pomfret/images/source-screenshots/step-05.png",
+        "width": 780,
+        "height": 876,
+        "crop": {
+          "x": 18,
+          "y": 118,
+          "width": 740,
+          "height": 662
+        },
+        "kind": "photo"
+      }
+    },
+    {
+      "source_key": "step:6",
+      "title": "HOT OIL → SOY SAUCE",
+      "timing": "SOY SAUCE 15 ml · SERVE",
+      "lines": [
+        "Carefully pour hot oil over the onion strips.",
+        "Then drizzle steamed-fish soy sauce 15 ml around the fish.",
+        "Child: remove all bones, flake and cool the fish."
+      ],
+      "state": "Onion fragrant; fish ready to serve.",
+      "photo": {
+        "path": "recipes/04-thursday/02-dinner-poached-silver-pomfret/images/source-screenshots/step-06.png",
+        "width": 774,
+        "height": 934,
+        "crop": {
+          "x": 30,
+          "y": 123,
+          "width": 740,
+          "height": 662
+        },
+        "kind": "photo"
+      }
+    }
+  ],
+  "approval": null,
+  "short_name_zh": "水浸银鲳"
+}

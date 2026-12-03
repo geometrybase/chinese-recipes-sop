@@ -1,0 +1,356 @@
+{
+  "id": "asparagus-brown-mushrooms",
+  "weekday": "friday",
+  "meal": "lunch",
+  "version": "0.1.1",
+  "status": "draft",
+  "short_name_zh": "芦笋炒褐蘑菇",
+  "title_zh": "芦笋炒褐蘑菇",
+  "title_en": "Asparagus & Brown Mushrooms",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared side dish with rice and other dishes. Use the user-specified asparagus 250 g and 10 whole button-size brown mushrooms.",
+  "equipment": "Gas stove; wide 28–30 cm pan; pot for blanching; strainer; bowl; knife; scale; ml measure; timer; fork. Pan and measuring-tool sizes are working requirements, not confirmed household inventory.",
+  "heat_guide": "HIGH to boil blanch water. MEDIUM to warm oil. MEDIUM-HIGH to fry mushrooms and vegetables; flame stays under the pan. LOW for garlic; keep it pale.",
+  "assumptions": [
+    "User confirmed Friday lunch, asparagus 250 g, 10 whole button-size brown mushrooms, sliced mushrooms, mushrooms fried first, added salt 1 g total, light soy sauce retained and no black pepper. No salt is added to blanch water.",
+    "Asparagus 250 g is weighed before trimming; cook all retained tender parts. Count 10 whole mushrooms before trimming, not 10 slices. No mushroom gram weight is inferred.",
+    "Garlic 6 g, oil 15 ml split 10 + 5 ml, light soy 5 ml, optional hot water 15 ml, 1000 ml blanch water, 5 mm mushroom slices and 4 cm asparagus sections are untested working parameters. The source video gives no exact quantities or cooking times.",
+    "Trim the dirty mushroom stem ends and retain sound edible stems; unlike the source, do not discard every whole stem. For asparagus stems wider than 1 cm, split lengthwise before cutting into sections.",
+    "Blanch 60 sec after water returns to a boil, fry mushrooms about 4 min, garlic 15 sec, asparagus 60 sec and final toss 30 sec are trial timing targets. Check the stated texture and extend cooking if required; clip lengths are not cooking times.",
+    "Use 1000 ml blanch water in a pot small enough to submerge the cut asparagus. Add no salt or oil to that water; discard it after draining. Extra hot water 15 ml is an optional separate cooking addition if stems are firm and the pan is dry, once only.",
+    "Keep all mushroom juices when transferring out and returning to the pan. Reuse the hot pan at LOW for garlic, without an extra reheating stage.",
+    "Home salt spoon is estimated at about 1 g and is not calibrated. Weigh salt 1 g; soy sauce contains additional salt, brand and sodium level unknown. Cooking oil type, scale resolution, pan size and allergies remain unconfirmed.",
+    "All six display images are square AI edits based on the corresponding user-video frames or earlier source-based mushroom-slice edits. Food, utensils and cooking stages are preserved; platform marks and subtitles are removed, and instructions remain in the adjacent HTML text. Original video, full frames and prior edits are retained. Pictures do not prove ingredient weights, timing or a successful household trial."
+  ],
+  "ingredients": [
+    {
+      "id": "asparagus",
+      "name": "Asparagus (before trimming)",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh 250 g before trimming. Wash, remove woody bases, cut into 4 cm sections. Split stems thicker than 1 cm lengthwise. Cook all retained parts."
+    },
+    {
+      "id": "mushrooms",
+      "name": "Brown mushrooms (whole)",
+      "quantity": 10,
+      "unit": "pieces",
+      "kind": "fresh",
+      "prep": "Count 10 whole cultivated button-size brown mushrooms before trimming. Rinse briefly, drain and pat dry. Trim dirty stem ends; keep sound stems. Slice 5 mm."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic (peeled)",
+      "quantity": 6,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Weigh peeled; mince."
+    },
+    {
+      "id": "oil",
+      "name": "Oil (10 ml + 5 ml)",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "Measure separately: 10 ml for mushrooms, 5 ml for garlic and asparagus."
+    },
+    {
+      "id": "light_soy",
+      "name": "Light soy sauce",
+      "quantity": 5,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "salt",
+      "name": "Added salt: TOTAL",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "Weigh 1 g for the final toss only. No salt in blanch water. Home spoon is approximately 1 g, not calibrated."
+    },
+    {
+      "id": "blanch_water",
+      "name": "Water for blanching",
+      "quantity": 1000,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "For the separate blanching pot; discard after draining. No salt or oil."
+    },
+    {
+      "id": "reserve_water",
+      "name": "Hot water (if firm + dry)",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "water",
+      "optional": true,
+      "prep": "Keep separately. Use once only if asparagus is still firm and the pan is dry. Discard if unused."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 480,
+      "action": "Weigh asparagus 250 g before trimming and count 10 whole brown mushrooms. Wash vegetables; drain and pat mushrooms dry. Remove asparagus woody bases; split stems thicker than 1 cm lengthwise, then cut into 4 cm sections. Trim dirty mushroom stem ends, retaining sound stems; slice 5 mm. Mince peeled garlic 6 g. Measure oil as 10 ml and 5 ml separately, soy 5 ml, salt 1 g and reserve hot water 15 ml. No black pepper."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Blanch asparagus",
+      "heat": "high",
+      "seconds": 60,
+      "timer_start": "Water returns to a boil after all asparagus is added.",
+      "action": "Bring water 1000 ml to a boil in a pot that keeps the asparagus submerged. Add all prepared asparagus from the 250 g before-trimming weight. Once water boils again, blanch for 60 sec. Drain well; discard blanch water. Add no salt or oil to the water.",
+      "cue": "Bright green asparagus, drained well; it will finish cooking in the pan.",
+      "uses": [
+        {
+          "ingredient_id": "asparagus",
+          "quantity": 250
+        },
+        {
+          "ingredient_id": "blanch_water",
+          "quantity": 1000
+        }
+      ]
+    },
+    {
+      "title": "Warm mushroom oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Flame on under the pan.",
+      "action": "Put oil 10 ml in the cool pan. Heat on MEDIUM for about 30 sec; swirl.",
+      "cue": "Oil flows easily without smoking.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Fry mushrooms first",
+      "heat": "medium-high",
+      "seconds": 240,
+      "timer_start": "All sliced mushrooms are in the pan.",
+      "action": "Add all slices from the 10 mushrooms. Fry on MEDIUM-HIGH for about 4 min, turning often, until softened and juicy. If firm, cook 1 min more and check again. Transfer mushrooms AND ALL juices into a bowl; keep them for step 6. Do not cook the juices dry.",
+      "cue": "Mushroom slices softer and smaller; released juices kept in the bowl.",
+      "uses": [
+        {
+          "ingredient_id": "mushrooms",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Garlic in the same pan",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All garlic is added.",
+      "action": "Lower the heat to LOW. Add remaining oil 5 ml and minced garlic 6 g to the same hot pan. Stir for 15 sec; do not reheat the empty pan first.",
+      "cue": "Garlic fragrant and pale, not brown.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "garlic",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "title": "Fry asparagus",
+      "heat": "medium-high",
+      "seconds": 60,
+      "timer_start": "All blanched asparagus is back in the pan.",
+      "action": "Add all drained asparagus. Turn to MEDIUM-HIGH and stir-fry for 60 sec.",
+      "cue": "Asparagus hot and coated with garlic; keep turning.",
+      "uses": []
+    },
+    {
+      "title": "Return mushrooms and season",
+      "heat": "medium-high",
+      "seconds": 30,
+      "timer_start": "Mushrooms and their juices, soy sauce and salt have all been added.",
+      "action": "Return ALL mushrooms and their juices. Add light soy sauce 5 ml and the full measured salt 1 g. Toss for 30 sec. Pierce a thick asparagus end with a fork: it should enter easily. If still firm, cook 30 sec more and recheck; if also dry, add reserved hot water 15 ml once before extending. Turn heat off and serve. Cool the child's portion.",
+      "cue": "Mushrooms soft; thick asparagus ends easy to pierce; a light glossy coating.",
+      "uses": [
+        {
+          "ingredient_id": "light_soy",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "reserve_water",
+          "quantity": 15
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Salt 1 g is the total added salt for this dish, all in the final toss. Blanch water has no salt or oil. Light soy 5 ml contributes additional salt. No black pepper. Oil total 15 ml is split 10 ml for mushrooms and 5 ml for garlic.",
+  "recovery_note": "Mushrooms still firm after 4 min: cook another 1 min and check. Asparagus still firm at the end: cook another 30 sec and recheck; if the pan is also dry, add hot water 15 ml once. Keep mushroom juices; do not boil dry. Times and portions need a household trial.",
+  "image": {
+    "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/final-mushroom-slices.png",
+    "kind": "edited_photo",
+    "alt": "Square AI-edited finished-dish reference based on the supplied video: cooked brown mushroom slices and asparagus, no black pepper; not a household trial photograph."
+  },
+  "image_note": "Video-based square images · AI-edited / 示意",
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 54,
+  "visual_page_sizes": [
+    2,
+    3
+  ],
+  "show_prep_note": false,
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "WASH & CUT",
+      "timing": "MUSHROOMS 5 mm · ASPARAGUS 4 cm",
+      "lines": [
+        "Count 10 WHOLE mushrooms; rinse, drain and pat dry. Trim dirty ends; slice.",
+        "Weigh asparagus 250 g before trimming. Wash; remove woody bases. Split stems over 1 cm thick; cut into sections.",
+        "Mince garlic 6 g. Measure oil 10 ml + 5 ml; soy 5 ml; salt 1 g."
+      ],
+      "state": "Vegetables prepared separately; NO BLACK PEPPER.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/prep-mushroom-slices.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1"
+      ],
+      "title": "BLANCH & DRAIN",
+      "timing": "HIGH · 60 SEC AFTER WATER REBOILS",
+      "lines": [
+        "Boil water 1000 ml; keep asparagus under water. NO salt or oil.",
+        "Add asparagus. When water boils again, start 60 sec.",
+        "Drain well; discard the water."
+      ],
+      "state": "Bright green. Finish cooking in the pan.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/blanch-asparagus.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:2",
+        "step:3"
+      ],
+      "title": "MUSHROOMS FIRST",
+      "timing": "OIL 10 ml · MED-HIGH · 4 MIN",
+      "lines": [
+        "MEDIUM: warm oil 10 ml for 30 sec; no smoke.",
+        "Add ALL mushroom slices; start 4 min. Turn often. Still firm? Cook 1 min more; check.",
+        "Transfer to a bowl WITH ALL JUICES."
+      ],
+      "state": "Soft, smaller and juicy. Keep the juices.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/fry-mushroom-slices.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4",
+        "step:5"
+      ],
+      "title": "GARLIC → ASPARAGUS",
+      "timing": "LOW: GARLIC 15 SEC\nMED-HIGH: ASPARAGUS 60 SEC",
+      "lines": [
+        "Same hot pan: lower heat. Add oil 5 ml + garlic 6 g; stir 15 sec. Keep garlic pale.",
+        "Add drained asparagus; raise heat. Start 60 sec when all is in; keep turning."
+      ],
+      "state": "Garlic fragrant; asparagus hot.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/fry-asparagus.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:6"
+      ],
+      "title": "RETURN, SEASON & SERVE",
+      "timing": "SOY 5 ml + SALT 1 g · 30 SEC",
+      "lines": [
+        "Return mushrooms AND juices. Add soy and salt; toss 30 sec from all added.",
+        "Fork should enter a thick asparagus end easily. Still firm? Cook 30 sec more; recheck. If also dry, add hot water 15 ml ONCE.",
+        "Heat OFF. Serve; cool the child's portion."
+      ],
+      "state": "Soft mushrooms; tender asparagus.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/return-mushroom-slices.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ],
+  "final_photo": {
+    "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/square-v2/final-mushroom-slices.png",
+    "width": 1254,
+    "height": 1254,
+    "kind": "edited_photo",
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 1254,
+      "height": 1254
+    }
+  },
+  "final_state": "Tender asparagus and soft mushroom slices, lightly coated with juices."
+}

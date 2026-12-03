@@ -1,0 +1,29 @@
+Asset: photoreal-guide.png
+Purpose: AI-generated photorealistic instructional illustration for Garlic Bok Choy recipe.
+Evidence status: Generated illustration, not a photo of an actual kitchen trial. Does not verify weights, dimensions, cooking time, taste, texture, or food safety.
+Generation mode: built-in image_gen__imagegen; no CLI/API fallback.
+Reference images: none.
+Transparent background: false.
+Recipe source read: recipes/garlic-bok-choy.json, version 0.1.0.
+Generation date: 2026-12-02.
+Saved and inspected at: 2026-12-02T14:40:41Z.
+Original generated file: /home/cjl/.codex/generated_images/01a23732-5b40-7ed2-905c-1da697fb6f5c/exec-31c041f1-207b-41ef-8b1b-7569af49396d.png
+Output handling: copied original PNG unchanged into workspace; no cropping or image edits.
+Output dimensions: 2172 x 724 pixels (3:1).
+Output size: 2718022 bytes.
+Output SHA-256: 6143db59106dd42d8b129e27d2dfc51fd231788c479fba200664699eba742b0a.
+Model/version and seed: not exposed by built-in tool.
+Visual inspection: three equal-width photo-style panels separated by narrow white vertical strips; left shows separated chopped stalks, leaf pieces, and minced garlic; center shows stalks with pale garlic in a wok and no leaves; right shows wilted green leaves and pale stalk pieces on a white plate. No text, hands, garnish, chili, or brown sauce is visible. Exact ingredient identity, cut dimensions, amounts, and actual cooked texture cannot be verified from generated pixels. Minced garlic is visually prominent, so do not use pictured piles as quantity guidance.
+
+Exact submitted prompt:
+Use case: photorealistic-natural
+Asset type: a single wide instructional food photography triptych for an A4 home recipe card; three equal-width photographic panels arranged horizontally, approximate 3:1 overall aspect ratio, narrow clean white separators.
+Primary request: exceptionally clear realistic natural food photography illustrating garlic bok choy (蒜蓉小白菜), with left raw preparation, center cooking stalks first, right finished food.
+Scene and subject: ordinary clean home-kitchen food photographs, no decorative props. Same leafy bok choy variety across all panels, small pale green slender stalks and rich green leaves. Use chopped leafy bok choy, not intact baby bok choy heads or halved heads.
+LEFT panel: close, slightly overhead photograph of a plain wooden chopping board containing two separate neat piles: small pale-green stalk segments cut across the stalk into short pieces approximately 1 cm long; and broad green leaf pieces roughly 4 cm across. A small white dish of finely minced pale garlic sits next to the two piles. Show the separated components clearly and realistically with visible cut edges; no intact leaves attached to stalks.
+CENTER panel: close slightly overhead view into a plain dark steel wok with only the short pale-green stalk pieces and fine pale minced garlic in a thin transparent sheen of oil. The garlic stays pale, not toasted or brown. Stalk pieces look glossy and are clearly distinguishable. No green leaf pieces yet. Frame the wok interior clearly and let the food occupy most of the frame. No smoke and no visible flames.
+RIGHT panel: close slightly overhead photograph of finished chopped garlic bok choy on a simple white plate. The dish contains lightly wilted bright green chopped leaves, short pale-green stalk pieces, and a small amount of pale finely minced garlic. Lightly glossy and fresh-looking, with no brown sauce and no garnish. Chopped vegetable pieces are small and irregularly natural, not whole or halved bok choy.
+Style and lighting: authentic editorial food photographs, natural soft daylight, realistic food and wok textures, crisp detail, balanced exposure, consistent neutral color across all panels, enough depth of field to see all of the instructional subjects clearly. Practical instructional framing rather than a styled restaurant advertisement.
+Recipe fidelity constraints: the recipe contains only bok choy, finely minced garlic, cooking oil, water, and salt. The recipe uses net 400 g bok choy, garlic 6 g minced about 2 mm, oil 15 ml, water 20 ml, salt 1.5 g, no soy sauce; these numeric values are context only, and the image must not depict scales, measurements, or claim to verify precise weights or amounts. No extra ingredients.
+Text: none at all. No letters, numbers, labels, logos, watermarks, captions, arrows, diagrams, illustrated lines, or rulers.
+Avoid: people, hands, utensils blocking the food, chili, sesame, spring onions, ginger, mushrooms, meat, soy sauce, brown gravy, pools of oil, whole garlic cloves, browned garlic, whole uncut bok choy, cartoon or rendered appearance.

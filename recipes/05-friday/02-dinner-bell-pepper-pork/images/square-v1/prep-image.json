@@ -1,0 +1,30 @@
+{
+  "kind": "ai_illustration",
+  "image": "prep-marinade.png",
+  "created_on": "2026-12-03",
+  "mode": "built-in image_gen",
+  "tool": "image_gen.imagegen",
+  "use_case": "photorealistic-natural",
+  "prompt": "Use case: photorealistic-natural\nAsset type: square instructional recipe image; an AI illustration of preparation missing from a source cooking video.\nPrimary request: A single photorealistic close view of raw ingredients ready for a homemade Chinese sweet bell pepper and lean pork stir-fry. A small plain ceramic bowl contains raw lean pork cut into thin 3 mm slices, lightly coated in a thin tan soy sauce, oyster sauce, and starch marinade. Beside it is a separate plain ceramic bowl with red, yellow and green sweet bell pepper strips approximately 1 cm wide, and a small separate dish of minced garlic.\nScene/backdrop: a clean, uncluttered kitchen worktop.\nComposition/framing: 1:1 square image; food and containers centered and clearly visible; close slightly elevated view; retain complete bowl rims, with little empty background. Raw meat remains entirely separate from the vegetables and garlic.\nStyle/medium: realistic instructional food photograph, natural soft light, true food texture. The pork looks raw and pink beneath a light tan marinade, not cooked or browned.\nConstraints: no pepper powder, no black or white pepper specks, no hands, no utensils, no additional ingredients, no text, no labels, no logos, no watermark. This is preparation only, not a finished dish.",
+  "generated_source_path": "/home/cjl/.codex/generated_images/01a239e1-cbe4-72c0-a049-44bddd940cab/exec-0456566d-dff5-4cb9-9c37-287c17621387.png",
+  "source_video_frame": null,
+  "dimensions_px": [
+    1254,
+    1254
+  ],
+  "sha256": "74cdce156a41cd8747610f9f9e65eb4c52e2a1084f5f79e9978fb3cdbd279862",
+  "scope": "Illustrates preparation absent from the source video. Raw marinated pork, prepared sweet bell peppers, and garlic shown in separate containers. Not a source screenshot or household trial photo.",
+  "text_label_required": "AI illustration",
+  "inspection": {
+    "square": true,
+    "separate_raw_meat_and_vegetables": true,
+    "sweet_bell_pepper_colors": [
+      "red",
+      "yellow",
+      "green"
+    ],
+    "pepper_powder_specks_visible": false,
+    "visible_text_or_logo": false,
+    "notes": "Photorealistic raw pink pork in light tan marinade, pepper strips and chopped garlic. Outer bowl rims partly touch or extend beyond image boundaries; food remains fully visible. Ingredient dimensions and amounts are illustrative, not measured from the image."
+  }
+}

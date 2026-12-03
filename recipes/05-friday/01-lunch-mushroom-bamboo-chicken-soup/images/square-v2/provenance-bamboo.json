@@ -1,0 +1,9 @@
+{
+  "file": "02-blanch-bamboo.png",
+  "kind": "ai_illustration",
+  "tool": "built-in image_gen.imagegen",
+  "source": null,
+  "prompt": "Use case: photorealistic-natural. Asset type: one square 1:1 cooking-step reference photo for a Chinese home recipe. Show thin slices of fresh winter bamboo shoot blanching in a small uncovered black cooking pot of clear actively boiling water, on a domestic gas hob. The ivory pale-yellow bamboo slices are 2–3 mm thick, characteristic tapered triangular fan-shaped and layered bamboo shoot cross-sections, not potatoes, not mushrooms. A modest single-shoot amount, water clearly surrounds and covers the slices. Realistic ordinary home-kitchen food photograph from slightly oblique overhead, natural kitchen light, crisp enough to recognize the bamboo and bubbles. Centre the pot and bamboo in the square and fill most of the frame with the pot; retain the whole pot rim and a little realistic surrounding hob. No lid, no chicken, no red dates, no soup broth, no utensils needed. No text, no numbers, no labels, no logos, no watermark, no borders. This is an illustrative new process image, not the original source video. Opaque background.",
+  "note": "New illustration for the user's added bamboo-blanching step. This action is not present in the source video. Does not prove exact weight, elapsed time, or successful cooking.",
+  "generated_file": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-e0496dd8-5af8-437a-801e-9f8e2a7dde05.png"
+}

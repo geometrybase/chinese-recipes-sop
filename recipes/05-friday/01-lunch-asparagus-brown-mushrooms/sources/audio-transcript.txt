@@ -1,0 +1,6 @@
+音频机器转写（未经人耳验证）
+源文件：original-video.mp4
+模型：Systran/faster-whisper-small；faster-whisper，CPU int8，本地执行。
+未上传视频或音轨；未向 ASR 提供画面或字幕；以下保留原始识别文本，烹饪词和数量需与原视频核对。
+
+[043.28–044.28] 小红书

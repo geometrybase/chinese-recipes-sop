@@ -1,0 +1,465 @@
+{
+  "context_version": "0.5.17",
+  "updated_on": "2026-12-02",
+  "confirmed": {
+    "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
+    "reader": "家中的菲律宾籍烹饪帮手",
+    "instruction_language": "simple English",
+    "title_languages": [
+      "zh-CN",
+      "en"
+    ],
+    "default_servings": 3.5,
+    "household": {
+      "adults": 3,
+      "children": 1,
+      "adult_equivalent_portions": 3.5
+    },
+    "stove": "gas",
+    "scale_available": true,
+    "output": "先配料、后步骤的A4图文菜谱；原始素材完整保留，普通照片/拼图保持比例，视频步骤图按visual_card_standard.video_frame_workflow使用方形居中构图。图和简单大字为主，关键动作、用量和时间醒目，补充说明较小但可读；分页灵活，不能为页数省略必要动作。",
+    "image_preference": "以用户提供的对应步骤实拍或视频帧为主要图源，保留全部原始素材。视频步骤图默认方形、食物居中并去掉平台标识，具体执行visual_card_standard.video_frame_workflow；普通照片或拼图保留主体及必要画面，不挤压或裁成长条。局部编辑和补图如实标注来源及修改。",
+    "menu_schedule": {
+      "recurrence": "weekly",
+      "weekdays": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "assignment_source": "由用户在生成时指定每天做什么，未指定不自行安排。",
+      "manifest": "context/weekly-menu.json",
+      "file_organization": "先按星期，再按带英文餐次前缀的菜谱目录；中饭01-lunch-<id>，晚饭02-dinner-<id>，文件列表按餐次分组；未指定餐次保留原<id>目录。每道菜的配方、图片、HTML和中文命名PDF集中在同一目录。",
+      "recipe_directory_naming": {
+        "pattern": "{meal_prefix}{id}",
+        "meal_prefixes": {
+          "lunch": "01-lunch-",
+          "dinner": "02-dinner-"
+        },
+        "missing_meal_prefix": "",
+        "example": "recipes/04-thursday/01-lunch-poached-tiger-prawns/",
+        "id_rule": "目录前缀用于显示和排序；recipe.id保持稳定的英文菜谱ID，不含餐次前缀。",
+        "unknown_meal_rule": "未指定餐次不加前缀，不猜测中饭或晚饭；确认后移动整菜并同步路径。",
+        "scope": "文件夹餐次前缀用英文；PDF文件名按中文规则保持。"
+      }
+    },
+    "pantry": [
+      {
+        "id": "salt",
+        "zh": "盐",
+        "en": "salt",
+        "category": "seasoning"
+      },
+      {
+        "id": "sugar",
+        "zh": "糖",
+        "en": "sugar",
+        "category": "seasoning"
+      },
+      {
+        "id": "light_soy_sauce",
+        "zh": "生抽",
+        "en": "light soy sauce",
+        "category": "seasoning"
+      },
+      {
+        "id": "vinegar",
+        "zh": "白醋",
+        "en": "white vinegar",
+        "category": "seasoning",
+        "note": "用户确认家中醋为白醋；品牌、酸度未确认。"
+      },
+      {
+        "id": "ginger",
+        "zh": "姜",
+        "en": "ginger",
+        "category": "aromatic"
+      },
+      {
+        "id": "garlic",
+        "zh": "蒜",
+        "en": "garlic",
+        "category": "aromatic"
+      },
+      {
+        "id": "star_anise",
+        "zh": "八角",
+        "en": "star anise",
+        "category": "spice"
+      },
+      {
+        "id": "bay_leaf",
+        "zh": "香叶",
+        "en": "bay leaf",
+        "category": "spice"
+      },
+      {
+        "id": "douchi",
+        "zh": "干颗粒豆豉",
+        "en": "dry fermented black beans",
+        "category": "seasoning"
+      },
+      {
+        "id": "starch",
+        "zh": "生粉",
+        "en": "starch",
+        "category": "thickener"
+      },
+      {
+        "id": "oyster_sauce",
+        "zh": "蚝油",
+        "en": "oyster sauce",
+        "category": "seasoning"
+      },
+      {
+        "id": "sichuan_peppercorns",
+        "zh": "花椒",
+        "en": "whole Sichuan peppercorns",
+        "category": "spice"
+      },
+      {
+        "id": "steamed_fish_soy_sauce",
+        "zh": "蒸鱼豉油",
+        "en": "steamed-fish soy sauce",
+        "category": "seasoning",
+        "note": "用户选择水浸银鲳按原图使用；品牌与盐度未知。"
+      },
+      {
+        "id": "aged_vinegar",
+        "zh": "陈醋",
+        "en": "Chinese aged vinegar",
+        "category": "seasoning",
+        "note": "用户确认家中也有陈醋；醋溜白菜使用陈醋。此前确认的白醋仍保留。"
+      }
+    ],
+    "visual_card_standard": {
+      "content_order": [
+        "ingredients",
+        "steps"
+      ],
+      "page_count_rule": "通用菜谱按实际排版计划确定页数，不按固定步骤格数计算；本轮周四排骨目标两页，通过等比例缩图和文字层级实现，仍保留完整动作。",
+      "image_preservation": "原始照片、拼图、视频和完整源帧原样归档。普通照片/拼图展示保留本体及比例；视频步骤图按video_frame_workflow处理为主体居中的方形。所有展示图均等比例缩放，不拉伸或裁掉关键动作。",
+      "step_coverage": "备餐、制作和收尾动作按顺序完整保留；不能为控制页数删动作。",
+      "english_text": "视频方图按video_frame_workflow清理字幕，简单英文说明放在图旁；其他源图中文可在原字幕位置换成简短英文，不遮关键食材或动作。",
+      "print_content": "先配料再步骤；保留份量、调料量、必要火候时间与成熟判定，减少重复说明。",
+      "detail_location": "完整设备前提、来源详证、编辑说明和通用安全教学保存在各菜 recipe.json 与 notes.md。",
+      "latest_thursday_step_source": "source-steps-v2",
+      "current_scope": "用户要求本轮周四排骨由三页调整为两页，可等比例缩小后几步图和调整文字层级，不省必要动作；通用分页仍灵活。小白菜暂保留旧格式，不批量重排历史菜谱。",
+      "typography": "图和简单大字为主；关键动作、用量、火候、时间及成熟判定醒目显示，补充解释较小但可读，不要求所有文字同字号。",
+      "thursday_ribs_target_pages": 2,
+      "video_frame_preference": "后续视频来源菜谱默认使用1:1方形步骤图，食物或锅具居中，去掉小红书等平台标识、水印、作者信息及无关字幕；保留关键食材、动作和烹饪状态。原始视频和完整源帧继续保留。缺少的动作图可补写实示意并明确标注，不能冒充视频截图。",
+      "video_frame_workflow": {
+        "scope": "后续新增或修改的视频来源菜谱；用户最新要求优先，不自动批量重排历史菜谱。",
+        "frame_selection": "先理解完整视频，再按实际步骤选择清楚、对应动作的画面；不以同一张成品图代替各个过程。",
+        "aspect_ratio": "1:1",
+        "composition": "食物或锅具居中、主体清楚，减少无关台面和留白；不拉伸压扁，不裁掉关键食材、手部或工具动作。",
+        "remove_from_display": "平台logo、小红书标识、水印、作者信息、界面元素和无关字幕；出处与作者信息仍在来源记录中保留。",
+        "text": "图片保持干净，简单英文动作、用量和计时放在旁边的可校验文字层；不依赖生成图中的数字。",
+        "editing_boundary": "以对应源帧为基础调整方形构图和清理标识，保留原食材、器具、视角及烹饪阶段；局部编辑如实注明，不能虚构实拍或试做证据。",
+        "missing_step_image": "原视频没有的必要步骤可补写实AI示意，明确标注AI illustration／示意，并记录它属于用户加料或改编步骤；不能说成原视频截图。",
+        "retain": "原视频、完整未编辑源帧、最终配图，以及帧时间/动作对应、修改和生成记录均保留。",
+        "layout": "方图等比例排版，按实际可读性确定图宽和A4页数；本次两页、45mm图宽和1254px输出不作为通用固定值。"
+      }
+    },
+    "thursday_finish": "保留源成品可见的末尾撒葱花动作；库存未确认，暂按可选收尾处理。",
+    "thursday_rib_preparation": "用户确认保留截图中的面粉抓洗排骨做法。此确认针对处理方式，不代表面粉库存或试做定量已确认。",
+    "delivery": {
+      "final_format": "pdf",
+      "retain_html_intermediate": true,
+      "retain_all_reference_and_step_images": true,
+      "archive_or_deliver_page_png": false,
+      "internal_visual_check": "实际 PDF 仍逐页视觉检查；必要时可临时渲染到临时目录，不归档或交付整页图片。",
+      "scope": "整页 PNG 预览不再输出；images/ 下全部源图、步骤图和参考 PNG 保留。",
+      "pdf_naming": {
+        "pattern": "{星期}-{餐次}-{菜名简写}.pdf",
+        "separator": "-",
+        "weekday_labels": {
+          "monday": "周一",
+          "tuesday": "周二",
+          "wednesday": "周三",
+          "thursday": "周四",
+          "friday": "周五",
+          "saturday": "周六",
+          "unassigned": "待安排"
+        },
+        "meal_labels": {
+          "lunch": "中饭",
+          "dinner": "晚饭"
+        },
+        "missing_meal_label": "餐次未定",
+        "extension": ".pdf",
+        "short_name_field": "short_name_zh",
+        "fallback_short_name": "未设置 short_name_zh 时取 title_zh 中 · 前的菜名；不得擅自编排星期或餐次。",
+        "example": "周四-中饭-白灼虾.pdf",
+        "scope": "所有菜谱PDF使用此命名；重新导出自动沿用。HTML中间文件仍可叫card.html；不保留重复的通用名PDF。"
+      }
+    },
+    "unavailable_pantry": [
+      {
+        "id": "weijixian",
+        "zh": "味极鲜",
+        "en": "Weijixian seasoning soy sauce",
+        "note": "用户明确家中没有；不能把已确认备有的生抽一并标为缺货。"
+      }
+    ],
+    "thursday_lunch": {
+      "recipes": [
+        "black-bean-ribs-pumpkin",
+        "garlic-watercress",
+        "poached-tiger-prawns",
+        "vinegar-bean-sprouts"
+      ],
+      "watercress_instruction": "半斤西洋菜，用蒜炒，不放姜、不放味极鲜；不自动用生抽补替。",
+      "prawn_instruction": "白灼虾用半斤（250 g）中等九节虾／斑节虾；有小孩，不放料酒；第一步清洗；第三步蘸料按源图醋∶酱油约 3∶1，配一小碗并补示意图。具体定量、称重状态及试做时间见该菜说明，不作为用户确认事实。",
+      "bean_sprout_instruction": "醋溜绿豆芽半斤（250 g），周四午餐；用户提供配料、文字步骤及成品参考图。家中有花椒，醋为白醋；具体调味及时间是待试做参数。"
+    },
+    "salt_spoon": {
+      "reported_grams_per_spoon": 1,
+      "approximate": true,
+      "fill_level": "unconfirmed",
+      "calibrated": false,
+      "note": "用户表示家中舀盐勺大概 1 g 一勺；未确认是否平勺、未实测，不当作已校准换算。"
+    },
+    "thursday_dinner": {
+      "recipes": [
+        "poached-silver-pomfret",
+        "broccolini-brown-mushrooms",
+        "vinegar-napa-cabbage"
+      ],
+      "pomfret_instruction": "水浸野生银鲳，2–3条合计约400g；条数不写死；关火盖盖余温焖5分钟；最后使用蒸鱼豉油。",
+      "broccolini_instruction": "西蓝苔半斤（250 g）＋口蘑大小的褐蘑菇10颗；周四晚餐；截图的西兰花、白口蘑用料仅供参考，用户允许按大概教程简化步骤。10颗保留计数，不冒充实称克重。",
+      "cabbage_instruction": "醋溜白菜半斤（250 g），加一点糖，不放干辣椒（有小孩）；用户确认周四晚饭，用家中陈醋。糖的2 g定量等细节为待试做参数，不是用户明确克数。"
+    },
+    "friday_lunch": {
+      "recipes": [
+        "mushroom-bamboo-chicken-soup",
+        "asparagus-brown-mushrooms",
+        "blanched-large-squid"
+      ],
+      "chicken_soup_instruction": "小蘑菇冬笋鸡汤：半只鸡、一颗冬笋、一把小鲜蘑菇；冬笋切片提前焯水。用户确认小口蘑／褐蘑菇，并同意按已核对的视频步骤制作、使用视频截图参考。100 g蘑菇及其他定量、分段炖煮和具体焯笋参数为助手试做设定，未实称或试做确认。",
+      "asparagus_mushroom_instruction": "周五中餐芦笋炒褐蘑菇：用户确认芦笋250 g、口蘑大小褐蘑菇10颗，蘑菇切片，先炒蘑菇后炒芦笋；全菜添加盐1 g，焯水不加盐；保留生抽、不加黑胡椒。修剪前称量口径、蒜6 g、油15 ml、生抽5 ml、切配尺寸及烹饪时间是助手试做设定，不冒充用户实称或试做结果。",
+      "squid_instruction": "周五午饭白灼大鱿鱼，用户指定约500 g；不垫豆芽，原“蒜／蒜油”为笔误，已更正为葱丝和葱油。重点写清花刀切法、去内脏与去口器。500 g称重口径、葱姜油酱油定量、刀距深度及焯水参数见单菜试做说明，不能当作用户实称或试做结论。"
+    },
+    "friday_dinner": {
+      "recipes": [
+        "bell-pepper-pork"
+      ],
+      "bell_pepper_pork_instruction": "周五晚餐甜椒炒猪肉，猪肉半斤（250 g）；用户要求先参考本地视频分析步骤。甜椒用量、猪肉部位、胡椒粉是否保留及全部调味定量尚未确认，原片配料不自动变成用户确认事实；不沿用芦笋菜的盐1 g。视频和分析归档于02-dinner-bell-pepper-pork，尚未生成配方或PDF。"
+    }
+  },
+  "unknown": {
+    "cooking_oil": null,
+    "scale_resolution_g": null,
+    "measuring_spoons_or_jug": null,
+    "wok_size_and_material": null,
+    "lid_available": null,
+    "salt_type": null,
+    "light_soy_sauce_brand_and_sodium_label": null,
+    "douchi_brand_and_sodium_label": null,
+    "oyster_sauce_brand_and_sodium_label": null,
+    "starch_type": null,
+    "allergies_and_dietary_restrictions": null,
+    "preferred_salt_sweet_sour_levels": null,
+    "other_spices": null,
+    "steamer_and_heatproof_plate": null,
+    "food_probe_thermometer": null,
+    "scallions": null,
+    "flour_available": null,
+    "scallions_available": null,
+    "vinegar_brand_and_acidity": null,
+    "steamed_fish_soy_sauce_brand_and_sodium_label": null,
+    "aged_vinegar_brand_and_acidity": null
+  },
+  "working_defaults_not_user_facts": {
+    "serving_definition": "3 位成人和 1 位儿童共享的一道菜，食量约合 3.5 成人份，通常另配米饭与其他菜；3.5 是食量折算，不是人数。每道菜注明称重状态；排骨等带骨食材写明含骨重量。",
+    "units": {
+      "solids": "g",
+      "liquids": "ml",
+      "cut_size": "mm or cm",
+      "time": "seconds"
+    },
+    "salt_measurement": "优先以能分辨 0.1 g 的秤测量小份盐；家中秤的精度尚未确认，不能声称可准确测出。",
+    "artwork": "完整源图优先；助手补图和排版选择不能记作用户确认事实。若局部编辑或制作示意，注明实际来源与改动，不能作为试做或熟度证据。",
+    "default_recipe_status": "draft",
+    "layout": {
+      "preferred_complete_images_per_page": [
+        2,
+        4
+      ],
+      "hard_limit": false,
+      "priority": "完整图片和全部必要动作；关键动作、用量和时间大字，补充说明小而可读。先等比例缩图、调整层级与布局；通用菜谱仍可按内容加页，指定菜谱遵循用户当前页数目标。"
+    },
+    "thursday_optional_garnish": {
+      "ingredient": "scallions",
+      "quantity": 3,
+      "unit": "g",
+      "optional": true,
+      "pantry_status": "unknown",
+      "note": "保留用户要求的葱花收尾；3 g 为当前定量草稿，不代表库存已确认。"
+    }
+  },
+  "generation_rules": [
+    "默认可用调料仅限已确认清单；八角、香叶之外的香料逐一确认。",
+    "食用油是待确认基础条件，不能写成已确认库存。",
+    "干颗粒豆豉、生粉、蚝油已确认备有；生粉的具体类型及豆豉、蚝油品牌与盐度仍待确认。",
+    "老抽、料酒、鸡精、豆瓣酱、香油等未确认，不自动添加。",
+    "新鲜主食材按每道菜采购；不得把所有未列入库存的蔬菜或肉类当作禁用。",
+    "生抽与醋品类明确后再校准；生抽不等同于所有 soy sauce。",
+    "原料表列总量；每步列投放量；分次投放的合计必须一致。",
+    "盐可明确列为 0 g 并注明不加；零用量不安排投放步骤，不能把不加盐写成总钠为零。",
+    "家庭份量按 3 位成人和 1 位儿童、约 3.5 成人份描述；用户指定的周四排骨为 500 g 带骨重量、南瓜垫底，不按 3.5/4 自动减量。",
+    "倍增人数可先换算食材，但火候、时间、锅容量、分锅批次必须重新评估。",
+    "未确认过敏信息不等于无过敏；试做前确认实际食材适用性。",
+    "量化草稿不等于经过试做；口味与时间由家庭试做记录校准。",
+    "先配料后步骤；原始照片、拼图和视频帧完整归档。普通照片/拼图保留本体比例，中文可在原字幕位置换简短英文；视频步骤图按video_frame_workflow清理字幕、方形居中，英文动作和数字放图旁，所有图均不遮关键动作。",
+    "页数从实际排版计划取；每页 2–4 张完整图只是制作默认值，不是上限，不能为页数删除任何必要动作。",
+    "用户来源记录只记用户明确要求；AI 补图和助手排版选择不得伪装成用户确认事实。",
+    "家庭份量和调料量不能省；冷藏条件、计时起点及成熟判定留在对应烹饪或最后检查步骤，避免重复长段安全说明。",
+    "周四排骨最新源图为 source-steps-v2，保留末尾撒葱花；暂按 3 g 可选收尾，葱花库存未确认。",
+    "排版改动不擅自决定仍待确认的配方处理差异；小白菜暂标旧格式，不自动重排历史菜谱。",
+    "允许等比例缩小完整步骤图；关键动作、用量、火候和时间用大字，补充说明可较小但必须可读，不实行禁止缩小任何字号的硬规则。",
+    "本轮周四排骨按用户要求由三页调整为两页，后几步图片可等比例缩小，不省必要动作；此页数目标只针对本菜，通用分页仍灵活。",
+    "新增或修改菜谱统一执行 docs/recipe-standard.md：核对全部截图、定量、对应配图、简短英文、分层排版、实际产物验收；单菜特例不推广。",
+    "最终只交付 PDF；HTML 可保留为中间文件，images/ 全部源图、步骤图和参考图保留。--pdf 生成 PDF 与 HTML，不输出整页 PNG，不增加 PNG 开关；PDF 每页仍需视觉检查，必要渲染只放临时目录用于内部检查。",
+    "味极鲜已确认家中没有，不默认使用；不要误删已有生抽库存。当前蒜炒西洋菜无姜无酱油。",
+    "PDF文件名统一为“星期-餐次-菜名简写.pdf”，例如“周四-中饭-白灼虾.pdf”；餐次用中饭/晚饭，未安排写待安排/餐次未定；recipe.short_name_zh记录简名。HTML可保持card.html，不能再把card.pdf作为最终交付文件名。",
+    "菜谱文件夹在星期目录下按英文餐次前缀分组：01-lunch-<id>、02-dinner-<id>；未指定餐次沿用<id>。recipe.id不变；移动整目录时同步菜单、图片路径、下载链接及其他路径记录。PDF文件名仍用中文。",
+    "视频来源菜谱的默认截图方式执行confirmed.visual_card_standard.video_frame_workflow：方形、主体居中、去标识，保留对应动作和原始素材；缺图补示意并标明。不能把某菜页数、图宽或图片分辨率当通用要求。"
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-02",
+      "source": "用户首次需求",
+      "facts": "项目目的、A4 图文、精确用量时间、盐糖生抽醋姜蒜八角香叶"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户补充",
+      "facts": "简单英文＋中文菜名、4 人、燃气灶、有秤"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户调整",
+      "facts": "配图换为真实感图片；周一到周六固定菜单，由用户指定每天菜名，文件按星期组织。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户更正与指定",
+      "facts": "家庭为 3 位成人和 1 位儿童，食量约合 3.5 成人份，替代此前默认 4 成人份；周四做豆豉蒸排骨，排骨 500 g 带骨、南瓜垫底；确认干颗粒豆豉、生粉和蚝油备有，生粉类型未指定"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户图片方式修正",
+      "facts": "从用户提供的图片裁图再调整作示例，优先保留参考实拍内容。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户最新完整步骤图与灵活分页要求（source-steps-v2）",
+      "facts": "先配料后步骤；完整保留每张步骤图的照片或拼图，不挤成长条；中文改简短英文，可覆盖原字幕位置；每页几步灵活，放不下加页，不为页数省略必要动作；末尾保留源成品可见的撒葱花。",
+      "supersedes": "旧固定格数和总页数规则；助手补图或排版选择不是用户事实。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户回复清洗方式选择",
+      "facts": "保留截图中的面粉清洗排骨做法。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户最新两页目标与文字层级要求",
+      "facts": "本轮周四排骨由三页调整为两页，后几步图片可等比例缩小；以图和简单大字为主，关键动作、用量、时间突出，小字只作可读补充；不得省动作。通用菜谱页数仍按内容灵活安排。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户要求沉淀流程与约束",
+      "facts": "将本次调整流程整理为规则，方便以后整理其他菜谱；通用规范保存于 docs/recipe-standard.md。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户最新交付格式与参考图片保留要求",
+      "facts": "最终只交付 PDF，HTML 中间文件可保留，不再输出整页 PNG 预览；参考图片可以保留，因此 images/ 下全部源图和步骤图保留。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户指定周四午餐第二道菜并回复姜片问题",
+      "facts": "蒜炒西洋菜半斤（250 g）；不放味极鲜，家中没有；确认只用蒜不放姜。称重口径、蒜油盐定量仍是草稿选择。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户补充盐勺",
+      "facts": "家中舀盐的勺子大概 1 g 一勺；这是估计，未确认装填方式或校准。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户指定周四午餐白灼虾",
+      "facts": "半斤中等九节虾／斑节虾，去掉料酒，第一步清洗，第三步按源图醋∶酱油约3∶1配小碗姜糖蘸料并生成示意图。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户指定醋溜豆芽并回复库存问题",
+      "facts": "醋溜绿豆芽半斤（250 g），也是周四午餐；确认有花椒，醋为白醋。未确认白醋品牌或酸度；定量与时间不是用户确认事实。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户指定周四晚饭水浸银鲳并回复重量及酱油",
+      "facts": "野生银鲳2–3条合计约400g，不是每条400g；不固定条数，焖5分钟；最后用蒸鱼豉油。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户指定周四晚餐西蓝苔炒褐蘑菇",
+      "facts": "西蓝苔250 g，褐蘑菇10颗、口蘑大小；截图用量为参考，允许简化教程。实际蘑菇重量、调味定量与试做时间未获确认。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户要求所有PDF按星期、餐次、菜名改名",
+      "facts": "所有菜谱PDF采用周几＋中/晚饭＋菜名简写，便于下载后区分；命名规则写入context。连字符分隔与未安排占位是实现选择，不为未指定菜补排餐次。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户要求文件夹区分餐次，随后指定文件夹用英文",
+      "facts": "现有菜谱文件夹前面区分中饭和晚饭，文件夹使用英文；采用01-lunch-/02-dinner-前缀便于排序。此前已确认PDF文件名保留中文。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户指定醋溜白菜并回复餐次与醋种类",
+      "facts": "白菜半斤，少量糖，因有小孩不要干辣椒；确认周四晚饭，家中也有陈醋并用于此菜。白醋库存仍有效；调料精确克数待试做。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户指定周五中餐、提供本地视频并确认按步骤及视频截图制作",
+      "facts": "半只鸡、一颗冬笋、一把小鲜蘑菇；笋片提前焯水。蘑菇确认为小口蘑／褐蘑菇。用户要求用对应视频截图作参考。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户提供芦笋褐蘑菇视频并指定周五中餐",
+      "facts": "先分析视频步骤；家庭版蘑菇切片，先炒蘑菇后炒芦笋，总添加盐约1 g；未给主料数量。原片其他配料与参数不自动当作用户确认事实。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户反馈周五鸡汤缺图与视频截图构图",
+      "facts": "指出第二步没有图片，并要求视频截图处理成方形、不带小红书标识、让菜居中。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户要求制作芦笋褐蘑菇菜谱并回答份量及调味问题",
+      "facts": "确认芦笋250 g＋褐蘑菇10颗（口蘑大小）；保留生抽，不加黑胡椒，焯水不加盐，全菜添加盐1 g。其他定量和时间是试做设定。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户明确要求把本次截图方式写进context",
+      "facts": "将方形、食物居中、去平台标识的视频截图方式沉淀为后续默认规则；保留关键动作及原始素材，补图如实标示为示意。没有将本次两页、45mm图宽或输出分辨率推广为用户固定要求。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户提供白灼大鱿鱼视频，确认份量并更正葱丝葱油",
+      "facts": "周五午饭，鱿鱼约500 g，不垫豆芽；更正为葱丝和葱油，要求重点说明花刀、去内脏和口器。"
+    },
+    {
+      "date": "2026-12-02",
+      "source": "用户提供甜椒炒猪肉视频并指定周五晚餐",
+      "facts": "猪肉半斤（250 g），先分析视频做菜步骤；甜椒数量及调味定量未指定。"
+    }
+  ],
+  "workflow_rules": "docs/recipe-standard.md"
+}

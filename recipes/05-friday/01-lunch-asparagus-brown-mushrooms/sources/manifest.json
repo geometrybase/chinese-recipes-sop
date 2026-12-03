@@ -1,0 +1,131 @@
+{
+  "source_type": "user-provided downloaded video",
+  "original_basename_without_query": "01e8b39e70bc7176010370039c196cb327_4610.mp4",
+  "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/sources/original-video.mp4",
+  "bytes": 10887304,
+  "sha256": "7bfadade0ae507470a96bf6e70594e6ba863ec0e04c97a07803cccd3e59af453",
+  "received_on": "2026-12-02",
+  "note": "Moved without transcoding; removed the identical copy at the weekday directory root. Download URL query omitted from archive name and manifest.",
+  "video": {
+    "duration_seconds_approx": 45.133333,
+    "width": 720,
+    "height": 1278,
+    "fps": 30.0,
+    "audio_streams": 1
+  },
+  "source_frames": [
+    {
+      "path": "images/source-frames/01-wash-mushrooms.png",
+      "timestamp_seconds_approx": 1,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/02-remove-mushroom-stems.png",
+      "timestamp_seconds_approx": 6,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/03-cut-mushrooms-original-chunks.png",
+      "timestamp_seconds_approx": 9,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/04-trim-cut-asparagus.png",
+      "timestamp_seconds_approx": 13,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/05-blanch-asparagus.png",
+      "timestamp_seconds_approx": 17,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/06-fry-mushrooms.png",
+      "timestamp_seconds_approx": 20,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/07-original-pepper-sea-salt.png",
+      "timestamp_seconds_approx": 21,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/08-mushrooms-soft-release-juice.png",
+      "timestamp_seconds_approx": 24,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/09-fry-minced-garlic.png",
+      "timestamp_seconds_approx": 27,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/10-fry-asparagus.png",
+      "timestamp_seconds_approx": 29,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/11-return-mushrooms.png",
+      "timestamp_seconds_approx": 32,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/12-original-light-soy.png",
+      "timestamp_seconds_approx": 33,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/13-final-dish.png",
+      "timestamp_seconds_approx": 41,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/10b-asparagus-before-return.png",
+      "timestamp_seconds_approx": 31,
+      "width": 720,
+      "height": 1278,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification. Clear asparagus state before mushrooms return."
+    }
+  ],
+  "review_method": "Visual review of full-video contact sheets sampled every 1 second; selected full-resolution frames and hard subtitles checked. Local ASR provided no cooking narration."
+}

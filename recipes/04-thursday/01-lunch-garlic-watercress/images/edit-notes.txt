@@ -1,0 +1,41 @@
+Dish: 蒜炒西洋菜 / Garlic Watercress, 250 g main ingredient.
+User-directed recipe change: use garlic, omit ginger and Wei Ji Xian seasoning. Parent agent handles recipe data; image edits only remove clearly visible ginger.
+Sources inspected: source-screenshots/step-01.png, step-02.png, step-03.png.
+Step 1: no unambiguous ginger identified; no AI edit. Complete original photograph bounds x=14, y=96, width=740, height=662; parent can display source with an SVG viewBox.
+Step 2: complete two-photo collage retained. Remove clearly identified yellow ginger slices beside the spatula in the left pan; preserve white garlic. Obscured/ambiguous aromatics in the right pan are not classified as ginger or removed without evidence.
+Step 3: complete food photograph retained. Remove broad yellow/tan-edged ginger, preserve white garlic, greens, dish and juices.
+Generation mode: built-in image_gen__imagegen with local screenshot referenced_image_paths; no CLI/API fallback.
+Evidence status: AI-edited reference photographs, not trial photos of the revised recipe. No photo proves precise grams, cut size, sauce composition, doneness, taste, or safety. Source sauce color remains unchanged; seasoning removal is a textual recipe change, not something reliably inferred or corrected from pixels.
+Generation date: 2026-12-02.
+
+Saved and visually inspected at: 2026-12-02T15:54:41+00:00.
+Output handling: decoded built-in tool PNG data URLs unchanged; no local image editing, resizing, or extra crop.
+Model/version and seed: not exposed by the built-in tool.
+Step 2 output: step-02-garlic-only.png; 1326 x 1187 px; 1883954 bytes.
+Step 2 output SHA-256: 863a63e01fdf1b72536c7832f6822dcaf4060ec9d6f1c3ac7979233edf82d563.
+Step 2 source SHA-256: 588fe266f9496bd07abec8e42f860aed70f53aae3ee659db6e4605d8a34654dc.
+Step 2 corresponding tool cache filename: exec-9a88f1d3-9f89-40b2-b353-4219baa07d0e.png.
+Step 3 output: step-03-garlic-only.png; 1326 x 1186 px; 3073247 bytes.
+Step 3 output SHA-256: a3136461f966cd3c0e9f180edc232c2c489605ba5c5a1318aa0574577c40a54d.
+Step 3 source SHA-256: 2b10a510f8157808162b905264e470cc86badf7428fad522dd936e185f05d80e.
+Step 3 corresponding tool cache filename: exec-b8caf3a9-13d0-43f7-81d2-056042e8b3a2.png.
+Step 2 output inspection: full left/right cooking collage remains, with wok, spatula, hand and watercress intact. Clearly broad ginger slices at the upper-right of the left aromatic pile are gone. White irregular garlic chunks remain. Original decorative header now blank beige; it was retained to avoid further image calls. No Chinese text remains. Right pan contains partly obscured pale/tan aromatic bits that cannot confidently be identified from the source; these were deliberately not removed. No verified absence of every ginger fragment is claimed.
+Step 3 output inspection: prominent lower-left yellow broad ginger and central tan-edged ginger removed. Main upper-left, left-center and center-right white garlic pieces remain; greens, visible plate and brownish juices retain the same general source composition. No screenshot headings/body text or new text. The tool may resynthesize pixels; exact pixel preservation and actual sauce composition are not claimed.
+All outputs retain the original near-square full-photo proportions and have no layout strip crop. One edit call per output; no extra draft generations.
+
+Exact step 2 prompt:
+Use case: precise-object-edit
+Edit target: the supplied screenshot of step 2, a two-photo side-by-side kitchen collage. Return only its COMPLETE original collage rectangle, approximately 740:662 width:height, excluding the exterior white webpage margin, Chinese heading above, and Chinese paragraph below. Preserve BOTH photographs in full, the center divider, existing border/background bands, camera angles, stove, wok, spatula, hand holding watercress, and every visible watercress stem and leaf. Do not crop or rebuild the collage into a different layout or a narrow strip.
+Make ONLY this food edit: in the LEFT photograph, remove the clearly broad, flat YELLOW GINGER SLICES near the upper-right of the aromatic pile, directly beside the spatula's upper-left edge. These ginger slices are flatter, wider, yellow, with tan/brown outer edges; they are distinct from the many irregular small IVORY/CREAM GARLIC chunks. Fill just the removed ginger areas with the existing wok surface and oil so the photo remains natural. Preserve ALL of the irregular white crushed garlic chunks, their shapes and positions, and the amount/appearance of the oil. Do not mistake pale garlic for ginger.
+The RIGHT photo has garlic partly obscured by the watercress and hand. Keep its white garlic pieces and all partly obscured ambiguous aromatic bits unchanged; do not invent ingredient identities or remove major pieces from uncertainty.
+Retain the original ordinary home photo quality and light, not a restyled cooking advertisement. Do not retouch or beautify anything else. Remove the decorative 'HAVE A GOOD TIME' lettering and little decorative marks from the beige top banner, leaving that beige area plain; keep both full photo areas intact.
+No new text, Chinese text, labels, captions, icons, watermarks, or ingredients. This is a minimal ingredient removal on the user's reference image, not a real trial photograph of the revised recipe.
+
+Exact step 3 prompt:
+Use case: precise-object-edit
+Edit target: the supplied screenshot of step 3, a close-up of cooked watercress with garlic and ginger.
+Return ONE standalone COMPLETE original photograph rectangle, approximately 740:662 width:height. Remove only the exterior white screenshot margins, Chinese heading above, and Chinese paragraph below. Preserve the original entire photo field: same watercress leafy stems, same plate edges, same juices, same viewpoint, framing, light, colors, original photo texture and practical home-cooking appearance. Do not crop into the food or make a narrow strip. Do not create a different plated dish or beautify it.
+Remove ONLY the GINGER pieces visibly on top of the greens: the large broad yellow ginger slice with rough tan/brown skin edge at the lower-left/left-center, the tan-edged triangular ginger slice near the center, and any clearly matching yellow flat ginger slice adjacent to them. These are yellow flat slices with fibrous texture and tan skin edges. Fill their small removed regions naturally with the existing neighboring watercress stems/leaves and visible juices.
+Preserve ALL of the original WHITE/IVORY GARLIC pieces, including the large pale clove at upper-left, the plump white chunk at left-center, the cluster of irregular white garlic pieces at upper-center/right, and the small white pieces elsewhere. Keep their exact shapes, locations and natural color as much as possible. Do not remove garlic, turn garlic into leaves, add new garlic, or reinterpret every pale piece as ginger.
+The revised recipe has watercress and garlic with no ginger. Do not add or change sauce, seasoning, other vegetables, garnish or meat. Existing juices remain exactly the same appearance; no attempt to simulate soy-sauce removal through color change.
+No new text, Chinese text, labels, captions, icons, arrows, watermark or UI. This is a local reference-photo edit only, not a claimed trial of the revised quantitative recipe.
