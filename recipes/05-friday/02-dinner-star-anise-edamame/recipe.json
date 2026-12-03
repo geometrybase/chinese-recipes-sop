@@ -2,7 +2,7 @@
   "id": "star-anise-edamame",
   "weekday": "friday",
   "meal": "dinner",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "status": "draft",
   "title_zh": "八角煮毛豆",
   "short_name_zh": "八角煮毛豆",
@@ -160,7 +160,7 @@
       "lines": [
         "Discard spoiled pods and rinse the rest. Hold a pod by the middle. Snip just the narrow tip at each end."
       ],
-      "state": "Both ends are open. The beans inside are whole.",
+      "state": "Both tips have a small flat cut. The beans inside stay whole.",
       "photo": {
         "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/snip.png",
         "width": 650,
@@ -258,20 +258,21 @@
       ],
       "state": "Open the pods and eat the beans inside.",
       "photo": {
-        "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/plated-family-serving.png",
-        "width": 1254,
-        "height": 1254,
+        "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/plate-and-real-snips.png",
+        "width": 984,
+        "height": 480,
         "kind": "ai_illustration",
         "crop": {
           "x": 0,
           "y": 0,
-          "width": 1254,
-          "height": 1254
+          "width": 984,
+          "height": 480
         }
-      }
+      },
+      "photo_width_mm": 76
     }
   ],
-  "image_note": "Steps 1–4 from the video · Step 5 plating: AI illustration / 示意",
+  "image_note": "Step 5: plated serving (left, AI illustration / 示意) · snipped tips (right, video close-up)",
   "seasoning_note": "Total salt handled: 20 g. The 8 g rub is rinsed off and the 12 g pot salt stays mainly in discarded cooking water. The amount eaten was not measured.",
   "recovery_note": "If the center of a bean from a large pod is firm after 8 minutes, boil another minute and check again.",
   "safety_source": {
@@ -279,9 +280,9 @@
     "url": "https://www.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-454/spes-454.html"
   },
   "image": {
-    "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/plated-family-serving.png",
+    "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/plated-snipped-pods.png",
     "kind": "ai_illustration",
-    "alt": "Illustration of the full family batch of drained edamame pods piled on one blue serving plate."
+    "alt": "A family serving of cooked edamame with both tips snipped, drained and heaped on a blue plate."
   },
   "approval": null
 }

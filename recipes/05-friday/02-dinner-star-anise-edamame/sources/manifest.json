@@ -9,7 +9,7 @@
   ],
   "source_fps": 30,
   "origin": "User-supplied cooking video. Burned-in Chinese captions and actions were reviewed.",
-  "edit": "Steps 1–4 use direct square video crops. The plating illustration in step 5 uses the earlier blue-plate reference and the video frame of drained pods.",
+  "edit": "Steps 1–4 use direct square video crops. Step 5 pairs the current plating illustration with a square detail from the unedited cooking video.",
   "frames": [
     {
       "time_seconds": 5.6,
@@ -85,21 +85,19 @@
         "side": 650
       },
       "archived_display_image": "images/drained.png"
+    },
+    {
+      "time_seconds": 31.55,
+      "action": "Drained cooked pods with clipped ends in the tray. The bottle is above the tray and no liquid stream is visible.",
+      "source_frame": "images/source-frames/drained-full-tray.png",
+      "detail_crop_px": {
+        "x": 142,
+        "y": 438,
+        "side": 246
+      }
     }
   ],
   "unused_segment": "The opening preview and the finish from about 31 seconds show the zao lu version. The household method uses the cooling and draining sequence at 26–31 s, then transfers the pods to a serving plate.",
-  "plating_reference": {
-    "step": 5,
-    "kind": "ai_illustration",
-    "display_image": "images/plated-family-serving.png",
-    "input_images": [
-      "images/plated-edamame.png",
-      "images/drained.png"
-    ],
-    "tool": "Built-in image_gen",
-    "prompt": "Precise object edit for a square household recipe-card serving illustration. First image is the edit target: retain the blue ceramic serving plate with thin radial lines and the wooden table, but replace the sparse snack portion with the full family batch. Second image is only the reference for cooked pods, short snipped tips, colour and texture, not for the tray or amount. Show a generous 500 g raw-in-pod batch after cooking and draining, all on ONE ordinary dinner-sized Chinese serving plate (about 24 cm). Many dozens of small plump natural edamame pods, densely overlapping in several layers, visibly heaped high in the center and filled almost to the rim. A pod should be about one fifth of the plate width, with natural variation; do not make giant pods to fill the space. Show the entire plate and a small margin of tabletop at a 40-degree three-quarter angle so the mound has clear height and the plate's full edge is visible. Cooked green, subtle pod fuzz, lightly moist rather than glossy. Simple honest home kitchen photograph style, sharp at small print size. Only in-shell edamame on the plate, no garnish, salt crystals, star anise, chili, loose beans, utensils, brine, pooled water, captions, typography or watermark. 1:1 square, opaque image.",
-    "description": "Illustrates the 500 g in-pod starting batch as a shared plate. The pictured amount is illustrative. For cooking, weigh fresh pods before snipping."
-  },
   "archived_plating_reference": {
     "step": 5,
     "title": "Edamame - Massachusetts",
@@ -114,5 +112,48 @@
     "display_image": "images/plated-edamame.png",
     "edit": "Entire square photo resized to 800 × 800 and converted to PNG. Plating reference only.",
     "use": "Plate reference for the family-serving illustration; shown directly in v0.1.1."
+  },
+  "prior_plating_illustrations": [
+    {
+      "step": 5,
+      "kind": "ai_illustration",
+      "display_image": "images/plated-family-serving.png",
+      "input_images": [
+        "images/plated-edamame.png",
+        "images/drained.png"
+      ],
+      "tool": "Built-in image_gen",
+      "prompt": "Precise object edit for a square household recipe-card serving illustration. First image is the edit target: retain the blue ceramic serving plate with thin radial lines and the wooden table, but replace the sparse snack portion with the full family batch. Second image is only the reference for cooked pods, short snipped tips, colour and texture, not for the tray or amount. Show a generous 500 g raw-in-pod batch after cooking and draining, all on ONE ordinary dinner-sized Chinese serving plate (about 24 cm). Many dozens of small plump natural edamame pods, densely overlapping in several layers, visibly heaped high in the center and filled almost to the rim. A pod should be about one fifth of the plate width, with natural variation; do not make giant pods to fill the space. Show the entire plate and a small margin of tabletop at a 40-degree three-quarter angle so the mound has clear height and the plate's full edge is visible. Cooked green, subtle pod fuzz, lightly moist rather than glossy. Simple honest home kitchen photograph style, sharp at small print size. Only in-shell edamame on the plate, no garnish, salt crystals, star anise, chili, loose beans, utensils, brine, pooled water, captions, typography or watermark. 1:1 square, opaque image.",
+      "description": "Illustrates the 500 g in-pod starting batch as a shared plate. The pictured amount is illustrative. For cooking, weigh fresh pods before snipping."
+    }
+  ],
+  "plating_reference": {
+    "step": 5,
+    "kind": "ai_illustration_and_video_detail",
+    "display_image": "images/plate-and-real-snips.png",
+    "left_panel": {
+      "path": "images/plated-snipped-pods.png",
+      "input_images": [
+        "images/source-frames/drained-full-tray.png"
+      ],
+      "tool": "Built-in image_gen",
+      "prompt": "Edit this food photograph itself. Preserve the cooked edamame from the lower tray area as the photographic subject. The naturally irregular flattened soybean pods in the source (look at the upper left cluster of the tray) are exactly the shape needed: small scissor snips on BOTH tapering ends, slightly angled flattened little cuts just before the first bean bump. Keep the delicate narrowing at both ends of each pod and the recognizable two or three bean bumps in between. Copy the variations of the ACTUAL pods in the photograph, their texture, seams, tiny cut faces and shapes. Put this same ample family heap on a large blue striped ceramic serving plate on a wooden table. The top/front layer should include a couple of broadside pods so both small snips are visible at once. Do not exaggerate the cuts: the cut is only across the thin green tapered shell, much narrower than the body, never a big circular slice through the full pod or seed. Retain their realistically varied green colour, lightly fuzzy skin, and irregular curved silhouettes. Lift out the star anise and chili. Crop out the kitchen bottles and the Chinese caption. Drain and plate, nothing else, no added sauce. Frame an appetizing natural home photo of the entire heaped plate, with a narrow margin around the blue rim, at a slight angle. Square photo for a printed recipe. No graphics, hands, ladle or text.",
+      "description": "Family plating illustration using the tray of cooked pods as the shape reference. Portion is illustrative."
+    },
+    "right_panel": {
+      "source": "images/source-frames/drained-full-tray.png",
+      "time_seconds": 31.55,
+      "crop_px": {
+        "x": 142,
+        "y": 438,
+        "side": 246
+      },
+      "edit": "Direct square crop with proportional resizing."
+    },
+    "assembly": {
+      "panel_size_px": 480,
+      "gap_px": 24,
+      "layout": "Two square panels side by side. The 31.55-second video frame supplies the reference for the scissor cuts."
+    }
   }
 }
