@@ -2,88 +2,62 @@
   "id": "bell-pepper-pork",
   "weekday": "friday",
   "meal": "dinner",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
-  "short_name_zh": "甜椒炒猪肉",
-  "title_zh": "甜椒炒猪肉",
-  "title_en": "Sweet Peppers & Pork",
+  "short_name_zh": "菜椒炒猪肉",
+  "title_zh": "菜椒炒猪肉",
+  "title_en": "Bell Peppers & Pork",
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
-  "serving_note": "One shared dish with rice and other dishes. User specified pork 250 g and sweet peppers 250 g after removing stalks and seeds.",
-  "equipment": "Gas stove; wide 28–30 cm pan; spatula; knife; separate raw-meat board; mixing bowl; clean plate for cooked pork; refrigerator; scale; ml measure; timer. Fine-tip food probe recommended for thin slices. Pan, probe, fridge temperature and measuring-tool precision have not been confirmed.",
-  "heat_guide": "MEDIUM to warm oil and fry garlic; MEDIUM-HIGH for pork and peppers. Keep the flame under the pan. Reduce heat if garlic darkens or sauce begins to stick; oil must not smoke.",
+  "serving_note": "One shared dish with rice and other dishes. User specified pork 250 g and bell peppers 250 g after removing stalks/seeds. This version uses the new 52.93-second video.",
+  "equipment": "Gas stove; wide 28–30 cm pan; spatula; sharp knife; stable chopping boards for meat and vegetables; damp cloth under board; bowl and cover; clean plate; refrigerator; scale; ml measure; timer. Fine-tip food probe recommended. Pan type, probe availability and scale precision remain unconfirmed.",
+  "heat_guide": "MEDIUM-HIGH for dry-frying peppers and stir-frying pork. Put peppers in before heating a dry pan; do not overheat an empty non-stick pan. MEDIUM when adding oil, garlic and seasonings. Keep the flame under the pan. Reduce heat if the pan smokes, garlic browns fast or the coating catches.",
   "assumptions": [
-    "User confirmed Friday dinner, pork 250 g, sweet peppers 250 g net after removing stalks/seeds, no pepper powder, and following the analyzed video sequence.",
-    "Use boneless lean pork, such as pork loin, weighed after trimming. Cut across the grain into 3 mm slices. This cut and weighing convention are trial choices; the source only specifies lean pork. Use non-spicy sweet bell peppers; red/yellow/green mix is a visual reference, not a required color ratio.",
-    "Added salt 1 g total, oyster sauce 12 g, light soy 5 ml, starch 5 g, garlic 8 g and oil 15 ml are untested trial amounts. Salt 1 g was selected for this recipe, not transferred as a user instruction from another dish. Soy and oyster sauces add salt; unknown brands prevent a total salt calculation.",
-    "Weigh salt 1 g total, then divide into two equal portions, targeting 0.5 g each; this does not claim each half was accurately weighed on the home scale. The home salt spoon is only approximately 1 g, uncalibrated; no exact spoon conversion is printed. Scale resolution is unknown.",
-    "Split oyster sauce 6 g + 6 g, garlic 4 g + 4 g, oil 10 ml + 5 ml. Starch is only in the marinade; no separate finishing slurry, sugar, cooking wine, ginger, chili or pepper powder is added.",
-    "Covered refrigeration for 10 min at 4°C or below, warm oil about 30 sec, garlic about 20 sec, pork about 3 min, peppers about 3 min, salt toss 15 sec and final toss 30 sec are working targets. Video positions are not cooking durations. Check cooking states and extend when necessary.",
-    "Pork must be cooked before transfer, as in the source. Use a clean plate, retaining cooked meat juices. Peppers and second garlic enter together; salt follows once peppers soften; cooked pork then returns with the remaining oyster sauce.",
-    "Cooking oil type, exact starch type, allergies, refrigerator performance and probe availability remain unconfirmed. No family trial has occurred.",
-    "Prep/marinade image is an AI illustration because the source does not show that action. Four other display images are square AI edits of corresponding user-video frames; original video and full frames are preserved. Photos cannot prove weights, food safety or trial success."
+    "User confirmed Friday dinner, pork 250 g, peppers 250 g net, the NEW video as source, explicit knife instructions, possible absence of pork fat, no cooking wine, and no dark soy; use available light soy. Prior no-pepper-powder instruction remains.",
+    "Lean version: weigh 250 g after removing bone, tough membrane and large separate fat. No extra fat is required. Oil 15 ml in the pan replaces the video fat-rendering stage. The original video uses a lean loin portion plus a separate fatty portion; this print version deliberately does not require rendered pork fat.",
+    "Pork 2–3 mm thick across the grain; pepper walls in 2 cm strips, then parallel diagonal cuts about 45 degrees across the strips every 2–3 cm. Knife stays upright relative to the board. These dimensions, grain identification and claw-grip teaching are assistant-added details, not measurements or spoken technique from the video.",
+    "Light soy 15 ml total (10 ml marinade + 5 ml finish), starch 5 g, oil 20 ml total (5 ml marinade last + 15 ml pan), garlic 8 g, salt 1 g and sugar 2 g are untested household trial quantities. Undefined video spoonfuls were not converted into grams/ml. Light soy adjustment is not claimed to be an exact substitution for dark soy. Colour will be lighter.",
+    "The new source explicitly marinates 15 min after adding oil last. Covered refrigeration at 4°C or below is the household handling condition, not shown in the video. Cutting peppers during this interval keeps the source sequence; complete 15 min before frying pork.",
+    "About 4 min dry-frying peppers, 10 sec swirling pan oil, about 90 sec separating pork, 20 sec garlic, 15 sec seasoning and about 60 sec final mixing are trial targets. Start points and observable conditions are printed; video edit durations are not cooking durations.",
+    "Unlike the old recipe, this source dry-fries peppers FIRST, removes peppers, then cooks pork, garlic and seasonings, then returns peppers. Pork stays in the pan throughout the later stages. No oyster sauce, black pepper, wine, dark soy, separate fat, water slurry or chilli is added.",
+    "Oil type, exact starch type, kitchen measuring precision, refrigerator temperature, allergies and probe availability remain unconfirmed. Scale/spoon calibration has not been established. This recipe has not been trialled.",
+    "Eight square images are AI edits of matching NEW video frames. Source video and 19 full frames are retained, along with earlier source assets. Edited images demonstrate stages and cannot verify amounts, doneness or trial success."
   ],
   "ingredients": [
     {
       "id": "pork",
-      "name": "Lean pork (boneless, trimmed)",
+      "name": "Lean pork (trimmed, boneless)",
+      "print_label": "Lean pork (trimmed)",
       "quantity": 250,
       "unit": "g",
       "kind": "fresh",
-      "prep": "Weigh trimmed boneless meat; pat dry. Slice across the grain, 3 mm thick."
+      "prep": "Remove tough membrane and large separate fat; weigh 250 g. Pat dry; cut across grain into 2–3 mm slices."
     },
     {
       "id": "peppers",
-      "name": "Sweet peppers (net)",
+      "name": "Bell peppers (net)",
       "quantity": 250,
       "unit": "g",
       "kind": "fresh",
-      "prep": "Wash, remove stalks and seeds, then weigh 250 g. Drain; cut 1 cm wide strips."
+      "prep": "Wash; remove stems, seeds and white ribs; weigh 250 g net. Dry, flatten and cut diamond pieces."
     },
     {
       "id": "garlic",
-      "name": "Garlic (4 g + 4 g)",
+      "name": "Garlic (peeled)",
       "quantity": 8,
       "unit": "g",
       "kind": "pantry",
       "pantry_id": "garlic",
-      "prep": "Peel, mince and split into 4 g for pork and 4 g for peppers."
-    },
-    {
-      "id": "oil",
-      "name": "Oil (10 ml + 5 ml)",
-      "quantity": 15,
-      "unit": "ml",
-      "kind": "pantry",
-      "pantry_id": "cooking_oil",
-      "prep": "10 ml for pork; 5 ml for peppers."
-    },
-    {
-      "id": "salt",
-      "name": "Salt (split equally)",
-      "quantity": 1,
-      "unit": "g",
-      "kind": "pantry",
-      "pantry_id": "salt",
-      "prep": "Weigh 1 g TOTAL. Divide into two equal portions, target 0.5 g each. First half for marinade, second half for cooked peppers."
+      "prep": "Mince. Add after pork changes colour."
     },
     {
       "id": "light_soy",
-      "name": "Light soy sauce",
-      "quantity": 5,
+      "name": "Light soy (10 + 5 ml)",
+      "quantity": 15,
       "unit": "ml",
       "kind": "pantry",
       "pantry_id": "light_soy_sauce",
-      "prep": "All in marinade."
-    },
-    {
-      "id": "oyster_sauce",
-      "name": "Oyster sauce (6 g + 6 g)",
-      "quantity": 12,
-      "unit": "g",
-      "kind": "pantry",
-      "pantry_id": "oyster_sauce",
-      "prep": "6 g in marinade; 6 g in final toss."
+      "prep": "10 ml in marinade; 5 ml after garlic. No dark soy."
     },
     {
       "id": "starch",
@@ -92,140 +66,159 @@
       "unit": "g",
       "kind": "pantry",
       "pantry_id": "starch",
-      "prep": "All in marinade."
+      "prep": "All in marinade, before oil."
+    },
+    {
+      "id": "oil",
+      "name": "Oil (5 + 15 ml)",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "5 ml last in marinade; 15 ml in pan instead of rendering fat. No oil for dry-frying peppers."
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "All added after garlic. Weigh in grams; no spoon conversion."
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar",
+      "prep": "All added with salt and the final soy."
     }
   ],
   "prep_steps": [
     {
-      "seconds": 480,
-      "action": "Wash sweet peppers, remove stalks/seeds, weigh 250 g net and drain. Cut 1 cm wide strips. Pat dry trimmed boneless pork 250 g; slice across the grain 3 mm thick on a separate raw-meat board. Mince peeled garlic 8 g and split into 4 g + 4 g. Measure oil 10 ml + 5 ml, oyster sauce 6 g + 6 g, soy 5 ml and starch 5 g. Weigh salt 1 g total and divide into two equal portions. Keep raw pork and utensils separate from ready-to-eat food; wash hands and utensils after handling raw meat. No pepper powder."
+      "seconds": 300,
+      "action": "Stabilise the chopping board on a damp cloth. Pat pork dry, remove tough membrane and large separate fat, and weigh 250 g boneless lean meat. Find its long muscle lines. Lay the meat on a stable flat side; cut across the grain. Grip the knife firmly; curl the other fingertips and thumb in, with knuckles guiding the blade. Keep the blade upright and slide forward and down through the meat; move the claw hand back 2–3 mm for each evenly thin slice. Cut a large piece into manageable blocks first. Put pork in a bowl. Wash hands, board and knife after handling raw pork."
     }
   ],
   "steps": [
     {
-      "title": "Mix and chill pork",
+      "title": "Mix marinade; oil last; chill",
       "heat": "off",
-      "seconds": 600,
-      "timer_start": "All marinade ingredients are mixed into pork and the covered bowl is put in the refrigerator.",
-      "action": "Mix pork 250 g with the first half of salt (target 0.5 g), oyster sauce 6 g, light soy sauce 5 ml and starch 5 g. Cover and refrigerate at 4°C or below for 10 min. No pepper powder.",
-      "cue": "Slices evenly coated; pork kept cold until cooking.",
+      "seconds": 900,
+      "timer_start": "Covered bowl is placed in the refrigerator after oil has been mixed in.",
+      "action": "Mix pork 250 g with light soy 10 ml and starch 5 g until evenly coated. Add oil 5 ml LAST and mix again. Cover and refrigerate at 4°C or below for 15 min. While it chills, cut peppers and garlic in the next step. Keep pork cold and complete the 15 min before frying it. No cooking wine, dark soy or pepper powder.",
+      "cue": "Thin even coating; slices separate; pork kept cold.",
       "uses": [
         {
           "ingredient_id": "pork",
           "quantity": 250
         },
         {
-          "ingredient_id": "salt",
-          "quantity": 0.5
-        },
-        {
-          "ingredient_id": "oyster_sauce",
-          "quantity": 6
-        },
-        {
           "ingredient_id": "light_soy",
-          "quantity": 5
+          "quantity": 10
         },
         {
           "ingredient_id": "starch",
           "quantity": 5
-        }
-      ]
-    },
-    {
-      "title": "Warm oil and fry first garlic",
-      "heat": "medium",
-      "seconds": 50,
-      "timer_start": "Heat is switched on under the pan containing oil.",
-      "action": "Put oil 10 ml in the cool pan. Heat on MEDIUM about 30 sec until oil flows easily without smoke. Add garlic 4 g and stir about 20 sec from adding garlic, until pale gold; immediately add the pork in the next step.",
-      "cue": "Garlic fragrant and only pale gold, not brown.",
-      "uses": [
-        {
-          "ingredient_id": "oil",
-          "quantity": 10
         },
-        {
-          "ingredient_id": "garlic",
-          "quantity": 4
-        }
-      ]
-    },
-    {
-      "title": "Cook pork and take out",
-      "heat": "medium-high",
-      "seconds": 180,
-      "timer_start": "All marinated pork is in the pan.",
-      "action": "Add all marinated pork, including its coating. Separate slices and stir-fry on MEDIUM-HIGH about 3 min. Before removing, check the thickest slices: with a clean fine-tip probe, the centre must reach 75°C for 30 sec. Without a probe, cut the thickest pieces: hot and steaming inside, no pink flesh, clear juices. If underdone, cook 30 sec more and recheck. Transfer cooked pork and juices to a CLEAN plate, not the raw-meat bowl. Continue straight to peppers.",
-      "cue": "Pork cooked through before transfer; no raw slices remain.",
-      "uses": []
-    },
-    {
-      "title": "Fry peppers and second garlic",
-      "heat": "medium-high",
-      "seconds": 180,
-      "timer_start": "All peppers and second portion of garlic are added.",
-      "action": "Add remaining oil 5 ml, sweet pepper strips 250 g and remaining garlic 4 g to the same pan. Stir-fry on MEDIUM-HIGH about 3 min from adding peppers; keep turning. Lower heat if garlic darkens. If peppers are still firm, fry another 30 sec and recheck.",
-      "cue": "Pepper strips bend easily, keep their shape and have no hard raw centre.",
-      "uses": [
         {
           "ingredient_id": "oil",
           "quantity": 5
-        },
+        }
+      ]
+    },
+    {
+      "title": "Cut peppers into diamonds; mince garlic",
+      "heat": "off",
+      "seconds": 300,
+      "timer_start": "Start washing the peppers while pork chills.",
+      "action": "On a clean board, wash peppers and halve lengthwise. Cut away stalks, seed core and white ribs. Weigh 250 g net and dry well. Cut the walls into broad panels and lay skin-side down, pressing flat. Cut lengthwise into 2 cm-wide strips. Turn each strip so the cut line runs diagonally about 45 degrees across it; make parallel cuts 2–3 cm apart to form diamond pieces. Keep the blade upright and fingertips/thumb tucked in a claw behind the edge. Peel and mince garlic 8 g. Measure the remaining soy 5 ml, oil 15 ml, salt 1 g and sugar 2 g.",
+      "cue": "Even diamond pieces with dry surfaces; garlic and measured seasoning ready.",
+      "uses": []
+    },
+    {
+      "title": "Dry-fry peppers and remove",
+      "heat": "medium-high",
+      "seconds": 240,
+      "timer_start": "Peppers are in the dry pan and the heat is switched on.",
+      "action": "Put peppers 250 g in a dry pan; add NO oil. Switch to MEDIUM-HIGH and cook about 4 min, turning every 20–30 sec. Stop when the skins have light browned blisters and the pieces bend but retain a little bite. Lower heat if they blacken or the pan smokes. If still hard, cook 30 sec more and recheck. Transfer all peppers to a clean plate.",
+      "cue": "Peppers lightly blistered and softened; pan emptied for pork.",
+      "uses": [
         {
           "ingredient_id": "peppers",
           "quantity": 250
-        },
+        }
+      ]
+    },
+    {
+      "title": "Oil instead of fat; fry pork",
+      "heat": "medium-high",
+      "seconds": 100,
+      "timer_start": "Oil is added to the pan; pork timing starts when all pork is added.",
+      "action": "Turn to MEDIUM. Add oil 15 ml to the same pan; swirl for 10 sec, without smoke. This lean version skips rendering fat. Add all chilled marinated pork and its coating after completing 15 min refrigeration. Spread and separate slices; turn to MEDIUM-HIGH and stir about 90 sec from all pork added, until the surfaces lose their raw pink look. Keep pork in the pan and continue immediately. Final doneness is checked after peppers return.",
+      "cue": "Slices separated and surfaces opaque; continue cooking immediately.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Garlic, then salt, sugar and soy",
+      "heat": "medium",
+      "seconds": 35,
+      "timer_start": "Garlic is added to the pork; seasoning timing starts when all three seasonings are added.",
+      "action": "Turn to MEDIUM. Add garlic 8 g to the pork and stir 20 sec until fragrant. Then add salt 1 g, sugar 2 g and remaining light soy 5 ml. Toss for 15 sec from all three added. Lower heat if garlic or coating begins to brown too fast; continue immediately to returning peppers.",
+      "cue": "Garlic fragrant; seasonings evenly mixed with pork.",
+      "uses": [
         {
           "ingredient_id": "garlic",
-          "quantity": 4
-        }
-      ]
-    },
-    {
-      "title": "Salt the softened peppers",
-      "heat": "medium-high",
-      "seconds": 15,
-      "timer_start": "The remaining salt is added to softened peppers.",
-      "action": "Add the second half of the measured salt (target 0.5 g). Toss for 15 sec. Do not add another full spoon.",
-      "cue": "Salt evenly mixed through peppers.",
-      "uses": [
+          "quantity": 8
+        },
         {
           "ingredient_id": "salt",
-          "quantity": 0.5
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "light_soy",
+          "quantity": 5
         }
       ]
     },
     {
-      "title": "Return pork, finish and serve",
+      "title": "Return peppers; finish and check pork",
       "heat": "medium-high",
-      "seconds": 30,
-      "timer_start": "Cooked pork, its juices and remaining oyster sauce are all back in the pan.",
-      "action": "Return cooked pork and all plate juices. Add remaining oyster sauce 6 g and toss about 30 sec from all added. Everything should be hot, lightly glossy and evenly mixed. If not hot throughout, keep turning for another 30 sec and recheck. Turn heat off and serve; cool the child’s portion.",
-      "cue": "Cooked pork and softened peppers lightly coated with sauce, served hot.",
-      "uses": [
-        {
-          "ingredient_id": "oyster_sauce",
-          "quantity": 6
-        }
-      ]
+      "seconds": 60,
+      "timer_start": "All cooked peppers are returned to the pork.",
+      "action": "Return all dry-fried peppers. Turn to MEDIUM-HIGH and toss about 60 sec from all peppers added. Check the thickest pork slices with a clean fine-tip probe: centre at least 75°C for 30 sec. Without a probe, cut open the thickest slices: steaming hot inside, no pink flesh, clear juices; colour alone cannot verify doneness under soy sauce. If underdone, keep stirring and cook another 30 sec, then recheck. Peppers should be hot throughout, lightly blistered and still holding their shape. Turn off the heat and plate as soon as cooked. Cool the child’s portion.",
+      "cue": "Pork cooked through; peppers hot and tender-crisp; serve immediately.",
+      "uses": []
     }
   ],
-  "seasoning_note": "Salt TOTAL 1 g: half in marinade, half on softened peppers. Oyster sauce TOTAL 12 g: 6 g in marinade, 6 g after returning pork. Light soy 5 ml and starch 5 g only in marinade. No pepper powder. Soy and oyster sauce contain additional salt. These measured amounts need a household taste trial.",
-  "recovery_note": "Do not remove pork until cooked through. If underdone, cook 30 sec more and recheck. Peppers still firm: fry another 30 sec and recheck before salting. Garlic browning too fast or sauce starting to stick: lower heat and keep stirring. Final mix not hot throughout: toss another 30 sec and check. Timing alone is not a doneness check.",
+  "seasoning_note": "Light soy TOTAL 15 ml: 10 ml marinade + 5 ml after garlic. Oil TOTAL 20 ml: 5 ml marinade LAST + 15 ml pan for lean pork. Starch 5 g in marinade. Salt 1 g, sugar 2 g and garlic 8 g added while frying. No wine, dark soy, pepper powder or oyster sauce. All seasoning quantities are trial targets; soy adds salt.",
+  "recovery_note": "Dry-fried peppers still hard: extend 30 sec and check; reduce heat if blackening. Oil or pan smoking: lower heat and wait until smoking stops before adding meat. Separate pork slices promptly; do not leave them in clumps. If coating or garlic catches, lower heat and stir continuously. At the final check, underdone pork needs another 30 sec and rechecking; time and surface colour alone are not proof. Serve once cooked to avoid overcooking lean meat.",
   "safety_source": {
     "title": "Hong Kong CFS Safe Kitchen — Cooking and reheating",
     "url": "https://www.cfs.gov.hk/english/trade_zone/safe_kitchen/Cooking_and_reheating.html"
   },
   "image": {
-    "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v1/final-plated.png",
+    "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v2/08-final-plated.png",
     "kind": "edited_photo",
-    "alt": "Square AI-edited source-video finished dish: cooked pork slices with red, yellow and green sweet peppers. Not a household trial photo."
+    "alt": "AI-edited finished-dish frame from the new video: lean pork slices and red, yellow and green bell pepper diamonds in a golden pan. Not a household trial photo."
   },
-  "image_note": "Prep: AI illustration · Video images: AI-edited / 示意",
+  "image_note": "Video photos: AI-edited / 示意 · Knife guides: diagrams",
   "visual_layout": "rows",
   "visual_photo_width_mm": 54,
   "visual_page_sizes": [
     2,
+    3,
     2
   ],
   "show_prep_note": false,
@@ -233,47 +226,52 @@
   "visual_cards": [
     {
       "source_keys": [
-        "prep:1",
-        "step:1"
+        "prep:1"
       ],
-      "title": "CUT & MARINATE",
-      "timing": "PORK 3 mm · PEPPERS 1 cm\nCHILL 10 MIN · NO PEPPER POWDER",
+      "title": "SLICE THE PORK",
+      "timing": "ACROSS THE GRAIN · 2–3 mm",
       "lines": [
-        "Wash peppers; remove stalks/seeds. Weigh 250 g; drain and cut into strips.",
-        "Pat pork dry; slice across the grain. Mince garlic. Weigh salt 1 g; divide into two equal halves.",
-        "Mix pork + HALF the salt + oyster sauce 6 g + soy 5 ml + starch 5 g.",
-        "Cover; chill at 4°C or below for 10 min from mixing. Keep raw-meat tools separate; wash hands."
+        "Put a damp cloth under the board. Pat cold pork dry; trim tough membrane and large fat; weigh 250 g.",
+        "Find the long muscle lines. Lay meat flat; slice ACROSS those lines. Divide a large piece into smaller blocks first.",
+        "Grip knife firmly. Curl the other fingertips AND thumb in. Let knuckles guide the blade; keep fingers behind its edge.",
+        "Blade upright: slide forward and down through meat. Move the claw back 2–3 mm each cut. Keep slices equally thin.",
+        "Put slices in a bowl. Wash hands, board and knife before preparing peppers."
       ],
-      "state": "Pork evenly coated. Prep image: AI illustration.",
+      "state": "Thin slices. This version needs no separate pork fat.",
       "photo": {
-        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v1/prep-marinade.png",
+        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v2/01-slice-pork.png",
         "width": 1254,
         "height": 1254,
-        "kind": "ai_illustration",
+        "kind": "edited_photo",
         "crop": {
           "x": 0,
           "y": 0,
           "width": 1254,
           "height": 1254
         }
+      },
+      "diagram": {
+        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/cut-guides-v2/pork.png",
+        "width": 1120,
+        "height": 320,
+        "alt": "Assistant-added top-view knife guide, not to scale: cut perpendicular to the pork muscle grain"
       }
     },
     {
       "source_keys": [
-        "step:2",
-        "step:3"
+        "step:1"
       ],
-      "title": "FRY PORK → TAKE OUT",
-      "timing": "OIL 10 ml + GARLIC 4 g\nMED-HIGH · PORK ABOUT 3 MIN",
+      "title": "MARINATE · OIL LAST",
+      "timing": "SOY 10 ml + STARCH 5 g → OIL 5 ml\nREFRIGERATE 15 MIN",
       "lines": [
-        "MEDIUM: warm oil 30 sec; no smoke. Add garlic; stir 20 sec, until pale gold.",
-        "Add pork; separate slices. MED-HIGH: stir 3 min from all pork added.",
-        "Check thickest slices: centre 75°C for 30 sec with probe. No probe: cut open; steaming inside, no pink, clear juices.",
-        "Underdone? Cook 30 sec more; recheck. Move cooked pork AND juices to a CLEAN plate."
+        "Mix pork with soy and starch until evenly coated. Add oil LAST; mix again.",
+        "Cover; refrigerate at 4°C or below. Start 15 min when the bowl goes in.",
+        "While it chills, prepare Step 3. Complete 15 min before frying pork; keep it cold until then.",
+        "No cooking wine, dark soy or pepper powder."
       ],
-      "state": "Pork cooked through before taking out.",
+      "state": "Pork evenly coated; no dry starch.",
       "photo": {
-        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v1/fry-pork.png",
+        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v2/03-marinade-oil.png",
         "width": 1254,
         "height": 1254,
         "kind": "edited_photo",
@@ -287,19 +285,103 @@
     },
     {
       "source_keys": [
-        "step:4",
+        "step:2"
+      ],
+      "title": "CUT PEPPER DIAMONDS",
+      "timing": "250 g NET · PIECES ABOUT 2–3 cm",
+      "lines": [
+        "Wash; halve lengthwise. Remove stalks, seed core and white ribs. Weigh 250 g; dry well.",
+        "Lay pepper walls flat, skin DOWN. Cut lengthwise into strips about 2 cm wide.",
+        "Turn each strip diagonally under the knife. Make parallel cuts about 45° across it, 2–3 cm apart, to form diamonds.",
+        "Keep blade UPRIGHT to the board; curl fingers and thumb in. The diagonal angle is seen from ABOVE.",
+        "Peel and mince garlic 8 g. Measure remaining soy 5 ml, oil 15 ml, salt 1 g and sugar 2 g."
+      ],
+      "state": "Dry, even pepper pieces; garlic and seasoning ready.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v2/02-cut-peppers.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "diagram": {
+        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/cut-guides-v2/peppers.png",
+        "width": 1120,
+        "height": 320,
+        "alt": "Assistant-added top-view knife guide, not to scale: parallel 45-degree cuts across flattened pepper strips; blade remains upright"
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "DRY-FRY PEPPERS → OUT",
+      "timing": "NO OIL · MED-HIGH · ABOUT 4 MIN",
+      "lines": [
+        "Put peppers in a dry pan, then turn heat on. Start 4 min; turn every 20–30 sec.",
+        "Look for lightly browned blisters; pieces should bend but keep a little bite.",
+        "Still hard? Cook 30 sec more; check. Blackening or smoke? Lower heat.",
+        "Move ALL peppers to a clean plate."
+      ],
+      "state": "Light blisters; peppers softened.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v2/04-dry-fry-peppers.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "FRY THE LEAN PORK",
+      "timing": "OIL 15 ml · NO FAT TO RENDER\nMED-HIGH · PORK ABOUT 90 SEC",
+      "lines": [
+        "Same pan, MEDIUM: add oil; swirl 10 sec. Oil must not smoke.",
+        "After the full 15 min chill, add pork and ALL its coating. Spread and separate slices.",
+        "MED-HIGH: stir about 90 sec from all pork added, until surfaces lose their raw pink look.",
+        "Keep pork IN the pan; continue immediately. Final doneness check is in Step 7."
+      ],
+      "state": "Slices separated; surfaces opaque.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v2/05-fry-pork.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
         "step:5"
       ],
-      "title": "FRY PEPPERS → SALT",
-      "timing": "OIL 5 ml + GARLIC 4 g\nMED-HIGH · ABOUT 3 MIN",
+      "title": "GARLIC → SEASON",
+      "timing": "GARLIC 8 g · MEDIUM · 20 SEC\nSALT 1 g + SUGAR 2 g + SOY 5 ml",
       "lines": [
-        "Same pan: add oil, peppers and remaining garlic together. Start 3 min; keep turning. Lower heat if garlic darkens.",
-        "Peppers should bend easily. Still firm? Fry 30 sec more; check.",
-        "Add the OTHER HALF of the salt. Toss 15 sec from adding."
+        "Add garlic to pork; stir 20 sec from adding, until fragrant.",
+        "Then add salt, sugar and the remaining soy. Toss 15 sec from all three added.",
+        "Lower heat if garlic or coating catches. Continue straight to Step 7."
       ],
-      "state": "Peppers softened, still holding their shape.",
+      "state": "Garlic fragrant; seasoning evenly mixed.",
       "photo": {
-        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v1/fry-peppers.png",
+        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v2/06-add-garlic.png",
         "width": 1254,
         "height": 1254,
         "kind": "edited_photo",
@@ -315,16 +397,18 @@
       "source_keys": [
         "step:6"
       ],
-      "title": "RETURN PORK & SERVE",
-      "timing": "OYSTER SAUCE 6 g\nMED-HIGH · 30 SEC",
+      "title": "RETURN PEPPERS & FINISH",
+      "timing": "MED-HIGH · ABOUT 60 SEC\nPORK CENTRE: 75°C FOR 30 SEC",
       "lines": [
-        "Return cooked pork AND its juices. Add oyster sauce.",
-        "Toss 30 sec from all added, until evenly coated and hot throughout. Not hot? Toss 30 sec more; check.",
-        "Heat OFF. Plate; cool the child’s portion."
+        "Return all peppers. Toss 60 sec from adding, until evenly mixed and hot throughout.",
+        "Probe: check thickest pork slices with a clean fine-tip probe; centre at least 75°C for 30 sec.",
+        "No probe: cut thickest slices open. Check steaming hot inside, no pink flesh and clear juices. Soy colour can hide pinkness.",
+        "Underdone? Stir and cook 30 sec more; recheck. Turn heat OFF once cooked; plate promptly.",
+        "Peppers keep their shape and a little bite. Cool the child’s portion."
       ],
-      "state": "Pork and peppers glossy, mixed and hot.",
+      "state": "Cooked-through pork and hot, tender-crisp peppers.",
       "photo": {
-        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v1/toss-together.png",
+        "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v2/07-return-peppers.png",
         "width": 1254,
         "height": 1254,
         "kind": "edited_photo",
@@ -338,7 +422,7 @@
     }
   ],
   "final_photo": {
-    "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v1/final-plated.png",
+    "path": "recipes/05-friday/02-dinner-bell-pepper-pork/images/square-v2/08-final-plated.png",
     "width": 1254,
     "height": 1254,
     "kind": "edited_photo",
@@ -349,5 +433,5 @@
       "height": 1254
     }
   },
-  "final_state": "Cooked pork with soft, colorful sweet pepper strips. Light sauce coating; no pepper powder."
+  "final_state": "Thin pork slices with lightly blistered bell pepper diamonds. Glossy, hot and ready to serve."
 }

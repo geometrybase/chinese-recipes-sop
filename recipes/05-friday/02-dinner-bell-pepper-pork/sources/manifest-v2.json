@@ -1,0 +1,158 @@
+{
+  "original_filename": "01e5deefac382fef010377038deed99638_258.mp4",
+  "archived_path": "recipes/05-friday/02-dinner-bell-pepper-pork/sources/original-video-v2.mp4",
+  "sha256": "ca695d5391d76c0da7c79cac510fa7967e25a92dd19565bf1edfbf677b59a573",
+  "bytes": 11118333,
+  "duration_seconds": 52.933333,
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "audio_streams": 1,
+  "video_path": "original-video-v2.mp4",
+  "role": "Current recipe v0.2.0 primary source; supersedes the earlier video for cooking order",
+  "author_visible": "小鹿多吃点 / XIAOLU · VLOG",
+  "platform_url": null,
+  "review_method": "Full 52.93-second timeline reviewed using 106 frames at 0.5-second intervals; key captions examined at full size; local ASR cross-checked against captions. Review contact sheets are temporary, not archived recipe pages.",
+  "source_frames": [
+    {
+      "time_seconds": 8.0,
+      "path": "images/source-frames-v2/00-ingredients.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "23a1b3f60be0f346c099a3ca9504ac2572e292c2ef8d1eee52e032b45b33ffc1"
+    },
+    {
+      "time_seconds": 10.5,
+      "path": "images/source-frames-v2/01-slice-pork.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "4db8caa43cd167a4c22dc9c84f315fcf96e69d2bff1d9a912c9b479c5ec52fec"
+    },
+    {
+      "time_seconds": 16.5,
+      "path": "images/source-frames-v2/02-add-marinade.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "24fe02a1460afc28092b526b94b1bb8b8cda2ccc5de752274700c0f6bd17e6ee"
+    },
+    {
+      "time_seconds": 19.0,
+      "path": "images/source-frames-v2/03-add-oil-last.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "96c3382a0e9ef0b6266174c933c27e3498ad1cf4600820a8b043475a0aae6e27"
+    },
+    {
+      "time_seconds": 21.0,
+      "path": "images/source-frames-v2/04-mix-marinated-pork.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "ce46c9604ca9f6c32d8ada39c16ef1622c99138bdd552e77e76a3e8b4c96f57b"
+    },
+    {
+      "time_seconds": 24.0,
+      "path": "images/source-frames-v2/05-cut-pepper.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "066db3d5b7ad1d62af9082ce055e2cf0605928a7afa0f4af369fadc14a7833b5"
+    },
+    {
+      "time_seconds": 24.5,
+      "path": "images/source-frames-v2/06-cut-peppers-ready.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "aa049c12ec121b0af6189ab30b4105f02f0faa876261c84b67bd24fc15916fba"
+    },
+    {
+      "time_seconds": 28.5,
+      "path": "images/source-frames-v2/07-dry-fry-peppers.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "a483616470f6c00342992584495024b54e114e1a79bab63446b248deded4f775"
+    },
+    {
+      "time_seconds": 30.0,
+      "path": "images/source-frames-v2/08-remove-peppers.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "f9c81b62e8894e083049a1f898d700d3164645123e86bf860d6672e747aa2781"
+    },
+    {
+      "time_seconds": 34.0,
+      "path": "images/source-frames-v2/09-render-fat-original.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "58049cabe57cd913d2561477f8a49231341aefb27d320e3e51fb50197af72c32"
+    },
+    {
+      "time_seconds": 35.0,
+      "path": "images/source-frames-v2/10-add-pork.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "e856e8484bd6b90a29a927f025ced1abc2f501e8d4d39ff4b48905c092b58c23"
+    },
+    {
+      "time_seconds": 37.0,
+      "path": "images/source-frames-v2/11-fry-pork.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "4933b1529643bea29cc3838986cc1bd8c3096060a90c2ebf46abadd60969c541"
+    },
+    {
+      "time_seconds": 38.5,
+      "path": "images/source-frames-v2/12-add-garlic.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "ca5a75b2f02d7b91a2430705af1518b0405b2565b3485e94c148480a7c1b9856"
+    },
+    {
+      "time_seconds": 40.5,
+      "path": "images/source-frames-v2/13-add-salt.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "153a1c8caebe2be06cc9649a86d5ac3617343b2265590afa5ee6e9db314e16d0"
+    },
+    {
+      "time_seconds": 41.0,
+      "path": "images/source-frames-v2/14-add-sugar.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "9edb261b8917be3ea831552a94fce724e2b17a01f5e66c18a1d451529ac6140b"
+    },
+    {
+      "time_seconds": 42.5,
+      "path": "images/source-frames-v2/15-add-final-soy.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "7dae7eefd3fea8d3e38bbd94d3be4fbcb19cc6b1a70c9c5f690b9abccc7cc8ee"
+    },
+    {
+      "time_seconds": 44.0,
+      "path": "images/source-frames-v2/16-return-peppers.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "2589d337f81b63dd58ef6cf4e96a557b059126ab065dd6094c6389b40b772534"
+    },
+    {
+      "time_seconds": 46.5,
+      "path": "images/source-frames-v2/17-final-toss.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "2fe449f218a829e5ac1fa13bfeb748ad7938e39c4b77e8326a2fc8203c2e772e"
+    },
+    {
+      "time_seconds": 51.0,
+      "path": "images/source-frames-v2/18-final-plated.png",
+      "width": 720,
+      "height": 1280,
+      "sha256": "e8ae4e317643f25d5ece5d85946d1dad6e41bfc974718b1da1224a2680f8edee"
+    }
+  ],
+  "household_changes": [
+    "No cooking wine",
+    "No dark soy; user requests adjustment using available light soy",
+    "Lean pork with pan oil instead of rendering separate fat",
+    "Retain previous no-pepper-powder instruction"
+  ],
+  "source_quantity_boundary": "Video gives undefined spoonfuls; no source gram/ml quantities. All recipe seasoning weights/volumes are untested household choices, not spoon conversions."
+}

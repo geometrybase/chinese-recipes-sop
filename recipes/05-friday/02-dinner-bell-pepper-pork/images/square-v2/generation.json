@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-03",
+  "description": "Source-frame square edits; subtitles/author marks removed. Lean-pork adaptation recorded in prompts. Not household cooking evidence.",
+  "images": [
+    {
+      "id": "01-slice-pork",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "edited_photo",
+      "source": "images/source-frames-v2/01-slice-pork.png",
+      "prompt": "Use case: precise-object-edit. Edit the provided cooking-video frame into one clean square 1:1 photo for a printed recipe. Preserve the blue board, actual lean raw pork, knife and cutting-hand action, perspective and natural kitchen lighting. Reframe tightly around the knife cutting a thin slice from a stable flat piece of lean pork and the pile of thin slices. Keep the guiding fingertips safely curled behind the blade. Preserve the food and real stage; no extra ingredients. Remove all subtitles, channel marks, watermarks and package text, filling locally with matching real background; omit distracting background fat tray. Do not add text, numbers, arrows, grids or decorative panels. Use a single square photo, not a collage. Retain the key hand, knife blade and whole cutting contact area; do not squeeze or stretch.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-a5a3420f-2f1a-44ff-b162-999c87f28c05.png",
+      "path": "images/square-v2/01-slice-pork.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "4c691d87e4495a964287ae4d69effa0903ab36d4209a0aedcf82b0dbd44c5868",
+      "source_sha256": "4db8caa43cd167a4c22dc9c84f315fcf96e69d2bff1d9a912c9b479c5ec52fec"
+    },
+    {
+      "id": "02-cut-peppers",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "edited_photo",
+      "source": "images/source-frames-v2/05-cut-pepper.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact source video frame as a single square 1:1 cooking photograph for a recipe. Preserve the light blue board, hand, knife and green sweet pepper being sliced diagonally across a flattened seeded strip into diamond-shaped pieces; retain red pepper pieces in the white tray as context. Keep all important fingers, knife cutting contact and pepper pieces visible, fingertips curled safely behind the edge. Preserve actual perspective and ingredients. Remove Chinese subtitles, channel marks, watermark and background package writing with local matching fill; center the cutting action and reduce irrelevant counter. No added text, labels, arrows or panels. No circles or long thin pepper strips; the cut pieces remain chunky diamonds as in the source. Do not distort.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-527adaba-e3d7-439e-aa66-d41fb83f6026.png",
+      "path": "images/square-v2/02-cut-peppers.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "c5e94b72f9bc97488454e467d7cbcda5eb76cf410e5cd0c28a97081eb0f6a9f9",
+      "source_sha256": "066db3d5b7ad1d62af9082ce055e2cf0605928a7afa0f4af369fadc14a7833b5"
+    },
+    {
+      "id": "03-marinade-oil",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "edited_photo",
+      "source": "images/source-frames-v2/03-add-oil-last.png",
+      "prompt": "Use case: precise-object-edit. Reframe this provided source frame as a clean square 1:1 recipe photo, retaining the same glass bowl of raw thin pork slices and the visible small stream of cooking oil entering after the meat has been coated in soy and starch. Preserve original kitchen viewpoint, natural lighting and raw meat stage. The household uses only light soy, no dark soy or wine; keep a light brown thin coating, not black sauce. Remove all subtitles, watermark and channel logos with matching background fill. Center the whole glass bowl and oil stream; retain bowl boundaries without stretching. No added ingredients, measurements, words, arrows, or panels.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-306827a0-28d5-447e-a1f9-03837be86cd5.png",
+      "path": "images/square-v2/03-marinade-oil.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "58780748b1989b505b87732223ab7bdcf6a8adc78b88b0de60193d6e9b27f4b2",
+      "source_sha256": "96c3382a0e9ef0b6266174c933c27e3498ad1cf4600820a8b043475a0aae6e27"
+    },
+    {
+      "id": "04-dry-fry-peppers",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "edited_photo",
+      "source": "images/source-frames-v2/07-dry-fry-peppers.png",
+      "prompt": "Use case: precise-object-edit. Create a clean square 1:1 crop/reframe of this provided cooking-video frame for a printed recipe, preserving the blue wok, spatula lifting the red yellow and green sweet pepper chunks, burner and original viewpoint. Stage: peppers dry-fried on their own with NO added oil and no meat, being lifted out after light blistering. Preserve existing actual slight browning; do not invent heavy black charring. Center the wok and vegetables, retain key spatula and pan rim. Remove the Chinese caption, author/channel watermarks and marks with natural local fill. No added text, panels, ingredients, meat, sauce, or oil pool. Single natural cooking photograph.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-802366ab-645e-496b-966e-db634f3e2689.png",
+      "path": "images/square-v2/04-dry-fry-peppers.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "933187dac8631014a8e9c5c8d576fe9223991d65ce53835facdc4dadaf17146e",
+      "source_sha256": "a483616470f6c00342992584495024b54e114e1a79bab63446b248deded4f775"
+    },
+    {
+      "id": "05-fry-pork",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "edited_photo",
+      "source": "images/source-frames-v2/11-fry-pork.png",
+      "prompt": "Use case: precise-object-edit. Edit the provided video frame into a single clean 1:1 square cooking photo. Preserve the original blue wok, spatula, viewpoint, stove and thin pork slices being stir-fried alone, before garlic or peppers enter. Household adaptation: all lean pork, so remove only the isolated white fatty cubes and replace their small footprints with matching wok background; retain actual lean meat slices. Remove captions and channel/author watermarks using local natural fill. Center the pan and cooking action, preserving pan rim, no distorted shape or invented ingredients. No added text, diagrams, black sauce, pepper, garlic or garnish. Mild natural motion in the spatula is fine; food should remain clear.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-93d8ffd3-8f2d-4904-ab7c-7e32a6332bd1.png",
+      "path": "images/square-v2/05-fry-pork.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "db261f04e978c2f31c7851ddb004408362346c31370d65e35024ce1778d50bb8",
+      "source_sha256": "4933b1529643bea29cc3838986cc1bd8c3096060a90c2ebf46abadd60969c541"
+    },
+    {
+      "id": "06-add-garlic",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "edited_photo",
+      "source": "images/source-frames-v2/12-add-garlic.png",
+      "prompt": "Use case: precise-object-edit. Reframe this exact cooking source frame as one square 1:1 recipe image. Preserve the blue wok, mostly opaque lightly browned lean pork slices and spoon adding minced garlic at this precise stage, with original steam, lighting and camera angle. This recipe uses lean pork: remove isolated white fatty chunks only if visible, keep lean slices. No peppers yet. Remove all captions, watermark and channel branding with natural matching fill. Center the wok and visible garlic-addition action with complete relevant utensil and food. Do not add seasonings, text, arrows, panels or diagrams. Keep a natural photographic look, no stretching.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-67b22284-d1e1-4eeb-8a69-2e16656f8606.png",
+      "path": "images/square-v2/06-add-garlic.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "9c8102e2a9787d94ffbc2439030487ba3744e72451bb5da0b62eb1dcf457461f",
+      "source_sha256": "ca5a75b2f02d7b91a2430705af1518b0405b2565b3485e94c148480a7c1b9856"
+    },
+    {
+      "id": "07-return-peppers",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "edited_photo",
+      "source": "images/source-frames-v2/17-final-toss.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied video frame into one clean square 1:1 cooking photograph. Preserve the blue wok over the burner and final combined mixture of thin lean pork slices and chunky diamond-shaped red yellow and green sweet peppers, original viewpoint and natural kitchen light. Adapt only by removing isolated visible white fat cubes if present; retain lean meat slices, peppers and the light glossy coating. Remove captions, author/channel marks and watermark by local fill. Center all food and the pan rim; no stretching, invented ingredients, text, arrows or collage. This is the final toss IN THE WOK, not a plated serving.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-d2138fdf-e0fc-43fc-8382-bbd069ee1a8b.png",
+      "path": "images/square-v2/07-return-peppers.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "00632176393db55b298e0af8b89bc0632f1d50d24523396e20bf08abd084f57d",
+      "source_sha256": "2fe449f218a829e5ac1fa13bfeb748ad7938e39c4b77e8326a2fc8203c2e772e"
+    },
+    {
+      "id": "08-final-plated",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "edited_photo",
+      "source": "images/source-frames-v2/18-final-plated.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact finished-dish video frame as a single clean square 1:1 final serving photograph. Preserve the golden handled serving pan, original camera angle, thin cooked lean pork slices and red yellow and green sweet pepper diamond chunks, on the white counter. Household adaptation: omit any isolated white fat cubes; keep the actual lean pork and peppers. Remove all Chinese text, channel/author watermarks and logos with local matching fill. Center the whole food surface and most of the golden pan, retaining the handles as far as possible by natural background extension. No extra herbs, garnish, ingredients, text, panels or stylization. Not a new dish; keep it recognizably the same source.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-6dd0e28e-ff9f-49a5-bd94-a5397ec0aab2.png",
+      "path": "images/square-v2/08-final-plated.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "8b4a5936c52f6337e2899471f35ac51dd83813be92118d6544e01adfd5a51c43",
+      "source_sha256": "e8ae4e317643f25d5ece5d85946d1dad6e41bfc974718b1da1224a2680f8edee"
+    }
+  ],
+  "review": "All 8 outputs visually checked against their source-stage frames: square proportions, no captions/watermarks, cutting contact and utensils retained, no pepper in pork-only stages, final plating distinct from wok process. No cooking trial implied."
+}

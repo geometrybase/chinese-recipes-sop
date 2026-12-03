@@ -1,0 +1,107 @@
+{
+  "source": "original-video-v2.mp4",
+  "model": "Systran/faster-whisper-small",
+  "method": "Local CPU ASR, int8; PyAV mono 16 kHz float PCM input. Machine output; requires video/subtitle cross-check. No audio uploaded.",
+  "language": "zh",
+  "duration_seconds": 52.9196875,
+  "segments": [
+    {
+      "start_seconds": 0.05,
+      "end_seconds": 3.05,
+      "text": "安利給不吃辣的姐妹製造彩椒炒肉",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 3.05,
+      "end_seconds": 6.55,
+      "text": "不僅好看還好吃,搭配米飯太絕了",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 6.55,
+      "end_seconds": 8.05,
+      "text": "準備食材",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 9.55,
+      "end_seconds": 11.05,
+      "text": "禮級肉切薄片",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 12.86,
+      "end_seconds": 14.86,
+      "text": "依次放入屏幕上的調料",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 16.93,
+      "end_seconds": 18.43,
+      "text": "抓拌均勻",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 18.43,
+      "end_seconds": 21.93,
+      "text": "封一層油,繼續抓拌均勻醃製15分鐘",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 21.93,
+      "end_seconds": 24.43,
+      "text": "彩椒都切零行塊備用",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 25.43,
+      "end_seconds": 27.93,
+      "text": "鍋中不放油,倒入彩椒",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 27.93,
+      "end_seconds": 30.93,
+      "text": "炒至表面出現虎皮,盛出備用",
+      "no_speech_probability": 0.07803718000650406
+    },
+    {
+      "start_seconds": 30.93,
+      "end_seconds": 33.93,
+      "text": "鍋中放少許油,放肥肉邊炒",
+      "no_speech_probability": 0.00029747383086942136
+    },
+    {
+      "start_seconds": 34.43,
+      "end_seconds": 37.93,
+      "text": "接著放醃製好的肉片,快速炒至變色",
+      "no_speech_probability": 0.00029747383086942136
+    },
+    {
+      "start_seconds": 37.93,
+      "end_seconds": 39.93,
+      "text": "放蒜末一起炒香",
+      "no_speech_probability": 0.00029747383086942136
+    },
+    {
+      "start_seconds": 39.93,
+      "end_seconds": 43.43,
+      "text": "一勺鹽,半勺糖,一勺生抽調味",
+      "no_speech_probability": 0.00029747383086942136
+    },
+    {
+      "start_seconds": 43.43,
+      "end_seconds": 47.43,
+      "text": "最後放入彩椒,一起翻炒均勻就可以出鍋了",
+      "no_speech_probability": 0.00029747383086942136
+    },
+    {
+      "start_seconds": 48.43,
+      "end_seconds": 52.43,
+      "text": "肉片鮮嫩,彩椒清脆爽口,好吃又下飯",
+      "no_speech_probability": 0.00029747383086942136
+    }
+  ],
+  "source_sha256": "ca695d5391d76c0da7c79cac510fa7967e25a92dd19565bf1edfbf677b59a573",
+  "verification": "Automatic transcript cross-checked against visible subtitles; raw ASR spellings retained. 禮級肉 -> 里脊肉; 零行塊 -> 菱形块; 肥肉邊炒 -> 肥肉煸炒. No independent human listening claimed."
+}
