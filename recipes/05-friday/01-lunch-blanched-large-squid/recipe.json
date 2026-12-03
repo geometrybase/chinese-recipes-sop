@@ -2,7 +2,7 @@
   "id": "blanched-large-squid",
   "weekday": "friday",
   "meal": "lunch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
   "short_name_zh": "白灼大鱿鱼",
   "title_zh": "白灼大鱿鱼 · 葱丝葱油",
@@ -22,7 +22,7 @@
     "Cleaning details for quill, ink sac, eye/head separation, beak and sucker hard rings supplement omissions in the video. Removing skin follows this recipe; skin is not claimed poisonous or universally inedible.",
     "Oil is warmed with dry scallion bases from a cool pan on LOW; first inspect after 2 min, target 2-3 min until pale gold. This adapts the source hot-oil start for easier heat control, not a tested household time.",
     "Cooking oil type, probe availability, scale precision and seafood allergies remain unconfirmed. Use a thin-tip probe suitable for small pieces; photographs do not prove weight, temperature or tenderness.",
-    "Source video and complete frames are retained. Direct square crops preserve relevant actions; beak-removal illustration is AI supplementary; oil/final images are AI edits. Superseded garlic artwork is retained but not used."
+    "The complete source video and original frames are archived. Printed square crops show the source actions. Companion diagrams explain the cuts. The beak and separated raw pieces use labeled AI illustrations. The oil and final images are AI edits."
   ],
   "ingredients": [
     {
@@ -96,12 +96,24 @@
       "action": "Cut between the eyes and tentacles; keep the tentacles and discard head, eyes and attached viscera. Push out and discard the hard beak in the centre of the tentacle cluster. Rub or gently scrape off hard sucker rings; rinse away debris and drain. This completes cleaning before cutting."
     },
     {
-      "seconds": 120,
-      "action": "Slit the cleaned body lengthwise and open flat; pat dry so it does not slip. Place the smooth INNER face, which faced the guts, upwards. Make parallel diagonal score lines about 5 mm apart, cutting only halfway through flesh. Keep the bottom intact and fingertips away from the blade."
+      "seconds": 95,
+      "action": "Slit one side of the body from end to end. Open it flat in one layer and pat dry. Face the side that touched the guts up. Curl your fingertips back. Make parallel diagonal cuts about 5 mm apart and only halfway through the flesh."
     },
     {
-      "seconds": 120,
-      "action": "Turn the board 90 degrees and score a second set of shallow parallel lines across the first set. Keep the same spacing and half-depth. Do not cut through while scoring. Only after both directions are complete, cut all the way through into about 3 x 4 cm pieces; cut fins into similar-size pieces."
+      "seconds": 60,
+      "action": "Keep the same face up. Turn the board a quarter turn. Make a second set of shallow cuts across the first set, still about 5 mm apart and halfway deep. Look for small diamonds across one connected sheet."
+    },
+    {
+      "seconds": 30,
+      "action": "Keep the diamond side up. Cut lengthwise all the way through to the board. Repeat across the sheet to make long strips about 3 cm wide. Slide the strips apart."
+    },
+    {
+      "seconds": 30,
+      "action": "Turn one strip sideways. Starting at one end, cut across its width every 4 cm. Cut down to the board each time. Repeat with the other strips and separate the rectangles."
+    },
+    {
+      "seconds": 25,
+      "action": "Lay a raw body piece flat, scored side up. It should be about 3 cm wide and 4 cm long with several small diamonds on one face. Lift a piece to check that the base holds the diamonds together. Cut the fins into similar-sized pieces. Thin fins can stay smooth."
     },
     {
       "seconds": 240,
@@ -197,13 +209,14 @@
     "kind": "edited_photo",
     "alt": "AI-edited source final: crosshatched blanched squid with scallion shreds, scallion oil and light soy, with no bean sprouts."
   },
-  "image_note": "Video crops + AI edits / 示意 · Beak close-up: AI illustration",
+  "image_note": "Video photos · Cutting diagrams · AI illustrations / 示意 and edited photos",
   "visual_layout": "rows",
   "visual_photo_width_mm": 60,
   "visual_page_sizes": [
     2,
+    2,
     3,
-    2
+    3
   ],
   "show_prep_note": false,
   "approval": null,
@@ -212,7 +225,7 @@
       "source_keys": [
         "prep:1"
       ],
-      "title": "CLEAN THE BODY",
+      "title": "Clean the body",
       "timing": "REMOVE GUTS + CLEAR QUILL",
       "lines": [
         "Thaw in fridge ≤4°C. Pull head and guts out; keep the ink sac intact.",
@@ -232,13 +245,14 @@
           "width": 720,
           "height": 720
         }
-      }
+      },
+      "photo_width_mm": 78
     },
     {
       "source_keys": [
         "prep:2"
       ],
-      "title": "REMOVE THE BEAK",
+      "title": "Remove the beak",
       "timing": "HARD MOUTH IN THE CENTRE",
       "lines": [
         "Cut between eyes and tentacles. Keep tentacles; discard head, eyes and guts.",
@@ -257,20 +271,21 @@
           "width": 1254,
           "height": 1254
         }
-      }
+      },
+      "photo_width_mm": 78
     },
     {
       "source_keys": [
         "prep:3"
       ],
-      "title": "FIRST SHALLOW CUTS",
-      "timing": "INSIDE UP · 5 mm APART",
+      "title": "Score the first lines",
+      "timing": "Inside face up · 5 mm apart",
       "lines": [
-        "Slit the body lengthwise; open flat and pat dry. Smooth INSIDE face up: the side that faced the guts.",
-        "Make one set of parallel diagonal cuts, about 5 mm apart.",
-        "Cut only HALFWAY into the flesh. Keep the bottom intact and fingers clear."
+        "Slit one side of the tube from end to end. Open it flat and pat dry.",
+        "Place the side that touched the guts face up. Curl your fingertips back.",
+        "Cut diagonal lines in one direction. Stop halfway through the flesh."
       ],
-      "state": "Parallel shallow lines; one intact sheet.",
+      "state": "The lines run the same way. The bottom is still joined.",
       "photo": {
         "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/036-score-first-clear.png",
         "width": 720,
@@ -278,24 +293,30 @@
         "kind": "photo",
         "crop": {
           "x": 0,
-          "y": 280,
+          "y": 313,
           "width": 720,
           "height": 720
         }
+      },
+      "photo_width_mm": 100,
+      "diagram": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/cut-guides/first.png",
+        "width": 900,
+        "height": 300,
+        "alt": "Parallel shallow slits. In side view the cuts stop halfway through the sheet."
       }
     },
     {
       "source_keys": [
         "prep:4"
       ],
-      "title": "CROSS, THEN CUT",
-      "timing": "TURN BOARD 90° → CROSS CUTS",
+      "title": "Cross the first lines",
+      "timing": "Quarter turn · same depth",
       "lines": [
-        "Make a second set of shallow lines across the first. Keep 5 mm spacing and HALF depth.",
-        "Do NOT cut through while scoring. The crossed lines make small diamonds.",
-        "Only now cut right through: pieces about 3 × 4 cm. Cut fins to similar size."
+        "Turn the board 90°. Keep the same side up.",
+        "Cut more lines across the first set, again 5 mm apart and only halfway deep."
       ],
-      "state": "Small pieces with crossed grooves.",
+      "state": "Small diamonds cover the surface. The whole sheet still lifts together.",
       "photo": {
         "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/039-score-crosshatch.png",
         "width": 720,
@@ -303,25 +324,118 @@
         "kind": "photo",
         "crop": {
           "x": 0,
-          "y": 280,
+          "y": 298,
           "width": 720,
           "height": 720
         }
+      },
+      "photo_width_mm": 100,
+      "diagram": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/cut-guides/cross.png",
+        "width": 900,
+        "height": 300,
+        "alt": "Two sets of shallow slits cross to form diamonds on one connected sheet."
       }
     },
     {
       "source_keys": [
         "prep:5"
       ],
-      "title": "CUT TENTACLES",
-      "timing": "3 cm SECTIONS · 2 × 250 g",
+      "title": "Cut long strips",
+      "timing": "3 cm wide · cut right through",
       "lines": [
-        "Separate cleaned arms at the base; cut 3 cm long. Split thick bases lengthwise.",
-        "Weigh body + fins + tentacles AFTER cleaning: 500 g. Divide into 2 × 250 g; keep chilled.",
-        "Wash and dry onions: greens 5 g for water; bases 15 g in 3 cm lengths for oil; green shreds 5 g.",
-        "Slice ginger 10 g; measure water, oil and soy."
+        "Keep the diamonds facing up. Cut along the long side of the body, down to the board.",
+        "Move the knife over 3 cm and repeat. Slide the long strips apart."
       ],
-      "state": "All squid cleaned, scored and portioned.",
+      "state": "Each strip is a separate piece with many diamonds on top.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/042-cut-strips.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 326,
+          "width": 720,
+          "height": 720
+        }
+      },
+      "photo_width_mm": 78,
+      "diagram": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/cut-guides/strips.png",
+        "width": 900,
+        "height": 300,
+        "alt": "Full-depth lengthwise cuts divide the scored sheet into long strips 3 cm wide."
+      }
+    },
+    {
+      "source_keys": [
+        "prep:6"
+      ],
+      "title": "Cut across each strip",
+      "timing": "4 cm apart · cut right through",
+      "lines": [
+        "Turn one strip sideways. Start at one end and cut across the strip every 4 cm.",
+        "Cut down to the board each time. Repeat with the other strips."
+      ],
+      "state": "Separate rectangles, each about 3 × 4 cm.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/04447-cut-across-strip.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 288,
+          "width": 720,
+          "height": 720
+        }
+      },
+      "photo_width_mm": 78,
+      "diagram": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/cut-guides/blocks.png",
+        "width": 900,
+        "height": 300,
+        "alt": "Crosswise cuts 4 cm apart divide one 3 cm wide strip into separate rectangles."
+      }
+    },
+    {
+      "source_keys": [
+        "prep:7"
+      ],
+      "title": "Check a raw piece",
+      "timing": "Before the pot · 3 × 4 cm",
+      "lines": [
+        "Lay one piece flat, diamond side up. Lift it by an edge. The diamonds should lift together.",
+        "Cut the fins to a similar size. Thin fins can stay smooth."
+      ],
+      "state": "Flat pieces now. The scored body pieces curl in hot water. Photo: AI illustration / 示意.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/raw-scored-pieces-illustration.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 83
+    },
+    {
+      "source_keys": [
+        "prep:8"
+      ],
+      "title": "Cut the tentacles",
+      "timing": "3 cm long · 2 batches of 250 g",
+      "lines": [
+        "Separate the arms. Cut them into 3 cm lengths. Split thick bases lengthwise.",
+        "Weigh 500 g cleaned body, fins and arms. Divide into two 250 g batches and chill.",
+        "Dry the washed onions. For the pot: 5 g greens and 10 g sliced ginger. For oil: 15 g bases, cut 3 cm long. For garnish: 5 g fine green shreds."
+      ],
+      "state": "Two chilled batches, ready for the pot.",
       "photo": {
         "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/049-cut-tentacles-clear.png",
         "width": 720,
@@ -333,23 +447,23 @@
           "width": 720,
           "height": 720
         }
-      }
+      },
+      "photo_width_mm": 60
     },
     {
       "source_keys": [
         "step:1",
         "step:2"
       ],
-      "title": "BLANCH & CHECK",
-      "timing": "HIGH · 60 SEC → CHECK",
+      "title": "Blanch & check",
+      "timing": "High heat · check after 60 sec",
       "lines": [
-        "Boil water 2000 ml + ginger 10 g + onion greens 5 g. Cook one 250 g batch at a time.",
-        "Start 60 sec when water BOILS AGAIN. Stir pieces apart.",
-        "Clean probe: thick body + tentacle centres each ≥75°C for 30 sec. Cut open: opaque inside.",
-        "Below target? Boil 30 sec more; retest until passed. Clean probe before/after use.",
-        "Drain well. Reboil water; repeat second batch. Discard water, ginger and onion."
+        "Boil 2000 ml water, ginger and 5 g onion greens. Add 250 g squid. Stir the pieces apart.",
+        "Once boiling again, time 60 sec. Probe the thickest body and arm pieces. Hold both centres at ≥75°C for 30 sec. Cut open to check they are opaque.",
+        "Too cool? Boil another 30 sec and retest. Clean the probe before and after each use.",
+        "Drain well onto a clean plate. Reboil. Repeat for batch two. Discard the water, ginger and onion."
       ],
-      "state": "Both batches cooked. NO bean sprouts.",
+      "state": "Both batches have passed the centre check.",
       "photo": {
         "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/072-add-squid.png",
         "width": 720,
@@ -361,22 +475,22 @@
           "width": 720,
           "height": 720
         }
-      }
+      },
+      "photo_width_mm": 48
     },
     {
       "source_keys": [
         "step:3",
         "step:4"
       ],
-      "title": "SCALLION OIL & FINISH",
-      "timing": "LOW 2–3 MIN → HEAT OFF",
+      "title": "Make scallion oil & serve",
+      "timing": "Low heat · about 2–3 min",
       "lines": [
-        "Cool pan: oil 20 ml + dry onion bases 15 g. Heat LOW; check at 2 min.",
-        "Turn until pale gold; if needed, check every 30 sec. No smoke or burnt onion.",
-        "Heat OFF; remove onion solids. Put green shreds 5 g on drained squid; pour hot oil over.",
-        "Add light soy 10 ml; toss and serve. Child: short thin strips, soft enough to chew."
+        "Put 20 ml oil and 15 g dry onion bases in a cool pan. Heat on LOW. Turn the onions.",
+        "Check at 2 min, then every 30 sec until pale gold. Discard the oil if it smokes or the onions burn.",
+        "Turn off the heat. Lift out the bases. Top the squid with 5 g green shreds. Pour hot oil over them. Add 10 ml light soy and toss."
       ],
-      "state": "Fragrant scallion oil; no added salt.",
+      "state": "Serve now. For the child, cut short, thin strips that are soft enough to chew.",
       "photo": {
         "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/scallion-oil.png",
         "width": 1254,
@@ -388,7 +502,8 @@
           "width": 1254,
           "height": 1254
         }
-      }
+      },
+      "photo_width_mm": 48
     }
   ],
   "final_photo": {

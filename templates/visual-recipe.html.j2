@@ -53,6 +53,7 @@ h1 { margin:5px 0 4px; font-size:25pt; line-height:1.1; }
 .row-layout .timing { margin-top:2px; }
 .row-layout .instructions { font-size:12pt; line-height:1.2; }
 .row-layout .ready { font-size:11pt; }
+.step-diagram { display:block; width:83mm; max-width:100%; height:auto; margin:3mm 0 0; }
 .row-layout.compact .card { grid-template-columns:var(--visual-photo-width, 82mm) minmax(0,1fr); grid-template-rows:min-content 1fr; }
 .row-layout.compact .photo { width:var(--visual-photo-width, 82mm); }
 .row-layout .final-panel .photo { width:58mm; }
@@ -136,14 +137,16 @@ footer { margin-top:auto; padding-top:7px; font-size:9pt; line-height:1.2; displ
 <div class="cards">
 {% for card in page %}
 {% set numbering.step=numbering.step+1 %}
-<article class="card" data-sources="{{ card.source_keys|join(',') }}">
+<article class="card" data-sources="{{ card.source_keys|join(',') }}"{% if card.photo_width_mm is defined %} style="--visual-photo-width:{{ card.photo_width_mm|number }}mm"{% endif %}>
 <h2><span class="number">{{ numbering.step }}</span>{{ card.title }}</h2>
 {% if card.photo is defined and recipe.visual_layout|default('grid') != 'overview' %}
 {{ step_photo(card.photo, card.asset_id, card.title) }}
 {% endif %}
 <div class="copy"><p class="timing">{{ card.timing }}</p>
 <ul class="instructions">{% for line in card.lines %}<li>{{ line }}</li>{% endfor %}</ul>
-<p class="ready"><strong>READY:</strong> {{ card.state }}</p></div>
+<p class="ready"><strong>READY:</strong> {{ card.state }}</p>
+{% if card.diagram is defined %}<svg class="step-diagram" xmlns="http://www.w3.org/2000/svg" width="{{ card.diagram.width }}" height="{{ card.diagram.height }}" viewBox="0 0 {{ card.diagram.width }} {{ card.diagram.height }}" role="img" aria-label="{{ card.diagram.alt }}"><use href="#{{ card.diagram_id }}"/></svg>{% endif %}
+</div>
 </article>
 {% endfor %}
 </div>

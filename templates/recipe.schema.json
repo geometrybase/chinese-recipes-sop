@@ -427,6 +427,23 @@
         },
         "photo": {
           "$ref": "#/$defs/photo"
+        },
+        "photo_width_mm": {
+          "type": "number",
+          "minimum": 30,
+          "maximum": 110,
+          "description": "Photo column width for this step in the row layout."
+        },
+        "diagram": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["path", "width", "height", "alt"],
+          "properties": {
+            "path": { "$ref": "#/$defs/text" },
+            "width": { "type": "integer", "minimum": 1 },
+            "height": { "type": "integer", "minimum": 1 },
+            "alt": { "$ref": "#/$defs/text" }
+          }
         }
       }
     },

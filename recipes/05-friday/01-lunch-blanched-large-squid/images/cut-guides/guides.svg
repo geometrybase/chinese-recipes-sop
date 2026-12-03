@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="1200" viewBox="0 0 900 1200">
+  <title>Cutting the opened squid body</title>
+  <desc>Four diagram panels, top to bottom: first, cross, strips, blocks. Each is 900 by 300 pixels. To export with Inkscape, select a panel by its ID and export the selection at 96 dpi.</desc>
+  <defs>
+    <style>
+      .paper { fill: white }
+      .flesh { fill: #faead4 }
+      .outline { fill: none; stroke: #796448; stroke-width: 4; stroke-linejoin: round }
+      .cut { fill: none; stroke: #174d42; stroke-width: 8 }
+      .measure { fill: none; stroke: #184e43; stroke-width: 4 }
+      .label { font: bold 43px 'Liberation Sans', Arial, sans-serif; fill: #173f35 }
+    </style>
+    <!-- Long axis runs left to right. Use the same outline for both shallow passes. -->
+    <path id="sheet" d="M50 52 Q87 75 176 64 C283 51 392 39 478 64 Q527 81 556 132 Q564 148 549 163 C507 211 421 241 326 242 Q213 246 112 235 Q72 232 45 248 Q60 205 58 159 Q57 92 50 52Z"/>
+    <pattern id="first-score" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M-2 2l6 -6 M-2 54l56 -56 M48 56l8 -8" fill="none" stroke="#946b47" stroke-width="4.5"/>
+    </pattern>
+    <pattern id="previous-score" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M-2 2l6 -6 M-2 54l56 -56 M48 56l8 -8" fill="none" stroke="#ad8d6b" stroke-width="3.5"/>
+    </pattern>
+    <pattern id="second-score" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M-2 50l6 6 M-2 -2l56 56 M48 -4l8 8" fill="none" stroke="#825c3c" stroke-width="4.5"/>
+    </pattern>
+    <pattern id="small-diamonds" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" class="flesh"/>
+      <path d="M-2 -2l28 28 M-2 26l28 -28" fill="none" stroke="#b99874" stroke-width="2.5"/>
+    </pattern>
+    <pattern id="block-diamonds" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" class="flesh"/>
+      <path d="M-2 -2l36 36 M-2 34l36 -36" fill="none" stroke="#ab8965" stroke-width="3"/>
+    </pattern>
+  </defs>
+
+  <g id="first">
+    <title>Parallel diagonal grooves and their depth, seen from the side</title>
+    <rect class="paper" width="900" height="300"/>
+    <use xlink:href="#sheet" class="flesh"/>
+    <use xlink:href="#sheet" fill="url(#first-score)"/>
+    <use xlink:href="#sheet" class="outline"/>
+    <!-- Enlarged cross-section: a continuous lower half under every groove. -->
+    <path d="M599 121 H638 L647 153 L656 121 H712 L721 153 L730 121 H786 L795 153 L804 121 H851 V185 H599 Z" class="flesh"/>
+    <path d="M599 121 H638 L647 153 L656 121 H712 L721 153 L730 121 H786 L795 153 L804 121 H851 V185 H599 Z" class="outline"/>
+    <path d="M647 83v23 M647 95h74 M721 83v23" class="measure"/>
+    <text x="684" y="66" text-anchor="middle" class="label">5 mm</text>
+    <path d="M865 121h17 M874 121v32 M865 153h17 M875 155v36l-41 32" class="measure"/>
+    <text x="722" y="257" text-anchor="middle" class="label">Half depth</text>
+  </g>
+
+  <g id="cross" transform="translate(0 300)">
+    <title>The second shallow pass crosses the first. The sheet stays in one piece.</title>
+    <rect class="paper" width="900" height="300"/>
+    <use xlink:href="#sheet" class="flesh"/>
+    <use xlink:href="#sheet" fill="url(#previous-score)"/>
+    <use xlink:href="#sheet" fill="url(#second-score)"/>
+    <use xlink:href="#sheet" class="outline"/>
+    <path d="M648 168 A99 99 0 0 1 747 69" fill="none" stroke="#245746" stroke-linecap="round" stroke-width="12"/>
+    <path d="M742 45l42 24-42 24z" fill="#245746"/>
+    <text x="731" y="245" text-anchor="middle" class="label">Turn 90°</text>
+  </g>
+
+  <g id="strips" transform="translate(0 600)">
+    <title>Full lengthwise cuts separate strips. The bracket measures strip width.</title>
+    <rect class="paper" width="900" height="300"/>
+    <g fill="url(#small-diamonds)" stroke="#796448" stroke-width="3" stroke-linejoin="round">
+      <path d="M43 24 Q83 41 159 34 C313 17 481 7 570 53 Q600 67 615 81 H46 Q49 60 43 24Z"/>
+      <path d="M46 98 H615 Q636 114 656 138 Q662 145 656 151 L635 168 H45 Q50 129 46 98Z"/>
+      <path d="M45 185 H635 Q567 246 450 262 Q299 279 153 260 Q86 252 38 269 Q45 237 45 185Z"/>
+    </g>
+    <path d="M46 81H615 M46 98H615 M45 168H635 M45 185H635" class="cut"/>
+    <path d="M682 98h28 M696 98v70 M682 168h28" class="measure"/>
+    <text x="727" y="148" class="label">3 cm</text>
+  </g>
+
+  <g id="blocks" transform="translate(0 900)">
+    <title>One strip separated crosswise into pieces 4 cm long and 3 cm wide</title>
+    <rect class="paper" width="900" height="300"/>
+    <g fill="url(#block-diamonds)" stroke="#796448" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M40 109 H229 V247 H40 Q49 195 40 109Z"/>
+      <path d="M253 109 H437 V247 H253Z"/>
+      <path d="M471 121 H655 Q666 156 659 196 Q656 223 649 259 H471Z"/>
+    </g>
+    <path d="M229 109v138 M253 109v138 M437 109v138 M471 121v138" class="cut"/>
+    <path d="M253 77v24 M253 89h184 M437 77v24 M688 121h26 M701 121v138 M688 259h26" class="measure"/>
+    <text x="345" y="66" text-anchor="middle" class="label">4 cm</text>
+    <text x="731" y="205" class="label">3 cm</text>
+  </g>
+</svg>

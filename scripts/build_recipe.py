@@ -124,7 +124,10 @@ def validate_visual_cards(recipe, recipe_path):
             raise ValueError(f"Visual cards must cover every prep/step exactly once; missing: {list((expected - actual).elements())}; extra/duplicate: {list((actual - expected).elements())}")
         if actual_keys != expected_keys:
             raise ValueError("Visual cards must preserve the order of prep steps followed by cooking steps")
-        photos.extend(("Visual card " + ", ".join(card_sources(card)), card["photo"]) for card in recipe["visual_cards"] if "photo" in card)
+        for card in recipe["visual_cards"]:
+            for field in ("photo", "diagram"):
+                if field in card:
+                    photos.append((f"{card['title']} {field}", card[field]))
     if "reference_photo" in recipe:
         photos.append(("Reference photo", recipe["reference_photo"]))
     if "final_photo" in recipe:
@@ -142,6 +145,8 @@ def validate_visual_cards(recipe, recipe_path):
             dimensions[path] = (int.from_bytes(header[16:20], "big"), int.from_bytes(header[20:24], "big"))
         if dimensions[path] != (photo["width"], photo["height"]):
             raise ValueError(f"{label}: declared photo dimensions do not match PNG {dimensions[path]}")
+        if "crop" not in photo:  # A companion diagram is always displayed in full.
+            continue
         crop = photo["crop"]
         if not all(math.isfinite(value) for value in crop.values()) or crop["x"] + crop["width"] > photo["width"] or crop["y"] + crop["height"] > photo["height"]:
             raise ValueError(f"{label}: crop must fit inside its source photo")
@@ -294,6 +299,8 @@ def render(recipe):
             rendered_card = {**card, "source_keys": card_sources(card)}
             if "photo" in card:
                 rendered_card["asset_id"] = photo_asset_id(card["photo"])
+            if "diagram" in card:
+                rendered_card["diagram_id"] = photo_asset_id(card["diagram"])
             cards.append(rendered_card)
         pages = []
         offset = 0

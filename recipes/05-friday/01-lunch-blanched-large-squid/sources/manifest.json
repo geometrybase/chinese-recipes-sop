@@ -16,7 +16,7 @@
     "fps": 30,
     "audio_streams": 1
   },
-  "review_method": "Entire video surveyed via two-second contact sheets; one-second full-frame extraction and selected full-resolution frames inspected. Narration locally transcribed, then cooking terms cross-checked against visible subtitles. Edited clip time is not cooking time.",
+  "review_method": "Entire video surveyed via two-second contact sheets; one-second full-frame extraction and selected full-resolution frames inspected. Narration locally transcribed, then cooking terms cross-checked against visible subtitles. Edited clip time is not cooking time. For the cutting revision the 33.5–47 s sequence was inspected again at subsecond intervals to select distinct caption-free lengthwise and crosswise views.",
   "source_frames": [
     {
       "path": "images/source-frames/019-clean-body.png",
@@ -241,11 +241,19 @@
       "height": 1280,
       "source": "sources/original-video.mp4",
       "transformation": "Full original decoded frame; no crop, resizing or AI modification."
+    },
+    {
+      "path": "images/source-frames/04447-cut-across-strip.png",
+      "timestamp_seconds_approx": 44.47,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/original-video.mp4",
+      "transformation": "Full decoded frame at the 44.47 s seek point. The complete strip, blade and crosswise cut are visible."
     }
   ],
   "print_source_frame_windows": [
     {
-      "card": "CLEAN THE BODY",
+      "card": "Clean the body",
       "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/027-peel-skin.png",
       "source_width": 720,
       "source_height": 1280,
@@ -255,36 +263,62 @@
         "width": 720,
         "height": 720
       },
-      "transformation": "Square SVG viewBox for print only; source PNG preserved unchanged, equal scaling with preserveAspectRatio meet."
+      "transformation": "Square viewBox at original aspect ratio. Full source frame retained."
     },
     {
-      "card": "FIRST SHALLOW CUTS",
+      "card": "Score the first lines",
       "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/036-score-first-clear.png",
       "source_width": 720,
       "source_height": 1280,
       "crop": {
         "x": 0,
-        "y": 280,
+        "y": 313,
         "width": 720,
         "height": 720
       },
-      "transformation": "Square SVG viewBox for print only; source PNG preserved unchanged, equal scaling with preserveAspectRatio meet."
+      "transformation": "Square viewBox at original aspect ratio. Full source frame retained."
     },
     {
-      "card": "CROSS, THEN CUT",
+      "card": "Cross the first lines",
       "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/039-score-crosshatch.png",
       "source_width": 720,
       "source_height": 1280,
       "crop": {
         "x": 0,
-        "y": 280,
+        "y": 298,
         "width": 720,
         "height": 720
       },
-      "transformation": "Square SVG viewBox for print only; source PNG preserved unchanged, equal scaling with preserveAspectRatio meet."
+      "transformation": "Square viewBox at original aspect ratio. Full source frame retained."
     },
     {
-      "card": "CUT TENTACLES",
+      "card": "Cut long strips",
+      "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/042-cut-strips.png",
+      "source_width": 720,
+      "source_height": 1280,
+      "crop": {
+        "x": 0,
+        "y": 326,
+        "width": 720,
+        "height": 720
+      },
+      "transformation": "Square viewBox at original aspect ratio. Full source frame retained."
+    },
+    {
+      "card": "Cut across each strip",
+      "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/04447-cut-across-strip.png",
+      "source_width": 720,
+      "source_height": 1280,
+      "crop": {
+        "x": 0,
+        "y": 288,
+        "width": 720,
+        "height": 720
+      },
+      "transformation": "Square viewBox at original aspect ratio. Full source frame retained."
+    },
+    {
+      "card": "Cut the tentacles",
       "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/049-cut-tentacles-clear.png",
       "source_width": 720,
       "source_height": 1280,
@@ -294,10 +328,10 @@
         "width": 720,
         "height": 720
       },
-      "transformation": "Square SVG viewBox for print only; source PNG preserved unchanged, equal scaling with preserveAspectRatio meet."
+      "transformation": "Square viewBox at original aspect ratio. Full source frame retained."
     },
     {
-      "card": "BLANCH & CHECK",
+      "card": "Blanch & check",
       "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/072-add-squid.png",
       "source_width": 720,
       "source_height": 1280,
@@ -307,17 +341,35 @@
         "width": 720,
         "height": 720
       },
-      "transformation": "Square SVG viewBox for print only; source PNG preserved unchanged, equal scaling with preserveAspectRatio meet."
+      "transformation": "Square viewBox at original aspect ratio. Full source frame retained."
     }
   ],
   "delivery_verification": {
-    "date": "2026-12-02",
-    "recipe_version": "0.1.0",
+    "date": "2026-12-03",
+    "recipe_version": "0.2.0",
     "pdf": "周五-中饭-白灼大鱿鱼.pdf",
-    "pages": 3,
+    "pages": 4,
     "paper": "portrait A4",
-    "checks": "Existing build passed schema, ingredient allocation totals, weekday/menu paths, full ordered action mapping and PNG dimensions. All PDF pages visually inspected; initial residual subtitle on cleaning image corrected by moving square viewBox. Final page 3 pixel rendering unchanged from visually inspected page; final pages 1 and 2 re-inspected. No overlap or overflow, source/AI status labeled.",
-    "pdf_sha256": "a5d5af047bde777eebeaeb7b6132cec211711c99d0cb9af19251d976d6dfa25e",
+    "checks": "Schema, ingredient allocations and ordered step coverage passed. Verified four portrait A4 pages and visually reviewed their renderings, their crop windows, cutting diagrams and raw versus cooked states.",
+    "pdf_sha256": "5443ad4f1265a8b93bf62b132e2ffa6cb83092e8d57654642d812a3e5cc7940e",
     "status": "draft; no household cooking trial"
+  },
+  "cutting_guides": {
+    "source": "images/cut-guides/guides.svg",
+    "print_files": [
+      "images/cut-guides/first.png",
+      "images/cut-guides/cross.png",
+      "images/cut-guides/strips.png",
+      "images/cut-guides/blocks.png"
+    ],
+    "description": "Companion line drawings explain the direction and depth of each cut. Dimensions are household trial targets. The drawings are schematic."
+  },
+  "raw_piece_reference": {
+    "path": "images/raw-scored-pieces-illustration.png",
+    "kind": "AI illustration",
+    "tool": "Built-in image_gen",
+    "prompt": "Square photorealistic culinary teaching close-up. Show THREE SEPARATED bite-size rectangles of raw cleaned squid mantle, lying flat with a finger-width of bare medium brown chopping board between them. Each piece is a thin 3 cm by 4 cm tile cut from a SINGLE sheet of translucent pearly grey-white squid, a few millimetres thick, slightly moist. Show the INSIDE face clearly: two sets of shallow diagonal knife scoring lines spaced about 5 mm apart intersecting to create small individual diamonds, still firmly attached to a single smooth continuous base. A low side edge on the front piece should show the sheet's thin intact underside. Actual fresh raw calamari, delicate diagonal slits, natural unevenness, no completely severed diamonds, no cubes, not thick fish steaks. Frame all three complete pieces in a very close, nearly overhead view on a plain wooden cutting board, angled window light brushing across the grooves to make cuts readable in print. No cooked curls, rings, knife, hands, garnish, ruler, writing, arrows, watermark, or added typography. This will illustrate the appearance immediately AFTER dividing the scored strip into pieces, BEFORE blanching.",
+    "sha256": "a2e1ee081179c932e3fe094a479623c1c9be805f53eec31f9426bac10bd9e550",
+    "purpose": "Supplemental close-up of separated uncooked mantle pieces with shallow scoring and a continuous base. The source clip cuts from the board to the tentacles without a clear separate display of these pieces."
   }
 }
