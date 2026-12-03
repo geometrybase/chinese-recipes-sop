@@ -1,5 +1,5 @@
 {
-  "context_version": "0.5.19",
+  "context_version": "0.5.20",
   "updated_on": "2026-12-03",
   "confirmed": {
     "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
@@ -252,10 +252,12 @@
     "friday_dinner": {
       "recipes": [
         "bell-pepper-pork",
-        "black-bean-lettuce"
+        "black-bean-lettuce",
+        "star-anise-edamame"
       ],
       "bell_pepper_pork_instruction": "周五晚餐甜椒炒猪肉：用户确认猪肉半斤（250 g）、甜椒去蒂去籽后净重250 g，去掉胡椒粉，按已分析的视频步骤生成。腌肉后先炒肉至熟盛出，再炒甜椒及蒜、加盐，最后肉回锅加蚝油。猪肉称重口径、盐1 g及其他调味分配和时间是单菜试做设定，不是用户确认用量，也不继承芦笋菜的盐量要求。原视频和完整源帧归档于02-dinner-bell-pepper-pork。",
-      "black_bean_lettuce_instruction": "周五晚餐豆豉油麦菜，用户指定豆豉蒜蓉酱，油麦菜择洗、沥干后的净重为 250 g。调味量及火候改编记录在对应菜目录。"
+      "black_bean_lettuce_instruction": "周五晚餐豆豉油麦菜，用户指定豆豉蒜蓉酱，油麦菜择洗、沥干后的净重为 250 g。调味量及火候改编记录在对应菜目录。",
+      "star_anise_edamame_instruction": "周五晚餐八角煮毛豆。剪两端、用盐搓洗，煮水中放油和八角，有干辣椒可选一点，煮好过凉沥干，省去糟卤浸泡。"
     }
   },
   "unknown": {

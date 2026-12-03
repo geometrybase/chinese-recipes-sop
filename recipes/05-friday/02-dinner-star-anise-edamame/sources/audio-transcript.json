@@ -1,0 +1,152 @@
+{
+  "source": "original-video.mp4",
+  "source_sha256": "ab0b8954bce5838d1ca606d40b2dae1e692a7c30bbe5494cf5c90ff2c23aaaad",
+  "created_at_utc": "2026-12-03T17:39:00.404818+00:00",
+  "method": "Local automatic speech recognition; no external API; video/audio not uploaded.",
+  "model": "Systran/faster-whisper-small",
+  "engine": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "zh",
+  "duration_seconds": 45.4168125,
+  "duration_after_vad_seconds": 44.1048125,
+  "parameters": {
+    "beam_size": 5,
+    "temperature": 0,
+    "vad_filter": true,
+    "condition_on_previous_text": true,
+    "initial_prompt": null
+  },
+  "verification": "Machine transcription, not verified by human listening. No screenshot or subtitle input was provided to the ASR.",
+  "segments": [
+    {
+      "id": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 2.0,
+      "text": "最近迷上了招鲁味",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 2,
+      "start_seconds": 2.0,
+      "end_seconds": 5.0,
+      "text": "冷不住又来做招鲁毛豆了",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 3,
+      "start_seconds": 5.0,
+      "end_seconds": 8.0,
+      "text": "我们先将毛豆两头剪掉",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 4,
+      "start_seconds": 8.0,
+      "end_seconds": 11.0,
+      "text": "然后加点盐和水",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 5,
+      "start_seconds": 11.0,
+      "end_seconds": 16.31,
+      "text": "把毛豆表面的龙毛搓洗干净",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 6,
+      "start_seconds": 16.31,
+      "end_seconds": 18.31,
+      "text": "烧一锅水放点盐",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 7,
+      "start_seconds": 18.31,
+      "end_seconds": 22.31,
+      "text": "少量的油放入八角和干辣椒",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 8,
+      "start_seconds": 22.31,
+      "end_seconds": 24.31,
+      "text": "我们把毛豆倒进去",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 9,
+      "start_seconds": 24.31,
+      "end_seconds": 26.31,
+      "text": "烧开后再煮八分钟",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 10,
+      "start_seconds": 26.31,
+      "end_seconds": 29.31,
+      "text": "煮好的毛豆倒入凉水中过凉",
+      "avg_logprob": -0.14445382045276128,
+      "no_speech_probability": 0.0023904687259346247
+    },
+    {
+      "id": 11,
+      "start_seconds": 30.31,
+      "end_seconds": 32.31,
+      "text": "这个时候我们把招鲁倒进来",
+      "avg_logprob": -0.05537703623756384,
+      "no_speech_probability": 0.001263406127691269
+    },
+    {
+      "id": 12,
+      "start_seconds": 32.31,
+      "end_seconds": 34.31,
+      "text": "要没过毛豆",
+      "avg_logprob": -0.05537703623756384,
+      "no_speech_probability": 0.001263406127691269
+    },
+    {
+      "id": 13,
+      "start_seconds": 34.31,
+      "end_seconds": 37.31,
+      "text": "冰箱冷藏2小时以上",
+      "avg_logprob": -0.05537703623756384,
+      "no_speech_probability": 0.001263406127691269
+    },
+    {
+      "id": 14,
+      "start_seconds": 37.31,
+      "end_seconds": 40.31,
+      "text": "这样做出来的招鲁毛豆特别鲜美",
+      "avg_logprob": -0.05537703623756384,
+      "no_speech_probability": 0.001263406127691269
+    },
+    {
+      "id": 15,
+      "start_seconds": 40.31,
+      "end_seconds": 43.31,
+      "text": "夏天必备的开胃小菜",
+      "avg_logprob": -0.05537703623756384,
+      "no_speech_probability": 0.001263406127691269
+    },
+    {
+      "id": 16,
+      "start_seconds": 43.31,
+      "end_seconds": 45.31,
+      "text": "你也来试试看吧",
+      "avg_logprob": -0.05537703623756384,
+      "no_speech_probability": 0.001263406127691269
+    }
+  ],
+  "uncertainties": "Raw ASR output retained. Cooking-term corrections and any unclear quantities require cross-checking against the original video/subtitles."
+}

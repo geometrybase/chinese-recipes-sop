@@ -1,0 +1,286 @@
+{
+  "id": "star-anise-edamame",
+  "weekday": "friday",
+  "meal": "dinner",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "八角煮毛豆",
+  "short_name_zh": "八角煮毛豆",
+  "title_en": "Edamame with Star Anise",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared side dish.",
+  "equipment": "Kitchen scissors, bowl, colander, large pot, scale, measuring jug and timer.",
+  "heat_guide": "Bring the water to a boil over high heat. Adjust the flame to keep a steady boil without spilling.",
+  "assumptions": [
+    "Trial batch size: 500 g fresh edamame in pods, weighed before trimming.",
+    "Salt, oil, water and spice amounts are trial quantities. The chili is optional and its availability and the scale resolution are unknown.",
+    "The source calls for eight minutes after boiling. Pod size and stove heat vary. Test a bean from a large pod before draining."
+  ],
+  "ingredients": [
+    {
+      "id": "edamame",
+      "name": "Fresh edamame in pods",
+      "quantity": 500,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh sound pods before snipping the tips."
+    },
+    {
+      "id": "water",
+      "name": "Water for boiling",
+      "quantity": 1200,
+      "unit": "ml",
+      "kind": "water"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 20,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "print_label": "Salt (8 g rub + 12 g pot)"
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "star",
+      "name": "Star anise",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "star_anise",
+      "prep": "Weigh whole stars or large pieces so you can lift them out."
+    },
+    {
+      "id": "chili",
+      "name": "Dried chili",
+      "quantity": 0.2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "dried_chili",
+      "optional": true,
+      "prep": "A small piece with seeds removed, only if available and wanted."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 300,
+      "action": "Discard spoiled pods. Rinse. Use scissors to snip 2–3 mm from both tips of each pod. Keep the beans whole."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Rub and rinse",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "Sprinkle salt on the damp pods.",
+      "action": "Sprinkle 8 g salt over the wet pods. Rub handfuls between your palms for 30 sec to loosen the fuzz. Rinse well in fresh water and drain.",
+      "cue": "Loose fuzz and salt have washed away.",
+      "uses": [
+        {
+          "ingredient_id": "edamame",
+          "quantity": 500
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "title": "Season the water",
+      "heat": "high",
+      "seconds": 300,
+      "timer_start": "Set the seasoned water over high heat.",
+      "action": "Heat 1,200 ml water with 12 g salt, 5 ml oil and 2 g star anise. If using chili, add 0.2 g with the seeds removed. Bring to a boil.",
+      "cue": "The water is bubbling all over.",
+      "uses": [
+        {
+          "ingredient_id": "water",
+          "quantity": 1200
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 12
+        },
+        {
+          "ingredient_id": "oil",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "star",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "chili",
+          "quantity": 0.2
+        }
+      ]
+    },
+    {
+      "title": "Boil the pods",
+      "heat": "medium-high",
+      "seconds": 480,
+      "timer_start": "The water returns to a full boil after the pods go in.",
+      "action": "Add the pods. When the water boils again, cook uncovered for 8 min. Open a large pod. If the bean is still hard in the middle, boil 1 min more and check again.",
+      "cue": "A bean from a large pod is tender all the way through.",
+      "uses": []
+    },
+    {
+      "title": "Cool and drain",
+      "heat": "off",
+      "seconds": 60,
+      "timer_start": "The cooked pods enter the cold water.",
+      "action": "Lift the pods into clean cold water for 1 min. Drain well, remove the spices and serve. Open the pods and eat only the beans.",
+      "cue": "The pods are cool enough to handle and drained.",
+      "uses": []
+    }
+  ],
+  "visual_layout": "rows",
+  "visual_page_sizes": [
+    5
+  ],
+  "visual_photo_width_mm": 36,
+  "show_prep_note": false,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "Snip both tips",
+      "timing": "2–3 mm at each end",
+      "lines": [
+        "Discard spoiled pods and rinse the rest. Hold a pod by the middle. Snip just the narrow tip at each end."
+      ],
+      "state": "Both ends are open. The beans inside are whole.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/snip.png",
+        "width": 650,
+        "height": 650,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 650,
+          "height": 650
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1"
+      ],
+      "title": "Rub with salt, then rinse",
+      "timing": "8 g salt · 30 sec",
+      "lines": [
+        "Sprinkle the salt over the wet pods. Rub them between your palms for 30 sec, turning the pods as you go.",
+        "Rinse off the salt and loose fuzz. Drain."
+      ],
+      "state": "The pods feel less fuzzy.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/rub.png",
+        "width": 705,
+        "height": 705,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 705,
+          "height": 705
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:2"
+      ],
+      "title": "Season the water",
+      "timing": "5 ml oil + 2 g star anise",
+      "lines": [
+        "Put 1,200 ml water and 12 g salt in the pot. Add the oil and star anise.",
+        "If using chili, add one small piece (0.2 g), seeds removed. Bring to a boil."
+      ],
+      "state": "Bubbles rise all over the pot.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/spices.png",
+        "width": 320,
+        "height": 320,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 320
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "Boil the pods",
+      "timing": "8 min from the next full boil",
+      "lines": [
+        "Add the pods. When the water boils again, start the timer. Keep boiling with the lid off.",
+        "Open a large pod. If the bean is still hard in the middle, boil 1 min more and check again."
+      ],
+      "state": "The bean is tender all the way through.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/boil.png",
+        "width": 600,
+        "height": 600,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 600,
+          "height": 600
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "Cool, drain and serve",
+      "timing": "1 min in cold water",
+      "lines": [
+        "Lift the pods into clean cold water. After 1 min, drain well and remove the spices."
+      ],
+      "state": "Open the pods and eat the beans inside.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/drained.png",
+        "width": 650,
+        "height": 650,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 650,
+          "height": 650
+        }
+      }
+    }
+  ],
+  "image_note": "Photos from the cooking video",
+  "seasoning_note": "Total salt handled: 20 g. The 8 g rub is rinsed off and the 12 g pot salt stays mainly in discarded cooking water. The amount eaten was not measured.",
+  "recovery_note": "If the center of a bean from a large pod is firm after 8 minutes, boil another minute and check again.",
+  "safety_source": {
+    "title": "Virginia Cooperative Extension — Edamame in Virginia I, Cooking and Storage",
+    "url": "https://www.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-454/spes-454.html"
+  },
+  "image": {
+    "path": "recipes/05-friday/02-dinner-star-anise-edamame/images/drained.png",
+    "kind": "photo",
+    "alt": "Cooked pods in a tray after cooling and draining, before the original cook adds zao lu."
+  },
+  "approval": null
+}

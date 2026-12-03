@@ -15,6 +15,7 @@
 - [周五中饭：小蘑菇冬笋鸡汤 A4 样稿](recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/周五-中饭-小蘑菇冬笋鸡汤.pdf)
 - [周五中饭：芦笋炒褐蘑菇 A4 样稿](recipes/05-friday/01-lunch-asparagus-brown-mushrooms/周五-中饭-芦笋炒褐蘑菇.pdf)
 - [周五中饭：白灼大鱿鱼 A4 样稿](recipes/05-friday/01-lunch-blanched-large-squid/周五-中饭-白灼大鱿鱼.pdf)
+- [周五晚饭：八角煮毛豆 A4 样稿](recipes/05-friday/02-dinner-star-anise-edamame/周五-晚饭-八角煮毛豆.pdf)
 - [周五晚饭：豆豉油麦菜 A4 样稿](recipes/05-friday/02-dinner-black-bean-lettuce/周五-晚饭-豆豉油麦菜.pdf)
 - [待安排：蒜蓉小白菜旧格式 A4 样稿](recipes/00-unassigned/garlic-bok-choy/待安排-餐次未定-蒜蓉小白菜.pdf)
 - [家庭 context](context/kitchen.json)

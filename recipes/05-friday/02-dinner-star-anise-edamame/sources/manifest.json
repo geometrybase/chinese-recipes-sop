@@ -1,0 +1,91 @@
+{
+  "source": "original-video.mp4",
+  "supplied_filename": "01e6f79149651080010370019237110468_258.mp4",
+  "sha256": "ab0b8954bce5838d1ca606d40b2dae1e692a7c30bbe5494cf5c90ff2c23aaaad",
+  "duration_seconds": 45.43,
+  "frame_size": [
+    720,
+    1280
+  ],
+  "source_fps": 30,
+  "origin": "User-supplied cooking video. Burned-in Chinese captions and actions were reviewed.",
+  "edit": "All five display photos are direct square crops from corresponding video frames, with no redrawing. Uncropped frames are retained.",
+  "frames": [
+    {
+      "time_seconds": 5.6,
+      "action": "Scissors at the narrow tip of a pod. The narration specifies both ends.",
+      "source_frame": "images/source-frames/snip.png",
+      "display_image": "images/snip.png",
+      "crop_px": {
+        "x": 30,
+        "y": 530,
+        "side": 650
+      }
+    },
+    {
+      "time_seconds": 9.5,
+      "action": "Salt falls onto the raw pods.",
+      "source_frame": "images/source-frames/salt-for-rub.png"
+    },
+    {
+      "time_seconds": 15.1,
+      "action": "Hands rubbing damp pods.",
+      "source_frame": "images/source-frames/rub.png",
+      "display_image": "images/rub.png",
+      "crop_px": {
+        "x": 6,
+        "y": 485,
+        "side": 705
+      }
+    },
+    {
+      "time_seconds": 19.4,
+      "action": "Oil runs into the pot of water that already contains salt.",
+      "source_frame": "images/source-frames/oil.png"
+    },
+    {
+      "time_seconds": 22.4,
+      "action": "Star anise, red chili and oil on the surface. The display crop shows the star anise and oil. The full video uses more chili than the optional trial amount.",
+      "source_frame": "images/source-frames/spices.png",
+      "display_image": "images/spices.png",
+      "crop_px": {
+        "x": 0,
+        "y": 590,
+        "side": 320
+      }
+    },
+    {
+      "time_seconds": 24.6,
+      "action": "Pods boiling. The subtitle specifies eight minutes from boiling.",
+      "source_frame": "images/source-frames/boil.png",
+      "display_image": "images/boil.png",
+      "crop_px": {
+        "x": 28,
+        "y": 285,
+        "side": 600
+      }
+    },
+    {
+      "time_seconds": 27.05,
+      "action": "Cooked pods lifted from the pot.",
+      "source_frame": "images/source-frames/lift.png"
+    },
+    {
+      "time_seconds": 29.6,
+      "action": "The pods in cold water before draining.",
+      "source_frame": "images/source-frames/cool.png"
+    },
+    {
+      "time_seconds": 30.5,
+      "action": "The drained cooked pods in the tray just before any zao lu is poured.",
+      "source_frame": "images/source-frames/drained.png",
+      "display_image": "images/drained.png",
+      "crop_px": {
+        "x": 12,
+        "y": 630,
+        "side": 650
+      }
+    }
+  ],
+  "unused_segment": "The opening preview and the finish from about 31 seconds show a separate zao lu soak, refrigeration and sauce at plating. These are excluded. The final display uses the drained pods at 30.50 s."
+}

@@ -19,6 +19,10 @@
 
 已生成 [周五-中饭-芦笋炒褐蘑菇.pdf](01-lunch-asparagus-brown-mushrooms/周五-中饭-芦笋炒褐蘑菇.pdf)，两页 A4，含完整操作及独立 FINAL 成品图。芦笋 250 g＋口蘑大小褐蘑菇 10 颗，蘑菇切片先炒；保留生抽、不加黑胡椒，盐共 1 g，焯水不加盐。生抽 5 ml、蒜 6 g、油 15 ml 与烹饪时间为试做参数。原视频、14 张完整参考帧及 AI 改图保留在菜目录；[来源与改编说明](01-lunch-asparagus-brown-mushrooms/notes.md)。配方已登记菜单，仍为未试做草稿。v0.1.1 已按新视频截图规则统一为主体居中的方图，清除平台标识和字幕，英文说明放图旁；配方和步骤不变。
 
+## 八角煮毛豆 · 晚餐
+
+[周五-晚饭-八角煮毛豆.pdf](02-dinner-star-anise-edamame/周五-晚饭-八角煮毛豆.pdf) · 剪两端、盐搓后冲净，加油和八角煮，沸后 8 分钟检查豆仁。煮好过凉沥干。[视频步骤与试做量](02-dinner-star-anise-edamame/notes.md)
+
 ## 豆豉油麦菜 · 晚餐
 
 [周五-晚饭-豆豉油麦菜.pdf](02-dinner-black-bean-lettuce/周五-晚饭-豆豉油麦菜.pdf) · 油麦菜净重 250 g，用豆豉蒜蓉酱炒。试做用酱 8 g、油 10 ml，额外盐 0 g。[视频与配方调整](02-dinner-black-bean-lettuce/notes.md)
