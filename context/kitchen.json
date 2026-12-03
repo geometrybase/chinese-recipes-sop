@@ -1,5 +1,5 @@
 {
-  "context_version": "0.5.18",
+  "context_version": "0.5.19",
   "updated_on": "2026-12-03",
   "confirmed": {
     "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
@@ -132,6 +132,13 @@
         "en": "Chinese aged vinegar",
         "category": "seasoning",
         "note": "用户确认家中也有陈醋；醋溜白菜使用陈醋。此前确认的白醋仍保留。"
+      },
+      {
+        "id": "black_bean_garlic_sauce",
+        "zh": "豆豉蒜蓉酱",
+        "en": "black bean garlic sauce",
+        "category": "seasoning",
+        "note": "用户指定本菜使用的复合酱。品牌与盐度未知，和干颗粒豆豉分别记录。"
       }
     ],
     "visual_card_standard": {
@@ -244,9 +251,11 @@
     },
     "friday_dinner": {
       "recipes": [
-        "bell-pepper-pork"
+        "bell-pepper-pork",
+        "black-bean-lettuce"
       ],
-      "bell_pepper_pork_instruction": "周五晚餐甜椒炒猪肉：用户确认猪肉半斤（250 g）、甜椒去蒂去籽后净重250 g，去掉胡椒粉，按已分析的视频步骤生成。腌肉后先炒肉至熟盛出，再炒甜椒及蒜、加盐，最后肉回锅加蚝油。猪肉称重口径、盐1 g及其他调味分配和时间是单菜试做设定，不是用户确认用量，也不继承芦笋菜的盐量要求。原视频和完整源帧归档于02-dinner-bell-pepper-pork。"
+      "bell_pepper_pork_instruction": "周五晚餐甜椒炒猪肉：用户确认猪肉半斤（250 g）、甜椒去蒂去籽后净重250 g，去掉胡椒粉，按已分析的视频步骤生成。腌肉后先炒肉至熟盛出，再炒甜椒及蒜、加盐，最后肉回锅加蚝油。猪肉称重口径、盐1 g及其他调味分配和时间是单菜试做设定，不是用户确认用量，也不继承芦笋菜的盐量要求。原视频和完整源帧归档于02-dinner-bell-pepper-pork。",
+      "black_bean_lettuce_instruction": "周五晚餐豆豉油麦菜，用户指定豆豉蒜蓉酱，油麦菜择洗、沥干后的净重为 250 g。调味量及火候改编记录在对应菜目录。"
     }
   },
   "unknown": {
@@ -464,6 +473,11 @@
       "date": "2026-12-03",
       "source": "用户确认制作甜椒炒猪肉及甜椒份量",
       "facts": "周五晚餐；猪肉250 g，甜椒去蒂去籽后净重250 g；去掉胡椒粉，按已分析视频步骤生成。其他调料量和时间为助手试做设定。"
+    },
+    {
+      "date": "2026-12-03",
+      "source": "用户指定周五晚餐豆豉油麦菜并确认净重",
+      "facts": "油麦菜择洗沥干后净重 250 g，用豆豉蒜蓉酱。酱的定量属于试做参数。"
     }
   ],
   "workflow_rules": "docs/recipe-standard.md"

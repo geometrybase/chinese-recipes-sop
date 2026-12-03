@@ -1,0 +1,96 @@
+{
+  "source": "original-video.mp4",
+  "source_sha256": "cbf246fd7cffc2d41d963c9345eb53768c0a3e250971c129c984858b9ea20e7c",
+  "created_at_utc": "2026-12-03T17:28:18.951593+00:00",
+  "method": "Local automatic speech recognition; no external API; video/audio not uploaded.",
+  "model": "Systran/faster-whisper-small",
+  "engine": "faster-whisper",
+  "device": "cpu",
+  "compute_type": "int8",
+  "language": "zh",
+  "duration_seconds": 24.96,
+  "duration_after_vad_seconds": 14.224,
+  "parameters": {
+    "beam_size": 5,
+    "temperature": 0,
+    "vad_filter": true,
+    "condition_on_previous_text": true,
+    "initial_prompt": null
+  },
+  "verification": "Machine transcription, not verified by human listening. No screenshot or subtitle input was provided to the ASR.",
+  "segments": [
+    {
+      "id": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 1.6,
+      "text": "今天吃快炒油麦菜",
+      "avg_logprob": -0.3867533063586754,
+      "no_speech_probability": 0.046035993844270706
+    },
+    {
+      "id": 2,
+      "start_seconds": 1.6,
+      "end_seconds": 2.24,
+      "text": "油熱",
+      "avg_logprob": -0.3867533063586754,
+      "no_speech_probability": 0.046035993844270706
+    },
+    {
+      "id": 3,
+      "start_seconds": 2.24,
+      "end_seconds": 3.2,
+      "text": "塞入大蒜",
+      "avg_logprob": -0.3867533063586754,
+      "no_speech_probability": 0.046035993844270706
+    },
+    {
+      "id": 4,
+      "start_seconds": 3.2,
+      "end_seconds": 4.0,
+      "text": "豆豉",
+      "avg_logprob": -0.3867533063586754,
+      "no_speech_probability": 0.046035993844270706
+    },
+    {
+      "id": 5,
+      "start_seconds": 5.84,
+      "end_seconds": 7.04,
+      "text": "塞入油麦菜",
+      "avg_logprob": -0.3867533063586754,
+      "no_speech_probability": 0.046035993844270706
+    },
+    {
+      "id": 6,
+      "start_seconds": 8.34,
+      "end_seconds": 9.34,
+      "text": "翻炒兩下",
+      "avg_logprob": -0.3867533063586754,
+      "no_speech_probability": 0.046035993844270706
+    },
+    {
+      "id": 7,
+      "start_seconds": 9.34,
+      "end_seconds": 10.24,
+      "text": "塞入鹽巴",
+      "avg_logprob": -0.3867533063586754,
+      "no_speech_probability": 0.046035993844270706
+    },
+    {
+      "id": 8,
+      "start_seconds": 13.62,
+      "end_seconds": 15.22,
+      "text": "快炒30秒完成",
+      "avg_logprob": -0.3867533063586754,
+      "no_speech_probability": 0.046035993844270706
+    },
+    {
+      "id": 9,
+      "start_seconds": 19.88,
+      "end_seconds": 22.28,
+      "text": "香噴噴的豆豉油麦菜就完成了",
+      "avg_logprob": -0.3867533063586754,
+      "no_speech_probability": 0.046035993844270706
+    }
+  ],
+  "uncertainties": "Raw ASR output retained. Cooking-term corrections and any unclear quantities require cross-checking against the original video/subtitles."
+}

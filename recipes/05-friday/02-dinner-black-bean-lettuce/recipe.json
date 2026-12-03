@@ -1,0 +1,186 @@
+{
+  "id": "black-bean-lettuce",
+  "weekday": "friday",
+  "meal": "dinner",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "豆豉油麦菜",
+  "short_name_zh": "豆豉油麦菜",
+  "title_en": "Lettuce with Black Bean Garlic Sauce",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared vegetable dish with rice and other dishes.",
+  "equipment": "Gas stove, wide wok, spatula, colander, scale and oil measure.",
+  "heat_guide": "On low heat the sauce should sizzle gently. On high heat keep the lettuce moving.",
+  "assumptions": [
+    "The user confirmed 250 g trimmed and drained lettuce and specified black bean garlic sauce for this dish. The brand and salt level are unknown.",
+    "Sauce 8 g, cooking oil 10 ml and extra salt 0 g are starting amounts for a household trial. Have cooking oil and a volume measure ready. Washing water is discarded.",
+    "The video says to stir-fry for 30 seconds. Start that timer after two quick turns of the lettuce. Piece length, oil and sauce heating times and any extra cooking depend on the wok and flame."
+  ],
+  "ingredients": [
+    {
+      "id": "lettuce",
+      "name": "Chinese leaf lettuce",
+      "print_label": "Chinese leaf lettuce (trimmed)",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Trim the base, wash and drain before weighing."
+    },
+    {
+      "id": "sauce",
+      "name": "Black bean garlic sauce",
+      "quantity": 8,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "black_bean_garlic_sauce",
+      "prep": "Ready-mixed sauce. Weigh before heating the wok."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "salt",
+      "name": "Extra salt",
+      "quantity": 0,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt"
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 240,
+      "action": "Trim the base. Wash and drain the leaves well. Weigh 250 g, then cut into 5 cm pieces."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Warm the oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Turn on the flame under the wok with oil.",
+      "action": "Warm 10 ml oil over medium heat for about 30 seconds. Swirl the wok.",
+      "cue": "The oil flows easily.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Stir the sauce",
+      "heat": "low",
+      "seconds": 10,
+      "timer_start": "Add the black bean garlic sauce.",
+      "action": "Turn the heat to low. Add 8 g black bean garlic sauce and stir for about 10 seconds. Have the drained lettuce within reach.",
+      "cue": "The sauce sizzles gently and smells of garlic.",
+      "uses": [
+        {
+          "ingredient_id": "sauce",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "title": "Toss and serve",
+      "heat": "high",
+      "seconds": 30,
+      "timer_start": "All the lettuce is in the wok and has been turned twice.",
+      "action": "Add all the lettuce, turn the heat to high and toss twice. Start a 30-second timer and keep turning the leaves. If the thick stems are stiff, toss for another 10 seconds and check again. Turn off the heat and plate immediately.",
+      "cue": "Glossy, wilted leaves. The thick stems bend but still have a little crunch.",
+      "uses": [
+        {
+          "ingredient_id": "lettuce",
+          "quantity": 250
+        }
+      ]
+    }
+  ],
+  "visual_layout": "rows",
+  "visual_page_sizes": [
+    2
+  ],
+  "visual_photo_width_mm": 58,
+  "show_prep_note": true,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1",
+        "step:1",
+        "step:2"
+      ],
+      "title": "Warm the sauce",
+      "timing": "LOW HEAT · 10 SEC",
+      "lines": [
+        "Warm the oil over medium heat for about 30 sec. Swirl the wok.",
+        "Turn to low. Stir in 8 g of sauce for 10 sec. If it bubbles hard, add the lettuce right away."
+      ],
+      "state": "The sauce sizzles gently and smells of garlic.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-black-bean-lettuce/images/warm-sauce-illustration.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "Add the lettuce and toss",
+      "timing": "HIGH HEAT · 30 SEC",
+      "lines": [
+        "Add all the lettuce. Turn to high heat and toss twice.",
+        "Stir-fry for 30 sec. If a thick stem is still stiff, cook for 10 sec more and check again."
+      ],
+      "state": "Once the stems bend, turn off the heat and plate.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-black-bean-lettuce/images/toss.png",
+        "width": 720,
+        "height": 720,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 720
+        }
+      }
+    }
+  ],
+  "final_photo": {
+    "path": "recipes/05-friday/02-dinner-black-bean-lettuce/images/finish.png",
+    "width": 720,
+    "height": 720,
+    "kind": "photo",
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 720,
+      "height": 720
+    }
+  },
+  "final_state": "Look for glossy, wilted leaves and bright stems that still have a little crunch.",
+  "image_note": "Step 1: AI illustration / 示意 · Stir-fry and finish: video photos",
+  "seasoning_note": "Black bean garlic sauce 8 g is the only seasoning. Added salt 0 g. Salt already in the sauce depends on the brand.",
+  "recovery_note": "If the sauce sizzles hard, add the lettuce immediately. If stems remain stiff after the first 30 seconds, toss for 10 seconds at a time and check again.",
+  "image": {
+    "path": "recipes/05-friday/02-dinner-black-bean-lettuce/images/finish.png",
+    "kind": "photo",
+    "alt": "Lettuce lifted on a wok spatula at the end of the reference video. The source cook used separate garlic and fermented beans."
+  },
+  "approval": null
+}

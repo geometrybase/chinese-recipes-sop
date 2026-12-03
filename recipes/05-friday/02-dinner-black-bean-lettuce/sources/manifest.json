@@ -1,0 +1,115 @@
+{
+  "source": "User-provided local video",
+  "original_name": "01eae6e0c818534901037001a195ded3b8_258.mp4",
+  "archived": "sources/original-video.mp4",
+  "sha256": "cbf246fd7cffc2d41d963c9345eb53768c0a3e250971c129c984858b9ea20e7c",
+  "bytes": 11948241,
+  "video": {
+    "seconds": 25,
+    "width": 720,
+    "height": 1280,
+    "fps": 30
+  },
+  "review": "Reviewed the full timeline at 0.5-second intervals, inspected cooking and finish frames, and cross-checked subtitles against the local automatic audio transcript. Times below locate the video frames and do not measure real cooking time.",
+  "source_frames": [
+    {
+      "seconds": 2.6,
+      "file": "images/source-frames/01-original-garlic.png",
+      "evidence": "Oil and garlic",
+      "sha256": "26c64b65e49b2f29910b65b486f9da846a64a50d61ba8241100d2d47c05b16c6"
+    },
+    {
+      "seconds": 3.6,
+      "file": "images/source-frames/02-original-beans.png",
+      "evidence": "Fermented black beans",
+      "sha256": "097c2f60cf6325f6d6deaef57a0f4b07a6efae4ab3b8b1305e9afbdb87aeed35"
+    },
+    {
+      "seconds": 6.2,
+      "file": "images/source-frames/03-add-lettuce.png",
+      "evidence": "Add cut leaves",
+      "sha256": "ea56472b8670f996f434549c04a709ecfcae17a437197bd893038541f796db35"
+    },
+    {
+      "seconds": 10.5,
+      "file": "images/source-frames/04-original-salt.png",
+      "evidence": "Original adds salt",
+      "sha256": "c542c249bde9e62bafc67a1d902d0e908370ac3c701164749ca849f3e9ce22a1"
+    },
+    {
+      "seconds": 14,
+      "file": "images/source-frames/05-original-timing.png",
+      "evidence": "Subtitle says 30 seconds",
+      "sha256": "5f35835cfeadaa486fed244d3ca197ad8058730b91a33f7e9bad6c915f4e9924"
+    },
+    {
+      "seconds": 17.5,
+      "file": "images/source-frames/06-turn-leaves.png",
+      "evidence": "Turn the leaves",
+      "sha256": "5f3fcccee249203a14d2b0a5604e5063b2ea7827b294ae380c5d9ac731e4bab1"
+    },
+    {
+      "seconds": 18.53,
+      "file": "images/source-frames/06b-toss.png",
+      "evidence": "Spatula turning the cut lettuce",
+      "sha256": "d1f538f349e0f8911ef7f46fa7bade532d65305fda04391eea389fece6811cc0"
+    },
+    {
+      "seconds": 19.8,
+      "file": "images/source-frames/07-finish-wide.png",
+      "evidence": "Lift the cooked lettuce",
+      "sha256": "ffa0299e77a97063f293e7beaa52ab0fa4a8894f11b7c1a412ecd7717b6e29f8"
+    },
+    {
+      "seconds": 22.7,
+      "file": "images/source-frames/08-finish-close.png",
+      "evidence": "Glossy leaves at the end",
+      "sha256": "180ccf6ffb09a937a86696200067771d0cb4c4c7e7e0ec339193deee3dafecca"
+    }
+  ],
+  "print_images": [
+    {
+      "file": "images/warm-sauce-illustration.png",
+      "kind": "AI illustration",
+      "method": "Built-in imagegen, from text. Shows warming the combined sauce requested for the home version.",
+      "prompt": "Photorealistic instruction photo for a home cooking card, square. Close-up looking down at the central well of a plain seasoned dark steel Chinese wok. A small teaspoon-sized dollop of moist dark brown Chinese fermented black bean garlic sauce (豆豉蒜蓉酱), textured with crushed black soybeans and tiny minced garlic specks, is just being spread into a thin film of clear oil by the tip of a metal wok spatula. The dark brown paste has loose shiny edges and only a few tiny bubbles. Keep the small amount of sauce easy to distinguish against the mottled dark grey wok. Frame the action closely, simple natural kitchen light. No whole garlic cloves, separate whole beans, vegetables, chili, garnish, text, logos, packaging or smoke. Single still photograph, no collage.",
+      "size_px": [
+        1254,
+        1254
+      ],
+      "sha256": "b65ee396cd382363c8541eb38cd9a9555fa49034121a7f4343c9d082facf9f04"
+    },
+    {
+      "file": "images/toss.png",
+      "kind": "direct square crop",
+      "source": "images/source-frames/06b-toss.png",
+      "crop_xywh": [
+        0,
+        370,
+        720,
+        720
+      ],
+      "size_px": [
+        720,
+        720
+      ],
+      "sha256": "7370bf3504d86fbb1570de640249da1c64cea050d87f1215efb3bddd0409b523"
+    },
+    {
+      "file": "images/finish.png",
+      "kind": "direct square crop",
+      "source": "images/source-frames/07-finish-wide.png",
+      "crop_xywh": [
+        0,
+        375,
+        720,
+        720
+      ],
+      "size_px": [
+        720,
+        720
+      ],
+      "sha256": "9f04c06c16800238d0577bef68471944244da3d5cf1b67618bb2962db91171ac"
+    }
+  ]
+}
