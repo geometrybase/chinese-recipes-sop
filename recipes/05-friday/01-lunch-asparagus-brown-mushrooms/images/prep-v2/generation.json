@@ -1,0 +1,76 @@
+[
+  {
+    "key": "asp-keep",
+    "out": "01-keep-tip.png",
+    "prompt": "Photorealistic natural instructional food photograph for a home cooking helper, ONE square 1:1 image. On a clean warm wooden cutting board show two entire green asparagus spears arranged parallel on a diagonal from upper left to lower right. Both long spears must be fully visible. At upper left show the beautiful closed pointed layered buds (tender edible tips) prominently, UNTOUCHED and attached to the green stalks. At lower right show the blunt pale fibrous cut BASE ends, clearly different from the pointed tips. One tiny dry pale end disc about 5 mm long has been cut off from one base and is separated nearby at the lower right; absolutely no severed or discarded green tips. A kitchen knife rests beside the blunt bases, away from the tips. Close natural kitchen lighting, realistic asparagus structure, enough margin to preserve both ends, focus on learning which end is which. No text, no labels, no arrows, no icons, no ingredients other than asparagus. This will be labeled AI illustration in surrounding page text.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-db6b6c49-2ba5-4b92-a1ec-eef2726fccd9.png",
+    "output_path": "images/prep-v2/01-keep-tip.png",
+    "sha256": "a391515753d50475e997d93b2bbcb4ac1f15bb076e4d4615201b8e9593b58e3e",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "key": "asp-peel",
+    "out": "02-peel-base.png",
+    "prompt": "Photorealistic natural instructional cooking photo, ONE square 1:1 image on a warm wooden cutting board. Demonstrate peeling ONLY the fibrous LOWER THIRD of a whole green asparagus spear using a Y-shaped vegetable peeler. Show the entire spear diagonally, pointed layered tender bud clearly visible intact in the upper left, blunt cut base at lower right. One hand steadies the upper stalk safely against the board, fingers behind and far from the peeling blade; the other hand holds the Y-peeler against only the lower third near the base, shaving a thin outer green skin strip TOWARD the blunt base, away from the holding hand. Upper stalk and tender pointed tip remain dark green and completely unpeeled. Only a narrow pale green peeled area on the lower third, not a hollowed or fully white spear. A few thin green peel strips beside the lower base. Realistic tool grip, normal hands, safe arrangement. Do not trim or peel the tender tip. No knife, text, labels, arrows, logos, or other ingredients. Image is an AI illustration of the user's added preparation requirement.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-122425cb-fd2f-44d2-b7e5-774be1ea744c.png",
+    "output_path": "images/prep-v2/02-peel-base.png",
+    "sha256": "a628dcc9cb067e47e10ff1e83e50485339712dcce05e2259fbe422ed23739b85",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "key": "asp-slice",
+    "out": "03-slice-stalk.png",
+    "ref": "02-cut-asparagus.png",
+    "prompt": "Precise source-photo edit for a cooking instruction, one SQUARE photograph. Preserve the warm wood board, hand, cleaver and camera angle. Keep the method shown in the source: thin DIAGONAL oval asparagus stalk slices about 5 mm thick, NOT roll-cut chunks. Keep safe curled fingers behind the cleaver and show the angled blade slicing a stalk. Crucially add a SMALL CLEAN WHITE COOKING BOWL beside the cutting area, holding three saved 4 cm long asparagus TIPS with clearly recognizable pointed layered green buds, with a few diagonal stalk slices alongside them in the bowl. Those tips are food saved to cook, never waste. Center bowl, cutting pile, safe hand and blade in square framing without cutting any essential action. Remove the Chinese text, watermarks and all labels. Do not show discarded tips or peels. Source-based edited illustration, photorealistic.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-cf4b57b5-0975-4eba-bcb6-c4cb088d9109.png",
+    "output_path": "images/prep-v2/03-slice-stalk.png",
+    "sha256": "614b4ae9882dcb9c963e735e96c2f7dbe35494c6088869eb8f1a974308702c37",
+    "width": 1254,
+    "height": 1254,
+    "reference_project_path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/source-frames/02-cut-asparagus.png"
+  },
+  {
+    "key": "asp-mush-prep",
+    "out": "04-slice-mushrooms.png",
+    "ref": "03-slice-mushrooms.png",
+    "prompt": "Precise source-photo edit, ONE square cooking reference. Preserve the wooden board, safe hand, cleaver, angle and the 5 mm mushroom SLICING action. Replace only the white button mushroom with a brown cremini/button mushroom: thin brown skin on cap exterior and pale interior in realistic slices. Keep edible stems in the slices. Background plate of cut asparagus remains, including a few intact pointed green asparagus tips among the diagonal stem slices. Reframe square centered on the mushroom cutting action; all key hand/blade/food visible. No other changes, no text, no logos, no labels, no chili. Photorealistic source-based edit.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-e005ed81-f364-446d-b12d-f19223650929.png",
+    "output_path": "images/prep-v2/04-slice-mushrooms.png",
+    "sha256": "c023062213a06df51f4edc470f472bf7cec57bfd586e9bceb12ca7cd7747fe9e",
+    "width": 1254,
+    "height": 1254,
+    "reference_project_path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/source-frames/03-slice-mushrooms.png"
+  },
+  {
+    "key": "asp-mush-fry",
+    "out": "05-mushrooms-first.png",
+    "ref": "08-mushrooms.png",
+    "prompt": "Precise source-photo edit, ONE square recipe photo. Keep the same black wok, metal wok spatula, camera angle and mushrooms-only frying stage. Show the mushroom slices softened and releasing a little juice. Convert mushroom caps to brown button/cremini caps with pale interiors and thin brown exterior edges. Completely remove every red chili ring and pepper speck; no visible green garnish. A little minced garlic can remain. NO asparagus anywhere yet: this photo teaches mushrooms must cook nearly done FIRST. Remove Chinese text, watermark and logo. Reframe to square with all mushrooms and spatula action centered, no clipping important food; preserve source cooking view and realism.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-61d17af6-f567-42a3-96f7-03233390a5d1.png",
+    "output_path": "images/prep-v2/05-mushrooms-first.png",
+    "sha256": "a3e4a2169403f27963ad0a09019babefa64b69d168a9c736d74dd3b968fc63f2",
+    "width": 1254,
+    "height": 1254,
+    "reference_project_path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/source-frames/08-mushrooms.png"
+  },
+  {
+    "key": "asp-final-toss",
+    "out": "06-add-asparagus.png",
+    "ref": "11-final-toss.png",
+    "prompt": "Precise source-photo edit into ONE square cooking photograph. Keep same black wok, metal spatula, camera angle and stir-frying of asparagus with sliced mushrooms. Change mushrooms to brown cremini/button slices with pale interiors and brown cap-skin edges. Remove ALL red chilies and pepper flecks, no herb garnish. Keep asparagus as bright-green diagonal oval stalk slices, and make THREE or FOUR clearly recognizable intact pointed layered asparagus tip sections (about 4 cm long) visible among the cooked vegetables, because the tips must be kept and eaten. Tender-crisp vegetables with a light glossy coating and mushroom juices, not mushy or submerged. Remove Chinese text, all logos/watermarks/labels. Reframe square to center food and utensil action without clipping key contents. This is an AI-edited source-based cooking reference, not a real family trial photo.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-90770cd1-1585-410d-9297-e29bfd615642.png",
+    "output_path": "images/prep-v2/06-add-asparagus.png",
+    "sha256": "0fefda6241c50b7057fa41c6472644a5e18c71b56ba10e5fb3362d295bb2a602",
+    "width": 1254,
+    "height": 1254,
+    "reference_project_path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/source-frames/11-final-toss.png"
+  }
+]

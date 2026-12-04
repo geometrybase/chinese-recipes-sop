@@ -127,5 +127,121 @@
       "transformation": "Full original video frame decoded to PNG; no crop, resizing or AI modification. Clear asparagus state before mushrooms return."
     }
   ],
-  "review_method": "Visual review of full-video contact sheets sampled every 1 second; selected full-resolution frames and hard subtitles checked. Local ASR provided no cooking narration."
+  "review_method": "Visual review of full-video contact sheets sampled every 1 second; selected full-resolution frames and hard subtitles checked. Local ASR provided no cooking narration.",
+  "current_recipe_version": "0.2.0",
+  "current_display_images": [
+    {
+      "step": 1,
+      "source_keys": [
+        "prep:1"
+      ],
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/01-keep-tip.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 2,
+      "source_keys": [
+        "prep:2"
+      ],
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/02-peel-base.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 3,
+      "source_keys": [
+        "prep:3"
+      ],
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/03-slice-stalk.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 4,
+      "source_keys": [
+        "prep:4"
+      ],
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/04-slice-mushrooms.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 5,
+      "source_keys": [
+        "step:1",
+        "step:2",
+        "step:3"
+      ],
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/05-mushrooms-first.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 6,
+      "source_keys": [
+        "step:4"
+      ],
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/06-add-asparagus.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ],
+  "current_image_edit_record": "images/prep-v2/generation.json",
+  "current_preparation_note": "Keep all tender tips; peel tough lower skin; diagonal slices; NO blanching; mushrooms almost cooked before raw asparagus.",
+  "supplementary_source_manifest": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/sources/manifest.json"
 }

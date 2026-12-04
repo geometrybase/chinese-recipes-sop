@@ -1,0 +1,220 @@
+{
+  "source": "User-provided local cooking video",
+  "original_filename": "01e9c2389f2307dd010370019d1ede054e_258.mp4",
+  "archived_path": "sources/original-video.mp4",
+  "sha256": "c32ea35cd97074922bb3d7e36c8f3c3c67731fd8f8f0110895d93d0215765d05",
+  "size_bytes": 17709927,
+  "duration_seconds": 32.206009,
+  "width": 720,
+  "height": 1280,
+  "author": null,
+  "source_url": null,
+  "frames": [
+    {
+      "path": "images/source-frames/01-finished-intro.png",
+      "time_seconds": 0,
+      "sha256": "a0aa9cd7e7568361205c31d42cdb16d8ec7e6749a16791b671c51e0c0ec74d11",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/02-cut-asparagus.png",
+      "time_seconds": 8,
+      "sha256": "d9e248a59545665552687f330e8b238c8e2532a7f5153b1d64ffc3a1e32572cb",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/03-slice-mushrooms.png",
+      "time_seconds": 10,
+      "sha256": "40342aa91e91e77d001256df4c222891d292028c780f578abb2e9db02462958c",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/04-salt-oil-water.png",
+      "time_seconds": 12,
+      "sha256": "3d3bd3dba9712aa8a67100986b44d5a1f8a811aedc6505f50bec1067cbf6d41f",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/05-blanch.png",
+      "time_seconds": 14,
+      "sha256": "10823f23e3b7f6a1a08d5509d67f2d69d1ed05f52a1e64a9d1428a9c913a96a7",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/06-aromatics.png",
+      "time_seconds": 16,
+      "sha256": "4e94450e8691fcde1e66f8861994e66eb1777bb9641384b0ed92825a49ad80c7",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/07-fry-aromatics.png",
+      "time_seconds": 18,
+      "sha256": "e5a9005e5b941027117bef329dd741f111dde288cb81cc4573c0f258f676b454",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/08-mushrooms.png",
+      "time_seconds": 20,
+      "sha256": "f6eebc817502fca5e29571ae86f5afefb3377af942291fc70f6adf853af45c24",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/09-asparagus-return.png",
+      "time_seconds": 22,
+      "sha256": "2716787c1f1b86cd4c62d5f66ad910b5beb68ff586e5bda387c707aaad2a80c6",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/10-salt-sugar.png",
+      "time_seconds": 24,
+      "sha256": "6e275f48dc24dc10350cb26ef737ca6ee2aba4fedf9bc894ba582344db782854",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/11-final-toss.png",
+      "time_seconds": 26,
+      "sha256": "98f4c13f38b641a6eef84e9b5564f022d83f1454e9593b7ad6ea9211d602b356",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/12-plate.png",
+      "time_seconds": 30,
+      "sha256": "9bfffccc82acee5b70354be3c642c39e758c27e12e3a6f377b00d89342234a5b",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "path": "images/source-frames/13-finished.png",
+      "time_seconds": 32,
+      "sha256": "32ebd00724234c18eeea6a51ed67f7a6194453966dcfb08dd809041271413a50",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "current_recipe_version": "0.1.0",
+  "current_display_images": [
+    {
+      "step": 1,
+      "source_keys": [
+        "prep:1"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/01-keep-tip.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 2,
+      "source_keys": [
+        "prep:2"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/02-peel-base.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 3,
+      "source_keys": [
+        "prep:3"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/03-slice-stalk.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 4,
+      "source_keys": [
+        "prep:4"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/04-slice-mushrooms.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 5,
+      "source_keys": [
+        "step:1",
+        "step:2",
+        "step:3"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/05-mushrooms-first.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 6,
+      "source_keys": [
+        "step:4"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/06-add-asparagus.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ],
+  "current_image_edit_record": "images/prep-v2/generation.json",
+  "current_preparation_note": "Keep all tender tips; peel tough lower skin; diagonal slices; NO blanching; mushrooms almost cooked before raw asparagus."
+}

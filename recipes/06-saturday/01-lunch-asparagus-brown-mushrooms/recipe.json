@@ -1,0 +1,358 @@
+{
+  "id": "asparagus-brown-mushrooms",
+  "weekday": "saturday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "short_name_zh": "芦笋炒褐蘑菇",
+  "title_zh": "芦笋炒褐蘑菇",
+  "title_en": "Asparagus & Brown Mushrooms",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared side dish with rice and other dishes. Use the user-specified asparagus 250 g and 10 whole button-size brown mushrooms.",
+  "equipment": "Gas stove; wide 28–30 cm pan; spatula; knife and board; vegetable peeler; bowls; scale; ml measure; timer; fork. No blanching pot is needed. Tool sizes and scale precision are not confirmed household facts.",
+  "heat_guide": "MEDIUM to warm oil, LOW briefly for aromatics, then MEDIUM-HIGH. Cook mushrooms until soft and juicy before adding RAW asparagus. Keep stirring; do not cover.",
+  "assumptions": [
+    "User reported the earlier Friday preparation led to discarded asparagus tips and poor blanching results. The current revision explicitly keeps and cooks ALL tender pointed tips, peels tough lower skin when necessary, accepts diagonal slices like the new video, removes blanching, and cooks mushrooms nearly done FIRST before adding raw asparagus.",
+    "User confirmed Saturday lunch and retained asparagus 250 g plus 10 whole brown button-size mushrooms. Friday remains scheduled as before; its misleading preparation and blanching instructions are corrected too.",
+    "Weigh asparagus 250 g before trimming, count mushrooms before trimming. Main ingredient quantities are not scaled. Lower-third peeling, initial 5–10 mm dry-base trim, keeping a 4 cm tip section and 5 mm diagonal stalk/mushroom slices are explicit assistant working dimensions, not measurements given in the video.",
+    "Remove only dry/woody tissue at the blunt BASE, never the pointed leafy TIP. Peeling the lower skin cannot make a woody core tender: after peeling, trim additional hard base slices if necessary. Saved tips go immediately into the same cooking bowl as edible stalk slices. The earlier roll-cut idea was superseded by the user accepting simple diagonal slices; the print card teaches one clear method.",
+    "The 32.21 sec Saturday source uses diagonal asparagus slices, white button mushroom slices, blanching with salt/oil, scallion/garlic/chili, mushrooms fried to release juice, asparagus returned, salt/sugar/pepper, and a final high-heat toss. It gives no measured cooking times, no gram/ml seasoning amounts and no soy or oyster sauce. Source video times are not cooking times.",
+    "Saturday follows the newly selected scallion/garlic/salt/sugar seasoning with NO chili or pepper, no soy and no oyster sauce. Salt 1 g, sugar 1 g, scallion white 5 g, garlic 6 g and oil 15 ml are trial amounts; no blanching salt or oil remains.",
+    "Oil 15 ml is used once. Water 15 ml is now one fixed addition when raw asparagus enters the pan, replacing the former optional recovery water. It is a small stir-fry addition, not a blanching stage. This adjustment and all timings are untested working choices.",
+    "Warm oil about 30 sec, aromatics 15 sec on LOW, mushrooms about 4 min on MEDIUM-HIGH until soft and juicy, then asparagus about 3 min from all raw tips and slices being added. Use the printed texture cues; if still firm at the end, stir-fry another 30 sec. Cook uncovered to preserve texture. Video colour does not prove doneness.",
+    "Peeler use and keeping tips were absent from the source demonstration. Two new AI illustrations show identification and peeling; the other four source-based square edits show diagonal slicing, brown mushrooms, mushrooms first and final asparagus/tips. All are labeled. Images are instructional references, not household trial proof.",
+    "The old Friday household attempt is feedback about failed prep and texture, not approval of the new version. Status stays draft. Oil type, scale precision, pan size and allergies remain unknown."
+  ],
+  "ingredients": [
+    {
+      "id": "asparagus",
+      "name": "Asparagus (before trimming)",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Wash after weighing 250 g. KEEP ALL pointed leafy tips. Remove only dry, hard slices from the opposite blunt base. Peel tough skin from the lower third, rotating the stalk, without peeling tips. If peeled centre remains woody, trim only that hard part. Save each top 4 cm pointed tip directly in the cooking bowl; cut the remaining stalk at an angle into slices about 5 mm thick. Cook tips AND slices; do not blanch."
+    },
+    {
+      "id": "mushrooms",
+      "name": "Brown mushrooms (whole)",
+      "quantity": 10,
+      "unit": "pieces",
+      "kind": "fresh",
+      "prep": "Count 10 whole button-size brown mushrooms. Rinse, drain and pat dry. Trim dirty ends only, retain edible stems, slice 5 mm."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic (peeled)",
+      "quantity": 6,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Mince."
+    },
+    {
+      "id": "oil",
+      "name": "Oil",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "One addition for the stir-fry. Oil type not confirmed."
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "One addition when raw asparagus goes into the cooked mushrooms."
+    },
+    {
+      "id": "scallion",
+      "name": "Scallion (white part)",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Wash; trim roots; chop the white/light-green part. Fresh ingredient to obtain, not a confirmed pantry item."
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar",
+      "prep": "Add with salt when asparagus goes in."
+    },
+    {
+      "id": "water",
+      "name": "Water for stir-frying",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "One measured addition with raw asparagus to prevent a dry pan. This is not blanching water; no extra water is required."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 120,
+      "action": "Weigh asparagus 250 g before trimming and wash. The pointed, leafy TOP is the tender TIP: KEEP AND COOK IT. The opposite blunt pale end is the BASE. Trim only the dry, hard 5–10 mm base end first; do not throw away green tips."
+    },
+    {
+      "seconds": 120,
+      "action": "Lay the spear flat on the board. If lower-stalk skin is tough, use a vegetable peeler on the bottom third only. Turn the spear and peel thin strips toward the blunt base, away from your holding hand. Do not peel the pointed tip. If the peeled base centre is still woody, trim only the hard part in small slices."
+    },
+    {
+      "seconds": 120,
+      "action": "Separate the top 4 cm section WITH its pointed bud and put it straight into the cooking bowl. KEEP IT. Lay the remaining stalk flat, curl fingertips back, and hold the knife at an angle. Cut diagonal slices about 5 mm thick. Put these slices into the SAME bowl with all tips. Do not blanch."
+    },
+    {
+      "seconds": 180,
+      "action": "Count 10 whole brown mushrooms. Rinse, drain and pat dry. Trim dirty ends only, retain edible stems, and slice 5 mm. Mince garlic 6 g. Wash and chop scallion white 5 g. Measure oil 15 ml, salt 1 g, sugar 1 g and water 15 ml. No chili or pepper."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Warm oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Heat is switched on under the pan with oil.",
+      "action": "Put oil 15 ml into the pan. Warm on MEDIUM for about 30 sec and swirl; do not let it smoke.",
+      "cue": "Oil flows easily, no smoke.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Fry aromatics briefly",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All prepared aromatics are in the pan.",
+      "action": "Turn to LOW. Add garlic 6 g + scallion white 5 g. Stir 15 sec, keeping garlic pale. Immediately add mushrooms in the next step.",
+      "cue": "Garlic fragrant and pale.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 6
+        },
+        {
+          "ingredient_id": "scallion",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "title": "Mushrooms first, until almost cooked",
+      "heat": "medium-high",
+      "seconds": 240,
+      "timer_start": "All mushroom slices have been added.",
+      "action": "Add ALL slices from the 10 mushrooms. Raise to MEDIUM-HIGH; start 4 min. Stir often until mushrooms are soft, smaller and have released juice. If still firm, cook 1 min more. KEEP mushrooms and juices IN THIS PAN. Add no asparagus until mushrooms reach this state.",
+      "cue": "Mushrooms almost cooked: soft and juicy. Asparagus is still RAW in its bowl.",
+      "uses": [
+        {
+          "ingredient_id": "mushrooms",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Add raw asparagus after mushrooms are ready",
+      "heat": "medium-high",
+      "seconds": 180,
+      "timer_start": "ALL raw asparagus tips AND stalk slices are in the pan.",
+      "action": "Only after mushrooms are soft and juicy, add ALL RAW asparagus tips AND slices. Add salt 1 g + sugar 1 g + water 15 ml. Start 3 min from all asparagus being in. Stir-fry uncovered on MEDIUM-HIGH, turning often and keeping mushroom juices. Cook until a thick slice is easy to pierce but the asparagus still has a little bite. If still firm, stir-fry 30 sec more; do not cook mushy. Turn OFF and plate.",
+      "cue": "All pointed tips and diagonal stalk slices cooked; mushrooms soft; asparagus tender with a little bite.",
+      "uses": [
+        {
+          "ingredient_id": "asparagus",
+          "quantity": 250
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "water",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Saturday: scallion white 5 g, garlic 6 g, salt 1 g, sugar 1 g, oil 15 ml. No chili, pepper, soy or oyster sauce. No blanching, blanching salt or blanching oil. All added salt is used once with the raw asparagus. Water 15 ml goes into the stir-fry once.",
+  "recovery_note": "After peeling, a woody BASE centre must still be trimmed; never discard the tender pointed TIP. Mushrooms must be soft and juicy before asparagus enters; cook another 1 min if firm. After 3 min of direct asparagus stir-frying, continue 30 sec if still firm. Keep some bite; do not cover or cook mushy. Times remain trial parameters.",
+  "image": {
+    "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/06-add-asparagus.png",
+    "kind": "edited_photo",
+    "alt": "Source-based edited reference showing brown mushroom slices and asparagus diagonal slices INCLUDING intact tender tips, no chili or pepper; not evidence of a household trial."
+  },
+  "image_note": "1–2: AI illustrations · 3–6: video-based edits / 示意",
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 54,
+  "visual_page_sizes": [
+    3,
+    3
+  ],
+  "show_prep_note": false,
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "KEEP THE POINTED TIPS",
+      "timing": "POINTED TOP = KEEP & COOK",
+      "lines": [
+        "Weigh asparagus 250 g; wash. The pointed, leafy end is the tender TIP. Keep every tip.",
+        "At the OPPOSITE blunt base, trim only the dry, hard 5–10 mm end."
+      ],
+      "state": "Only the hard bottom offcut is waste. TIPS ARE FOOD.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/01-keep-tip.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:2"
+      ],
+      "title": "PEEL TOUGH LOWER SKIN",
+      "timing": "BOTTOM THIRD ONLY",
+      "lines": [
+        "Lay the spear flat. If lower skin is tough, shave thin strips with a peeler; turn the spear.",
+        "Peel toward the blunt base, away from your hand. Leave the tip untouched.",
+        "If the peeled centre is still woody, trim that hard base part only."
+      ],
+      "state": "Keep the tender stalk and ALL pointed tips.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/02-peel-base.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:3"
+      ],
+      "title": "SAVE TIPS; SLICE STALKS",
+      "timing": "TIP: KEEP 4 cm · STALK: SLICE 5 mm",
+      "lines": [
+        "Cut 4 cm below the pointed tip. Put the TIP PIECE straight into the COOKING BOWL.",
+        "Lay the stalk flat; curl fingers back. Hold the knife at an angle; cut 5 mm slices.",
+        "Add slices to the SAME bowl with the tips."
+      ],
+      "state": "TIPS + SLICES together. NO BLANCHING.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/03-slice-stalk.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:4"
+      ],
+      "title": "SLICE MUSHROOMS",
+      "timing": "10 WHOLE MUSHROOMS → 5 mm SLICES",
+      "lines": [
+        "Rinse, drain and pat dry. Trim dirty ends only; keep edible stems. Slice 5 mm.",
+        "Mince garlic 6 g; chop scallion white 5 g. Measure oil 15 ml, salt 1 g, sugar 1 g and water 15 ml."
+      ],
+      "state": "Mushrooms separate from RAW asparagus. NO CHILI OR PEPPER.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/04-slice-mushrooms.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2",
+        "step:3"
+      ],
+      "title": "MUSHROOMS FIRST",
+      "timing": "MED-HIGH · ABOUT 4 MIN",
+      "lines": [
+        "MEDIUM: warm oil 15 ml for 30 sec. LOW: add garlic 6 g + scallion white 5 g; stir 15 sec.",
+        "Add ALL mushroom slices; raise heat. Start 4 min. Stir until soft, smaller and juicy.",
+        "Still firm? Fry 1 min more. Keep mushrooms AND juices in the pan."
+      ],
+      "state": "Mushrooms almost cooked BEFORE asparagus goes in.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/05-mushrooms-first.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "NOW ADD RAW ASPARAGUS",
+      "timing": "ALL TIPS + SLICES · ABOUT 3 MIN",
+      "lines": [
+        "Mushrooms soft and juicy? Add ALL RAW asparagus tips AND slices.",
+        "Add salt 1 g + sugar 1 g + water 15 ml. Start 3 min when all asparagus is in.",
+        "MED-HIGH: stir often, lid OFF. A thick slice should be easy to pierce, with a little bite.",
+        "Still firm? Fry 30 sec more. Heat OFF; plate."
+      ],
+      "state": "Tender asparagus, ALL tips kept. Do not cook mushy.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/prep-v2/06-add-asparagus.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "source": {
+    "file": "recipes/06-saturday/01e9c2389f2307dd010370019d1ede054e_258.mp4",
+    "sha256": "c32ea35cd97074922bb3d7e36c8f3c3c67731fd8f8f0110895d93d0215765d05",
+    "duration_seconds": 32.206,
+    "dimensions": [
+      720,
+      1280
+    ],
+    "dish_name_on_screen": "芦笋炒口蘑"
+  },
+  "method": {
+    "evidence": "直接查看每2秒完整源帧、全段总览及动作边界定点源帧；本地 faster-whisper small 音频机器转录作为辅助，关键动作和调料均用可读字幕复核。",
+    "frame_directory": "/tmp/asparagus-new-video",
+    "machine_transcription_json": "/tmp/asparagus-new-audio.json",
+    "machine_transcription_text": "/tmp/asparagus-new-audio.txt",
+    "machine_transcription_corrections": [
+      "口膜 → 口蘑",
+      "炒熟以后 → 焯熟以后",
+      "练起锅 → 另起锅",
+      "葱饭 → 葱蒜"
+    ],
+    "time_window_caution": "时间窗为视频位置的近似值；剪辑时长不是实际烹调时长。"
+  },
+  "complete_source_actions": [
+    {
+      "id": "cut_asparagus",
+      "approx_video_window_seconds": [
+        6.8,
+        8.6
+      ],
+      "verified_caption_zh": "先把芦笋斜刀切成片",
+      "action_zh": "芦笋斜刀切片；画面为椭圆薄片，不是转动食材的滚刀块。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-007.0.png",
+        "/tmp/asparagus-new-video/frame-008.0.png",
+        "/tmp/asparagus-new-video/frame-008.5.png"
+      ],
+      "explicit_heat": null,
+      "explicit_endpoint": null,
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "slice_mushrooms",
+      "approx_video_window_seconds": [
+        8.6,
+        10.2
+      ],
+      "verified_caption_zh": "口蘑也切成片",
+      "action_zh": "白口蘑切片；源主料为白口蘑，不是家庭指定的褐蘑菇。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-009.0.png",
+        "/tmp/asparagus-new-video/frame-010.0.png"
+      ],
+      "explicit_heat": null,
+      "explicit_endpoint": null,
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "season_boiling_water",
+      "approx_video_window_seconds": [
+        10.2,
+        12.7
+      ],
+      "verified_caption_zh": "水开后放一勺盐和油",
+      "action_zh": "水已沸腾，先加盐，再加入油；匙体规格、克数和油量均未定义。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-010.5.png",
+        "/tmp/asparagus-new-video/frame-011.0.png",
+        "/tmp/asparagus-new-video/frame-012.0.png"
+      ],
+      "explicit_heat": "水开后",
+      "explicit_endpoint": null,
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "blanch_asparagus",
+      "approx_video_window_seconds": [
+        12.7,
+        15.4
+      ],
+      "verified_caption_zh": "倒入芦笋；焯熟以后快速捞出",
+      "action_zh": "把切好的芦笋倒入沸水，焯熟后迅速捞出；没有冰水冷却动作。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-013.0.png",
+        "/tmp/asparagus-new-video/frame-014.0.png",
+        "/tmp/asparagus-new-video/frame-014.5.png",
+        "/tmp/asparagus-new-video/frame-015.0.png"
+      ],
+      "explicit_heat": null,
+      "explicit_endpoint": "焯熟；未给可验证的具体熟度细节",
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "heat_oil_aromatics",
+      "approx_video_window_seconds": [
+        15.4,
+        17.5
+      ],
+      "verified_caption_zh": "另起锅油热放葱蒜小米辣",
+      "action_zh": "另起锅热油，加入葱、蒜、小米辣；画面为切碎葱蒜与红辣椒圈。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-016.0.png"
+      ],
+      "explicit_heat": null,
+      "explicit_endpoint": "油热",
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "fry_aromatics",
+      "approx_video_window_seconds": [
+        17.5,
+        18.5
+      ],
+      "verified_caption_zh": "小火炒出香味",
+      "action_zh": "小火炒香葱蒜小米辣。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-018.0.png"
+      ],
+      "explicit_heat": "小火",
+      "explicit_endpoint": "炒出香味",
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "cook_mushrooms",
+      "approx_video_window_seconds": [
+        18.5,
+        21.6
+      ],
+      "verified_caption_zh": "然后倒入口蘑；多炒一会；炒出口蘑的汁水",
+      "action_zh": "下口蘑，继续翻炒至出汁。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-019.0.png",
+        "/tmp/asparagus-new-video/frame-020.0.png",
+        "/tmp/asparagus-new-video/frame-021.0.png"
+      ],
+      "explicit_heat": null,
+      "explicit_endpoint": "炒出口蘑汁水",
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "add_asparagus",
+      "approx_video_window_seconds": [
+        21.6,
+        22.9
+      ],
+      "verified_caption_zh": "再把芦笋倒进去",
+      "action_zh": "把焯过的芦笋回锅与口蘑合炒。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-022.0.png",
+        "/tmp/asparagus-new-video/frame-022.5.png"
+      ],
+      "explicit_heat": null,
+      "explicit_endpoint": null,
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "salt_sugar",
+      "approx_video_window_seconds": [
+        22.9,
+        24.7
+      ],
+      "verified_caption_zh": "加一勺盐白糖提鲜",
+      "action_zh": "再加一勺盐，再加白糖提鲜；字幕紧连但机器音频分句为“加一勺盐 / 白糖提鲜”，不应据此写糖一勺。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-023.0.png",
+        "/tmp/asparagus-new-video/frame-023.5.png",
+        "/tmp/asparagus-new-video/frame-024.0.png",
+        "/tmp/asparagus-new-video/frame-024.5.png"
+      ],
+      "explicit_heat": null,
+      "explicit_endpoint": null,
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "pepper",
+      "approx_video_window_seconds": [
+        24.7,
+        25.5
+      ],
+      "verified_caption_zh": "少许胡椒粉",
+      "action_zh": "加胡椒粉，未说黑胡椒或白胡椒；量只说少许。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-025.0.png"
+      ],
+      "explicit_heat": null,
+      "explicit_endpoint": null,
+      "numeric_cooking_duration": null
+    },
+    {
+      "id": "finish_serve",
+      "approx_video_window_seconds": [
+        25.5,
+        32.206
+      ],
+      "verified_caption_zh": "大火翻炒均匀就可以出锅了",
+      "action_zh": "大火翻炒均匀，然后盛出装盘。",
+      "evidence_frames": [
+        "/tmp/asparagus-new-video/frame-026.0.png",
+        "/tmp/asparagus-new-video/frame-028.0.png",
+        "/tmp/asparagus-new-video/frame-030.0.png",
+        "/tmp/asparagus-new-video/frame-032.0.png"
+      ],
+      "explicit_heat": "大火",
+      "explicit_endpoint": "翻炒均匀",
+      "numeric_cooking_duration": null
+    }
+  ],
+  "ingredients_and_seasonings": [
+    {
+      "name_zh": "芦笋",
+      "explicit_quantity": null,
+      "note": "源视频不报重量；斜刀切片。"
+    },
+    {
+      "name_zh": "白口蘑",
+      "explicit_quantity": null,
+      "note": "源视频不报重量或颗数；切片。"
+    },
+    {
+      "name_zh": "水",
+      "stage": "焯水",
+      "explicit_quantity": null
+    },
+    {
+      "name_zh": "盐",
+      "stage": "焯水",
+      "explicit_quantity": "字幕：水开后放一勺盐和油",
+      "amount_status": "勺未定义；无克数。"
+    },
+    {
+      "name_zh": "油",
+      "stage": "焯水",
+      "explicit_quantity": null,
+      "amount_status": "同句提油；不明确油的勺数或毫升数。"
+    },
+    {
+      "name_zh": "油",
+      "stage": "炒菜",
+      "explicit_quantity": null,
+      "amount_status": "另起锅热油，量未说明。"
+    },
+    {
+      "name_zh": "葱",
+      "stage": "炒香",
+      "explicit_quantity": null
+    },
+    {
+      "name_zh": "蒜",
+      "stage": "炒香",
+      "explicit_quantity": null
+    },
+    {
+      "name_zh": "小米辣",
+      "stage": "炒香",
+      "explicit_quantity": null
+    },
+    {
+      "name_zh": "盐",
+      "stage": "合炒调味",
+      "explicit_quantity": "一勺",
+      "amount_status": "勺未定义；与焯水盐是两个独立投放。"
+    },
+    {
+      "name_zh": "白糖",
+      "stage": "合炒调味",
+      "explicit_quantity": null,
+      "amount_status": "只说提鲜；不能从同一字幕推成糖一勺。"
+    },
+    {
+      "name_zh": "胡椒粉",
+      "stage": "合炒调味",
+      "explicit_quantity": "少许",
+      "amount_status": "未指明黑/白；不具备精确量。"
+    }
+  ],
+  "requested_questions": {
+    "keep_tender_tips": {
+      "explicit_instruction": false,
+      "visual_evidence": "8秒切片画面后方仍可见整束芦笋嫩尖；未展示把尖丢弃，也没有专门说明保留嫩尖或对尖单独处理。",
+      "conclusion": "必须保留嫩尖来自用户本次明确要求，不应冒充原视频教程。"
+    },
+    "peel_woody_base": {
+      "explicit_instruction": false,
+      "demonstrated": false,
+      "conclusion": "没有削皮刀或削老根皮镜头；硬根皮用削皮刀属于用户补充要求。"
+    },
+    "roll_cut": {
+      "explicit_instruction": false,
+      "demonstrated": false,
+      "actual_source_cut": "斜刀切成片；画面为椭圆薄片，未示范每切一刀转动芦笋。",
+      "conclusion": "滚刀转着切属于用户改编；斜切源帧不能作为滚刀动作证据。"
+    },
+    "salt_stages": [
+      "沸水中加盐",
+      "合炒时再加盐"
+    ],
+    "oil_stages": [
+      "沸水中加油",
+      "另起锅炒香时用油"
+    ],
+    "sugar": {
+      "present": true,
+      "evidence_seconds": 24,
+      "exact_amount": null
+    },
+    "oyster_sauce": {
+      "present": false,
+      "basis": "全段字幕、音频机器转录和所示下料均未见蚝油。"
+    },
+    "light_soy_sauce": {
+      "present": false,
+      "basis": "全段字幕、音频机器转录和所示下料均未见生抽。"
+    },
+    "pepper": {
+      "present": true,
+      "type": "未指定黑/白",
+      "evidence_seconds": 25,
+      "exact_amount": null
+    },
+    "numeric_cooking_times": {
+      "present": false,
+      "source_only_says": [
+        "水开后",
+        "焯熟以后快速捞出",
+        "油热",
+        "小火炒出香味",
+        "多炒一会",
+        "炒出口蘑的汁水",
+        "大火翻炒均匀"
+      ]
+    }
+  },
+  "not_shown_or_not_specified": [
+    "食材清洗",
+    "修剪底部硬端",
+    "削硬根皮",
+    "专门保留嫩尖的教学",
+    "滚刀转着切",
+    "原料重量/颗数",
+    "调料克数/毫升数",
+    "实际秒/分钟烹调时长",
+    "焯水后冰水冷却",
+    "蚝油",
+    "生抽",
+    "姜"
+  ],
+  "user_changes_from_parent_task_only": {
+    "weekday": "saturday",
+    "meal": "lunch",
+    "asparagus_g": 250,
+    "brown_mushrooms_pieces": 10,
+    "must_keep_tips": true,
+    "roll_cut_turn_between_cuts": true,
+    "peel_tough_base_skin_with_peeler": true,
+    "note": "这些是父任务提供的用户要求，不是从视频提取的事实；本审核不制定家庭调味量。"
+  },
+  "review_scope": "仅源证据审核；未联网，未修改项目文件，未制定家庭配方或完成试做。"
+}
