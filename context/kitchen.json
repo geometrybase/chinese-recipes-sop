@@ -1,5 +1,5 @@
 {
-  "context_version": "0.5.23",
+  "context_version": "0.5.24",
   "updated_on": "2026-12-04",
   "confirmed": {
     "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
@@ -271,11 +271,13 @@
       "recipes": [
         "bell-pepper-pork",
         "black-bean-lettuce",
-        "star-anise-edamame"
+        "star-anise-edamame",
+        "stir-fried-clams"
       ],
       "bell_pepper_pork_instruction": "周五晚餐菜椒炒猪肉：猪肉250 g、菜椒去蒂去籽后净重250 g；保留不放胡椒粉。2026-12-03 用户换用52.93秒新视频，要求详细解释肉片和菜椒的刀工；肉可能没有肥肉，腌肉不放料酒，并确认没有老抽、用生抽调整。新片顺序为肉切薄片、拌腌料后加油腌15分钟、菜椒切菱形块、不放油干煸菜椒后盛出、炒肉变色、加蒜、盐糖生抽调味、菜椒回锅。家庭打印版用净瘦肉及食用油替代煸肥肉；称重口径、切配尺寸、调味定量及炒制时长是单菜试做设定，不是用户确认或原片精确克数。新视频归档sources/original-video-v2.mp4，旧版来源继续保留。",
       "black_bean_lettuce_instruction": "周五晚餐豆豉油麦菜，用户指定豆豉蒜蓉酱，油麦菜择洗、沥干后的净重为 250 g。调味量及火候改编记录在对应菜目录。",
-      "star_anise_edamame_instruction": "周五晚餐八角煮毛豆。剪两端、用盐搓洗，煮水中放油和八角，有干辣椒可选一点，煮好过凉沥干，省去糟卤浸泡。"
+      "star_anise_edamame_instruction": "周五晚餐八角煮毛豆。剪两端、用盐搓洗，煮水中放油和八角，有干辣椒可选一点，煮好过凉沥干，省去糟卤浸泡。",
+      "clam_instruction": "周五晚饭炒花蛤，花蛤半斤（250 g）。硬壳用不锈钢锅炒，爆锅用一点甜椒丝，省去料酒、洋葱和胡椒。酱汁按半斤调，少盐、微甜，突出花蛤鲜味。具体定量与火候见单菜试做稿。"
     }
   },
   "unknown": {

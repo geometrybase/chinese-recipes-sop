@@ -17,6 +17,7 @@
 - [周五中饭：白灼大鱿鱼 A4 样稿](recipes/05-friday/01-lunch-blanched-large-squid/周五-中饭-白灼大鱿鱼.pdf)
 - [周五晚饭：八角煮毛豆 A4 样稿](recipes/05-friday/02-dinner-star-anise-edamame/周五-晚饭-八角煮毛豆.pdf)
 - [周五晚饭：豆豉油麦菜 A4 样稿](recipes/05-friday/02-dinner-black-bean-lettuce/周五-晚饭-豆豉油麦菜.pdf)
+- [周五晚饭：炒花蛤 A4 样稿](recipes/05-friday/02-dinner-stir-fried-clams/周五-晚饭-炒花蛤.pdf)
 - [待安排：蒜蓉小白菜旧格式 A4 样稿](recipes/00-unassigned/garlic-bok-choy/待安排-餐次未定-蒜蓉小白菜.pdf)
 - [家庭 context](context/kitchen.json)
 - [周一到周六固定菜单索引](context/weekly-menu.json)

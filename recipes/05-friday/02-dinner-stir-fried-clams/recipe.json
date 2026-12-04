@@ -1,0 +1,399 @@
+{
+  "id": "stir-fried-clams",
+  "weekday": "friday",
+  "meal": "dinner",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "炒花蛤",
+  "short_name_zh": "炒花蛤",
+  "title_en": "Stir-Fried Clams",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "A small shared dish, served with rice and other dishes. Weigh the live clams in their shells.",
+  "equipment": "Medium stainless steel pot with a tight lid (about 18–20 cm across the base), gas stove, colander, clean bowl and spatula.",
+  "heat_guide": "Keep steady steam under the lid. Use medium heat for the garlic and high heat for the short final toss.",
+  "assumptions": [
+    "Use live, purged clams from a seafood supplier. The user specified 250 g clams. Weigh them shell-on after sorting.",
+    "The user specified a stainless steel pot, mild sweet bell pepper strips, and a light, slightly sweet sauce without cooking wine, onion or ground pepper. The bell pepper is a fresh vegetable. Scallion whites and greens follow the video.",
+    "Have cooking oil, scallions and a lid ready. The sauce amounts, oil, aromatics and pot size are household trial settings. Salt already present in the clams, soy sauce and oyster sauce varies.",
+    "The video covers the clams with wine for about two minutes. The household version uses boiling water and steams for six minutes from the return of steady steam. See the shellfish handling and cooking sources in notes.md."
+  ],
+  "ingredients": [
+    {
+      "id": "clams",
+      "name": "Live clams (shell-on)",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Buy purged. Weigh after discarding damaged or dead clams."
+    },
+    {
+      "id": "bell_pepper",
+      "name": "Sweet bell pepper (seeds removed)",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh after removing the stem and seeds. Cut into thin strips."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic (peeled)",
+      "quantity": 4,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic"
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger (peeled)",
+      "quantity": 3,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger"
+    },
+    {
+      "id": "scallion",
+      "name": "Scallion (trimmed)",
+      "quantity": 6,
+      "unit": "g",
+      "kind": "fresh",
+      "portions": [
+        "whites",
+        "greens"
+      ],
+      "prep": "Weigh the whole trimmed scallion. Keep the white and green pieces separate."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "soy",
+      "name": "Light soy sauce",
+      "quantity": 3,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "oyster",
+      "name": "Oyster sauce",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "oyster_sauce"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar"
+    },
+    {
+      "id": "starch",
+      "name": "Starch",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "starch"
+    },
+    {
+      "id": "sauce_water",
+      "name": "Cold water for sauce",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "water"
+    },
+    {
+      "id": "salt",
+      "name": "Extra salt",
+      "quantity": 0,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt"
+    },
+    {
+      "id": "steam_water",
+      "name": "Water for steaming",
+      "quantity": 150,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Discard after steaming."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 120,
+      "action": "Start with purged live clams. Discard cracked shells. Tap any open clams and discard those that stay open. Scrub under cold running water. Drain and weigh out 250 g in the shell."
+    },
+    {
+      "seconds": 90,
+      "action": "Cut the seedless bell pepper into thin strips, slice the garlic and cut the ginger into thin strips. Cut the scallion into 3 cm pieces. Keep the whites and greens separate."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mix the sauce",
+      "heat": "off",
+      "seconds": 15,
+      "timer_start": "When all the sauce ingredients are in the cup.",
+      "action": "Stir the light soy sauce, oyster sauce, sugar, starch and cold water together for about 15 seconds. Set the cup aside.",
+      "cue": "Smooth, with no starch lumps.",
+      "uses": [
+        {
+          "ingredient_id": "soy",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "oyster",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "starch",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "sauce_water",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "title": "Steam and drain",
+      "heat": "medium",
+      "seconds": 360,
+      "timer_start": "When steady steam returns after the clams go in and the lid goes back on.",
+      "action": "Boil 150 ml water in the stainless steel pot. Add the clams in one layer and cover. Keep steady steam for 6 minutes. Lift the clams into a clean colander. Keep only fully open clams. Discard any still shut or barely open. Briefly rinse the open clams with clean drinking water to remove grit, and drain. Empty, rinse and dry the pot.",
+      "cue": "The clams going back into the pot have open shells and drained meat.",
+      "uses": [
+        {
+          "ingredient_id": "steam_water",
+          "quantity": 150
+        },
+        {
+          "ingredient_id": "clams",
+          "quantity": 250
+        }
+      ],
+      "phase": "steam"
+    },
+    {
+      "title": "Fry the sweet pepper strips",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "When the aromatics start to sizzle in the oil.",
+      "action": "Heat 5 ml oil over medium heat in the dry stainless steel pot. Stir in the sweet bell pepper strips, garlic, ginger and scallion whites. Cook for about 30 seconds, stirring.",
+      "cue": "The garlic smells fragrant and is still pale.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "bell_pepper",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "garlic",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "ginger",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "scallion",
+          "portion": "whites"
+        }
+      ]
+    },
+    {
+      "title": "Coat the clams",
+      "heat": "high",
+      "seconds": 20,
+      "timer_start": "When the sauce bubbles around the clams.",
+      "action": "Return the drained clams. Turn the heat to high. Stir the sauce again, pour it over the clams and turn gently for about 20 seconds once bubbling.",
+      "cue": "A thin, shiny sauce coats the open clams.",
+      "uses": []
+    },
+    {
+      "title": "Add the scallion greens",
+      "heat": "high",
+      "seconds": 10,
+      "timer_start": "When the scallion greens go in.",
+      "action": "Add the green scallion pieces, toss gently for about 10 seconds, then turn off the heat and serve immediately.",
+      "cue": "The scallion greens are bright and just wilted.",
+      "uses": [
+        {
+          "ingredient_id": "scallion",
+          "portion": "greens"
+        }
+      ]
+    }
+  ],
+  "visual_layout": "rows",
+  "visual_page_sizes": [
+    3,
+    2
+  ],
+  "visual_photo_width_mm": 48,
+  "show_prep_note": false,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "Check & scrub the clams",
+      "timing": "250 g · WEIGH WITH SHELLS",
+      "lines": [
+        "Use live clams that have already been purged of sand. Throw away cracked shells.",
+        "Tap any open shells. Throw away those that stay open. Scrub under cold running water, then drain and weigh."
+      ],
+      "state": "The shells are clean and closed.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-stir-fried-clams/images/01-live.png",
+        "width": 640,
+        "height": 640,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 640,
+          "height": 640
+        },
+        "kind": "photo"
+      }
+    },
+    {
+      "source_keys": [
+        "prep:2",
+        "step:1"
+      ],
+      "title": "Slice the vegetables & mix the sauce",
+      "timing": "KEEP SCALLION GREENS FOR LAST",
+      "lines": [
+        "Cut the sweet pepper and ginger into thin strips. Slice the garlic. Cut the scallion into 3 cm pieces. Separate whites and greens.",
+        "Mix 3 ml soy sauce, 2 g oyster sauce, 1 g sugar, 1 g starch and 20 ml cold water in a cup."
+      ],
+      "state": "The sauce is smooth.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-stir-fried-clams/images/02-prep.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_keys": [
+        "step:2"
+      ],
+      "title": "Steam, rinse & drain",
+      "timing": "STAINLESS STEEL POT · COVER · 6 MIN",
+      "lines": [
+        "Boil 150 ml water. Add clams in one layer and cover. Once steam returns, keep it steady over medium heat for 6 min.",
+        "Lift into a clean colander. Keep only fully open clams. Rinse briefly with clean drinking water and drain. Empty, rinse and dry the pot."
+      ],
+      "state": "Discard any shells still shut or barely open.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-stir-fried-clams/images/03-open.png",
+        "width": 545,
+        "height": 545,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 545,
+          "height": 545
+        },
+        "kind": "photo"
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "Fry the sweet pepper strips",
+      "timing": "MEDIUM HEAT · 30 SEC",
+      "lines": [
+        "Heat 5 ml oil in the dry stainless steel pot.",
+        "Add the sweet pepper strips, sliced garlic, ginger and scallion whites. Stir for 30 sec from the first sizzle."
+      ],
+      "state": "The garlic smells fragrant and is still pale.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-stir-fried-clams/images/04-aromatics.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      },
+      "photo_width_mm": 66
+    },
+    {
+      "source_keys": [
+        "step:4",
+        "step:5"
+      ],
+      "title": "Add the clams, sauce & greens",
+      "timing": "HIGH HEAT · 20 SEC + 10 SEC",
+      "lines": [
+        "Return the drained clams. Stir the sauce in the cup again and pour it over the clams.",
+        "Once it bubbles, gently turn the clams for 20 sec. Add the scallion greens and toss for 10 sec. Turn off the heat and plate."
+      ],
+      "state": "The sauce lightly coats the meat inside the open shells.",
+      "photo": {
+        "path": "recipes/05-friday/02-dinner-stir-fried-clams/images/05-sauce.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      },
+      "photo_width_mm": 66
+    }
+  ],
+  "final_photo": {
+    "path": "recipes/05-friday/02-dinner-stir-fried-clams/images/06-finish.png",
+    "width": 1254,
+    "height": 1254,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 1254,
+      "height": 1254
+    },
+    "kind": "edited_photo"
+  },
+  "final_state": "Open shells, bright scallion greens and a thin, glossy sauce. Serve hot.",
+  "image_note": "Video photos: 1, 3. Adapted from video: 2, 4, 5 and FINAL (AI-edited / 示意).",
+  "seasoning_note": "Extra salt 0 g. Light soy sauce 3 ml and oyster sauce 2 g season the shell-on clams. Sugar 1 g adds mild sweetness.",
+  "recovery_note": "Discard any cracked live clam or any that stays open when tapped. Keep steam steady for the full cooking time, then keep only clams that have opened fully. Stir the sauce just before pouring to lift settled starch.",
+  "image": {
+    "path": "recipes/05-friday/02-dinner-stir-fried-clams/images/06-finish.png",
+    "kind": "edited_photo",
+    "alt": "Plated open clams with a thin amber sauce, red sweet pepper strips and green scallions. AI adaptation of the video still."
+  },
+  "approval": null
+}

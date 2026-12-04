@@ -1,0 +1,120 @@
+{
+  "source": "original-video.mp4",
+  "original_basename": "01ea2fc9b33643a9010370019ecab2f90d_258.mp4",
+  "sha256": "186b55e4d73925a86a3977ed0c81cef17e3500b686183d718a8bb8b60d2d823e",
+  "source_credit": "用户提供的《葱香花甲》烹饪短视频。片内未见可核对的作者署名。",
+  "seconds": 27.83,
+  "frame_size": [
+    720,
+    1280
+  ],
+  "version": "0.1.0",
+  "photos": [
+    {
+      "full_frame": "images/source-frames/01-live.png",
+      "requested_time_seconds": 9.31,
+      "square_crop_xywh": [
+        63,
+        338,
+        640,
+        640
+      ],
+      "print_asset": "images/01-live.png",
+      "edit": "Square crop only."
+    },
+    {
+      "full_frame": "images/source-frames/02-prep.png",
+      "requested_time_seconds": 13.52,
+      "square_crop_xywh": [
+        0,
+        193,
+        720,
+        720
+      ],
+      "print_asset": "images/02-prep.png",
+      "edit": "AI-edited / 示意",
+      "tool": "Built-in imagegen",
+      "input": "Square crop resized to 460 × 460 for editing.",
+      "prompt": "Adapt the reference prep plate for a mild clam stir fry. Square instructional food photo, natural light. Show a white prep plate with small separate groups of 15 g deseeded red sweet BELL pepper in thin straight matchsticks, 3 g ginger matchsticks, 4 g sliced garlic, and one small scallion with its short white pieces and 3 cm green pieces separate. In place of the purple onion pieces add a small white dipping cup with just 25 ml of light amber diluted soy-oyster sauce, no powder on top. No bulb onion, chilli, seeds, ground pepper or words. Place the prep plate on a plain kitchen counter. Preserve simple realistic reference arrangement. Show entire prep setup in the square."
+    },
+    {
+      "full_frame": "images/source-frames/03-open.png",
+      "requested_time_seconds": 13.29,
+      "square_crop_xywh": [
+        32,
+        351,
+        545,
+        545
+      ],
+      "print_asset": "images/03-open.png",
+      "edit": "Square crop only."
+    },
+    {
+      "full_frame": "images/source-frames/04-aromatics.png",
+      "requested_time_seconds": 16.35,
+      "square_crop_xywh": [
+        0,
+        350,
+        720,
+        720
+      ],
+      "print_asset": "images/04-aromatics.png",
+      "edit": "AI-edited / 示意",
+      "tool": "Built-in imagegen",
+      "input": "Square crop resized to 460 × 460 for editing.",
+      "prompt": "Edit the reference teaching photo. Replace dark wok with a shiny uncoated brushed STAINLESS STEEL deep cooking pot, sloping camera view into its broad silver bottom. Remove all bulb onion. Replace the round sliced chillies with a few slender mild RED BELL PEPPER matchsticks cut lengthwise, no seeds or rings. Keep the small amount of sliced garlic, yellow ginger matchsticks and scallion whites gently sizzling in a teaspoon of clear oil, utensil and stirring moment in the source. A few spring-onion white pieces are short skinny tubes, absolutely no onion layers or wedges, no shellfish in this frame. Frame the small pile of vegetables near centre. Realistic candid cooking photo, square, no captions or branding."
+    },
+    {
+      "full_frame": "images/source-frames/05-sauce.png",
+      "requested_time_seconds": 18.85,
+      "square_crop_xywh": [
+        0,
+        300,
+        720,
+        720
+      ],
+      "print_asset": "images/05-sauce.png",
+      "edit": "AI-edited / 示意",
+      "tool": "Built-in imagegen",
+      "input": "Square crop resized to 460 × 460 for editing.",
+      "prompt": "Edit reference as a square cooking photograph. Preserve the action of the small white cup tipped to pour a thin stream of LIGHT golden brown sauce on a single small layer of already OPEN, patterned Manila clam shells, with plump interiors (250 g shell on). Change the dark wok to an uncoated stainless-steel deep cooking pot with a visibly SILVER interior, the shells lie on the silver bottom. Remove every wedge of bulb onion and all hot chiles. The only aromatics underneath are a few thin strips of de-seeded red sweet bell pepper, pale sliced garlic, ginger matchsticks and scallion whites. Scallion greens are added next, do not show them here. Modest amount of light sauce, a small pour (about 25 ml total). Plain instructional cooking photograph with accurate shell markings. No Chinese subtitles or any text or branding."
+    },
+    {
+      "full_frame": "images/source-frames/06-finish.png",
+      "requested_time_seconds": 7.45,
+      "square_crop_xywh": [
+        0,
+        215,
+        720,
+        720
+      ],
+      "print_asset": "images/06-finish.png",
+      "edit": "AI-edited / 示意",
+      "tool": "Built-in imagegen",
+      "input": "Square crop resized to 460 × 460 for editing.",
+      "prompt": "Adapt this plate photo of Manila clams for a mild, lightly seasoned home recipe. Preserve the white round serving plate, the real patterns on the open Manila clam shells, the beige-gold clam meat, overhead-oblique viewpoint and daylight. Show the complete small shared portion, 250 g shell-on, approximately 12 to 16 small OPEN clams in a compact mound in the centre of a plain white plate small enough to fit inside the square picture. Ensure two shell halves joined at the hinge on each. A very light glossy amber sauce just clings to the clam meat and shells, very little liquid on plate. Replace any thick red chile pieces with a FEW thin straight seedless red sweet BELL pepper strips, plus some bright scallion greens cut in 3 cm lengths, a few garlic slices, tiny ginger slivers. Remove all purple or bulb onion, seeded chile, spice specks. Humble kitchen photo, no stylizations, no text."
+    }
+  ],
+  "additional_source_frames": [
+    {
+      "requested_time_seconds": 11.33,
+      "path": "images/source-frames/wine.png"
+    },
+    {
+      "requested_time_seconds": 12.3,
+      "path": "images/source-frames/lid.png"
+    },
+    {
+      "requested_time_seconds": 12.58,
+      "path": "images/source-frames/lift.png"
+    },
+    {
+      "requested_time_seconds": 20.4,
+      "path": "images/source-frames/scallion-greens.png"
+    },
+    {
+      "requested_time_seconds": 23.36,
+      "path": "images/source-frames/final-toss.png"
+    }
+  ]
+}
