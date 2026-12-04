@@ -2,7 +2,7 @@
   "id": "pork-ribs-corn-carrot-soup",
   "weekday": "saturday",
   "meal": "lunch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
   "title_zh": "排骨玉米胡萝卜汤",
   "short_name_zh": "排骨玉米胡萝卜汤",
@@ -16,7 +16,7 @@
     "User specifies Saturday lunch: frozen ribs half a jin (250 g), one corn and one carrot; begin cold tap-water thawing in a large stainless-steel basin 30 min before handling, never counter thawing. The 250 g weight is treated as bone-in, excluding packaging; pre-cut 3–4 cm ribs are a working preparation assumption, not a confirmed purchase detail.",
     "Source article and all four still photographs were supplied by the user. This is not a video recipe. Source ribs 500 g are overridden to 250 g; corn and carrot stay at one whole item each, with no invented gram conversion.",
     "No cooking wine is available in the household, so omit the source wine without a substitute. Do not import flour washing or seasoning from other rib recipes.",
-    "Ginger 10 g (5 g blanch + 5 g soup), scallion lengths 10 g (4 g blanch + 6 g soup), optional garnish greens 2 g, salt 3 g, blanch water 1000 ml, soup water 1000 ml and conditional boiling-water reserve 200 ml are trial amounts. Source salt one undefined spoon is not converted to a purported gram equivalent.",
+    "Ginger 10 g (5 g blanch + 5 g soup), scallion lengths 10 g (4 g blanch + 6 g soup), optional garnish greens 2 g, blanch water 1000 ml, soup water 1000 ml and conditional boiling-water reserve 200 ml are trial amounts. The user now specifies exactly 1 g salt for this batch, with no tasting or extra salt during preparation; judge seasoning during the meal for a later revision. This is not a conversion of the source's undefined spoon.",
     "The source first simmer of about 20 min is retained. A 3 min blanch after boiling, 40 min after vegetables return to a gentle simmer, 3 min after salting, 3 cm vegetable pieces and 2 mm ginger slices are untested working parameters. Heat-up and return-to-boil time are additional. Rib size, pot and corn/carrot size affect cooking and water coverage.",
     "Scallions in the blanch are visible in the collage, although the prose mentions only ginger and wine there. Green garnish is visible in the finished photos but not an explicit written action; 2 g chopped greens are an optional inferred finish, not a user-confirmed requirement.",
     "Use the covered pot so 1000 ml covers the small batch; add the separate 200 ml boiling reserve once only if food becomes exposed. An unusually large corn/carrot or a wide pot may not fit this water assumption and needs a revised measured amount before a trial. Do not claim a measured broth yield.",
@@ -68,10 +68,10 @@
     {
       "id": "salt",
       "name": "Salt (at the end)",
-      "quantity": 3,
+      "quantity": 1,
       "unit": "g",
       "kind": "pantry",
-      "prep": "Trial gram amount, not a spoon conversion.",
+      "prep": "User-specified 1 g for this batch. Do not taste or add extra salt during preparation; assess seasoning during the meal for future batches. Not a spoon conversion.",
       "pantry_id": "salt"
     },
     {
@@ -204,12 +204,12 @@
       "heat": "low",
       "seconds": 180,
       "timer_start": "Add salt only after ribs and vegetables are tender; start the final 3 min when salt goes in.",
-      "action": "When ribs and vegetables are tender, add salt 3 g. Stir; simmer 3 min from adding salt. Turn off. Add optional scallion greens 2 g, or leave them out. Ladle into bowls.",
+      "action": "When ribs and vegetables are tender, add salt 1 g. Stir; simmer 3 min from adding salt. Turn off. Add optional scallion greens 2 g, or leave them out. Ladle into bowls. Do not taste or add extra salt during preparation; the family will assess seasoning during the meal.",
       "cue": "Salt dissolved; hot soup ready to serve.",
       "uses": [
         {
           "ingredient_id": "salt",
-          "quantity": 3
+          "quantity": 1
         },
         {
           "ingredient_id": "garnish",
@@ -218,7 +218,7 @@
       ]
     }
   ],
-  "seasoning_note": "No cooking wine. Add salt 3 g only at the end. Optional scallion greens are 2 g extra, separate from the 10 g scallion lengths. Discard the blanch aromatics and water.",
+  "seasoning_note": "No cooking wine. Add exactly 1 g salt at the end. No tasting or extra salt during preparation; assess seasoning during the meal before changing future batches. Optional scallion greens are 2 g extra, separate from the 10 g scallion lengths. Discard the blanch aromatics and water.",
   "recovery_note": "If ribs remain icy after 30 min, replace cold bath water and continue checking every 30 min; cook immediately when thawed. If ribs remain firm after the final 40 min, simmer another 10–15 min and recheck tenderness and core temperature. If food becomes exposed, use the single measured 200 ml boiling-water reserve; maintain the lid and gentle heat.",
   "image": {
     "path": "recipes/06-saturday/01-lunch-pork-ribs-corn-carrot-soup/images/print/finished-closeup.png",
@@ -333,12 +333,12 @@
         "step:5"
       ],
       "title": "SALT & SERVE",
-      "timing": "SALT 3 g · LOW · 3 MIN",
+      "timing": "SALT 1 g · LOW · 3 MIN",
       "lines": [
-        "When ribs and vegetables are tender, add salt 3 g. Stir; simmer 3 min from adding salt.",
+        "When ribs and vegetables are tender, add salt 1 g. Stir; simmer 3 min from adding salt.",
         "Turn off. Add optional scallion greens 2 g, or leave them out. Ladle into bowls."
       ],
-      "state": "Salt dissolved. Serve warm.",
+      "state": "Serve warm. The family will check seasoning at the meal.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-pork-ribs-corn-carrot-soup/images/print/finished-closeup.png",
         "width": 900,
