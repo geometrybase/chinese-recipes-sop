@@ -121,8 +121,9 @@
     "less added salt because sausage may be salty",
     "explain sorting and cutting smaller in detail",
     "Revision: blanch/soak whole duck liver sausage like the video, not the previous 15-minute boil",
-    "Show the shape of the greens after cutting; retain source cutting method"
+    "Show the shape of the greens after cutting; retain source cutting method",
+    "After discussing casing separation and crumbling, user chose to trial the existing method and requested a printed risk note: if slices will not hold, chop the sausage into small pieces and stir-fry them in the dish. This fallback is a user addition, not demonstrated in the source video."
   ],
-  "remaining_uncertainty": "Product brand, size, sodium and ready-to-eat status remain unknown. User instructed treating it as requiring cooking. Source blanch/soak is followed by full cooking of thin slices with a printed doneness check; duration is a household trial parameter.",
+  "remaining_uncertainty": "Product brand, size, sodium, casing and ready-to-eat status remain unknown. User instructed treating it as requiring cooking. Source blanch/soak is followed by full cooking of slices or chopped pieces with a printed doneness check; duration is a household trial parameter. Whether this product will hold together when sliced after soaking remains untested; user accepts chopping as the fallback.",
   "cutting_review_followup": "cutting-review-detailed.json (second-pass finer sampling supersedes coarse cutting/container description)"
 }
