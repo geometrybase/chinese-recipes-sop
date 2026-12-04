@@ -112,10 +112,10 @@ PDF 文件名统一为 **星期-餐次-菜名简写.pdf**，如 `周四-中饭-�
 
 ## 生成与检查命令
 
-项目已启用 Codex 任务完成后的自动提交与推送规则，见 `AGENTS.md` 第 14 条。完成本次内容检查（菜谱包括 PDF 逐页检查）后，Codex 自动调用同步脚本。提交只包含传入的本次任务路径，遵守 `.gitignore`，其他任务已暂存或正在编辑的文件保持原状。
+项目已启用 Codex 任务完成后的自动提交与推送规则，见 `AGENTS.md` 第 14 条。Git 提交信息（标题及正文）统一使用英文。完成本次内容检查（菜谱包括 PDF 逐页检查）后，Codex 自动调用同步脚本。提交只包含传入的本次任务路径，遵守 `.gitignore`，其他任务已暂存或正在编辑的文件保持原状。
 
 ```bash
-python3 scripts/sync_git.py -m "更新周五白灼大鱿鱼" -- recipes/05-friday/01-lunch-blanched-large-squid
+python3 scripts/sync_git.py -m "Update Friday blanched squid recipe" -- recipes/05-friday/01-lunch-blanched-large-squid
 ```
 
 脚本使用当前分支的 upstream；首次使用 `origin` 同名分支并建立跟踪。普通推送被拒绝或网络失败时保留本地提交；解决原因后运行 `python3 scripts/sync_git.py` 仅重试推送。没有文件改动时不会创建空提交。脚本不代替菜谱检查，不会强推或自动合并远端历史。
