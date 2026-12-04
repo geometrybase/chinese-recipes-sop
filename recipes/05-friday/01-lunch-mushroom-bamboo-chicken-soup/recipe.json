@@ -2,7 +2,7 @@
   "id": "mushroom-bamboo-chicken-soup",
   "weekday": "friday",
   "meal": "lunch",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "status": "draft",
   "title_zh": "小蘑菇冬笋鸡汤",
   "short_name_zh": "小蘑菇冬笋鸡汤",
@@ -21,7 +21,7 @@
     "Fresh bamboo is peeled, thinly sliced, boiled in lightly salted water for 10 min and drained; discard blanch water. This is separate from the source chicken method, which does not blanch chicken or add cooking oil.",
     "The source rinses raw chicken. This retained action uses gentle water flow without splashing, then hand washing and cleaning/sanitizing sink and chicken-contact tools. Official guidance generally recommends not washing raw chicken; risk-reduction measures for users who choose to rinse are preserved.",
     "Use a deep 4 litre pot in which 1800 ml water covers the chicken. Keep covered at a gentle simmer; pot shape, actual ingredients and evaporation affect this untested starting amount. Probe thermometer, pot size, scale precision and allergies remain unconfirmed.",
-    "Seven printed process images directly display square regions of the original video frames, using the existing SVG crop viewports. The crop excludes platform/creator logos and captions while retaining the relevant food and action. Original pixels are not regenerated, stretched or modified. The source video does not show the household mushroom/bamboo additions. Step 2 keeps its clearly labelled AI bamboo-blanching illustration. Earlier AI-edited variants, original video and all full frames remain archived."
+    "The bamboo tutorial shows splitting the shoot in its husk, lifting out the cores, trimming the base and slicing lengthwise. Its slicing and finished-slice images show cooled, briefly blanched bamboo as cutting references. For this soup, slice the fresh cores first, then boil the slices uncovered for 10 minutes from the return to a boil and discard that water. The printed blanch photo is a labelled AI illustration of the soup method. The other printed photos are direct square crops from the two user-provided videos."
   ],
   "ingredients": [
     {
@@ -38,7 +38,7 @@
       "quantity": 1,
       "unit": "pieces",
       "kind": "fresh",
-      "prep": "Count one whole shoot before peeling. Remove the hard outer sheath and fibrous base; use all retained tender flesh, sliced 2–3 mm."
+      "prep": "Count one whole shoot with its husk. Split lengthwise, lift out the tender cores, trim the woody bases and rinse. Lay each half flat and slice lengthwise 2–3 mm thick. Use all the tender slices after boiling and draining separately."
     },
     {
       "id": "mushrooms",
@@ -94,8 +94,24 @@
   ],
   "prep_steps": [
     {
-      "seconds": 720,
-      "action": "First prepare vegetables: peel the whole bamboo shoot, remove its hard base and slice 2–3 mm. Rinse trimmed mushrooms 100 g and halve; slice ginger 15 g; rinse pitted red dates 10 g. Use one half chicken with skin and bones, cut into about 4 cm pieces. Rinse gently without splashing and drain well. Wash hands; clean and sanitize sink and chicken-contact tools. Measure the two separate salt portions: 3 g for blanching and 4 g for soup."
+      "seconds": 45,
+      "action": "Lay the shoot on its side on a steady board. Line up the knife with the thick base and the pointed tip. Start the cut at the base, then cut through the middle. Two long halves, each with its shell still on."
+    },
+    {
+      "seconds": 75,
+      "action": "Put the knife down. Hold one half with the cut side up. Slip your thumb between the pale centre and the stiff outer layers. Bend the shell back and lift out the centre. Repeat. Keep both pale centres. Discard the stiff shells."
+    },
+    {
+      "seconds": 45,
+      "action": "Lay each half flat. Shave thin slices off the wide, woody end until the knife cuts easily. Peel off any stiff strips or dry, papery tips. Keep the soft yellow tip. Rinse both halves and drain. Two pale halves with a tender base and no hard shell."
+    },
+    {
+      "seconds": 120,
+      "action": "Lay one peeled half flat on the board. Line up the blade from the wide end to the tip. Cut down in parallel lines, 2–3 mm apart. Repeat with the other half. Each slice follows the length of the shoot."
+    },
+    {
+      "seconds": 15,
+      "action": "Spread a few slices out. Look at the edges to check the thickness. For a wide shoot, turn the piece on the board and angle the next cut slightly. Slice any thick pieces thinner. Pale, flat slices about 2–3 mm thick, ready to boil."
     }
   ],
   "steps": [
@@ -120,6 +136,15 @@
           "quantity": 3
         }
       ]
+    },
+    {
+      "title": "Prepare remaining ingredients",
+      "heat": "off",
+      "seconds": 420,
+      "timer_start": "After draining the bamboo, start preparing the mushrooms. The time is a prep estimate.",
+      "action": "Trim mushrooms, then weigh 100 g. Rinse and halve. Slice ginger 15 g. Rinse pitted dates 10 g. Cut the half chicken, skin and bones on, into 4 cm pieces. Rinse gently without splashing; drain. Wash hands. Clean and sanitize the sink and chicken tools. Keep the 4 g soup salt separate for the end.",
+      "cue": "Vegetables and chicken prepared separately.",
+      "uses": []
     },
     {
       "title": "Fry chicken without oil",
@@ -225,11 +250,12 @@
     "kind": "photo",
     "alt": "Original chicken-soup video frame; the printed step card uses a square source crop. Added bamboo and mushrooms are not shown."
   },
-  "image_note": "Video frame crops · Step 2: AI illustration / 示意",
+  "image_note": "Video frames · Boiling bamboo: AI illustration / 示意",
   "visual_layout": "rows",
   "visual_photo_width_mm": 45,
   "visual_page_sizes": [
     3,
+    5,
     5
   ],
   "show_prep_note": false,
@@ -239,11 +265,160 @@
       "source_keys": [
         "prep:1"
       ],
-      "title": "PREPARE INGREDIENTS",
-      "timing": "BAMBOO 2–3 mm · CHICKEN 4 cm",
+      "title": "SPLIT THE WHOLE SHOOT",
+      "timing": "HUSK ON · BASE TO TIP",
       "lines": [
-        "Peel the bamboo shoot; trim its hard base. Slice 2–3 mm.",
-        "Trim mushrooms; weigh 100 g. Rinse and halve. Slice ginger 15 g; rinse pitted dates 10 g.",
+        "Lay the shoot on its side on a steady board.",
+        "Line up the knife with the thick base and the pointed tip. Start the cut at the base, then cut through the middle."
+      ],
+      "state": "Two long halves, each with its shell still on.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/bamboo-source-frames/01-split-in-husk.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 205,
+          "width": 720,
+          "height": 720
+        }
+      },
+      "photo_width_mm": 55
+    },
+    {
+      "source_keys": [
+        "prep:2"
+      ],
+      "title": "LIFT OUT THE PALE CENTRE",
+      "timing": "PEEL BOTH HALVES",
+      "lines": [
+        "Put the knife down. Hold one half with the cut side up.",
+        "Slip your thumb between the pale centre and the stiff outer layers. Bend the shell back and lift out the centre. Repeat."
+      ],
+      "state": "Keep both pale centres. Discard the stiff shells.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/bamboo-source-frames/02-lift-out-core.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 211,
+          "width": 720,
+          "height": 720
+        }
+      },
+      "photo_width_mm": 55
+    },
+    {
+      "source_keys": [
+        "prep:3"
+      ],
+      "title": "TRIM THE HARD BASE",
+      "timing": "KEEP THE TENDER FLESH",
+      "lines": [
+        "Lay each half flat. Shave thin slices off the wide, woody end until the knife cuts easily.",
+        "Peel off any stiff strips or dry, papery tips. Keep the soft yellow tip. Rinse both halves and drain."
+      ],
+      "state": "Two pale halves with a tender base and no hard shell.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/bamboo-source-frames/03-trim-woody-base.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 105,
+          "y": 277,
+          "width": 580,
+          "height": 580
+        }
+      },
+      "photo_width_mm": 55
+    },
+    {
+      "source_keys": [
+        "prep:4"
+      ],
+      "title": "SLICE FROM BASE TO TIP",
+      "timing": "FLAT SIDE DOWN · 2–3 mm",
+      "lines": [
+        "Lay one peeled half flat on the board. Line up the blade from the wide end to the tip.",
+        "Cut down in parallel lines, 2–3 mm apart. Repeat with the other half."
+      ],
+      "state": "Each slice follows the length of the shoot.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/bamboo-source-frames/04-slice-lengthwise.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 52,
+          "y": 280,
+          "width": 630,
+          "height": 630
+        }
+      },
+      "photo_width_mm": 47
+    },
+    {
+      "source_keys": [
+        "prep:5"
+      ],
+      "title": "CHECK THE SLICES",
+      "timing": "THIN, FLAT PIECES",
+      "lines": [
+        "Spread a few slices out. Look at the edges to check the thickness.",
+        "For a wide shoot, turn the piece on the board and angle the next cut slightly. Slice any thick pieces thinner."
+      ],
+      "state": "Pale, flat slices about 2–3 mm thick, ready to boil.",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/bamboo-source-frames/05-check-slices.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 357,
+          "width": 720,
+          "height": 720
+        }
+      },
+      "photo_width_mm": 47
+    },
+    {
+      "source_keys": [
+        "step:1"
+      ],
+      "title": "BOIL & DRAIN THE SLICES",
+      "timing": "LID OFF · 10 MIN FROM REBOIL",
+      "lines": [
+        "In a separate pot, boil 1500 ml water with 3 g salt. Add all the thin slices.",
+        "When the water boils again, start 10 min. Keep the lid off and the water boiling.",
+        "Drain in a strainer. Throw away all the cooking water."
+      ],
+      "state": "Save the drained slices for the soup. (AI illustration)",
+      "photo": {
+        "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/square-v2/02-blanch-bamboo.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "ai_illustration"
+      }
+    },
+    {
+      "source_keys": [
+        "step:2"
+      ],
+      "title": "PREPARE CHICKEN & VEGETABLES",
+      "timing": "MUSHROOMS 100 g · CHICKEN 4 cm",
+      "lines": [
+        "Trim mushrooms, then weigh 100 g. Rinse and halve. Slice ginger 15 g. Rinse pitted dates 10 g.",
         "Cut the half chicken, skin and bones on, into 4 cm pieces. Rinse gently without splashing; drain.",
         "Wash hands. Clean and sanitize the sink and chicken tools."
       ],
@@ -263,32 +438,7 @@
     },
     {
       "source_keys": [
-        "step:1"
-      ],
-      "title": "BLANCH BAMBOO",
-      "timing": "BAMBOO ONLY · BOIL 10 MIN",
-      "lines": [
-        "Boil water 1500 ml + salt 3 g. Add ALL bamboo slices.",
-        "Start 10 min when water boils again. Keep uncovered and boiling.",
-        "Drain. Throw away the blanch water."
-      ],
-      "state": "Keep drained bamboo for step 7. Photo: AI illustration.",
-      "photo": {
-        "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/square-v2/02-blanch-bamboo.png",
-        "width": 1254,
-        "height": 1254,
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "width": 1254,
-          "height": 1254
-        },
-        "kind": "ai_illustration"
-      }
-    },
-    {
-      "source_keys": [
-        "step:2"
+        "step:3"
       ],
       "title": "FRY CHICKEN",
       "timing": "MEDIUM · ABOUT 8 MIN",
@@ -313,7 +463,7 @@
     },
     {
       "source_keys": [
-        "step:3"
+        "step:4"
       ],
       "title": "ADD GINGER",
       "timing": "LOW · 1 MIN",
@@ -337,7 +487,7 @@
     },
     {
       "source_keys": [
-        "step:4"
+        "step:5"
       ],
       "title": "TRANSFER & ADD WATER",
       "timing": "HOT WATER 1800 ml · DATES 10 g",
@@ -362,7 +512,7 @@
     },
     {
       "source_keys": [
-        "step:5"
+        "step:6"
       ],
       "title": "BOIL WITHOUT LID",
       "timing": "LID OFF · 10 MIN",
@@ -386,8 +536,8 @@
     },
     {
       "source_keys": [
-        "step:6",
-        "step:7"
+        "step:7",
+        "step:8"
       ],
       "title": "SIMMER & ADD VEGETABLES",
       "timing": "LOW · 70 MIN + 20 MIN",
@@ -412,7 +562,7 @@
     },
     {
       "source_keys": [
-        "step:8"
+        "step:9"
       ],
       "title": "CHECK, SEASON & SERVE",
       "timing": "CHICKEN ≥74°C · SALT 4 g",

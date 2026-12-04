@@ -1,0 +1,229 @@
+{
+  "recipe_version": "0.2.0",
+  "aspect_ratio": "1:1",
+  "policy": "Direct square viewports on the archived full frames. No resampling or AI editing of the video frames.",
+  "source_frame_crops": [
+    {
+      "card_number": 1,
+      "title": "SPLIT THE WHOLE SHOOT",
+      "source_video": "sources/winter-bamboo-prep.mp4",
+      "source": "images/bamboo-source-frames/01-split-in-husk.png",
+      "timestamp_seconds_approx": 30.8,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 205,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "4ca842549bb50ccc1d0c5972d20d77be204b962ef8e2df9931187f9236dab6cb"
+    },
+    {
+      "card_number": 2,
+      "title": "LIFT OUT THE PALE CENTRE",
+      "source_video": "sources/winter-bamboo-prep.mp4",
+      "source": "images/bamboo-source-frames/02-lift-out-core.png",
+      "timestamp_seconds_approx": 39.9,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 211,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "d5cca0f161adf1b9c8f2aa5ba0daf39f1767feebc06137a63ec95f3bcde7ebac"
+    },
+    {
+      "card_number": 3,
+      "title": "TRIM THE HARD BASE",
+      "source_video": "sources/winter-bamboo-prep.mp4",
+      "source": "images/bamboo-source-frames/03-trim-woody-base.png",
+      "timestamp_seconds_approx": 51.4,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 105,
+        "y": 277,
+        "width": 580,
+        "height": 580
+      },
+      "source_sha256": "7be897692add0567e6e39bf52ba215574522ee753d60cdfd09ba0efc860c6b90"
+    },
+    {
+      "card_number": 4,
+      "title": "SLICE FROM BASE TO TIP",
+      "source_video": "sources/winter-bamboo-prep.mp4",
+      "source": "images/bamboo-source-frames/04-slice-lengthwise.png",
+      "timestamp_seconds_approx": 93.4,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 52,
+        "y": 280,
+        "width": 630,
+        "height": 630
+      },
+      "source_sha256": "e9a9b0210e712a57c2ffc62341651ee09266f91a8b47f7b91dcbf2685ef2d622"
+    },
+    {
+      "card_number": 5,
+      "title": "CHECK THE SLICES",
+      "source_video": "sources/winter-bamboo-prep.mp4",
+      "source": "images/bamboo-source-frames/05-check-slices.png",
+      "timestamp_seconds_approx": 106.2,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 357,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "d9335e41efb77b25684f31d66b58fb0cc3335012404ec54ba3878811ebffa57f"
+    },
+    {
+      "card_number": 7,
+      "title": "PREPARE CHICKEN & VEGETABLES",
+      "source_video": "sources/original-video.mp4",
+      "source": "images/source-frames/01-rinse-chicken.png",
+      "timestamp_seconds_approx": 8.5,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 120,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "daac3137cb80d96b8b851e66862aa54e2177da6d2b1533068ae47feabb2a8448"
+    },
+    {
+      "card_number": 8,
+      "title": "FRY CHICKEN",
+      "source_video": "sources/original-video.mp4",
+      "source": "images/source-frames/04-render-chicken-fat.png",
+      "timestamp_seconds_approx": 23.0,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 180,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "9f071ee7a8ceb87ae8b6988e2a7ddfb5f12c903b63517f35254d84197c3776d0"
+    },
+    {
+      "card_number": 9,
+      "title": "ADD GINGER",
+      "source_video": "sources/original-video.mp4",
+      "source": "images/source-frames/05-add-ginger.png",
+      "timestamp_seconds_approx": 28.0,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 180,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "17929d2f3ab89018b005e261c38646a5cc616ff2c1c8095aaa29a3bf3d43d4eb"
+    },
+    {
+      "card_number": 10,
+      "title": "TRANSFER & ADD WATER",
+      "source_video": "sources/original-video.mp4",
+      "source": "images/source-frames/07-add-hot-water.png",
+      "timestamp_seconds_approx": 35.0,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 250,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "e173a91e6630a416726605dfb2a98d52ceb9a889ccf1e95675b5401fad800552"
+    },
+    {
+      "card_number": 11,
+      "title": "BOIL WITHOUT LID",
+      "source_video": "sources/original-video.mp4",
+      "source": "images/source-frames/09-boil-uncovered-ten-minutes.png",
+      "timestamp_seconds_approx": 39.0,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 260,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "9ecbeff0b6b0448ef233ea93e42995b030074e4a18c862c10869cd6d9ed84126"
+    },
+    {
+      "card_number": 12,
+      "title": "SIMMER & ADD VEGETABLES",
+      "source_video": "sources/original-video.mp4",
+      "source": "images/source-frames/10-cover-simmer-ninety-minutes.png",
+      "timestamp_seconds_approx": 43.0,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 280,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "6413f53efa563d030202aca4cb5aa4d5bd9d238790c6385191f0e854b8c728c1"
+    },
+    {
+      "card_number": 13,
+      "title": "CHECK, SEASON & SERVE",
+      "source_video": "sources/original-video.mp4",
+      "source": "images/source-frames/11-add-salt.png",
+      "timestamp_seconds_approx": 46.5,
+      "source_size": [
+        720,
+        1280
+      ],
+      "crop": {
+        "x": 0,
+        "y": 280,
+        "width": 720,
+        "height": 720
+      },
+      "source_sha256": "ae422b417712f32b31d60ba3c2679298357fd7c82ddd48e61c111c736e3820a3"
+    }
+  ],
+  "retained_illustration": {
+    "card_number": 6,
+    "path": "images/square-v2/02-blanch-bamboo.png",
+    "kind": "ai_illustration",
+    "reason": "The soup boils thin slices. The bamboo video shows large pieces in its blanching pot."
+  }
+}

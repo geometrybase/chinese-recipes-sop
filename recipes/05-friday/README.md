@@ -10,10 +10,10 @@
 已指定周五中餐：**小蘑菇冬笋鸡汤**（半只鸡、一颗冬笋、一把小鲜蘑菇；冬笋片提前焯水）。
 
 - [视频理解与改编要求](01-lunch-mushroom-bamboo-chicken-soup/notes.md)
-- [原视频](01-lunch-mushroom-bamboo-chicken-soup/sources/original-video.mp4)
+- [炖鸡汤视频](01-lunch-mushroom-bamboo-chicken-soup/sources/original-video.mp4) · [冬笋处理视频](01-lunch-mushroom-bamboo-chicken-soup/sources/winter-bamboo-prep.mp4)
 - [周五中饭：小蘑菇冬笋鸡汤 PDF](01-lunch-mushroom-bamboo-chicken-soup/周五-中饭-小蘑菇冬笋鸡汤.pdf)
 
-已生成 v0.1.2 两页 A4 试做稿，使用方形居中的原视频直接裁图，并保留焯笋补充示意图；配方登记在 `context/weekly-menu.json`。小口蘑／褐蘑菇暂用净重 100 g，半只鸡与一颗冬笋保留用户指定数量。尚未家庭试做。
+v0.2.0 三页 A4。前五格用新视频实拍讲解带壳纵剖、取芯、修根、顺长切片和片形。第六格显示鸡汤版薄片复沸后焯 10 分钟、沥干弃水的做法。小口蘑／褐蘑菇暂用净重 100 g。尚待家庭试做。
 
 ## 芦笋炒褐蘑菇 · 中餐
 

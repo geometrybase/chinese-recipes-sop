@@ -109,6 +109,46 @@
       "height": 1280,
       "source": "sources/original-video.mp4",
       "transformation": "JPEG frame extraction; full frame, no crop or resize"
+    },
+    {
+      "path": "images/bamboo-source-frames/01-split-in-husk.png",
+      "timestamp_seconds_approx": 30.8,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/winter-bamboo-prep.mp4",
+      "transformation": "Full decoded PNG frame; source proportions and pixels retained before print crop."
+    },
+    {
+      "path": "images/bamboo-source-frames/02-lift-out-core.png",
+      "timestamp_seconds_approx": 39.9,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/winter-bamboo-prep.mp4",
+      "transformation": "Full decoded PNG frame; source proportions and pixels retained before print crop."
+    },
+    {
+      "path": "images/bamboo-source-frames/03-trim-woody-base.png",
+      "timestamp_seconds_approx": 51.4,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/winter-bamboo-prep.mp4",
+      "transformation": "Full decoded PNG frame; source proportions and pixels retained before print crop."
+    },
+    {
+      "path": "images/bamboo-source-frames/04-slice-lengthwise.png",
+      "timestamp_seconds_approx": 93.4,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/winter-bamboo-prep.mp4",
+      "transformation": "Full decoded PNG frame; source proportions and pixels retained before print crop."
+    },
+    {
+      "path": "images/bamboo-source-frames/05-check-slices.png",
+      "timestamp_seconds_approx": 106.2,
+      "width": 720,
+      "height": 1280,
+      "source": "sources/winter-bamboo-prep.mp4",
+      "transformation": "Full decoded PNG frame; source proportions and pixels retained before print crop."
     }
   ],
   "print_frames": [
@@ -176,15 +216,15 @@
   "printed_step_references": [
     {
       "card_number": 1,
-      "title": "PREPARE INGREDIENTS",
+      "title": "SPLIT THE WHOLE SHOOT",
       "source_keys": [
         "prep:1"
       ],
-      "frame": "images/source-frames/01-rinse-chicken.png",
+      "frame": "images/bamboo-source-frames/01-split-in-husk.png",
       "kind": "photo",
       "crop": {
         "x": 0,
-        "y": 120,
+        "y": 205,
         "width": 720,
         "height": 720
       },
@@ -192,7 +232,71 @@
     },
     {
       "card_number": 2,
-      "title": "BLANCH BAMBOO",
+      "title": "LIFT OUT THE PALE CENTRE",
+      "source_keys": [
+        "prep:2"
+      ],
+      "frame": "images/bamboo-source-frames/02-lift-out-core.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 211,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 3,
+      "title": "TRIM THE HARD BASE",
+      "source_keys": [
+        "prep:3"
+      ],
+      "frame": "images/bamboo-source-frames/03-trim-woody-base.png",
+      "kind": "photo",
+      "crop": {
+        "x": 105,
+        "y": 277,
+        "width": 580,
+        "height": 580
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 4,
+      "title": "SLICE FROM BASE TO TIP",
+      "source_keys": [
+        "prep:4"
+      ],
+      "frame": "images/bamboo-source-frames/04-slice-lengthwise.png",
+      "kind": "photo",
+      "crop": {
+        "x": 52,
+        "y": 280,
+        "width": 630,
+        "height": 630
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 5,
+      "title": "CHECK THE SLICES",
+      "source_keys": [
+        "prep:5"
+      ],
+      "frame": "images/bamboo-source-frames/05-check-slices.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 357,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 6,
+      "title": "BOIL & DRAIN THE SLICES",
       "source_keys": [
         "step:1"
       ],
@@ -207,10 +311,26 @@
       "overlays": []
     },
     {
-      "card_number": 3,
-      "title": "FRY CHICKEN",
+      "card_number": 7,
+      "title": "PREPARE CHICKEN & VEGETABLES",
       "source_keys": [
         "step:2"
+      ],
+      "frame": "images/source-frames/01-rinse-chicken.png",
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 120,
+        "width": 720,
+        "height": 720
+      },
+      "overlays": []
+    },
+    {
+      "card_number": 8,
+      "title": "FRY CHICKEN",
+      "source_keys": [
+        "step:3"
       ],
       "frame": "images/source-frames/04-render-chicken-fat.png",
       "kind": "photo",
@@ -223,10 +343,10 @@
       "overlays": []
     },
     {
-      "card_number": 4,
+      "card_number": 9,
       "title": "ADD GINGER",
       "source_keys": [
-        "step:3"
+        "step:4"
       ],
       "frame": "images/source-frames/05-add-ginger.png",
       "kind": "photo",
@@ -239,10 +359,10 @@
       "overlays": []
     },
     {
-      "card_number": 5,
+      "card_number": 10,
       "title": "TRANSFER & ADD WATER",
       "source_keys": [
-        "step:4"
+        "step:5"
       ],
       "frame": "images/source-frames/07-add-hot-water.png",
       "kind": "photo",
@@ -255,10 +375,10 @@
       "overlays": []
     },
     {
-      "card_number": 6,
+      "card_number": 11,
       "title": "BOIL WITHOUT LID",
       "source_keys": [
-        "step:5"
+        "step:6"
       ],
       "frame": "images/source-frames/09-boil-uncovered-ten-minutes.png",
       "kind": "photo",
@@ -271,11 +391,11 @@
       "overlays": []
     },
     {
-      "card_number": 7,
+      "card_number": 12,
       "title": "SIMMER & ADD VEGETABLES",
       "source_keys": [
-        "step:6",
-        "step:7"
+        "step:7",
+        "step:8"
       ],
       "frame": "images/source-frames/10-cover-simmer-ninety-minutes.png",
       "kind": "photo",
@@ -288,10 +408,10 @@
       "overlays": []
     },
     {
-      "card_number": 8,
+      "card_number": 13,
       "title": "CHECK, SEASON & SERVE",
       "source_keys": [
-        "step:8"
+        "step:9"
       ],
       "frame": "images/source-frames/11-add-salt.png",
       "kind": "photo",
@@ -304,11 +424,28 @@
       "overlays": []
     }
   ],
-  "printed_step_note": "v0.1.2: Seven source video frames displayed with square SVG crop viewports, without changing source pixels; platform/creator logos and captions outside view. Step 2 retains its labelled AI bamboo-blanching illustration. Source-based AI variants from v0.1.1 remain archived but are not used in the current PDF.",
+  "printed_step_note": "v0.2.0: Five direct frames from the bamboo tutorial, seven from the chicken tutorial and one labelled AI illustration of boiling thin bamboo slices. Cut sizes and boiling parameters follow the soup recipe.",
   "square_image_provenance_files": [
     "images/square-v2/provenance-a.json",
     "images/square-v2/provenance-b.json",
     "images/square-v2/provenance-bamboo.json"
   ],
-  "current_crop_manifest": "images/crop-v3.json"
+  "current_crop_manifest": "images/crop-v4.json",
+  "additional_sources": [
+    {
+      "source_type": "user-provided downloaded video",
+      "original_basename": "01e9637279055135010370019bac7df5ec_258.mp4",
+      "path": "sources/winter-bamboo-prep.mp4",
+      "bytes": 69027973,
+      "sha256": "15b7bc9751dbd376f493cc2bc1ddac75765577b62cec2e77445a397b1dcbe4ac",
+      "received_on": "2026-12-04",
+      "video": {
+        "duration_seconds_approx": 170.133,
+        "width": 720,
+        "height": 1280,
+        "fps": 30
+      },
+      "note": "Archived without transcoding. Used for handling and cutting winter bamboo. Source blanching sequence differs from the soup recipe. Times and observed actions are in notes.md."
+    }
+  ]
 }
