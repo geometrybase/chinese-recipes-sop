@@ -1,0 +1,126 @@
+{
+  "source_original_filename": "01e777baf62ac4a901037001942bb4ba66_258.mp4",
+  "duration_seconds": 76.559822,
+  "dimensions": [
+    720,
+    1280
+  ],
+  "sha256": "3a71cb9ae923628f60f20229cad78d39ca7eb7bf194587443e3007a296187351",
+  "review_method": "Viewed complete two-second contact sequence plus one-second detailed cutting, sausage pre-treatment, seasoning and finishing frames. Automatic speech recognition detected music/lyric-like text, not reliable cooking narration; use visually checked Chinese overlays as authority.",
+  "audio_transcript_caveat": "ASR produced background-song text and obvious errors; it was discarded and is not archived as a recipe transcript. Source facts are based on visually reviewed frames and subtitles.",
+  "sequence": [
+    {
+      "video_seconds": "0–4",
+      "action": "Opening finished-dish and stir-frying montage; not initial steps."
+    },
+    {
+      "video_seconds": "5",
+      "subtitle": "水烫下入腊肠",
+      "action": "Place two intact red cured sausages into hot water."
+    },
+    {
+      "video_seconds": "6–7",
+      "subtitle": "大火煮开 关火浸泡5分钟",
+      "action": "Bring to boil on high, switch off, soak 5 minutes. No steaming shown. This is source pretreatment, not proof of safe doneness for the household duck-liver sausage."
+    },
+    {
+      "video_seconds": "8–11",
+      "subtitle": "油菜又称为菜心；浸泡3分钟去小动物 清洗干净",
+      "action": "Wash flowering choy sum in a water bowl and rinse. Source says soak 3 minutes; no salt shown or specified for this wash."
+    },
+    {
+      "video_seconds": "12–24",
+      "subtitle": "改刀 切小段",
+      "action": "Lay each shoot flat, make diagonal cuts through stem/leaf junctions to separate leafy sections one by one. Keep tender leaves and tips. Gather long leaves and cross-cut once or twice. See cutting-review-detailed.json; no mandatory separate bowls or stems-first sequence."
+    },
+    {
+      "video_seconds": "25–29",
+      "subtitle": "捞出腊肠；斜刀切片",
+      "action": "Lift soaked sausages, cut diagonal slices. Two sausages visible. No measured thickness."
+    },
+    {
+      "video_seconds": "30–35",
+      "subtitle": "锅热倒油；中小火煸出香味",
+      "action": "Heat wok, add oil, add sausage slices and stir-fry on medium-low until fragrant. Oil amount and frying time not specified."
+    },
+    {
+      "video_seconds": "36–37",
+      "subtitle": "铲出备用",
+      "action": "Lift sausage into bowl, reserve."
+    },
+    {
+      "video_seconds": "38–41",
+      "subtitle": "加入动物油；爆香拍蒜",
+      "action": "Add a visible spoonful of solid animal fat, then crushed garlic. No animal species or gram amount specified."
+    },
+    {
+      "video_seconds": "42–53",
+      "subtitle": "倒入菜心；大火翻炒；翻炒均匀",
+      "action": "Add choy sum to wok and high-heat stir-fry. No separate timed stems-first instruction, no greens blanching and no added water visible."
+    },
+    {
+      "video_seconds": "54–55",
+      "subtitle": "简单调味：盐 糖 鸡粉",
+      "action": "Add salt, sugar, chicken seasoning powder. Source provides no gram amounts."
+    },
+    {
+      "video_seconds": "56–60",
+      "subtitle": "翻炒入味",
+      "action": "Return sausage, stir-fry together."
+    },
+    {
+      "video_seconds": "61–64",
+      "subtitle": "生粉水打薄芡",
+      "action": "Pour starch slurry and stir; specific starch type, water amount and ratio absent."
+    },
+    {
+      "video_seconds": "65–68",
+      "subtitle": "生抽去香；翻炒均匀收工",
+      "action": "Add light soy and toss. The overlay literally reads 生抽去香 (likely author typo for enhancing aroma); do not reinterpret as omitted soy."
+    },
+    {
+      "video_seconds": "69–74",
+      "action": "Plate and show finished dish."
+    },
+    {
+      "video_seconds": "75–76.56",
+      "action": "Finished-dish view near the end; selected 75 sec frame shows plated dish, not an instructional cooking step."
+    }
+  ],
+  "source_ingredients": [
+    "red Chinese cured sausage (two visible; species/brand not stated)",
+    "flowering choy sum (quantity not stated)",
+    "initial cooking oil",
+    "animal fat",
+    "crushed garlic",
+    "salt",
+    "sugar",
+    "chicken seasoning powder",
+    "starch slurry",
+    "light soy sauce"
+  ],
+  "only_explicit_durations": {
+    "sausage_off_heat_soak_min": 5,
+    "greens_wash_soak_min": 3
+  },
+  "not_demonstrated_or_specified": [
+    "duck/goose liver sausage",
+    "exact main ingredient weights",
+    "all oil, seasoning, slurry gram/ml amounts",
+    "stir-fry durations",
+    "safe internal temperature",
+    "household product label requirements",
+    "exact cut lengths or slice thickness",
+    "detailed young-greens sorting and tough-base removal",
+    "greens blanching",
+    "steaming sausage"
+  ],
+  "household_overrides_from_user": [
+    "duck-liver sausage, one finger-size link, diagonal thin slices",
+    "choy sum seedlings 250 g",
+    "less added salt because sausage may be salty",
+    "explain sorting and cutting smaller in detail"
+  ],
+  "remaining_uncertainty": "User confirmed treating unknown product as requiring full cooking. Product-specific label, actual weight, salt and composition remain unknown; trial protocol adds active cooking and core temperature check.",
+  "cutting_review_followup": "cutting-review-detailed.json (second-pass finer sampling supersedes coarse cutting/container description)"
+}

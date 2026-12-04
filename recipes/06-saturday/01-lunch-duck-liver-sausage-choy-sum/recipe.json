@@ -1,0 +1,427 @@
+{
+  "id": "duck-liver-sausage-choy-sum",
+  "weekday": "saturday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "鸭肝肠炒菜心苗",
+  "short_name_zh": "鸭肝肠炒菜心苗",
+  "title_en": "Duck Liver Sausage & Choy Sum",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared vegetable dish with rice and other dishes. Use the specified 250 g greens and one small finger-size sausage; do not scale up.",
+  "equipment": "Gas stove; small 16 cm saucepan with lid, wide wok, spatula, clean knife and board, colander, bowls, timer, ml measure, food thermometer and scale reading 0.1 g. Equipment sizes and measurement precision are working requirements, not confirmed household inventory.",
+  "heat_guide": "Gently boil the whole sausage first. LOW for briefly frying its cooked slices and garlic; HIGH for greens and the final light starch coating. Keep turning, no greens blanching.",
+  "assumptions": [
+    "User confirmed Saturday lunch, baby choy sum 250 g, one finger-size duck liver sausage, diagonal thin sausage slices, and less added salt because the sausage may be salty. Actual sausage weight, diameter, brand, sodium and raw/cooked status are unknown; user explicitly said to treat it as needing full cooking. One piece is the user count, not an invented gram weight.",
+    "User twice clarified that GREENS CUTTING MUST FOLLOW THE VIDEO. Detailed 0.25-second review shows diagonal cuts through stem/leaf-branch junctions to separate leafy sections, then gathering long leaves and cross-cutting them once or twice. No invented 3 cm length, longitudinal halving, peeling, mandatory separate bowls, or stems-first cooking is used. Keep tender stems, leaves, growing tips and flowering tops.",
+    "Weigh 250 g before trimming as a practical interpretation of the purchased half-jin quantity. Yellow/slimy leaves and dry/woody basal ends are discarded, healthy green parts retained. Sorting detail is a requested supplement; the video itself shows a 3-minute water soak and washing. Do not treat a 3-minute soak as sterilisation or guaranteed insect removal.",
+    "Source uses ordinary red cured sausage (two visible), oil plus animal fat, crushed garlic, salt, sugar, chicken powder, starch slurry and light soy. It gives no gram/ml amounts or frying durations. Household version uses the requested duck liver sausage and cooking oil 10 ml without added animal fat; salt 0.5 g, sugar 1 g, garlic 6 g, starch 1 g and water 20 ml are assistant trial amounts. Chicken powder and soy are omitted to avoid layering salty seasonings; this is an assistant adaptation to the low-salt request, not a quoted source formula or separately confirmed inventory fact.",
+    "Treat one small refrigerated/thawed link as uncooked. The source off-heat 5-minute soak is replaced by an active gentle boil for a trial 15 minutes after the water returns to the boil. Use a small lidded saucepan and water 750 ml covering the link. Follow a longer package cook time if stated. Core must reach at least 75 C for at least 30 seconds; if lower, simmer 2 minutes more and recheck. Do not infer doneness from liver-sausage colour. A suitable thermometer is a working requirement; household availability is unknown.",
+    "After boiling, lift the whole sausage, discard water, cool about 3 minutes until safe to hold, and slice diagonally about 2 mm thick on a clean board. Slice thickness and cooling time are trial choices. Pan-frying cooked slices for 1 minute is for aroma, not the primary raw-sausage safety step.",
+    "Greens go in together as in the source, HIGH about 2 minutes from all greens being added, then salt and sugar, return the sausage and stir in starch slurry for about 30 seconds from renewed bubbling. If stems are still hard, stir-fry another 30 seconds before returning sausage. Water 20 ml is split: 10 ml with greens and 10 ml in the slurry. No discretionary extra salt while cooking.",
+    "All selected greens prep images are actual unchanged source frames with square display crops; no generated cutting scene is used. Three sausage-related pictures are explicitly labeled source-based AI edits. Source mature choy sum is a reference for the cutting action, not a photo of the user's actual seedlings. Generated pictures do not establish quantity, sausage composition, doneness or a household trial.",
+    "Status remains draft. Oil type, scale accuracy, food thermometer, allergy suitability and the exact product label are unconfirmed. Salt 0.5 g requires a scale able to resolve 0.1 g; the household approximate 1 g spoon is not a calibrated substitute."
+  ],
+  "ingredients": [
+    {
+      "id": "greens",
+      "name": "Baby choy sum (before trim)",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh before trimming. Keep tender stems, leaves and tips. Sort, soak 3 min, rinse and drain; cut exactly by the demonstrated diagonal stem cuts and 1–2 cross-cuts of long leaves."
+    },
+    {
+      "id": "sausage",
+      "name": "Duck liver sausage (finger-size)",
+      "quantity": 1,
+      "unit": "pieces",
+      "kind": "fresh",
+      "prep": "One whole small finger-size link, not one slice. Treat as uncooked; use fully thawed. Remove packaging/string and any casing identified as inedible by its label; retain edible casing. Boil fully, then diagonal thin slices."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic (peeled)",
+      "quantity": 6,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "Crush with the flat of the knife.",
+      "pantry_id": "garlic"
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "prep": "One addition; keep the oil in the pan after lifting sausage.",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "One fixed addition after greens soften. No more salt, soy or chicken powder. Sausage already contains salt.",
+      "pantry_id": "salt"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "Add with salt.",
+      "pantry_id": "sugar"
+    },
+    {
+      "id": "starch",
+      "name": "Starch / 生粉",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "Mix with water 10 ml; stir again just before pouring.",
+      "pantry_id": "starch"
+    },
+    {
+      "id": "water",
+      "name": "Water: stir-fry + slurry",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "10 ml with greens + 10 ml for starch slurry; total 20 ml."
+    },
+    {
+      "id": "boil_water",
+      "name": "Water: boil sausage (discard)",
+      "quantity": 750,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Small lidded saucepan, enough to cover this one small link. Discard after sausage is cooked; never use for greens."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 300,
+      "action": "Weigh greens 250 g before trimming. Remove yellow, rotten or slimy leaves, insects and only the dry/woody bottom end. KEEP tender green stems, leaves, tips and flower buds. Soak in clean water 3 min from immersion; swish, lift out, discard dirty water, rinse leaf folds and stem joints under running water, then drain well. No washing salt and no blanching."
+    },
+    {
+      "seconds": 180,
+      "action": "Use the original video cutting method. Lay one shoot flat. Hold it steady with fingertips curled back. Angle the knife through the stem where a leafy section joins it, separating one small stem-and-leaf section at a time; move each cut section aside. KEEP all tender sections and the leafy flowering tip. No fixed cut length, peeling or lengthwise splitting."
+    },
+    {
+      "seconds": 120,
+      "action": "Gather long leafy parts and make 1–2 crosswise cuts to shorten them, as in the source frame. Do not shred. Put all edible stem pieces, leaf pieces, tips and buds together in the cooking bowl. Crush garlic 6 g; measure oil 10 ml, salt 0.5 g and sugar 1 g. Mix starch 1 g with water 10 ml; reserve the other water 10 ml for frying greens."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cook the whole sausage first",
+      "heat": "medium",
+      "seconds": 900,
+      "timer_start": "Water returns to a boil after the whole sausage is added.",
+      "action": "Remove the wrapper and string (keep edible skin); use one fully thawed small link. In a small saucepan bring water 750 ml to a boil, add the sausage and return to a boil. Cover, lower heat to a steady gentle boil and time 15 min. Follow a longer package cook time if stated. Measure the centre: at least 75 C for 30 sec. If lower, simmer 2 min more and recheck.",
+      "cue": "Whole sausage fully cooked; time alone is not a doneness guarantee.",
+      "uses": [
+        {
+          "ingredient_id": "sausage",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "boil_water",
+          "quantity": 750
+        }
+      ]
+    },
+    {
+      "title": "Drain and slice sausage",
+      "heat": "off",
+      "seconds": 180,
+      "timer_start": "Cooked sausage has been lifted out of the boiling water.",
+      "action": "Lift sausage, discard all boiling water, cool about 3 min until safe to hold. On a clean board, curl fingers back and hold knife diagonally. Cut the cooked sausage into thin oval slices about 2 mm thick.",
+      "cue": "Thin diagonal slices; no hot-water soaking step remains.",
+      "uses": []
+    },
+    {
+      "title": "Warm the oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Heat is switched on under the dry wok with oil.",
+      "action": "Put oil 10 ml into the dry wok. Warm 30 sec on MEDIUM, swirl; do not smoke.",
+      "cue": "Oil flows easily, not smoking.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Fry cooked sausage and lift out",
+      "heat": "low",
+      "seconds": 60,
+      "timer_start": "All cooked sausage slices are in the warm oil.",
+      "action": "Lower to LOW; add all previously cooked sausage slices, stir gently 1 min until fragrant. Lift into a clean bowl. Leave oil and rendered fat in the wok.",
+      "cue": "Fragrant soft slices, not scorched; oil stays in wok.",
+      "uses": []
+    },
+    {
+      "title": "Fry crushed garlic",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All crushed garlic is in the retained oil.",
+      "action": "Add crushed garlic 6 g to the same oil. Stir on LOW for 15 sec; keep it pale.",
+      "cue": "Garlic fragrant, pale not brown.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "title": "Stir-fry all greens together",
+      "heat": "high",
+      "seconds": 120,
+      "timer_start": "All prepared greens have been added.",
+      "action": "Add ALL greens together, including tender stem pieces, leaves and tips, plus water 10 ml. Turn HIGH and stir-fry 2 min from all greens being in, turning often, uncovered. Leaves must wilt and a thick stem piece must be tender when pierced. If still hard, cook 30 sec more. Add salt 0.5 g and sugar 1 g; stir to mix.",
+      "cue": "Leaves wilted and stems tender; do not add further salt.",
+      "uses": [
+        {
+          "ingredient_id": "greens",
+          "quantity": 250
+        },
+        {
+          "ingredient_id": "water",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 0.5
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "title": "Return sausage, light slurry and plate",
+      "heat": "high",
+      "seconds": 30,
+      "timer_start": "Sauce bubbles again after adding the slurry.",
+      "action": "Return all reserved cooked sausage and its juices. Stir starch 1 g + water 10 ml again, then pour into the hot pan. Toss on HIGH for 30 sec from renewed bubbling until glossy with no chalky starch. Turn OFF and plate at once.",
+      "cue": "Sausage hot throughout; greens tender; thin glossy coating, not a thick sauce.",
+      "uses": [
+        {
+          "ingredient_id": "starch",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "water",
+          "quantity": 10
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Trial added salt 0.5 g for the whole dish. Sausage salt remains unknown, so this is not a salt-free or verified low-sodium dish. No soy or chicken powder. Sugar 1 g and light starch coating retained from source concepts; grams are trial choices. Oil 10 ml is added once. Water for boiling is discarded; cooking water total 20 ml.",
+  "recovery_note": "For uncooked sausage, follow a longer labelled cook time if present; core at least 75 C for 30 sec. If below target after trial boil time, simmer 2 min more and recheck before slicing. If greens still hard after 2 min, fry 30 sec more before returning sausage. Do not infer safety from cured-meat colour.",
+  "safety_source": {
+    "title": "Hong Kong CFS: Cooking and reheating, core 75 C for at least 30 seconds",
+    "url": "https://www.cfs.gov.hk/sc_chi/trade_zone/safe_kitchen/Cooking_and_reheating.html"
+  },
+  "image": {
+    "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/07-finish.png",
+    "kind": "edited_photo",
+    "alt": "Source-based finished-dish reference with ordinary red sausage replaced by dark liver sausage; greens cutting retained from source. Not a trial photograph."
+  },
+  "image_note": "1–3, 6: original video crops · 4–5, 7: sausage edits / 示意",
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 50,
+  "visual_page_sizes": [
+    3,
+    4
+  ],
+  "show_prep_note": false,
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "PICK, WASH & DRAIN",
+      "timing": "KEEP TENDER LEAVES & TIPS",
+      "lines": [
+        "Weigh greens 250 g. Remove yellow/slimy leaves, insects and only the dry, woody base.",
+        "KEEP tender stems, green leaves, tips and flower buds.",
+        "Soak in clean water 3 min; swish and lift out. Discard dirty water. Rinse folds and stem joints; drain well."
+      ],
+      "state": "Clean, drained greens. No blanching.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/21-washed-greens.png",
+        "kind": "photo",
+        "width": 720,
+        "height": 1280,
+        "crop": {
+          "x": 0,
+          "y": 170,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:2"
+      ],
+      "title": "ANGLE-CUT THE STEM",
+      "timing": "FOLLOW THE VIDEO PHOTO",
+      "lines": [
+        "Lay ONE shoot flat. Curl fingers back; hold it steady.",
+        "Angle the knife through the stem to separate one small leafy section at a time. Move each cut section aside.",
+        "Keep the tender stem pieces AND their leaves; keep the leafy top."
+      ],
+      "state": "All tender parts are food, including the top.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/22-stem-angle-cut.png",
+        "kind": "photo",
+        "width": 720,
+        "height": 1280,
+        "crop": {
+          "x": 0,
+          "y": 350,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:3"
+      ],
+      "title": "SHORTEN THE LONG LEAVES",
+      "timing": "1–2 CUTS ACROSS THE LEAVES",
+      "lines": [
+        "Gather the long leafy parts. Cut across once or twice, like the photo. Do not shred.",
+        "Keep ALL leaf pieces, tender stems, tips and buds together in the cooking bowl.",
+        "Crush garlic 6 g. Mix starch 1 g + water 10 ml. Set out the other water 10 ml, oil, salt and sugar."
+      ],
+      "state": "Greens cut by the video method; all edible pieces saved.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/24-shorten-leaves.png",
+        "kind": "photo",
+        "width": 720,
+        "height": 1280,
+        "crop": {
+          "x": 0,
+          "y": 230,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2"
+      ],
+      "title": "COOK, THEN SLICE SAUSAGE",
+      "timing": "GENTLE BOIL 15 MIN → THIN SLICES",
+      "lines": [
+        "Use 1 thawed finger-size link. Remove wrapper/string; keep edible skin. Boil water 750 ml in a small pot; add sausage.",
+        "When water boils again, cover; gently boil 15 min. Follow a longer pack time. Check centre ≥75°C for 30 sec; if lower, boil 2 min more and recheck.",
+        "Lift out; discard water. Cool 3 min until safe to hold. Use a clean board; curl fingers back. Slice diagonally, about 2 mm thin."
+      ],
+      "state": "Sausage cooked BEFORE frying. Photo shows the slicing step.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/04-slice-sausage.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:3",
+        "step:4"
+      ],
+      "title": "FRY SAUSAGE; LIFT OUT",
+      "timing": "LOW · 1 MIN FROM SLICES IN",
+      "lines": [
+        "Warm oil 10 ml on MEDIUM for 30 sec; no smoke. Turn LOW. Add all cooked sausage slices.",
+        "Stir gently 1 min until fragrant. Lift into a bowl; KEEP THE OIL in the wok. Do not fry crisp."
+      ],
+      "state": "Sausage saved; fragrant oil stays in this pan.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/05-fry-sausage.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:5",
+        "step:6"
+      ],
+      "title": "GARLIC, THEN ALL GREENS",
+      "timing": "LOW 15 SEC → HIGH 2 MIN",
+      "lines": [
+        "In the same oil, stir garlic 6 g on LOW for 15 sec. Add ALL greens + water 10 ml.",
+        "Turn HIGH; stir 2 min from all greens being in. Leaves wilted, stem tender when pierced; if hard, fry 30 sec more.",
+        "Add salt 0.5 g + sugar 1 g; mix. No extra salt, soy or chicken powder."
+      ],
+      "state": "Stems and leaves cook together. Keep uncovered.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/15-seasoning.png",
+        "kind": "photo",
+        "width": 720,
+        "height": 1280,
+        "crop": {
+          "x": 0,
+          "y": 355,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:7"
+      ],
+      "title": "RETURN SAUSAGE & FINISH",
+      "timing": "HIGH · BUBBLE 30 SEC → OFF",
+      "lines": [
+        "Return all sausage and its juices. Stir the starch 1 g + water 10 ml mixture again; pour in.",
+        "Once the sauce bubbles again, toss 30 sec until glossy, no chalky starch. Turn OFF and plate."
+      ],
+      "state": "Hot sausage, tender greens, thin coating. Finished reference.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/07-finish.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ]
+}

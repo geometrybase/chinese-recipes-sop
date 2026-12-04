@@ -1,0 +1,298 @@
+{
+  "original_supplied_path": "recipes/06-saturday/01e777baf62ac4a901037001942bb4ba66_258.mp4",
+  "duration_seconds": 76.55982222222222,
+  "width": 720,
+  "height": 1280,
+  "bytes": 33131094,
+  "sha256": "3a71cb9ae923628f60f20229cad78d39ca7eb7bf194587443e3007a296187351",
+  "source_url": null,
+  "author": null,
+  "frames": [
+    {
+      "path": "images/source-frames/01-intro.png",
+      "requested_seconds": 0,
+      "actual_seconds": 0.0,
+      "width": 720,
+      "height": 1280,
+      "sha256": "66fae850f5132aff3a8e96325baa7e67cf01c975419925bed470f00a06f24f10"
+    },
+    {
+      "path": "images/source-frames/02-soak-sausage.png",
+      "requested_seconds": 6,
+      "actual_seconds": 5.989322222222222,
+      "width": 720,
+      "height": 1280,
+      "sha256": "21214f7f38aa4740fd1957d55c48c4b371909d8a571101e0eb1b7fa52bccda66"
+    },
+    {
+      "path": "images/source-frames/03-soak-greens.png",
+      "requested_seconds": 8,
+      "actual_seconds": 7.991322222222222,
+      "width": 720,
+      "height": 1280,
+      "sha256": "7979cfb6da612d9e47ac58b9761df4b7244823caa5d60fc82aaec38c22c25efa"
+    },
+    {
+      "path": "images/source-frames/04-wash-greens.png",
+      "requested_seconds": 9,
+      "actual_seconds": 8.992322222222223,
+      "width": 720,
+      "height": 1280,
+      "sha256": "ff42b3212bcdecbb78f8662b727455c0576974fbb774466cfe6a127e61a3ed86"
+    },
+    {
+      "path": "images/source-frames/05-cut-stalk.png",
+      "requested_seconds": 12,
+      "actual_seconds": 11.995322222222223,
+      "width": 720,
+      "height": 1280,
+      "sha256": "41b46a6dfdbbf61fdc0958fb646e00639e7bc9ffaaf497165ae045a2c5378518"
+    },
+    {
+      "path": "images/source-frames/06-save-leafy-tops.png",
+      "requested_seconds": 18,
+      "actual_seconds": 18.00132222222222,
+      "width": 720,
+      "height": 1280,
+      "sha256": "cd796641a079c64765b948b82a6a76524a3ebcd283fe9f16e51e4a986f5a188f"
+    },
+    {
+      "path": "images/source-frames/07-split-prep.png",
+      "requested_seconds": 21,
+      "actual_seconds": 20.987633333333335,
+      "width": 720,
+      "height": 1280,
+      "sha256": "3cab51347630d1b087f45c6db1495ddc11616622aadca37c68525bd9781eb93c"
+    },
+    {
+      "path": "images/source-frames/08-slice-sausage.png",
+      "requested_seconds": 27,
+      "actual_seconds": 26.99363333333333,
+      "width": 720,
+      "height": 1280,
+      "sha256": "8d8fe519fa3b008d38d2a9ba11582020a6eacf5ed2ccfdcc5daf526aa1b7e5bd"
+    },
+    {
+      "path": "images/source-frames/09-oil.png",
+      "requested_seconds": 30,
+      "actual_seconds": 29.99663333333333,
+      "width": 720,
+      "height": 1280,
+      "sha256": "dd7fab427f9fe4c7cffff9fefa8e6ed1630424346a01164972d896b48c2f57d9"
+    },
+    {
+      "path": "images/source-frames/10-fry-sausage.png",
+      "requested_seconds": 33,
+      "actual_seconds": 32.999633333333335,
+      "width": 720,
+      "height": 1280,
+      "sha256": "47e5467797e7b144111e37f897282ce4363921556fa78d288d8883de860720c6"
+    },
+    {
+      "path": "images/source-frames/11-lift-sausage.png",
+      "requested_seconds": 36,
+      "actual_seconds": 35.985955555555556,
+      "width": 720,
+      "height": 1280,
+      "sha256": "b9fead412e0ee670fc4ce555f8cd3b2107f457ca2bf6d858310be27cff82ec70"
+    },
+    {
+      "path": "images/source-frames/12-animal-fat.png",
+      "requested_seconds": 38,
+      "actual_seconds": 37.98795555555556,
+      "width": 720,
+      "height": 1280,
+      "sha256": "c8e2fb31412ba04a1e9b9387834209340e2bb8c1abf8f96ce7f4006875d4a0ae"
+    },
+    {
+      "path": "images/source-frames/13-garlic.png",
+      "requested_seconds": 40,
+      "actual_seconds": 39.989955555555554,
+      "width": 720,
+      "height": 1280,
+      "sha256": "d25be0234deef5d0234c15bbee178ffbf7b4ad20a02cdee436c117fe4c0d1b55"
+    },
+    {
+      "path": "images/source-frames/14-add-greens.png",
+      "requested_seconds": 42,
+      "actual_seconds": 41.991955555555556,
+      "width": 720,
+      "height": 1280,
+      "sha256": "cdc7e01bf03a47c48851cc97dcbed9293149a4b0f32540772163b0dcc1856b0e"
+    },
+    {
+      "path": "images/source-frames/15-seasoning.png",
+      "requested_seconds": 54,
+      "actual_seconds": 53.98726666666666,
+      "width": 720,
+      "height": 1280,
+      "sha256": "7cc77db1346c193efef595ebfdb8686883753c846ce38fc4c1c9e1cb89dd9bcf"
+    },
+    {
+      "path": "images/source-frames/16-return-sausage.png",
+      "requested_seconds": 57,
+      "actual_seconds": 56.99026666666666,
+      "width": 720,
+      "height": 1280,
+      "sha256": "60e0682adcf709cefe152e03b1dde47858e5d3ab542387d9ece6396f9bc4f799"
+    },
+    {
+      "path": "images/source-frames/17-starch-slurry.png",
+      "requested_seconds": 62,
+      "actual_seconds": 61.995266666666666,
+      "width": 720,
+      "height": 1280,
+      "sha256": "2f9596fe0dfb07c1002243eda6b94227a89f81abcea889d99f5b397e5eab8eb1"
+    },
+    {
+      "path": "images/source-frames/18-soy-sauce.png",
+      "requested_seconds": 66,
+      "actual_seconds": 65.99926666666667,
+      "width": 720,
+      "height": 1280,
+      "sha256": "0390540884e4ef06e63c3124b722bcab54582f71b58b106103b2e9a995c4de06"
+    },
+    {
+      "path": "images/source-frames/19-toss.png",
+      "requested_seconds": 69,
+      "actual_seconds": 68.98558888888888,
+      "width": 720,
+      "height": 1280,
+      "sha256": "2b597569a288596da3b724ed39869d5de60d79f3a85b1dda3950114fb38fbf64"
+    },
+    {
+      "path": "images/source-frames/20-finished.png",
+      "requested_seconds": 75,
+      "actual_seconds": 74.99158888888888,
+      "width": 720,
+      "height": 1280,
+      "sha256": "0db880e9940734943ae393ade1da030df22ae44f94448dfac4d603b3b4fd0d07"
+    },
+    {
+      "path": "images/source-frames/21-washed-greens.png",
+      "requested_seconds": 11.5,
+      "width": 720,
+      "height": 1280,
+      "sha256": "9be929e1ca698f3912d8dd7a1b250cbd3a86e87eba596d4cfdc5d0835e3502d8"
+    },
+    {
+      "path": "images/source-frames/22-stem-angle-cut.png",
+      "requested_seconds": 15.25,
+      "width": 720,
+      "height": 1280,
+      "sha256": "4c9a371559f28d7bf70840ff76bc8b355c119a2cbb78a2e0a802edf1e52f0456"
+    },
+    {
+      "path": "images/source-frames/23-lift-cut-section.png",
+      "requested_seconds": 15.5,
+      "width": 720,
+      "height": 1280,
+      "sha256": "08ebda8bb531c026c8bc361d454ca317c5e6f42895705bc9961bc91caa0c30ce"
+    },
+    {
+      "path": "images/source-frames/24-shorten-leaves.png",
+      "requested_seconds": 23.5,
+      "width": 720,
+      "height": 1280,
+      "sha256": "a279da4e63223b21c85c6ab7d0d967750ab7dada2ae1fffd969be54c9afd35cd"
+    }
+  ],
+  "archived_video": "sources/original-video.mp4",
+  "recorded_on": "2026-12-04",
+  "printed_version": "0.1.0",
+  "display_images": [
+    {
+      "card": 1,
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/21-washed-greens.png",
+      "kind": "photo",
+      "width": 720,
+      "height": 1280,
+      "crop": {
+        "x": 0,
+        "y": 170,
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "card": 2,
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/22-stem-angle-cut.png",
+      "kind": "photo",
+      "width": 720,
+      "height": 1280,
+      "crop": {
+        "x": 0,
+        "y": 350,
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "card": 3,
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/24-shorten-leaves.png",
+      "kind": "photo",
+      "width": 720,
+      "height": 1280,
+      "crop": {
+        "x": 0,
+        "y": 230,
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "card": 4,
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/04-slice-sausage.png",
+      "kind": "edited_photo",
+      "width": 1254,
+      "height": 1254,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1254,
+        "height": 1254
+      }
+    },
+    {
+      "card": 5,
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/05-fry-sausage.png",
+      "kind": "edited_photo",
+      "width": 1254,
+      "height": 1254,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1254,
+        "height": 1254
+      }
+    },
+    {
+      "card": 6,
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/15-seasoning.png",
+      "kind": "photo",
+      "width": 720,
+      "height": 1280,
+      "crop": {
+        "x": 0,
+        "y": 355,
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "card": 7,
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/07-finish.png",
+      "kind": "edited_photo",
+      "width": 1254,
+      "height": 1254,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 1254,
+        "height": 1254
+      }
+    }
+  ],
+  "source_review": "source-review.json",
+  "cutting_authority": "cutting-review-detailed.json"
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "Detailed second-pass audit of greens cutting, requested because user wants source method exactly.",
+  "sampling": "55 frames reviewed locally at 0.25 sec intervals from 11.50 to 25.00 sec. Key full source frames retained in ../images/source-frames; remaining sampling previews were temporary, reproducible from the archived video.",
+  "observations": [
+    {
+      "times": [
+        12.0,
+        12.25,
+        12.5,
+        12.75,
+        13.0,
+        13.25
+      ],
+      "action": "One whole choy-sum stalk laid horizontally, base to left and leaves/tip to right. Knife makes diagonal cuts through the stem/leaf-branch junctions; hand removes/separates each cut piece with leaves still attached."
+    },
+    {
+      "times": [
+        14.75,
+        15.0,
+        15.25,
+        15.5,
+        15.75,
+        16.0,
+        16.5,
+        16.75,
+        17.0
+      ],
+      "action": "Repeated clearer demonstration: shallow diagonal stem cuts produce pointed/slanted stem ends; separate leafy pieces are moved aside one by one. This is not cutting a bundle across at equal marked lengths and not splitting a whole stalk down its central axis."
+    },
+    {
+      "times": [
+        18.5,
+        18.75,
+        19.0
+      ],
+      "action": "The cut leafy pieces/tops are gathered. Knife cross-cuts the protruding long leaf ends; separate broad leaf pieces remain on the board. Flowers and tender tips remain in the cooking batch."
+    },
+    {
+      "times": [
+        19.75,
+        20.0,
+        20.75,
+        21.25,
+        21.5,
+        22.0,
+        22.25
+      ],
+      "action": "Another stalk is processed by diagonal cuts at stem/branch portions, taking cut leafy pieces aside. Best before/after pairs: 19.75/20.00 and 21.25/21.50."
+    },
+    {
+      "times": [
+        23.5,
+        23.75,
+        24.0
+      ],
+      "action": "Gather leafy portions again and cross-cut long leaf ends one or two strokes; large leaf pieces visibly separated. Not a fine shred."
+    }
+  ],
+  "proposed_chinese_plain_instruction": "一根一根平放，刀斜着从茎部切开带叶的小枝段，每切开一段就拨到旁边，嫩叶和带花菜尖都留着。把长叶拢齐，再横切一两刀切短。",
+  "proposed_simple_english": "Lay one stalk flat. Cut diagonally through the stem to separate the leafy sections; move each cut section aside. Keep the tender leaves and flowering tip. Gather the long leaves and make 1–2 crosswise cuts to shorten them.",
+  "do_not_add": [
+    "fixed 3 cm cut length",
+    "longitudinal halving of thick stalks",
+    "peeling method not in this source",
+    "discarding tender tips or flowers",
+    "leaves remain wholly uncut"
+  ],
+  "uncertainty_and_correction": "The early source review described a metal bowl for stems and red basket for tops. The metal bowl contains both raw intact stalks during the demo and stem-like pieces later, so do not infer a prescriptive two-bowl separation or stems-first cooking order from these frames. The safe definite statement is to retain stem and leaf portions for cooking. Source caption only says 改刀 切小段; no measured size or knife angle is provided."
+}

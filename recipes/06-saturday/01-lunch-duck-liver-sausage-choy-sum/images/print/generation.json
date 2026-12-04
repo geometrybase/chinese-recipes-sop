@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "tool": "built-in image_gen",
+  "images": [
+    {
+      "id": "04-slice-sausage",
+      "prompt": "Use case: precise-object-edit. Edit the supplied cooking video frame into one square clean photographic recipe reference. Preserve the exact diagonal knife cut, holding hand, positions of the thin oval sausage slices, round wooden board, camera perspective and steel bowl. Remove the Chinese subtitle and all platform marks. Only ingredient substitution: the single sausage being sliced and its slices should be dark brown duck liver Chinese cured sausage instead of red pork sausage, retaining small pale fat flecks, plausible dense moist texture. Keep one small finger-sized link being cut into thin approx 2 mm diagonal slices. Do not add any other ingredients. Reframe square with cutting action and sliced food centered; keep holding fingers, knife edge and all key action visible. No text or diagrams. No changes to the cutting method.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-6ebd6373-8f57-4eb2-8b17-88e884a1538e.png",
+      "output": "images/print/04-slice-sausage.png",
+      "reference": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/08-slice-sausage.png",
+      "sha256": "ab4c0ccfa85f5a9c07e7355a8791cb5ae81aa6b184c295f374ab40af8701dd30",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "05-fry-sausage",
+      "prompt": "Use case: precise-object-edit. Edit this video frame into one square food-centered recipe photograph. Preserve the original wok, stainless spatula, viewpoint and stage: ONLY sliced sausage being gently stir-fried in a thin oil film before vegetables. Remove Chinese subtitle and platform logos. Only food change: replace red pork sausage with dark brown thin oval duck liver cured-sausage slices with tiny pale fat flecks, quantity approximately one small finger-sized link, still soft, not charred or dried. Do not add vegetables or other ingredients. Keep all important spatula action and food visible; square composition, no captions, no arrows.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-8f5658a0-f735-411c-8269-71ca20bd1874.png",
+      "output": "images/print/05-fry-sausage.png",
+      "reference": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/10-fry-sausage.png",
+      "sha256": "7e50f112123de5323127e2a1c114c424bbf6bb09b24274d877192705ff8e3ed3",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "07-finish",
+      "prompt": "Use case: precise-object-edit. Make a square centered recipe reference from this exact finished-dish video frame. Preserve the SAME green choy sum pieces, their exact visible cut shapes, leaves and tender flowering tops, plate, camera angle, light and garlic. Do not redesign, shorten, substitute or add any greens. Only substitute the scattered red sausage slices with dark brown duck liver cured-sausage thin diagonal oval slices with tiny light fat flecks. Keep the quantity modest, one small finger-sized link. Center the dish, keep main food intact, expand neutral surrounding countertop only if necessary for square framing rather than removing key food. No text, no platform logos, no extra garnish. It is a source-based illustrative reference, not a verified cooking result.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-196a53f8-e451-46db-abf9-ab15ad3e2f2a.png",
+      "output": "images/print/07-finish.png",
+      "reference": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/20-finished.png",
+      "sha256": "0944e53c801f0544a9ea81b4ca0f6c99687de2ded54e29f76fe93941baeeb830",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "scope": "Only sausage images locally edited; greens preparation uses unchanged original video frames. Earlier proposed generated greens variants were discarded after user correction and are not project assets."
+}
