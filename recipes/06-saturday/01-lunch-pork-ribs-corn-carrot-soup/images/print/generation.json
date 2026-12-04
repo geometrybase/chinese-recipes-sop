@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "images": [
+    {
+      "id": "thaw-cold-water",
+      "source": null,
+      "prompt": "Use case: photorealistic-natural. Create one square 1:1 educational recipe photograph illustrating safe cold-water thawing of a SMALL portion of frozen bone-in pork rib pieces, roughly a 250 g household portion. A large clean stainless-steel basin is sitting in a clean kitchen sink on a light kitchen counter. Inside the basin is ONE transparent food-safe resealable plastic bag, firmly ZIP-SEALED, with air pressed out and short frozen rib pieces spread in a shallow single layer. The meat remains INSIDE the sealed bag, not touching the basin water. The bag is fully submerged under clear COLD water; show the waterline clearly. A small clean white plate holds down one edge of the bag without hiding most of the ribs or the visible closed zip seal. View from above at a slight angle, natural daylight, clear realistic detail, all basin rim visible. Tap is off; this is immersion in a cold-water bath. No warm water, steam, unwrapped meat in water, labels, text, numbers, logos, arrows, graphic panels, timers, vegetables or extra ingredients. Image is an explanatory illustration, not evidence of a real family cooking trial.",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "ai_illustration",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-b85dc26e-92dc-4c83-bb25-a80c0d243e99.png",
+      "destination": "images/print/thaw-cold-water.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "629891113de99e2509ce88c99cf15b60a7c587e319329aee9d64c346726cddc5"
+    },
+    {
+      "id": "process-collage-english",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/01-lunch-pork-ribs-corn-carrot-soup/images/source-photos/source-03-process-collage.jpg",
+      "prompt": "Use case: text-localization. Edit ONLY the captions on the supplied six-panel cooking photo collage. Preserve its COMPLETE portrait 3:4 aspect ratio (original 900 by 1200), exact 2-column by 3-row panel arrangement, white dividing lines, every pot and bowl, ingredients, food quantities, viewpoints and cooking stages. Do not crop any panel, do not stretch, do not redraw the food or change the scene. Replace all six Chinese captions in their original bottom caption positions with readable short English, white bold letters with a dark outline, on one or two lines if needed. Exact captions in reading order: '1. COLD-WATER BLANCH'; '2. RINSE & DRAIN'; '3. ADD FRESH WATER'; '4. SIMMER GENTLY'; '5. ADD CORN & CARROT'; '6. SALT & SERVE'. Remove Chinese glyphs cleanly with local photo fill, keeping the rest of each original image intact. No ingredient quantities, temperatures or times in the image. No extra graphics, labels, decorative borders or invented cooking actions. The entire original collage must remain visible, with the same portrait proportions.",
+      "tool": "image_gen.imagegen (built-in)",
+      "kind": "edited_photo",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-fec640c0-71aa-41ff-a881-4a6281a73e23.png",
+      "destination": "images/print/process-collage-english.png",
+      "width": 1086,
+      "height": 1448,
+      "sha256": "1c845da07134ef262c3309bfea4bb07a21752a9d45508ba1ae981f4d49a9a2f1"
+    }
+  ]
+}

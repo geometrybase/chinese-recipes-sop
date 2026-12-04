@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "type": "User-provided text and four still images; NOT video",
+  "canonical_source_url": "https://www.rednote.com/discovery/item/6a646383000000000e037990",
+  "author_from_user_filenames": "搞一碗好菜778",
+  "retrieval_note": "Public web requests redirected to login. Recipe evidence is the user-pasted article text and user-provided image files, not retrieved webpage content. Sharing parameters omitted from stored URL.",
+  "source_files": [
+    {
+      "original_filename": "玉米排骨汤，冬天夏天都很爱喝🥣_2_搞一碗好菜778_from rednote web.jpg",
+      "path": "images/source-photos/source-02-ingredients.jpg",
+      "sha256": "f9a5f275301256ddd79f9faa96b67531170025df0cabf1875ba02fa42ad58208",
+      "width": 900,
+      "height": 1200,
+      "role": "ingredients"
+    },
+    {
+      "original_filename": "玉米排骨汤，冬天夏天都很爱喝🥣_3_搞一碗好菜778_from rednote web.jpg",
+      "path": "images/source-photos/source-03-process-collage.jpg",
+      "sha256": "f3fdfca98db28b929a0ac1b2760477eadc1cceef75071a133bae33255c3c70b7",
+      "width": 900,
+      "height": 1200,
+      "role": "process-collage"
+    },
+    {
+      "original_filename": "玉米排骨汤，冬天夏天都很爱喝🥣_4_搞一碗好菜778_from rednote web.jpg",
+      "path": "images/source-photos/source-04-finished-closeup.jpg",
+      "sha256": "87fbf6fa7859311b58d86205cc888b3103cd7f67f577e092feb9d842ce23bf0e",
+      "width": 900,
+      "height": 1200,
+      "role": "finished-closeup"
+    },
+    {
+      "original_filename": "玉米排骨汤，冬天夏天都很爱喝🥣_5_搞一碗好菜778_from rednote web.jpg",
+      "path": "images/source-photos/source-05-finished-bowl.jpg",
+      "sha256": "f1e83b164a7c35357f836b023ef4a1276e8b8b842142f1e0be6780d0fcd0efca",
+      "width": 900,
+      "height": 1200,
+      "role": "finished-bowl"
+    }
+  ],
+  "unrelated_local_video": "Not used or moved; belongs to a different recipe/source.",
+  "image_content_review": "All four images visually inspected before recipe drafting. Source 03 is a complete six-panel process collage; source 02 lists 500 g ribs. Household request overrides ribs to 250 g, keeps one corn and one carrot. Finished photos show chopped scallion garnish, absent as an explicit action in the source prose."
+}
