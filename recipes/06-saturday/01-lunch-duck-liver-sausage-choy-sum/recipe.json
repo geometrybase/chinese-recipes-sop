@@ -2,7 +2,7 @@
   "id": "duck-liver-sausage-choy-sum",
   "weekday": "saturday",
   "meal": "lunch",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "status": "draft",
   "title_zh": "鸭肝肠炒菜心苗",
   "short_name_zh": "鸭肝肠炒菜心苗",
@@ -20,7 +20,7 @@
     "Latest user request replaces the previous 15-minute whole-sausage boil with the source blanch/soak: water 750 ml brought to a boil, whole thawed sausage added, water returned to a boil, heat switched OFF, soak 5 minutes timed from switch-off. This is pretreatment, not a claim of full cooking. User previously said unknown product should be treated as needing cooking; that still applies.",
     "After blanch/soak, lift, discard water, drain, cool about 3 minutes until safe to handle, and slice diagonally about 2 mm thick. Do not taste. Wash knife, board and hands after handling the not-yet-fully-cooked sausage. Slices are then stir-fried on MEDIUM-LOW for a trial 3 minutes, turning frequently, until fully cooked (centre at least 75 C for at least 30 seconds). If below, continue 1 minute and recheck. Use a thin-tip thermometer suited to thin food; colour and elapsed time alone are not proof. Follow a longer product-label cook time when specified. Slice thickness, cooling time and frying duration are working parameters.",
     "Greens go in together as in the source, HIGH about 2 minutes from all greens being added, then salt and sugar, return the sausage and stir in starch slurry for about 30 seconds from renewed bubbling. If stems are still hard, stir-fry another 30 seconds before returning sausage. Water 20 ml is split: 10 ml with greens and 10 ml in the slurry. No discretionary extra salt while cooking.",
-    "Greens preparation and cut-shape reference use actual unchanged video frames. The added 42.25 sec frame shows the prepared greens at the moment they enter the wok, before the stir-fry develops; it is explicitly a cut-shape reference, not a new instruction to put them in the pan yet. Keep prepared greens in their bowl until cooking. No new cutting shape or generated greens image is introduced. The blanching photo is also an unchanged original video crop, as explicitly requested; the source shows two ordinary red sausages, while the recipe clearly specifies ONE duck-liver link. Three sausage-related pictures are labeled source-based edits; they do not prove quantity, composition or doneness.",
+    "Greens preparation and cutting-result references use actual unchanged video-frame crops. Printed cutting cards now pair the action with its result: stem cutting at 15.25 sec / cut stem end at 15.50 sec, and leaf cutting at 23.50 sec / cut leaf pieces at 24.00 sec. Each source view is square; pairs are laid side by side with native CUT / AFTER CUTTING text above them. The former 42.25 sec pan-entry shape-reference frame remains archived but is no longer printed. The reader needs only the A4 sheet. The blanching photo is an unchanged original crop; it shows two ordinary red sausages while the recipe specifies ONE duck-liver link. The three existing sausage edits remain labeled as source-based edits and are not evidence of quantity, composition or doneness.",
     "User explicitly chose to trial the existing blanch/soak and slicing method after discussing possible casing separation and crumbling. Print the risk at slicing: the skin may loosen and slices may crumble; if slices will not hold, chop into small pieces and use them in the same cooking sequence. This fallback is user-confirmed, but successful slicing or cooking has not been demonstrated. Product-specific web guidance supports a possible casing issue, not a certainty that every duck liver sausage will fall apart; see notes.md for sources.",
     "Status remains draft. Oil type, scale accuracy, food thermometer, allergy suitability and the exact product label are unconfirmed. Salt 0.5 g requires a scale able to resolve 0.1 g; the household approximate 1 g spoon is not a calibrated substitute."
   ],
@@ -110,15 +110,15 @@
     },
     {
       "seconds": 180,
-      "action": "Use the original video cutting method. Lay one shoot flat. Hold it steady with fingertips curled back. Angle the knife through the stem where a leafy section joins it, separating one small stem-and-leaf section at a time; move each cut section aside. KEEP all tender sections and the leafy flowering tip. No fixed cut length, peeling or lengthwise splitting."
+      "action": "Lay one shoot flat and hold it steady with fingertips curled back. At each leaf joint, cut through the stem on a slant to separate a leafy piece; move it aside and repeat towards the tip. Keep all tender stem-and-leaf pieces and the leafy flowering tip. The printed CUT / AFTER CUTTING photos show both the action and its slanted stem ends. No fixed cut length, peeling or lengthwise splitting."
     },
     {
       "seconds": 120,
-      "action": "Gather long leafy parts and make 1–2 crosswise cuts to shorten them, as in the source frame. Do not shred. Put all edible stem pieces, leaf pieces, tips and buds together in the cooking bowl. Crush garlic 6 g; measure oil 10 ml, salt 0.5 g and sugar 1 g. Mix starch 1 g with water 10 ml; reserve the other water 10 ml for frying greens."
+      "action": "Gather the long leafy parts and make 1–2 crosswise cuts to shorten them. The printed after-cutting photo shows broad leaf pieces; do not shred. Put all edible stem pieces, leaf pieces, tips and buds together in the cooking bowl. Crush garlic 6 g; measure oil 10 ml, salt 0.5 g and sugar 1 g. Mix starch 1 g with water 10 ml; reserve the other water 10 ml for frying greens."
     },
     {
       "seconds": 30,
-      "action": "Compare prepared greens with the source cut-shape reference: angled stem sections, shorter broad leaf pieces, tender tips and flower buds kept. No fixed length or new cutting method. The reference is the video moment when greens enter the wok, not an instruction to fry now. Keep all prepared greens in the bowl until the greens cooking step."
+      "action": "Check the printed after-cutting photos beside the two cutting instructions: slanted stem ends with leaves attached, and shorter broad leaf pieces. Keep all tender stems, leaves, tips and buds in the bowl until the greens cooking step. The printed page contains the cutting action and result; no video playback is needed."
     }
   ],
   "steps": [
@@ -242,11 +242,11 @@
     "kind": "edited_photo",
     "alt": "Source-based finished-dish reference with ordinary red sausage replaced by dark liver sausage; greens cutting retained from source. Not a trial photograph."
   },
-  "image_note": "1–5, 8: original video crops · 6–7, 9: sausage edits / 示意",
+  "image_note": "1–4, 7: original frame crops · 5–6, 8: sausage edits / 示意",
   "visual_layout": "rows",
   "visual_photo_width_mm": 50,
   "visual_page_sizes": [
-    3,
+    2,
     3,
     3
   ],
@@ -282,76 +282,86 @@
       "source_keys": [
         "prep:2"
       ],
-      "title": "ANGLE-CUT THE STEM",
-      "timing": "FOLLOW THE VIDEO PHOTO",
+      "title": "CUT THE STEM",
+      "timing": "CUT ON A SLANT AT EACH LEAF JOINT",
       "lines": [
-        "Lay ONE shoot flat. Curl fingers back; hold it steady.",
-        "Angle the knife through the stem to separate one small leafy section at a time. Move each cut section aside.",
-        "Keep the tender stem pieces AND their leaves; keep the leafy top."
+        "Lay ONE shoot flat. Hold it steady with fingers curled back.",
+        "Where a leaf stalk joins the stem, cut through on a slant. Move the cut leafy piece aside; repeat towards the tip.",
+        "Keep ALL tender pieces, including the leafy / flowering tip."
       ],
-      "state": "All tender parts are food, including the top.",
+      "state": "Slanted stem ends, with leaves still attached.",
       "photo": {
-        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/22-stem-angle-cut.png",
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/08-stem-cut-and-result.png",
         "kind": "photo",
-        "width": 720,
-        "height": 1280,
+        "width": 728,
+        "height": 420,
         "crop": {
           "x": 0,
-          "y": 350,
-          "width": 720,
-          "height": 720
-        }
-      }
+          "y": 0,
+          "width": 728,
+          "height": 420
+        },
+        "overlays": [
+          {
+            "text": "CUT",
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 60
+          },
+          {
+            "text": "AFTER CUTTING",
+            "x": 368,
+            "y": 0,
+            "width": 360,
+            "height": 60
+          }
+        ]
+      },
+      "photo_width_mm": 90
     },
     {
       "source_keys": [
-        "prep:3"
-      ],
-      "title": "SHORTEN THE LONG LEAVES",
-      "timing": "1–2 CUTS ACROSS THE LEAVES",
-      "lines": [
-        "Gather the long leafy parts. Cut across once or twice, like the photo. Do not shred.",
-        "Keep ALL leaf pieces, tender stems, tips and buds together in the cooking bowl.",
-        "Crush garlic 6 g. Mix starch 1 g + water 10 ml. Set out the other water 10 ml, oil, salt and sugar."
-      ],
-      "state": "Greens cut by the video method; all edible pieces saved.",
-      "photo": {
-        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/24-shorten-leaves.png",
-        "kind": "photo",
-        "width": 720,
-        "height": 1280,
-        "crop": {
-          "x": 0,
-          "y": 230,
-          "width": 720,
-          "height": 720
-        }
-      }
-    },
-    {
-      "source_keys": [
+        "prep:3",
         "prep:4"
       ],
-      "title": "CHECK THE CUT GREENS",
-      "timing": "ANGLED STEMS · LEAF PIECES · TIPS",
+      "title": "CUT THE LONG LEAVES",
+      "timing": "1–2 CUTS ACROSS; KEEP THE PIECES",
       "lines": [
-        "Match these shapes: angled stem sections, shorter broad leaves, and tender leafy tips / flower buds.",
-        "Keep ALL edible pieces in the bowl until step 8. This photo is a shape reference; do not start frying yet."
+        "Gather long leaves. Cut across once or twice to make broad pieces, as shown beside this text. Do not shred.",
+        "Keep ALL leaf pieces, tender stems, tips and buds in the bowl until step 7.",
+        "Crush garlic 6 g. Mix starch 1 g + water 10 ml. Set out the other water 10 ml, oil, salt and sugar."
       ],
-      "state": "Original video: cut greens just entering the wok.",
+      "state": "Broad leaf pieces + leafy stem pieces; keep them all.",
       "photo": {
-        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/25-cut-greens-at-pan-entry.png",
-        "width": 720,
-        "height": 1280,
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/09-leaf-cut-and-result.png",
         "kind": "photo",
+        "width": 728,
+        "height": 420,
         "crop": {
           "x": 0,
-          "y": 380,
-          "width": 720,
-          "height": 720
-        }
+          "y": 0,
+          "width": 728,
+          "height": 420
+        },
+        "overlays": [
+          {
+            "text": "CUT",
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 60
+          },
+          {
+            "text": "AFTER CUTTING",
+            "x": 368,
+            "y": 0,
+            "width": 360,
+            "height": 60
+          }
+        ]
       },
-      "photo_width_mm": 75
+      "photo_width_mm": 90
     },
     {
       "source_keys": [
@@ -363,7 +373,7 @@
         "Remove wrapper/string from 1 thawed link; keep edible skin. Boil water 750 ml in the wok. Add the whole sausage.",
         "When water boils again, turn OFF. Start 5 min now; leave the sausage in the hot water."
       ],
-      "state": "Use ONE link. Source photo shows two; fry slices fully in step 7.",
+      "state": "Use ONE link. Source photo shows two; cook sausage fully in step 6.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/02-soak-sausage.png",
         "width": 720,
@@ -390,7 +400,7 @@
         "Skin may loosen; slices may crumble. If slices will not hold, chop into small pieces.",
         "Wash knife, board and hands. Keep a clean bowl ready for the cooked sausage."
       ],
-      "state": "Slices OR chopped pieces: cook fully in step 7.",
+      "state": "Slices OR chopped pieces: cook fully in step 6.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/04-slice-sausage.png",
         "kind": "edited_photo",

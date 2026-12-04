@@ -203,11 +203,19 @@
       "height": 1280,
       "sha256": "b3625be38b17dc69fcc43348b0bb8675356c0922dde93ed642488cd329f32dd0",
       "purpose": "Original cut-shape reference at pan entry; no reimagined cuts."
+    },
+    {
+      "path": "images/source-frames/26-cut-leaf-pieces.png",
+      "requested_seconds": 24.0,
+      "width": 720,
+      "height": 1280,
+      "sha256": "44cc486df29de6b80c0701961fdd5f09d4b7cf3cab57f52912b93b8c3fd50409",
+      "purpose": "Actual leaf pieces after cross-cutting, shown next to the cutting action."
     }
   ],
   "archived_video": "sources/original-video.mp4",
   "recorded_on": "2026-12-04",
-  "printed_version": "0.2.0",
+  "printed_version": "0.3.1",
   "display_images": [
     {
       "card": 1,
@@ -224,45 +232,64 @@
     },
     {
       "card": 2,
-      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/22-stem-angle-cut.png",
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/08-stem-cut-and-result.png",
       "kind": "photo",
-      "width": 720,
-      "height": 1280,
+      "width": 728,
+      "height": 420,
       "crop": {
         "x": 0,
-        "y": 350,
-        "width": 720,
-        "height": 720
-      }
+        "y": 0,
+        "width": 728,
+        "height": 420
+      },
+      "overlays": [
+        {
+          "text": "CUT",
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 60
+        },
+        {
+          "text": "AFTER CUTTING",
+          "x": 368,
+          "y": 0,
+          "width": 360,
+          "height": 60
+        }
+      ]
     },
     {
       "card": 3,
-      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/24-shorten-leaves.png",
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/09-leaf-cut-and-result.png",
       "kind": "photo",
-      "width": 720,
-      "height": 1280,
+      "width": 728,
+      "height": 420,
       "crop": {
         "x": 0,
-        "y": 230,
-        "width": 720,
-        "height": 720
-      }
+        "y": 0,
+        "width": 728,
+        "height": 420
+      },
+      "overlays": [
+        {
+          "text": "CUT",
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 60
+        },
+        {
+          "text": "AFTER CUTTING",
+          "x": 368,
+          "y": 0,
+          "width": 360,
+          "height": 60
+        }
+      ]
     },
     {
       "card": 4,
-      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/25-cut-greens-at-pan-entry.png",
-      "width": 720,
-      "height": 1280,
-      "kind": "photo",
-      "crop": {
-        "x": 0,
-        "y": 380,
-        "width": 720,
-        "height": 720
-      }
-    },
-    {
-      "card": 5,
       "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/02-soak-sausage.png",
       "width": 720,
       "height": 1280,
@@ -275,7 +302,7 @@
       }
     },
     {
-      "card": 6,
+      "card": 5,
       "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/04-slice-sausage.png",
       "kind": "edited_photo",
       "width": 1254,
@@ -288,7 +315,7 @@
       }
     },
     {
-      "card": 7,
+      "card": 6,
       "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/05-fry-sausage.png",
       "kind": "edited_photo",
       "width": 1254,
@@ -301,7 +328,7 @@
       }
     },
     {
-      "card": 8,
+      "card": 7,
       "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/15-seasoning.png",
       "kind": "photo",
       "width": 720,
@@ -314,7 +341,7 @@
       }
     },
     {
-      "card": 9,
+      "card": 8,
       "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/07-finish.png",
       "kind": "edited_photo",
       "width": 1254,
@@ -328,5 +355,67 @@
     }
   ],
   "source_review": "source-review.json",
-  "cutting_authority": "cutting-review-detailed.json"
+  "cutting_authority": "cutting-review-detailed.json",
+  "cutting_comparisons": [
+    {
+      "path": "images/print/08-stem-cut-and-result.png",
+      "kind": "source_frame_comparison",
+      "width": 728,
+      "height": 420,
+      "sha256": "299571c9cb23fadf75bb8138f9ee9f0a57eb06b9160ead21acb23479c3461504",
+      "parts": [
+        {
+          "side": "left",
+          "source": "images/source-frames/22-stem-angle-cut.png",
+          "crop": {
+            "x": 0,
+            "y": 350,
+            "width": 720,
+            "height": 720
+          }
+        },
+        {
+          "side": "right",
+          "source": "images/source-frames/23-lift-cut-section.png",
+          "crop": {
+            "x": 0,
+            "y": 400,
+            "width": 720,
+            "height": 720
+          }
+        }
+      ],
+      "method": "Two actual source-frame square crops, each downscaled proportionally to 360 x 360 and placed side by side. Blank top label strip and 8 px white gap only; no AI, repainting, colour edits or changed food geometry. CUT / AFTER CUTTING labels are native print text overlays."
+    },
+    {
+      "path": "images/print/09-leaf-cut-and-result.png",
+      "kind": "source_frame_comparison",
+      "width": 728,
+      "height": 420,
+      "sha256": "63e020416be19ba083a5981478f6f054abe36a605619890096f14b03c454bd5f",
+      "parts": [
+        {
+          "side": "left",
+          "source": "images/source-frames/24-shorten-leaves.png",
+          "crop": {
+            "x": 0,
+            "y": 230,
+            "width": 720,
+            "height": 720
+          }
+        },
+        {
+          "side": "right",
+          "source": "images/source-frames/26-cut-leaf-pieces.png",
+          "crop": {
+            "x": 0,
+            "y": 400,
+            "width": 720,
+            "height": 720
+          }
+        }
+      ],
+      "method": "Two actual source-frame square crops, each downscaled proportionally to 360 x 360 and placed side by side. Blank top label strip and 8 px white gap only; no AI, repainting, colour edits or changed food geometry. CUT / AFTER CUTTING labels are native print text overlays."
+    }
+  ]
 }

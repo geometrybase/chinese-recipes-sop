@@ -65,5 +65,20 @@
     "discarding tender tips or flowers",
     "leaves remain wholly uncut"
   ],
-  "uncertainty_and_correction": "The early source review described a metal bowl for stems and red basket for tops. The metal bowl contains both raw intact stalks during the demo and stem-like pieces later, so do not infer a prescriptive two-bowl separation or stems-first cooking order from these frames. The safe definite statement is to retain stem and leaf portions for cooking. Source caption only says 改刀 切小段; no measured size or knife angle is provided."
+  "uncertainty_and_correction": "The early source review described a metal bowl for stems and red basket for tops. The metal bowl contains both raw intact stalks during the demo and stem-like pieces later, so do not infer a prescriptive two-bowl separation or stems-first cooking order from these frames. The safe definite statement is to retain stem and leaf portions for cooking. Source caption only says 改刀 切小段; no measured size or knife angle is provided.",
+  "printed_clarification_2026_12_04": {
+    "version": "0.3.1",
+    "reason": "User needs self-contained A4 instructions and actual cut-result photos; FOLLOW THE VIDEO PHOTO did not explain the operation.",
+    "stem_comparison_seconds": [
+      15.25,
+      15.5
+    ],
+    "leaf_comparison_seconds": [
+      23.5,
+      24.0
+    ],
+    "format": "Two unchanged square source-frame crops side by side: CUT / AFTER CUTTING. No generated result shapes.",
+    "operation_change": false,
+    "note": "Existing 0.25 sec contact sheets re-inspected for selection. Former pan-entry shape reference retained in archive, replaced in print by the two direct cutting results."
+  }
 }
