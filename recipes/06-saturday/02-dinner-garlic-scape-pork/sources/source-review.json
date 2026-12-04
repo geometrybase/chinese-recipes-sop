@@ -1,0 +1,338 @@
+{
+  "reviewed_on": "2026-12-04",
+  "source_video": {
+    "path": "sources/original-video.mp4",
+    "original_filename": "01e9a91fdf511b964f0370019cbcadf46d_258.mp4",
+    "sha256": "7f38f682f559c5631340a273c837deb22862baf70d99e0dccdff8ef57feb470d",
+    "duration_seconds": 209.333333,
+    "title": "蒜苔炒肉",
+    "on_screen_author": "范大厨",
+    "url": null
+  },
+  "method": "Reviewed full-span every-2-second contact sheets (0–208 sec), selected full-resolution frames, and complete local ASR. ASR was not manually listened to word-for-word. Original complete video remains available.",
+  "source_quantities": {
+    "main_weights": "not given",
+    "marinade_banner": {
+      "wine_ml": 5,
+      "light_soy_ml": 5,
+      "salt": "1 undefined spoon-tip",
+      "white_pepper_g": 2,
+      "egg_white": "one",
+      "starch": "unspecified"
+    },
+    "bowl_sauce_banner": {
+      "salt_g": 2,
+      "sugar_g": 3,
+      "light_soy_ml": 15,
+      "dark_soy_ml": 10,
+      "water_ml": 20
+    },
+    "only_explicit_cook_time_seconds": 180
+  },
+  "user_overrides": [
+    "Saturday dinner",
+    "Explain meat knife work and garlic scape preparation in detail",
+    "No white pepper powder",
+    "Existing household fact: no cooking wine or dark soy"
+  ],
+  "trial_quantities": {
+    "pork": {
+      "quantity": 250,
+      "unit": "g",
+      "optional": false
+    },
+    "scapes": {
+      "quantity": 250,
+      "unit": "g",
+      "optional": false
+    },
+    "ginger": {
+      "quantity": 5,
+      "unit": "g",
+      "optional": false
+    },
+    "egg_white": {
+      "quantity": 30,
+      "unit": "g",
+      "optional": false
+    },
+    "light_soy": {
+      "quantity": 15,
+      "unit": "ml",
+      "optional": false
+    },
+    "starch": {
+      "quantity": 5,
+      "unit": "g",
+      "optional": false
+    },
+    "salt": {
+      "quantity": 1,
+      "unit": "g",
+      "optional": false
+    },
+    "sugar": {
+      "quantity": 2,
+      "unit": "g",
+      "optional": false
+    },
+    "oil": {
+      "quantity": 20,
+      "unit": "ml",
+      "optional": false
+    },
+    "water": {
+      "quantity": 50,
+      "unit": "ml",
+      "optional": false
+    },
+    "recovery_water": {
+      "quantity": 40,
+      "unit": "ml",
+      "optional": true
+    }
+  },
+  "source_action_map": [
+    {
+      "cards": [
+        1
+      ],
+      "seconds": [
+        13,
+        38
+      ],
+      "actions": "Individually remove top caps and snap off woody base to tender clean break; wash before cutting."
+    },
+    {
+      "cards": [
+        2
+      ],
+      "seconds": [
+        38,
+        51
+      ],
+      "actions": "Crosscut scapes to roughly two cun, source explicitly allows flexible lengths."
+    },
+    {
+      "cards": [
+        3
+      ],
+      "seconds": [
+        51,
+        60
+      ],
+      "actions": "Lean loin shreds charging-cable thickness; exact dimensions and grain instructions are assistant additions."
+    },
+    {
+      "cards": [
+        4
+      ],
+      "seconds": [
+        60,
+        105
+      ],
+      "actions": "Liquid seasonings then dry; absorb; egg white, starch, oil last."
+    },
+    {
+      "cards": [
+        5
+      ],
+      "seconds": [
+        105,
+        129
+      ],
+      "actions": "Make separate bowl sauce."
+    },
+    {
+      "cards": [
+        6
+      ],
+      "seconds": [
+        129,
+        155
+      ],
+      "actions": "Hot pan and oil; set coating before moving meat; separate as it turns opaque."
+    },
+    {
+      "cards": [
+        7
+      ],
+      "seconds": [
+        155,
+        177
+      ],
+      "actions": "Ginger then raw scapes, pork stays in pan."
+    },
+    {
+      "cards": [
+        8
+      ],
+      "seconds": [
+        177,
+        191
+      ],
+      "actions": "Sauce, toss, cover LOW 3 min."
+    },
+    {
+      "cards": [
+        9
+      ],
+      "seconds": [
+        192,
+        205
+      ],
+      "actions": "Uncover HIGH reduce sauce and serve."
+    }
+  ],
+  "frames": [
+    {
+      "source_frame": "images/source-frames/01-trim-scapes.png",
+      "video_time_seconds": 32,
+      "full_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "44b9ea9374210cf23beaf392df364c2faae308817256cbbdfb28694c8670e80e",
+      "printed_cards": [
+        1
+      ],
+      "printed_photo": "images/print/01-trim-scapes.png",
+      "edit": "Source-based AI square reframe and subtitle/banner removal; preserve action."
+    },
+    {
+      "source_frame": "images/source-frames/02-cut-scapes.png",
+      "video_time_seconds": 38,
+      "full_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "b4c91cfd96737e28afe8d6c37058a5d87c743cc9bf7e8455c37e3069332851bc",
+      "printed_cards": [
+        2
+      ],
+      "printed_photo": "images/print/02-cut-scapes.png",
+      "edit": "Source-based AI square reframe and subtitle/banner removal; preserve action."
+    },
+    {
+      "source_frame": "images/source-frames/03-cut-pork.png",
+      "video_time_seconds": 54,
+      "full_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "7227ebf4da714a65c60995ccab070d268e7851a171f80688cd34f2385b5eaea1",
+      "printed_cards": [
+        3
+      ],
+      "printed_photo": "images/print/03-cut-pork.png",
+      "edit": "Source-based AI square reframe and subtitle/banner removal; preserve action."
+    },
+    {
+      "source_frame": "images/source-frames/04-coat-pork.png",
+      "video_time_seconds": 94,
+      "full_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "395398b112b57f291d546bc8cccea28c40afbfcdd7012d4c095f87bbc9638998",
+      "printed_cards": [
+        4
+      ],
+      "printed_photo": "images/print/04-coat-pork.png",
+      "edit": "Source-based AI square reframe and subtitle/banner removal; preserve action."
+    },
+    {
+      "source_frame": "images/source-frames/05-mix-sauce.png",
+      "video_time_seconds": 128,
+      "full_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "c70ef6d6a40c840e20e198586cac820abda956de63832ee323f1f7efd8900f1c",
+      "printed_cards": [
+        5
+      ],
+      "printed_photo": "images/print/05-mix-sauce.png",
+      "edit": "Source-based AI square reframe and subtitle/banner removal; preserve action."
+    },
+    {
+      "source_frame": "images/source-frames/06-set-pork.png",
+      "video_time_seconds": 142,
+      "full_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "fbe25fc0b12477c3efd8431d04860137cff061f23489e8a42bf968a9fb9e9752",
+      "printed_cards": [
+        6
+      ],
+      "printed_photo": "images/print/06-set-pork.png",
+      "edit": "Source-based AI square reframe and subtitle/banner removal; preserve action."
+    },
+    {
+      "source_frame": "images/source-frames/07-add-scapes.png",
+      "video_time_seconds": 166,
+      "full_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "c04bf4d3aa654378bf8edacecc440d8b15c69f5c64195b7a53478d4787472cbf",
+      "printed_cards": [
+        7
+      ],
+      "printed_photo": "images/print/07-add-scapes.png",
+      "edit": "Source-based AI square reframe and subtitle/banner removal; preserve action."
+    },
+    {
+      "source_frame": "images/source-frames/08-cover.png",
+      "video_time_seconds": 190,
+      "full_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "a90eef8de88134751d545d222cf9a094f113c1b74c9cb3d61ac36711edca1d63",
+      "printed_cards": [
+        8
+      ],
+      "printed_photo": "images/print/08-cover.png",
+      "edit": "Source-based AI square reframe and subtitle/banner removal; preserve action."
+    },
+    {
+      "source_frame": "images/source-frames/09-finish.png",
+      "video_time_seconds": 200,
+      "full_dimensions": [
+        720,
+        1280
+      ],
+      "source_sha256": "61feec0d721f99b5c8376ac78a23756e54f85167c0495156164be49309d26559",
+      "printed_cards": [
+        9
+      ],
+      "printed_photo": "images/print/09-finish.png",
+      "edit": "Source-based AI square reframe and subtitle/banner removal; preserve action. Final image only: lighten sauce for omitted dark soy."
+    }
+  ],
+  "safety_reference": {
+    "url": "https://www.cfs.gov.hk/english/trade_zone/safe_kitchen/Cooking_and_reheating.html",
+    "retrieved_on": "2026-12-04",
+    "publication_date": "not stated",
+    "mode": "direct official reference retrieval",
+    "claim": "Food core at least 75 C for 30 sec; official no-probe meat check includes clear juices and no visible blood."
+  },
+  "independent_review": {
+    "scope": "Local audio/source sequence and recipe consistency",
+    "finding": "Ingredient totals and exclusions match. Added clear preheated-pan/oil shimmer cue and bounded reserve-water recovery to address initial execution gaps."
+  },
+  "delivery_check": {
+    "recipe_version": "0.1.0",
+    "schema_ingredient_totals_menu": "passed",
+    "pdf_a4_pages": 3,
+    "page_sizes": [
+      2,
+      3,
+      4
+    ],
+    "actual_pdf_visual_review": "All 3 rendered PDF pages inspected; headers/versions, content, image proportions, readable text, no clipping or overlap. Screen inspection, not physical print.",
+    "food_trial": "not performed"
+  }
+}

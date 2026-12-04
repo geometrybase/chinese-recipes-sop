@@ -1,0 +1,105 @@
+{
+  "video": {
+    "path": "sources/original-video.mp4",
+    "original_filename": "01e9a91fdf511b964f0370019cbcadf46d_258.mp4",
+    "sha256": "7f38f682f559c5631340a273c837deb22862baf70d99e0dccdff8ef57feb470d",
+    "duration_seconds": 209.333333,
+    "title": "蒜苔炒肉",
+    "on_screen_author": "范大厨",
+    "url": null
+  },
+  "retained_full_frames": [
+    {
+      "path": "images/source-frames/01-trim-scapes.png",
+      "sha256": "44b9ea9374210cf23beaf392df364c2faae308817256cbbdfb28694c8670e80e",
+      "bytes": 554770
+    },
+    {
+      "path": "images/source-frames/02-cut-scapes.png",
+      "sha256": "b4c91cfd96737e28afe8d6c37058a5d87c743cc9bf7e8455c37e3069332851bc",
+      "bytes": 768501
+    },
+    {
+      "path": "images/source-frames/03-cut-pork.png",
+      "sha256": "7227ebf4da714a65c60995ccab070d268e7851a171f80688cd34f2385b5eaea1",
+      "bytes": 601504
+    },
+    {
+      "path": "images/source-frames/04-coat-pork.png",
+      "sha256": "395398b112b57f291d546bc8cccea28c40afbfcdd7012d4c095f87bbc9638998",
+      "bytes": 717873
+    },
+    {
+      "path": "images/source-frames/05-mix-sauce.png",
+      "sha256": "c70ef6d6a40c840e20e198586cac820abda956de63832ee323f1f7efd8900f1c",
+      "bytes": 774766
+    },
+    {
+      "path": "images/source-frames/06-set-pork.png",
+      "sha256": "fbe25fc0b12477c3efd8431d04860137cff061f23489e8a42bf968a9fb9e9752",
+      "bytes": 701822
+    },
+    {
+      "path": "images/source-frames/07-add-scapes.png",
+      "sha256": "c04bf4d3aa654378bf8edacecc440d8b15c69f5c64195b7a53478d4787472cbf",
+      "bytes": 692678
+    },
+    {
+      "path": "images/source-frames/08-cover.png",
+      "sha256": "a90eef8de88134751d545d222cf9a094f113c1b74c9cb3d61ac36711edca1d63",
+      "bytes": 556718
+    },
+    {
+      "path": "images/source-frames/09-finish.png",
+      "sha256": "61feec0d721f99b5c8376ac78a23756e54f85167c0495156164be49309d26559",
+      "bytes": 700944
+    },
+    {
+      "path": "images/source-frames/evidence-018.png",
+      "sha256": "1b615fc4231a18557e07d49a3af2a519d0cf7c108afe90cfb84021d783632b01",
+      "bytes": 492632
+    },
+    {
+      "path": "images/source-frames/evidence-028.png",
+      "sha256": "4039e51e9ab6ca518643d81bfc7d5868e272511037cdfadb1b9a111e2547e3a8",
+      "bytes": 590804
+    },
+    {
+      "path": "images/source-frames/evidence-040.png",
+      "sha256": "9b4865b9983bf74b5bc075438e9c92e0a6ba0e9e9ec3848c6fd0bb816ae6d1bf",
+      "bytes": 826247
+    },
+    {
+      "path": "images/source-frames/evidence-056.png",
+      "sha256": "25e8fc5c1122ab75582a43e7dca40c5b66fa354532af5d7ed3982d52439b29f0",
+      "bytes": 509428
+    },
+    {
+      "path": "images/source-frames/evidence-066.png",
+      "sha256": "312297c5947cf13edf6105a775c49ca52988c5e5c6b0b0181b8697b4b6eb239d",
+      "bytes": 772761
+    },
+    {
+      "path": "images/source-frames/evidence-090.png",
+      "sha256": "d47bae1bb39f016b8c7de9890422e53184859047a5f632b24c8535ed9c40a0cb",
+      "bytes": 769551
+    },
+    {
+      "path": "images/source-frames/evidence-112.png",
+      "sha256": "0f1d6eb119330bf260af413aeb4b55bafb9d3f187b41fac444bf5da8827bbf2c",
+      "bytes": 733295
+    },
+    {
+      "path": "images/source-frames/evidence-176.png",
+      "sha256": "5483de1066b7bf4bb488fc60c25d3429f781091709eaec83186c8401afcc49ec",
+      "bytes": 658483
+    },
+    {
+      "path": "images/source-frames/evidence-180.png",
+      "sha256": "3bb554b21db791090cd923431b8800d1e35991680d2a36d247fb2118cf2ffdf3",
+      "bytes": 660128
+    }
+  ],
+  "generated_assets": "images/generation.json",
+  "action_mapping": "sources/source-review.json"
+}

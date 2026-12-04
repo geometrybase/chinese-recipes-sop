@@ -22,6 +22,7 @@
 - [周六中饭：西红柿炒鸡蛋 A4 样稿](recipes/06-saturday/01-lunch-tomato-scrambled-eggs/周六-中饭-西红柿炒鸡蛋.pdf)
 - [周六中饭：芦笋炒褐蘑菇 A4 样稿](recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/周六-中饭-芦笋炒褐蘑菇.pdf)
 - [周六中饭：鸭肝肠炒菜心苗 A4 样稿](recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/周六-中饭-鸭肝肠炒菜心苗.pdf)
+- [周六晚饭：蒜苔炒肉丝 A4 样稿](recipes/06-saturday/02-dinner-garlic-scape-pork/周六-晚饭-蒜苔炒肉丝.pdf)
 - [待安排：蒜蓉小白菜旧格式 A4 样稿](recipes/00-unassigned/garlic-bok-choy/待安排-餐次未定-蒜蓉小白菜.pdf)
 - [家庭 context](context/kitchen.json)
 - [周一到周六固定菜单索引](context/weekly-menu.json)

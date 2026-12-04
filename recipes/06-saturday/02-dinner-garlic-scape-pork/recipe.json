@@ -1,0 +1,518 @@
+{
+  "id": "garlic-scape-pork",
+  "weekday": "saturday",
+  "meal": "dinner",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "蒜苔炒肉丝",
+  "short_name_zh": "蒜苔炒肉丝",
+  "title_en": "Garlic Scapes & Pork Strips",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish with rice and other dishes. Pork 250 g and prepared garlic scapes 250 g are assistant trial amounts, not user-specified weights.",
+  "equipment": "Gas stove; 28–30 cm wok or deep frying pan with lid; spatula; sharp knife; stable board with damp cloth beneath; bowls; scale that can resolve 0.5 g; ml measure; timer; fine-tip food probe if available. These equipment details and scale precision are not confirmed household facts.",
+  "heat_guide": "MEDIUM to heat oil and set pork coating, MEDIUM-HIGH to separate pork and stir-fry scapes, LOW with lid for 3 min after sauce bubbles, then HIGH briefly to reduce. Avoid smoking oil.",
+  "assumptions": [
+    "User supplied a 209.333 sec local video and explicitly assigned Saturday dinner, requesting detailed meat cutting and garlic scape preparation. User then explicitly excluded white pepper powder.",
+    "The video title is 蒜苔炒肉 and the on-screen author is 范大厨. Full video frames sampled every 2 sec and the complete local ASR were reviewed. ASR is a machine aid; ingredient quantities come from visible source banners, not ASR guesses. No source webpage URL was provided.",
+    "Source uses lean pork loin (大里脊/通脊肉), not pork belly. It gives no main ingredient weights. Trial portion is trimmed boneless lean pork 250 g plus garlic scapes 250 g AFTER removing caps and woody bases. This is not an assumed measured yield from the video.",
+    "Source removes top caps individually, hand-snaps woody bases until tender, washes before cutting, cuts scapes roughly 两寸 long with explicitly flexible length, and cuts meat about charging-cable thickness. Household working dimensions are scapes 4–5 cm and pork strips 3 mm × 3 mm × about 5 cm. Along-grain thin slicing, laying 1–2 slices flat and claw grip are assistant knife instructions, not attributed to source narration.",
+    "Source marinade banner: Huadiao wine 5 ml, light soy 5 ml, salt 1 spoon-tip (undefined), white pepper 2 g, one egg white, starch unspecified. Oil is added last without a measured amount. Source says absorb liquid, egg white next, starch next, oil last. It gives no fixed resting time. Do not import the separate bell-pepper dish’s 15 min rest.",
+    "Source bowl sauce banner: salt 2 g, sugar 3 g, light soy 15 ml, dark soy 10 ml, water 20 ml. Source ginger and pan oil have no amounts. Household has no cooking wine or dark soy. Both are omitted; white pepper is omitted by explicit current instruction. Light soy is not used as a one-for-one dark-soy replacement: trial total is 15 ml, split 5 ml coating and 10 ml sauce. Finished colour will be lighter.",
+    "Household trial seasoning: salt 1 g total, split 0.5 g coating and 0.5 g sauce; sugar 2 g in sauce; peeled ginger 5 g; egg white 30 g weighed, not an asserted universal egg conversion; starch 5 g; oil 20 ml split 5 ml coating and 15 ml pan. This salt choice is specific to this soy-seasoned dish, not copied as a rule from the soup. No cooking-time taste or extra seasoning is required.",
+    "Bowl-sauce water is increased from source 20 ml to a trial 50 ml for the covered home-pan stage. Optional recovery water 40 ml is kept as two 20 ml portions: one if drying, the second only if an extra covered minute needs liquid. If still drying after both portions, stop the covered stage and finish pork over MEDIUM while stirring. These amounts are not source testimony.",
+    "Source core sequence is preserved: meat first, allow coating to set before moving, gently separate as it changes colour, add ginger, then raw unblanched scapes, bowl sauce, covered LOW 3 min, HIGH to reduce. Meat stays in the pan throughout. No garlic cloves, oyster sauce, blanching, extra finishing starch or separate fat rendering is introduced.",
+    "Trial times: warm the dry pan about 30 sec on MEDIUM, then oil until faintly shimmering without smoke (about 30 sec more); pork undisturbed about 20–30 sec then stir about 90 sec until strips separate and surfaces opaque; ginger 15 sec; scapes 60 sec; covered simmer 3 min from gentle bubbling with lid on LOW; high reduction about 30–60 sec. Only the 3 min covered stage is explicitly timed by the source. Video presentation runtime is not cooking duration.",
+    "The printed doneness check remains necessary. Centre 75°C for 30 sec is the Hong Kong CFS reference; without a probe, cut thickest strips, require steaming-hot opaque centres with no raw pink/translucent meat and clear juices, with further cooking if needed. Colour/time alone are not guaranteed proof, especially under soy sauce. Probe and lid availability are unconfirmed equipment assumptions.",
+    "All nine printed square photos are source-frame AI edits, preserving action and removing captions/UI; final photo is slightly lightened for omitted dark soy. Full unedited source frames and the original video remain archived. Pictures are not trial or temperature evidence. This is an untested draft."
+  ],
+  "ingredients": [
+    {
+      "id": "pork",
+      "name": "Lean pork loin (trimmed)",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Boneless, skinless lean loin. Trim tough silver membrane, pat dry, weigh 250 g. Slice and then cut 3 mm strips about 5 cm long."
+    },
+    {
+      "id": "scapes",
+      "name": "Garlic scapes (trimmed)",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Remove each top cap and woody base, wash and drain, then weigh 250 g edible stalks. Cut crosswise 4–5 cm."
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger (peeled)",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "Wash, peel; slice 1–2 mm thin, then cut into fine short matchsticks.",
+      "pantry_id": "ginger"
+    },
+    {
+      "id": "egg_white",
+      "name": "Egg white (weighed)",
+      "quantity": 30,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Crack an egg into a clean bowl, separate yolk, weigh 30 g white. This is not a fixed grams-per-egg conversion. Refrigerate unused egg for another use."
+    },
+    {
+      "id": "light_soy",
+      "name": "Light soy (5 + 10 ml)",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "prep": "5 ml coating + 10 ml bowl sauce.",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "starch",
+      "name": "Starch",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "All added after egg white in pork coating.",
+      "pantry_id": "starch"
+    },
+    {
+      "id": "salt",
+      "name": "Salt (0.5 + 0.5 g)",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "0.5 g coating + 0.5 g bowl sauce. Weighed; no undefined spoon.",
+      "pantry_id": "salt"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "All in bowl sauce.",
+      "pantry_id": "sugar"
+    },
+    {
+      "id": "oil",
+      "name": "Oil (5 + 15 ml)",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "pantry",
+      "prep": "5 ml last in pork coating + 15 ml pan. Type not confirmed.",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "water",
+      "name": "Water for bowl sauce",
+      "quantity": 50,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "All in bowl sauce before covering."
+    },
+    {
+      "id": "recovery_water",
+      "name": "Extra water if drying",
+      "quantity": 40,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Reserve two portions of 20 ml. Use the first if the pan dries; use the second only if further covered cooking needs liquid. Total at most 40 ml.",
+      "optional": true
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 180,
+      "action": "Pick through garlic scapes one at a time. Pinch off the small pointed cap at the curly top. At the opposite blunt base, bend a short end section: if it bends or pulls strings instead of snapping cleanly, move farther up and try again. Discard the whole woody bottom section; keep the crisp tender stalk above the break. Wash stalks under running water, rub away dirt, drain, and weigh 250 g trimmed scapes before cutting."
+    },
+    {
+      "seconds": 120,
+      "action": "Put a damp cloth under the board. Lay a small bundle of washed scapes flat, align them, curl fingertips and thumb back. Keep the knife upright and cut straight across the stalks into 4–5 cm lengths; move the holding hand back after each cut. Do not blanch. Peel ginger 5 g, slice 1–2 mm thin, lay flat and cut fine matchsticks. Measure all other ingredients separately; weigh egg white 30 g, refrigerate unused egg. Use a clean separate board for meat, or wash board/knife after vegetables."
+    },
+    {
+      "seconds": 240,
+      "action": "Pat chilled lean pork dry, trim tough silvery membrane and weigh 250 g. Look for parallel muscle lines. Cut into manageable pieces about 5 cm long along those lines. Put a broad flat side down. With fingertips and thumb curled back and knuckles guiding the blade, slice along the grain into 3 mm-thick sheets using a smooth forward-and-down cut. Lay only 1–2 sheets flat, then cut along their fibres into 3 mm-wide strips; keep all strips about 5 cm long. Do not hack through a high slippery stack. Wash hands and clean raw-meat tools afterwards."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Coat pork in order",
+      "heat": "off",
+      "seconds": 120,
+      "timer_start": "Start when soy and salt are added to the cut pork.",
+      "action": "Mix all pork with light soy 5 ml and salt 0.5 g until absorbed and slightly sticky. Add egg white 30 g and mix until absorbed; add starch 5 g and mix until no dry powder. Add oil 5 ml LAST and separate strips. No wine, dark soy or white pepper. Cover and refrigerate while mixing sauce; use promptly, no fixed marinating rest required by source.",
+      "cue": "Thin coating sticks to each strip, no dry starch or puddle.",
+      "uses": [
+        {
+          "ingredient_id": "pork",
+          "quantity": 250
+        },
+        {
+          "ingredient_id": "light_soy",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 0.5
+        },
+        {
+          "ingredient_id": "egg_white",
+          "quantity": 30
+        },
+        {
+          "ingredient_id": "starch",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "oil",
+          "quantity": 5
+        }
+      ],
+      "phase": "marinate"
+    },
+    {
+      "title": "Mix the bowl sauce",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "Start once measured sauce ingredients are together in a clean bowl.",
+      "action": "Mix light soy 10 ml, salt 0.5 g, sugar 2 g and water 50 ml until grains dissolve. Keep separate from raw pork. Reserve optional water 40 ml as two 20 ml portions separately for recovery. Keep remaining oil 15 ml, ginger and raw scapes ready beside stove.",
+      "cue": "One sauce bowl ready; no dark soy.",
+      "uses": [
+        {
+          "ingredient_id": "light_soy",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 0.5
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "water",
+          "quantity": 50
+        }
+      ]
+    },
+    {
+      "title": "Set and separate the pork",
+      "heat": "medium",
+      "seconds": 120,
+      "timer_start": "Warm the dry pan on MEDIUM about 30 sec first, then oil until faintly shimmering without smoke (about 30 sec more); pork timing starts when all coated strips enter the pan.",
+      "action": "Warm the dry wide pan on MEDIUM about 30 sec. Add oil 15 ml and swirl until it shimmers faintly, without smoke (about 30 sec more, varying by pan). Add pork and all coating, spread once into a shallow layer. Leave about 20–30 sec until edges/coating start to set. Loosen gently from underneath, turn, then separate with spatula tips; stir on MEDIUM-HIGH about 90 sec until surfaces are opaque and strips separate. If sticking, lower heat, allow surface to set and lift gently; do not scrape wet coating off. Keep pork in pan.",
+      "cue": "Separated strips with opaque surfaces; continue cooking, not final doneness.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Ginger then raw scapes",
+      "heat": "medium-high",
+      "seconds": 75,
+      "timer_start": "Start 15 sec on adding ginger, then start 60 sec on adding all scapes.",
+      "action": "Add ginger 5 g to pork; stir about 15 sec until fragrant. Add all raw scapes 250 g; stir-fry about 60 sec so oil coats all sides and the scapes become hot. Meat stays in pan. No blanching or removing pork.",
+      "cue": "Ginger fragrant; green scapes hot and glossy, still firm.",
+      "uses": [
+        {
+          "ingredient_id": "ginger",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "scapes",
+          "quantity": 250
+        }
+      ]
+    },
+    {
+      "title": "Sauce and covered simmer",
+      "heat": "low",
+      "seconds": 180,
+      "timer_start": "Start the 3 min only after sauce gently bubbles, lid is on and heat is LOW.",
+      "action": "Stir sauce and pour all into the pan. Toss, bring to gentle bubbling, cover and turn LOW. Simmer 3 min. If liquid dries, lower heat and add the first reserve water 20 ml; cover again. After 3 min, a scape should bend and cut easily. If still firm, ensure the pan is moist: use an unused 20 ml portion if needed, cover on lowest heat 1 min more, then recheck. Total extra water at most 40 ml. Never continue covered cooking in a dry pan: if drying after both portions, stop the covered stage and finish on MEDIUM while stirring and checking pork doneness.",
+      "cue": "Scapes bend and cut easily; pan remains moist through covered cooking.",
+      "uses": [
+        {
+          "ingredient_id": "recovery_water",
+          "quantity": 40
+        }
+      ]
+    },
+    {
+      "title": "Reduce, check and serve",
+      "heat": "high",
+      "seconds": 60,
+      "timer_start": "Start on removing the lid and turning heat HIGH.",
+      "action": "Uncover; if the sauce is already reduced, use MEDIUM only for the pork doneness check. Otherwise turn HIGH and toss about 30–60 sec until sauce lightly coats food and no watery puddle remains. Avoid drying to a scorched crust. Check thickest pork strips are cooked through: fine-tip probe core at least 75°C for 30 sec. Without a probe, cut them open: centre steaming hot and opaque, no raw pink/translucent meat, juices clear. Soy colour can hide raw centres. If underdone, lower heat to MEDIUM, stir 30 sec more and recheck; do not serve raw pork. Turn OFF and serve promptly.",
+      "cue": "Pork cooked through; tender scapes with light sauce coating.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "Trial quantities, not source spoon conversions. Salt TOTAL 1 g = 0.5 g pork + 0.5 g sauce; light soy TOTAL 15 ml = 5 + 10 ml; oil TOTAL 20 ml = 5 + 15 ml. Egg white 30 g, starch 5 g all coat pork. Ginger 5 g with frying; sugar 2 g and water 50 ml in bowl sauce. Optional recovery water 40 ml total, as up to two 20 ml additions. Soy contributes salt; brand/sodium unknown. No wine, dark soy or white pepper. No extra salt or tasting step during preparation.",
+  "recovery_note": "Woody scape bases must be snapped off individually. Heat pan first, then oil until faintly shimmering; reduce heat if smoking. If coating sticks, lower heat and allow it to set before lifting. Reserve water is 40 ml total: up to two 20 ml additions for drying or an extra covered minute. Keep liquid present during covered cooking. If drying after both additions, stop covered heating and finish pork on MEDIUM, stirring and checking doneness. Underdone pork needs another 30 sec and recheck; do not force high-heat reduction when sauce is already dry. Trial timings depend on pan and cuts.",
+  "image": {
+    "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/09-finish.png",
+    "alt": "Source-based AI edit of finished garlic scapes and lean pork strips, with sauce lightened for no dark soy; not a household trial photo.",
+    "kind": "edited_photo"
+  },
+  "approval": null,
+  "show_prep_note": false,
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 48,
+  "visual_page_sizes": [
+    2,
+    3,
+    4
+  ],
+  "image_note": "Source video photos: AI-edited / 示意 · Trial quantities",
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "TRIM & WASH SCAPES",
+      "timing": "KEEP TENDER STALKS · 250 g NET",
+      "lines": [
+        "One stalk at a time: pinch off the small pointed cap at the curly TOP.",
+        "At the opposite blunt BASE, bend the end. If it only bends or pulls strings, move up until it snaps cleanly.",
+        "Discard the woody bottom part. Keep the tender stalk above the break; do not judge the base by knife-cutting alone.",
+        "Wash whole stalks, rubbing away dirt. Drain; weigh 250 g AFTER trimming."
+      ],
+      "state": "Clean, crisp stalks; no tough bottom sections.",
+      "photo_width_mm": 48,
+      "photo": {
+        "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/01-trim-scapes.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_keys": [
+        "prep:2"
+      ],
+      "title": "CUT SCAPES & GINGER",
+      "timing": "SCAPES 4–5 cm · GINGER 5 g",
+      "lines": [
+        "Steady the board with a damp cloth. Align a small bundle of scapes; curl fingers and thumb back.",
+        "Blade upright: cut straight ACROSS into 4–5 cm lengths. Move the holding hand back after each cut. Do not blanch.",
+        "Peel ginger; slice 1–2 mm thin, then cut into fine short strips.",
+        "Measure all seasonings. Separate an egg; weigh white 30 g. Refrigerate unused egg. Use clean tools for pork."
+      ],
+      "state": "Scapes and ginger in separate bowls.",
+      "photo_width_mm": 48,
+      "photo": {
+        "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/02-cut-scapes.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_keys": [
+        "prep:3"
+      ],
+      "title": "SLICE → CUT THIN STRIPS",
+      "timing": "PORK 250 g · 3 mm × 3 mm × 5 cm",
+      "lines": [
+        "Pat chilled lean pork dry. Trim tough silvery membrane; weigh 250 g. Find the long parallel muscle lines.",
+        "Cut a manageable piece about 5 cm long. Put a flat side down; slice ALONG the muscle lines into 3 mm sheets.",
+        "Lay only 1–2 sheets flat. Cut along those lines again, 3 mm apart, to make thin even strips.",
+        "Curl fingertips AND thumb back; guide the upright blade with knuckles. Slide forward and down; move the claw back each cut.",
+        "Wash hands and clean raw-meat tools afterwards."
+      ],
+      "state": "Even thin strips, roughly charging-cable thickness.",
+      "photo_width_mm": 52,
+      "photo": {
+        "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/03-cut-pork.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_keys": [
+        "step:1"
+      ],
+      "title": "COAT PORK · OIL LAST",
+      "timing": "SOY + SALT → WHITE → STARCH → OIL",
+      "lines": [
+        "Mix pork with light soy 5 ml + salt 0.5 g until absorbed and slightly sticky.",
+        "Mix in egg white 30 g until absorbed. Then add starch 5 g; mix until no dry powder remains.",
+        "Add oil 5 ml LAST; gently separate the strips. Cover; keep cold while making the sauce.",
+        "No cooking wine, dark soy or white pepper. No timed resting stage is needed."
+      ],
+      "state": "Even thin coating; no loose liquid or dry starch.",
+      "photo_width_mm": 52,
+      "photo": {
+        "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/04-coat-pork.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_keys": [
+        "step:2"
+      ],
+      "title": "MIX ONE BOWL OF SAUCE",
+      "timing": "SOY 10 ml · SALT 0.5 g\nSUGAR 2 g · WATER 50 ml",
+      "lines": [
+        "Stir these four ingredients in a clean bowl until salt and sugar dissolve. Keep away from raw pork.",
+        "Set the sauce, scapes, ginger and pan oil 15 ml beside the stove.",
+        "Reserve extra water 40 ml as TWO portions of 20 ml; use only if drying or extra covered cooking needs liquid."
+      ],
+      "state": "Everything ready before turning on the stove.",
+      "photo_width_mm": 48,
+      "photo": {
+        "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/05-mix-sauce.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "SET COATING → SEPARATE",
+      "timing": "PAN OIL 15 ml · MEDIUM → MED-HIGH",
+      "lines": [
+        "Warm pan on MEDIUM about 30 sec. Add oil; swirl until faintly shimmering (about 30 sec more). No smoke.",
+        "Add all pork and coating; spread once. Leave 20–30 sec until the edges start to set.",
+        "Lift gently from underneath; turn, then separate strips. Stir on MED-HIGH about 90 sec, until surfaces turn opaque.",
+        "If sticking, lower heat and let coating set before lifting. Keep meat in the pan."
+      ],
+      "state": "Strips separate; final doneness is checked in Step 9.",
+      "photo_width_mm": 43,
+      "photo": {
+        "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/06-set-pork.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "GINGER → RAW SCAPES",
+      "timing": "GINGER 15 SEC → SCAPES 60 SEC",
+      "lines": [
+        "Add ginger 5 g; stir 15 sec from adding, until fragrant.",
+        "Add all raw scapes. MED-HIGH: stir 60 sec from adding, coating all sides. Keep pork in the pan."
+      ],
+      "state": "Scapes hot and glossy; still firm.",
+      "photo_width_mm": 43,
+      "photo": {
+        "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/07-add-scapes.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_keys": [
+        "step:5"
+      ],
+      "title": "ADD SAUCE · COVER",
+      "timing": "LOW · 3 MIN FROM GENTLE BUBBLING",
+      "lines": [
+        "Add ALL bowl sauce. Toss; bring to gentle bubbling, cover and turn LOW. Start 3 min now.",
+        "If drying, lower heat and add reserve water 20 ml; cover again.",
+        "Still firm at 3 min? Keep pan moist; add another 20 ml only if needed. Cover on lowest heat 1 min more; recheck.",
+        "Maximum extra water 40 ml. If drying again, stop covered cooking; finish on MEDIUM in Step 9."
+      ],
+      "state": "Tender scapes keep their shape; sauce still moist.",
+      "photo_width_mm": 43,
+      "photo": {
+        "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/08-cover.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_keys": [
+        "step:6"
+      ],
+      "title": "REDUCE · CHECK · SERVE",
+      "timing": "HIGH · 30–60 SEC\nPORK CENTRE: 75°C FOR 30 SEC",
+      "lines": [
+        "Uncover, turn HIGH; toss 30–60 sec until sauce coats food. Already dry? Use MEDIUM for the doneness check; do not scorch.",
+        "Fine-tip probe: thickest pork centres at least 75°C for 30 sec.",
+        "No probe: cut thickest strips open. Centres must be steaming hot, opaque, with no raw pink or translucent meat; juices clear.",
+        "Underdone? MEDIUM, stir 30 sec more; recheck. Once cooked, turn OFF and serve."
+      ],
+      "state": "Cooked pork, tender scapes, light sauce coating.",
+      "photo_width_mm": 43,
+      "photo": {
+        "path": "recipes/06-saturday/02-dinner-garlic-scape-pork/images/print/09-finish.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    }
+  ]
+}

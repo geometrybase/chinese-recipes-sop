@@ -1,0 +1,115 @@
+{
+  "tool": "Built-in image_gen",
+  "generated_on": "2026-12-04",
+  "kind": "Source-based AI edits; not household trial photos",
+  "images": [
+    {
+      "id": "01-trim-scapes",
+      "prompt": "Use case: precise-object-edit. Asset: square instructional cooking photo for a household recipe PDF. Edit the provided video frame into a clean 1:1 square close-up, food/action centered. Preserve the real hands snapping one blunt woody base of a bunch of garlic scapes, the broken end and original green stems clearly. The gesture and actual ingredient must stay unchanged. Retain photographic realism, original camera angle, hands, tools, colours and cooking stage. Remove all Chinese subtitles, watermarks, logos, author portraits, platform UI and promotional banners. Extend neutral existing surroundings as needed for square composition instead of stretching or cutting off important food, hand or tool actions. No text, numbers, labels, frames or new ingredients. This is a source-based edit, not a new recipe scene.",
+      "path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-7c8df332-d58e-4506-bf5a-e7719b7d24ab.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "2da97c793772225c49cbed69b40eb0cff5ee91719ae10994df61ca69fb22b201",
+      "saved_path": "images/print/01-trim-scapes.png",
+      "source_frame": "images/source-frames/01-trim-scapes.png"
+    },
+    {
+      "id": "02-cut-scapes",
+      "prompt": "Use case: precise-object-edit. Asset: square instructional cooking photo for a household recipe PDF. Edit the provided video frame into a clean 1:1 square close-up, food/action centered. Preserve the real cleaver cutting green cylindrical garlic scapes crosswise on the round wooden board. Keep clear both cut short lengths and the stalks being cut; preserve the actual original action. Retain photographic realism, original camera angle, hands, tools, colours and cooking stage. Remove all Chinese subtitles, watermarks, logos, author portraits, platform UI and promotional banners. Extend neutral existing surroundings as needed for square composition instead of stretching or cutting off important food, hand or tool actions. No text, numbers, labels, frames or new ingredients. This is a source-based edit, not a new recipe scene.",
+      "path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-e9bc4764-76b4-4828-b497-f3418cc9e6c4.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "a0c23012461faae4ee19773e79feb2a2a3d2c6d617c9300cafbfea5b6d1b7ec2",
+      "saved_path": "images/print/02-cut-scapes.png",
+      "source_frame": "images/source-frames/02-cut-scapes.png"
+    },
+    {
+      "id": "03-cut-pork",
+      "prompt": "Use case: precise-object-edit. Asset: square instructional cooking photo for a household recipe PDF. Edit the provided video frame into a clean 1:1 square close-up, food/action centered. Preserve the real black cleaver and safe curled holding fingers cutting a flat thin slice of pink lean pork into thin matchstick strips on the wooden cutting board. Retain actual knife position and sliced pork, make the existing action visible; do not create a different technique. Retain photographic realism, original camera angle, hands, tools, colours and cooking stage. Remove all Chinese subtitles, watermarks, logos, author portraits, platform UI and promotional banners. Extend neutral existing surroundings as needed for square composition instead of stretching or cutting off important food, hand or tool actions. No text, numbers, labels, frames or new ingredients. This is a source-based edit, not a new recipe scene.",
+      "path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-aefc0d31-ad4a-4c57-8463-3faa7a98d606.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "8074443d62accc476997cd65daa73b7cc77e492875f7a178a178cfa955728302",
+      "saved_path": "images/print/03-cut-pork.png",
+      "source_frame": "images/source-frames/03-cut-pork.png"
+    },
+    {
+      "id": "04-coat-pork",
+      "prompt": "Use case: precise-object-edit. Asset: square instructional cooking photo for a household recipe PDF. Edit the provided video frame into a clean 1:1 square close-up, food/action centered. Preserve the real clear glass bowl, hand massaging raw thin pork strips with white starch, and round wooden board. Keep this raw meat coating stage. Remove recipe banner and lettering completely. Retain photographic realism, original camera angle, hands, tools, colours and cooking stage. Remove all Chinese subtitles, watermarks, logos, author portraits, platform UI and promotional banners. Extend neutral existing surroundings as needed for square composition instead of stretching or cutting off important food, hand or tool actions. No text, numbers, labels, frames or new ingredients. This is a source-based edit, not a new recipe scene.",
+      "path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-ea2191fa-ddd7-473a-bb45-a701d8e16ab8.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "e8f06c443084a18f90765f127a575bacb8f6539d7db0b9a88fac4ea0ca963971",
+      "saved_path": "images/print/04-coat-pork.png",
+      "source_frame": "images/source-frames/04-coat-pork.png"
+    },
+    {
+      "id": "05-mix-sauce",
+      "prompt": "Use case: precise-object-edit. Asset: square instructional cooking photo for a household recipe PDF. Edit the provided video frame into a clean 1:1 square close-up, food/action centered. Preserve the real clear bowl, spoon and stream of water being poured into a small quantity of soy sauce, wooden board. Remove the overhead recipe banner and subtitles completely. No ingredient additions. Retain photographic realism, original camera angle, hands, tools, colours and cooking stage. Remove all Chinese subtitles, watermarks, logos, author portraits, platform UI and promotional banners. Extend neutral existing surroundings as needed for square composition instead of stretching or cutting off important food, hand or tool actions. No text, numbers, labels, frames or new ingredients. This is a source-based edit, not a new recipe scene.",
+      "path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-11071bce-d291-4f5a-830f-b50c6a03e917.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "7e47589fee3dbd3db7a0b19fcdf8c56137e9096707eefad8c92cc88eef43f187",
+      "saved_path": "images/print/05-mix-sauce.png",
+      "source_frame": "images/source-frames/05-mix-sauce.png"
+    },
+    {
+      "id": "06-set-pork",
+      "prompt": "Use case: precise-object-edit. Asset: square instructional cooking photo for a household recipe PDF. Edit the provided video frame into a clean 1:1 square close-up, food/action centered. Preserve real wok, red spatula held above rather than touching the raw coated lean pork strips sitting in a shallow layer of oil. Keep pink raw meat, intact original cookware, food centred. Retain photographic realism, original camera angle, hands, tools, colours and cooking stage. Remove all Chinese subtitles, watermarks, logos, author portraits, platform UI and promotional banners. Extend neutral existing surroundings as needed for square composition instead of stretching or cutting off important food, hand or tool actions. No text, numbers, labels, frames or new ingredients. This is a source-based edit, not a new recipe scene.",
+      "path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-45d04d7b-d92b-48bd-ad51-7750ef045018.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "0cda778780c8dee7b1677a0204a30c2ac50c36a4658da61921a61443073f7fba",
+      "saved_path": "images/print/06-set-pork.png",
+      "source_frame": "images/source-frames/06-set-pork.png"
+    },
+    {
+      "id": "07-add-scapes",
+      "prompt": "Use case: precise-object-edit. Asset: square instructional cooking photo for a household recipe PDF. Edit the provided video frame into a clean 1:1 square close-up, food/action centered. Preserve real wok and red spatula tossing pale cooked pork strips with bright green garlic scape segments BEFORE the soy sauce has been added. Keep current pale pre-sauce cooking state. Retain photographic realism, original camera angle, hands, tools, colours and cooking stage. Remove all Chinese subtitles, watermarks, logos, author portraits, platform UI and promotional banners. Extend neutral existing surroundings as needed for square composition instead of stretching or cutting off important food, hand or tool actions. No text, numbers, labels, frames or new ingredients. This is a source-based edit, not a new recipe scene.",
+      "path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-74087e1e-076a-46f8-b536-9f8aa45344a7.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "24bb3193e873ef611e197969af5187a9ebd58db0c56274d53675972442c110bc",
+      "saved_path": "images/print/07-add-scapes.png",
+      "source_frame": "images/source-frames/07-add-scapes.png"
+    },
+    {
+      "id": "08-cover",
+      "prompt": "Use case: precise-object-edit. Asset: square instructional cooking photo for a household recipe PDF. Edit the provided video frame into a clean 1:1 square close-up, food/action centered. Preserve the glass lid covering the wok of pork and garlic scapes on a gas stove; condensation, knob, pan rim visible. Keep entire lid action clearly visible and the original view. Retain photographic realism, original camera angle, hands, tools, colours and cooking stage. Remove all Chinese subtitles, watermarks, logos, author portraits, platform UI and promotional banners. Extend neutral existing surroundings as needed for square composition instead of stretching or cutting off important food, hand or tool actions. No text, numbers, labels, frames or new ingredients. This is a source-based edit, not a new recipe scene.",
+      "path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-d8662825-0aa1-4dd8-9d37-8976d8971c1d.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "b39b23591cb6620b4a578a6558db6207d7cba5b5d01b093476378de805edf5f4",
+      "saved_path": "images/print/08-cover.png",
+      "source_frame": "images/source-frames/08-cover.png"
+    },
+    {
+      "id": "09-finish",
+      "prompt": "Use case: precise-object-edit. Asset: square instructional cooking photo for a household recipe PDF. Edit the provided video frame into a clean 1:1 square close-up, food/action centered. Preserve cooked pork strips and garlic scape segments in the original wok with red spatula, sauce reduced to a light glossy coat. Household version has light soy only: subtly lighten the dark sauce on pork to a medium golden brown; preserve all ingredients and final cooking stage. Retain photographic realism, original camera angle, hands, tools, colours and cooking stage. Remove all Chinese subtitles, watermarks, logos, author portraits, platform UI and promotional banners. Extend neutral existing surroundings as needed for square composition instead of stretching or cutting off important food, hand or tool actions. No text, numbers, labels, frames or new ingredients. This is a source-based edit, not a new recipe scene.",
+      "path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-b2805c93-3d21-4767-a76b-5cf858dff53c.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "aa53a951940d38ba9670d38daeaf379926fdd66c77d021fa85f13671390e602e",
+      "saved_path": "images/print/09-finish.png",
+      "source_frame": "images/source-frames/09-finish.png"
+    }
+  ]
+}
