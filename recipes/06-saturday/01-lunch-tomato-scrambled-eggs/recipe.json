@@ -2,7 +2,7 @@
   "id": "tomato-scrambled-eggs",
   "weekday": "saturday",
   "meal": "lunch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
   "short_name_zh": "西红柿炒鸡蛋",
   "title_zh": "西红柿炒鸡蛋",
@@ -15,14 +15,14 @@
   "assumptions": [
     "User requested 2 tomatoes and 3 eggs, tomatoes unpeeled and cut into irregular roll-cut chunks, no coriander. Read the typo 周门午餐 as Saturday lunch from the supplied recipes/06-saturday path; stated this interpretation in the conversation.",
     "Count 2 whole ripe red tomatoes before coring and 3 whole chicken eggs before cracking. Their gram weights and sizes are unknown; 3 cm tomato chunks are an assistant working size, not a source-video measurement.",
-    "The video uses 3 partly peeled tomatoes and 4 eggs. Preserve its sequence: salt and beat eggs; fry and remove; add oil, tomatoes and salt; soften and press some tomatoes; return eggs; LOW for sugar and oyster sauce; HIGH to toss and reduce; turn off.",
-    "Video salt is added twice only: once to eggs, once to tomatoes. Its later seasoning overlay is a list, not a third salt addition; the 27–28 sec subtitle explicitly says no more salt later. Source spoon sizes are undefined.",
-    "Working seasoning quantities are salt 2 g total (1 g eggs + 1 g tomatoes), sugar 5 g, oyster sauce 5 g, oil 25 ml (15 ml eggs + 10 ml tomatoes). These are untested household trial choices, not gram conversions from the source spoons or user-confirmed seasoning amounts.",
+    "The video uses 3 partly peeled tomatoes and 4 eggs. Preserve the fry/remove/return sequence, with the v0.2.0 salt simplification: beat eggs without salt; fry and remove; add oil, tomatoes and the full salt 1 g; soften and press some tomatoes; return eggs; LOW for sugar and oyster sauce; HIGH to toss and reduce; turn off.",
+    "The original video adds salt twice, once to eggs and once to tomatoes. Its later seasoning overlay is not a third salt addition. In response to the user asking to change the dish to 1 g, v0.2.0 uses a single salt 1 g addition with the tomatoes and no salt in the egg bowl. The single-addition arrangement is the assistant simplification, not an exact reproduction of the source.",
+    "Added salt is 1 g total in this revision. Other working seasoning quantities remain sugar 5 g, oyster sauce 5 g and oil 25 ml (15 ml eggs + 10 ml tomatoes). These are untested household trial choices, not gram conversions from the source spoons or household taste-test results.",
     "The source says ketchup can be omitted; omit it here. Chicken seasoning powder is not confirmed in household inventory and is not added. No light soy, coriander, cooking wine or added cooking water. Oyster sauce remains from the source and confirmed pantry.",
     "Working times: beat eggs 30 sec, warm egg oil about 30 sec, cook eggs about 1 min, fry unpeeled tomatoes about 5 min, LOW to add seasoning about 20 sec, final HIGH toss about 1 min. Timers start as written; edited clip durations are not cooking times. Extend only to meet the short visible cooking cues.",
     "Choose ripe tomatoes so they release juice. Keep the tomato skins on; press only some flesh. If the pan starts sticking before tomatoes soften, lower heat and keep stirring. This version does not depend on added water.",
     "Cook eggs until set throughout with no liquid egg before transferring; use a clean plate, not the raw-egg bowl. FDA egg guidance was checked on 2026-12-04; see notes.md. Photos and time targets do not prove doneness.",
-    "Cooking oil type, scale resolution, oyster sauce sodium label and allergies are not confirmed. Oyster sauce contains salt in addition to the 2 g measured salt. This is a draft, not a household-tested recipe.",
+    "Cooking oil type, scale resolution, oyster sauce sodium label and allergies are not confirmed. Oyster sauce contains salt in addition to the 1 g measured salt. This is a draft, not a household-tested recipe.",
     "Original video and full frames are retained. Source-based square image edits are labeled AI-edited; tomatoes in the preparation reference are changed to skin-on chunky pieces. Egg-frying and final-dish references use square viewports of unedited source frames. Images show method, not exact count, weight or trial success."
   ],
   "ingredients": [
@@ -40,7 +40,7 @@
       "quantity": 3,
       "unit": "pieces",
       "kind": "fresh",
-      "prep": "Crack 3 eggs into a bowl. Beat with the first salt 1 g for 30 sec, until yolks and whites are fully combined."
+      "prep": "Crack 3 eggs into a bowl. Beat for 30 sec until yolks and whites are fully combined. Do not add salt."
     },
     {
       "id": "oil",
@@ -53,12 +53,12 @@
     },
     {
       "id": "salt",
-      "name": "Salt TOTAL (1 g + 1 g)",
-      "quantity": 2,
+      "name": "Salt",
+      "quantity": 1,
       "unit": "g",
       "kind": "pantry",
       "pantry_id": "salt",
-      "prep": "Separate into 1 g for eggs and 1 g for tomatoes. No salt in the final toss."
+      "prep": "Add the full 1 g when frying tomatoes. No salt in the egg bowl or final toss."
     },
     {
       "id": "sugar",
@@ -82,25 +82,21 @@
   "prep_steps": [
     {
       "seconds": 300,
-      "action": "Wash 2 whole tomatoes; remove stem cores, keep all skin and seeds. Halve, place flat side down and turn each piece between diagonal cuts into irregular 3 cm chunks. Save all juices. Measure oil 15 ml + 10 ml, salt 1 g + 1 g, sugar 5 g and oyster sauce 5 g. Set out a clean plate for cooked eggs. No coriander."
+      "action": "Wash 2 whole tomatoes; remove stem cores, keep all skin and seeds. Halve, place flat side down and turn each piece between diagonal cuts into irregular 3 cm chunks. Save all juices. Measure oil 15 ml + 10 ml, salt 1 g, sugar 5 g and oyster sauce 5 g. Set out a clean plate for cooked eggs. No coriander."
     }
   ],
   "steps": [
     {
-      "title": "Beat eggs with salt",
+      "title": "Beat eggs",
       "heat": "off",
       "seconds": 30,
-      "timer_start": "All 3 eggs and the first salt 1 g are in the bowl.",
-      "action": "Crack 3 eggs into a bowl. Add salt 1 g and beat for 30 sec until evenly yellow, with no separate streaks of white. Wash hands after handling raw eggs.",
-      "cue": "Eggs fully mixed; remaining salt 1 g kept for tomatoes.",
+      "timer_start": "All 3 eggs are in the bowl.",
+      "action": "Crack 3 eggs into a bowl. Beat for 30 sec until evenly yellow, with no separate streaks of white. Do not add salt. Wash hands after handling raw eggs.",
+      "cue": "Eggs fully mixed; all salt 1 g kept for tomatoes.",
       "uses": [
         {
           "ingredient_id": "eggs",
           "quantity": 3
-        },
-        {
-          "ingredient_id": "salt",
-          "quantity": 1
         }
       ]
     },
@@ -131,7 +127,7 @@
       "title": "Fry tomatoes until juicy",
       "heat": "medium",
       "seconds": 300,
-      "timer_start": "All tomato chunks, their cutting juices and the remaining salt 1 g are in the pan.",
+      "timer_start": "All tomato chunks, their cutting juices and the full salt 1 g are in the pan.",
       "action": "In the same hot pan add oil 10 ml, ALL tomato chunks and cutting juices, and salt 1 g. Fry on MEDIUM for about 5 min, stirring often. Press some tomato flesh with the spatula to release juice; keep some chunks. If still firm, cook 1 min more and check. If sticking, lower heat and stir.",
       "cue": "Soft tomato chunks sitting in released tomato juice.",
       "uses": [
@@ -177,7 +173,7 @@
       "uses": []
     }
   ],
-  "seasoning_note": "Added salt is 2 g TOTAL: 1 g in eggs + 1 g in tomatoes; no third addition. Oyster sauce adds its own salt. Sugar 5 g and oyster sauce 5 g go in at LOW before the final toss. No coriander, ketchup, chicken seasoning powder or soy sauce.",
+  "seasoning_note": "Added salt is 1 g TOTAL, all when frying tomatoes. No salt in the egg bowl or final toss. Oyster sauce adds its own salt. Sugar 5 g and oyster sauce 5 g go in at LOW before the final toss. No coriander, ketchup, chicken seasoning powder or soy sauce.",
   "recovery_note": "Eggs still liquid: cook until fully set before removing. Tomatoes still firm at 5 min: cook 1 min more and check; if sticking, lower heat and stir. Final sauce very watery: toss 30 sec more, stopping while juicy. Times and seasoning quantities remain trial parameters.",
   "image": {
     "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/source-frames/13-finished-dish.png",
@@ -204,8 +200,8 @@
       "lines": [
         "Wash tomatoes; remove stem cores. KEEP SKIN ON.",
         "Halve; place flat side down. Turn each piece between diagonal cuts: 3 cm chunks. Keep seeds and juices.",
-        "Beat 3 eggs + salt 1 g for 30 sec, until evenly yellow. Wash hands.",
-        "Measure oil 15 + 10 ml; salt 1 g left; sugar 5 g; oyster sauce 5 g."
+        "Beat 3 eggs for 30 sec, until evenly yellow. NO SALT. Wash hands.",
+        "Measure oil 15 + 10 ml; salt 1 g; sugar 5 g; oyster sauce 5 g."
       ],
       "state": "Tomatoes and eggs in separate bowls. NO CORIANDER.",
       "photo": {
