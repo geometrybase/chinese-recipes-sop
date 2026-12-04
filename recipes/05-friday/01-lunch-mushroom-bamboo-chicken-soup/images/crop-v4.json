@@ -1,5 +1,5 @@
 {
-  "recipe_version": "0.2.1",
+  "recipe_version": "0.2.2",
   "aspect_ratio": "1:1",
   "policy": "Direct square viewports on the archived full frames. No resampling or AI editing of the video frames.",
   "source_frame_crops": [

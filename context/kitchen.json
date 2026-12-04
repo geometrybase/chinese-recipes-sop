@@ -1,5 +1,5 @@
 {
-  "context_version": "0.5.22",
+  "context_version": "0.5.23",
   "updated_on": "2026-12-04",
   "confirmed": {
     "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
@@ -202,6 +202,11 @@
         "fallback_short_name": "未设置 short_name_zh 时取 title_zh 中 · 前的菜名；不得擅自编排星期或餐次。",
         "example": "周四-中饭-白灼虾.pdf",
         "scope": "所有菜谱PDF使用此命名；重新导出自动沿用。HTML中间文件仍可叫card.html；不保留重复的通用名PDF。"
+      },
+      "printed_version": {
+        "source": "recipe.json#version",
+        "position": "每页右上角显示 v{version} · {页码} / {总页数}。",
+        "rules": "docs/recipe-standard.md#菜谱版本与页眉"
       }
     },
     "unavailable_pantry": [
@@ -503,6 +508,11 @@
       "date": "2026-12-04",
       "source": "用户修订周五中饭鸡汤",
       "facts": "家里买已切好的鸡块。这道汤用一整包小蘑菇，收尾为加盐搅匀后盛汤。"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "用户要求为持续更新的菜谱设计版本规则",
+      "facts": "菜谱版本显示在页眉。编号及升版规则见整理规范。"
     }
   ],
   "workflow_rules": "docs/recipe-standard.md"

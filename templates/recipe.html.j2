@@ -10,7 +10,7 @@
     body { margin: 0; color: #25372d; background: #e9ede7; font: 10.5pt/1.25 Arial, "Noto Sans CJK SC", sans-serif; }
     .page { width: 194mm; margin: 20px auto; background: #fff; padding: 0; }
     header { border-top: 4px solid #38543c; padding-top: 4px; }
-    .eyebrow { font-size: 9pt; font-weight: bold; letter-spacing: 1.3px; }
+    .eyebrow { display: flex; justify-content: space-between; gap: 8px; font-size: 10.5pt; font-weight: bold; }
     h1 { font-size: 25pt; line-height: 1.14; margin: 5px 0 3px; }
     h1 span { font-size: 18pt; font-weight: normal; margin-left: 10px; }
     p { margin: 1px 0; }
@@ -48,7 +48,7 @@
 <body>
 <main class="page">
   <header>
-    <div class="eyebrow">HOME KITCHEN · {{ recipe.weekday | upper if recipe.weekday != 'unassigned' else 'DAY NOT ASSIGNED' }}{% if recipe.meal is defined %} · {{ recipe.meal | upper }}{% endif %} · {{ recipe.version }} · {{ recipe.status | upper }}</div>
+    <div class="eyebrow"><span>{{ recipe.weekday | upper if recipe.weekday != 'unassigned' else 'DAY NOT ASSIGNED' }}{% if recipe.meal is defined %} · {{ recipe.meal | upper }}{% endif %} · {{ recipe.status | upper }}</span><span>v{{ recipe.version }} · 1 / 1</span></div>
     <h1>{{ recipe.title_en }} <span lang="zh-CN">{{ recipe.title_zh }}</span></h1>
     <p>{{ recipe.serving_note }}</p>
     <div class="facts">
