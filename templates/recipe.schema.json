@@ -511,7 +511,9 @@
           "enum": [
             "g",
             "ml",
-            "pieces"
+            "pieces",
+            "packs",
+            "halves"
           ]
         },
         "kind": {

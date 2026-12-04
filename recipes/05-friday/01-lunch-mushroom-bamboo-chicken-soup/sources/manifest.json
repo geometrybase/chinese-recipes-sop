@@ -409,7 +409,7 @@
     },
     {
       "card_number": 13,
-      "title": "CHECK, SEASON & SERVE",
+      "title": "SEASON & SERVE",
       "source_keys": [
         "step:9"
       ],
@@ -424,7 +424,7 @@
       "overlays": []
     }
   ],
-  "printed_step_note": "v0.2.0: Five direct frames from the bamboo tutorial, seven from the chicken tutorial and one labelled AI illustration of boiling thin bamboo slices. Cut sizes and boiling parameters follow the soup recipe.",
+  "printed_step_note": "v0.2.1: Five direct frames from the bamboo tutorial, seven from the chicken tutorial and one labelled AI illustration of boiling thin bamboo slices. Cut sizes and boiling parameters follow the soup recipe.",
   "square_image_provenance_files": [
     "images/square-v2/provenance-a.json",
     "images/square-v2/provenance-b.json",

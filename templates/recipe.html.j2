@@ -72,7 +72,7 @@
     <section>
       <h2>Ingredients · prepared weight</h2>
       <table aria-label="Ingredients and exact amounts"><tbody>
-      {% for item in recipe.ingredients %}<tr><td><strong>{{ item.name }}</strong>{% if item.prep is defined %}<span class="ingredient-note">{{ item.prep }}</span>{% endif %}</td><td class="amount">{{ item.quantity | number }} {{ item.unit }}</td></tr>{% endfor %}
+      {% for item in recipe.ingredients %}<tr><td><strong>{{ item.name }}</strong>{% if item.prep is defined %}<span class="ingredient-note">{{ item.prep }}</span>{% endif %}</td><td class="amount">{{ item|ingredient_amount }}</td></tr>{% endfor %}
       </tbody></table>
       <h2>Prep first · stove OFF</h2>
       <ol class="prep">{% for step in recipe.prep_steps %}<li><span class="prep-time">{{ step.seconds | duration }} target.</span> {{ step.action }}</li>{% endfor %}</ol>

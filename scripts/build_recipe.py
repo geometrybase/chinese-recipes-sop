@@ -97,6 +97,13 @@ def duration(seconds):
     return " ".join(part for part in [f"{minutes} min" if minutes else "", f"{seconds} sec" if seconds else ""] if part)
 
 
+def ingredient_amount(item):
+    quantity, unit = item["quantity"], item["unit"]
+    if quantity == 1:
+        unit = {"pieces": "piece", "packs": "pack", "halves": "half"}.get(unit, unit)
+    return f"{quantity:g} {unit}"
+
+
 def card_sources(card):
     return card["source_keys"] if "source_keys" in card else [card["source_key"]]
 
@@ -269,6 +276,7 @@ def validate(recipe, kitchen, recipe_path):
 def render(recipe):
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), undefined=StrictUndefined, autoescape=select_autoescape(default=True))
     env.filters["number"] = lambda value: f"{value:g}"
+    env.filters["ingredient_amount"] = ingredient_amount
     env.filters["duration"] = duration
     assets = {}
 

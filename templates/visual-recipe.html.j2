@@ -116,7 +116,7 @@ footer { margin-top:auto; padding-top:7px; font-size:9pt; line-height:1.2; displ
 <h2>INGREDIENTS · Measure first</h2>
 <div class="ingredient-grid">
 {% for ingredient in recipe.ingredients %}
-<div class="ingredient"><span>{{ ingredient.print_label|default(ingredient.name) }}{% if ingredient.optional|default(false) %} <small>(optional)</small>{% endif %}</span><span class="quantity">{{ ingredient.quantity|number }} {{ 'piece' if ingredient.unit == 'pieces' and ingredient.quantity == 1 else ingredient.unit }}</span></div>
+<div class="ingredient"><span>{{ ingredient.print_label|default(ingredient.name) }}{% if ingredient.optional|default(false) %} <small>(optional)</small>{% endif %}</span><span class="quantity">{{ ingredient|ingredient_amount }}</span></div>
 {% endfor %}
 </div>
 {% if reference_photo %}{% set crop=reference_photo.crop %}

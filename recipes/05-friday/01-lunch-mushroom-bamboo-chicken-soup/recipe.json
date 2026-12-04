@@ -2,7 +2,7 @@
   "id": "mushroom-bamboo-chicken-soup",
   "weekday": "friday",
   "meal": "lunch",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "status": "draft",
   "title_zh": "小蘑菇冬笋鸡汤",
   "short_name_zh": "小蘑菇冬笋鸡汤",
@@ -10,27 +10,27 @@
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared soup with other dishes. Use the specified half chicken and one whole winter bamboo shoot; do not scale by household size.",
-  "equipment": "Gas stove; wok; deep 4 litre covered soup pot; pot for blanching; strainer; knife; scale and ml measure; timer; food probe thermometer for the final centre-temperature check. These tools are requirements, not confirmed household inventory.",
+  "equipment": "Gas stove; wok; deep 4 litre covered soup pot; pot for blanching; strainer; knife; scale and ml measure; timer. These tools are requirements, not confirmed household inventory.",
   "heat_guide": "MEDIUM to fry chicken. LOW to fry ginger and maintain a gentle simmer with small bubbles. HIGH to bring water back to a boil. Do not leave the covered soup at a hard rolling boil.",
   "assumptions": [
-    "The user specified half a chicken, one winter bamboo shoot and a handful of small fresh mushrooms, and confirmed small button/brown mushrooms. Half a chicken is represented as one purchased chicken-half piece, not one whole chicken. Keep the skin and bones; actual weight is unknown. The whole bamboo shoot is counted before peeling, with actual edible yield unknown.",
+    "Use all the shop-cut pieces from half a chicken, one whole winter bamboo shoot and one pack of small button mushrooms, white or brown. The user specified these quantities. The pack weight and the edible yield of the chicken and bamboo are unknown.",
     "Working cooking range is a regular tender chicken half around 600–900 g including skin and bone, plus roughly 200–300 g trimmed bamboo. These are equipment/timing assumptions, not measured weights, and do not replace the specified half chicken and one shoot. A much larger or old stewing chicken needs recalibration.",
-    "Mushrooms 100 g trimmed, ginger 15 g, pitted dried red dates 10 g, soup water 1800 ml, blanch water 1500 ml, blanch salt 3 g, soup salt 4 g, 4 cm chicken pieces, 2–3 mm bamboo slices, frying about 8 min and ginger 1 min are trial parameters, not source measurements or user-confirmed weights.",
+    "Ginger 15 g, pitted dried red dates 10 g, soup water 1800 ml, blanch water 1500 ml, blanch salt 3 g, soup salt 4 g, 2–3 mm bamboo slices, frying about 8 min and ginger 1 min are trial parameters, not source measurements or user-confirmed weights.",
     "The video uses two red dates; this draft keeps red dates but standardizes the amount to 10 g after removing pits, without claiming 10 g equals two dates. Red dates are a purchase item; availability is not confirmed.",
     "The source uncovered 10-minute boil and covered 90-minute simmer are preserved. The covered simmer is split into 70 min before adding vegetables and 20 min after a return to a gentle simmer. Vegetable addition timing is an adaptation; return-to-simmer time is additional.",
     "Fresh bamboo is peeled, thinly sliced, boiled in lightly salted water for 10 min and drained; discard blanch water. This is separate from the source chicken method, which does not blanch chicken or add cooking oil.",
     "The source rinses raw chicken. This retained action uses gentle water flow without splashing, then hand washing and cleaning/sanitizing sink and chicken-contact tools. Official guidance generally recommends not washing raw chicken; risk-reduction measures for users who choose to rinse are preserved.",
-    "Use a deep 4 litre pot in which 1800 ml water covers the chicken. Keep covered at a gentle simmer; pot shape, actual ingredients and evaporation affect this untested starting amount. Probe thermometer, pot size, scale precision and allergies remain unconfirmed.",
+    "Use a deep 4 litre pot in which 1800 ml water covers the chicken. Keep covered at a gentle simmer; pot shape, actual ingredients and evaporation affect this untested starting amount. Pot size, scale precision and allergies remain unconfirmed.",
     "The bamboo tutorial shows splitting the shoot in its husk, lifting out the cores, trimming the base and slicing lengthwise. Its slicing and finished-slice images show cooled, briefly blanched bamboo as cutting references. For this soup, slice the fresh cores first, then boil the slices uncovered for 10 minutes from the return to a boil and discard that water. The printed blanch photo is a labelled AI illustration of the soup method. The other printed photos are direct square crops from the two user-provided videos."
   ],
   "ingredients": [
     {
       "id": "chicken",
-      "name": "Half chicken (skin & bone)",
+      "name": "Chicken (pre-cut, skin & bone)",
       "quantity": 1,
-      "unit": "pieces",
+      "unit": "halves",
       "kind": "fresh",
-      "prep": "One purchased half chicken, skin and bones included, no innards. Not one whole chicken. Use all meat from this half; cut into about 4 cm pieces."
+      "prep": "Use all the raw, skin-on, bone-in pieces from one shop-cut half chicken."
     },
     {
       "id": "bamboo",
@@ -43,11 +43,10 @@
     {
       "id": "mushrooms",
       "name": "Small button mushrooms",
-      "quantity": 100,
-      "unit": "g",
+      "quantity": 1,
+      "unit": "packs",
       "kind": "fresh",
-      "prep": "Trial amount replacing the unspecified handful. Weigh after trimming; white or brown cultivated button mushrooms. Rinse, trim and halve.",
-      "print_label": "Button mushrooms (trimmed)"
+      "prep": "Use the whole pack of small white or brown button mushrooms. Trim the stem ends, rinse and halve the mushrooms."
     },
     {
       "id": "ginger",
@@ -142,7 +141,7 @@
       "heat": "off",
       "seconds": 420,
       "timer_start": "After draining the bamboo, start preparing the mushrooms. The time is a prep estimate.",
-      "action": "Trim mushrooms, then weigh 100 g. Rinse and halve. Slice ginger 15 g. Rinse pitted dates 10 g. Cut the half chicken, skin and bones on, into 4 cm pieces. Rinse gently without splashing; drain. Wash hands. Clean and sanitize the sink and chicken tools. Keep the 4 g soup salt separate for the end.",
+      "action": "Trim, rinse and halve all the mushrooms in the pack. Slice 15 g ginger. Rinse 10 g pitted red dates. Use all the pre-cut pieces from half a chicken. Rinse gently without splashing and drain. Wash hands. Clean and sanitize the sink and chicken tools. Keep the 4 g soup salt separate for the end.",
       "cue": "Vegetables and chicken prepared separately.",
       "uses": []
     },
@@ -215,22 +214,22 @@
       "heat": "low",
       "seconds": 1200,
       "timer_start": "After adding vegetables, the soup returns to a gentle simmer and the lid is on.",
-      "action": "Add all drained bamboo and prepared mushrooms 100 g. Bring back to a gentle simmer, then cover and keep LOW for 20 min. The 70 min plus 20 min are the two parts of the source 90-minute covered simmer; reheating time is additional.",
-      "cue": "Mushrooms soft; chicken ready for the final check.",
+      "action": "Add all the drained bamboo and all the mushrooms from the pack. Bring back to a gentle simmer, then cover and keep LOW for 20 min. The 70 min plus 20 min are the two parts of the source 90-minute covered simmer; reheating time is additional.",
+      "cue": "Mushrooms soft after the final 20-minute simmer.",
       "uses": [
         {
           "ingredient_id": "mushrooms",
-          "quantity": 100
+          "quantity": 1
         }
       ]
     },
     {
-      "title": "Check chicken, season and serve",
+      "title": "Season and serve",
       "heat": "low",
       "seconds": 30,
-      "timer_start": "Chicken is cooked through; 30 sec is only seasoning and stirring time.",
-      "action": "Check the thickest chicken piece with a probe away from bone: at least 74 C. If lower, keep simmering until it reaches 74 C. Add salt 4 g and stir for 30 sec. Turn off and serve. Remove all bones from the child's portion and let it cool.",
-      "cue": "Chicken centre at least 74 C; mushrooms soft; salt dissolved.",
+      "timer_start": "Start stirring when the 4 g salt goes in at the end of the final simmer.",
+      "action": "After the final simmer, add 4 g salt. Stir for 30 seconds. Turn off the heat and ladle the soup into bowls.",
+      "cue": "Salt dissolved. Serve warm.",
       "uses": [
         {
           "ingredient_id": "salt",
@@ -240,11 +239,7 @@
     }
   ],
   "seasoning_note": "No added oil or cooking wine. Salt total is 7 g: 3 g in bamboo blanch water, which is discarded, and 4 g in the soup at the end. Do not put all 7 g in the soup.",
-  "recovery_note": "If chicken releases more water than expected, keep frying until the pooled water has evaporated before adding ginger. Maintain a gentle covered simmer. At the end, if the thickest chicken centre is below 74 C, keep simmering until at least 74 C; time or image colour alone is not proof of doneness.",
-  "safety_source": {
-    "title": "FoodSafety.gov — Safe Minimum Internal Temperatures",
-    "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
-  },
+  "recovery_note": "If chicken releases more water than expected, keep frying until the pooled water has evaporated before adding ginger. Maintain a gentle covered simmer.",
   "image": {
     "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/source-frames/11-add-salt.png",
     "kind": "photo",
@@ -416,10 +411,11 @@
         "step:2"
       ],
       "title": "PREPARE CHICKEN & VEGETABLES",
-      "timing": "MUSHROOMS 100 g · CHICKEN 4 cm",
+      "timing": "MUSHROOMS 1 PACK · PRE-CUT CHICKEN",
       "lines": [
-        "Trim mushrooms, then weigh 100 g. Rinse and halve. Slice ginger 15 g. Rinse pitted dates 10 g.",
-        "Cut the half chicken, skin and bones on, into 4 cm pieces. Rinse gently without splashing; drain.",
+        "Trim, rinse and halve all the mushrooms in the pack.",
+        "Slice 15 g ginger. Rinse 10 g pitted red dates.",
+        "Use all the pre-cut pieces from half a chicken. Rinse gently without splashing and drain.",
         "Wash hands. Clean and sanitize the sink and chicken tools."
       ],
       "state": "Vegetables and chicken prepared separately.",
@@ -543,10 +539,10 @@
       "timing": "LOW · 70 MIN + 20 MIN",
       "lines": [
         "Cover and turn to LOW. Start 70 min once gently simmering with the lid on.",
-        "Add ALL drained bamboo + mushrooms 100 g. Bring back to a gentle simmer.",
+        "Add the drained bamboo and all the mushrooms. Bring back to a gentle simmer.",
         "Cover again. Start 20 min; keep LOW with small bubbles."
       ],
-      "state": "Mushrooms soft; chicken ready to check.",
+      "state": "Mushrooms soft after the 20-minute simmer.",
       "photo": {
         "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/source-frames/10-cover-simmer-ninety-minutes.png",
         "width": 720,
@@ -564,14 +560,13 @@
       "source_keys": [
         "step:9"
       ],
-      "title": "CHECK, SEASON & SERVE",
-      "timing": "CHICKEN ≥74°C · SALT 4 g",
+      "title": "SEASON & SERVE",
+      "timing": "SALT 4 g · STIR 30 SEC",
       "lines": [
-        "Check the thickest chicken with a probe, away from bone: at least 74°C. If lower, keep simmering.",
-        "When cooked, add salt 4 g. Stir 30 sec, turn off and serve.",
-        "Remove bones from the child's portion; let it cool."
+        "After the final simmer, add 4 g salt. Stir for 30 seconds.",
+        "Turn off the heat and ladle the soup into bowls."
       ],
-      "state": "Chicken ≥74°C; salt dissolved.",
+      "state": "Salt dissolved. Serve warm.",
       "photo": {
         "path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/source-frames/11-add-salt.png",
         "width": 720,

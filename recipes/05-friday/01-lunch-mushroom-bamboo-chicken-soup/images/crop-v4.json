@@ -1,5 +1,5 @@
 {
-  "recipe_version": "0.2.0",
+  "recipe_version": "0.2.1",
   "aspect_ratio": "1:1",
   "policy": "Direct square viewports on the archived full frames. No resampling or AI editing of the video frames.",
   "source_frame_crops": [
@@ -203,7 +203,7 @@
     },
     {
       "card_number": 13,
-      "title": "CHECK, SEASON & SERVE",
+      "title": "SEASON & SERVE",
       "source_video": "sources/original-video.mp4",
       "source": "images/source-frames/11-add-salt.png",
       "timestamp_seconds_approx": 46.5,
