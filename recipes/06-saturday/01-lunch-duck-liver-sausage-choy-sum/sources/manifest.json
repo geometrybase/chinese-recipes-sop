@@ -195,11 +195,19 @@
       "width": 720,
       "height": 1280,
       "sha256": "a279da4e63223b21c85c6ab7d0d967750ab7dada2ae1fffd969be54c9afd35cd"
+    },
+    {
+      "path": "images/source-frames/25-cut-greens-at-pan-entry.png",
+      "requested_seconds": 42.25,
+      "width": 720,
+      "height": 1280,
+      "sha256": "b3625be38b17dc69fcc43348b0bb8675356c0922dde93ed642488cd329f32dd0",
+      "purpose": "Original cut-shape reference at pan entry; no reimagined cuts."
     }
   ],
   "archived_video": "sources/original-video.mp4",
   "recorded_on": "2026-12-04",
-  "printed_version": "0.1.0",
+  "printed_version": "0.2.0",
   "display_images": [
     {
       "card": 1,
@@ -242,6 +250,32 @@
     },
     {
       "card": 4,
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/25-cut-greens-at-pan-entry.png",
+      "width": 720,
+      "height": 1280,
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 380,
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "card": 5,
+      "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/02-soak-sausage.png",
+      "width": 720,
+      "height": 1280,
+      "kind": "photo",
+      "crop": {
+        "x": 0,
+        "y": 350,
+        "width": 720,
+        "height": 720
+      }
+    },
+    {
+      "card": 6,
       "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/04-slice-sausage.png",
       "kind": "edited_photo",
       "width": 1254,
@@ -254,7 +288,7 @@
       }
     },
     {
-      "card": 5,
+      "card": 7,
       "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/05-fry-sausage.png",
       "kind": "edited_photo",
       "width": 1254,
@@ -267,7 +301,7 @@
       }
     },
     {
-      "card": 6,
+      "card": 8,
       "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/15-seasoning.png",
       "kind": "photo",
       "width": 720,
@@ -280,7 +314,7 @@
       }
     },
     {
-      "card": 7,
+      "card": 9,
       "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/07-finish.png",
       "kind": "edited_photo",
       "width": 1254,

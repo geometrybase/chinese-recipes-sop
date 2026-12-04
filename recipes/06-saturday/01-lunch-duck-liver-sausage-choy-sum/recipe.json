@@ -2,7 +2,7 @@
   "id": "duck-liver-sausage-choy-sum",
   "weekday": "saturday",
   "meal": "lunch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
   "title_zh": "鸭肝肠炒菜心苗",
   "short_name_zh": "鸭肝肠炒菜心苗",
@@ -10,17 +10,17 @@
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared vegetable dish with rice and other dishes. Use the specified 250 g greens and one small finger-size sausage; do not scale up.",
-  "equipment": "Gas stove; small 16 cm saucepan with lid, wide wok, spatula, clean knife and board, colander, bowls, timer, ml measure, food thermometer and scale reading 0.1 g. Equipment sizes and measurement precision are working requirements, not confirmed household inventory.",
-  "heat_guide": "Gently boil the whole sausage first. LOW for briefly frying its cooked slices and garlic; HIGH for greens and the final light starch coating. Keep turning, no greens blanching.",
+  "equipment": "Gas stove; wok, spatula, slotted spoon, clean knife and board, colander, bowls, timer, ml measure, thin-tip food thermometer suitable for thin food and scale reading 0.1 g. Equipment and measurement precision are working requirements, not confirmed household inventory.",
+  "heat_guide": "Bring the whole sausage back to a boil, switch OFF and soak 5 min as in the video. Slice thinly, then gently fry until fully cooked before lifting out. LOW for garlic; HIGH for greens and the final light starch coating.",
   "assumptions": [
     "User confirmed Saturday lunch, baby choy sum 250 g, one finger-size duck liver sausage, diagonal thin sausage slices, and less added salt because the sausage may be salty. Actual sausage weight, diameter, brand, sodium and raw/cooked status are unknown; user explicitly said to treat it as needing full cooking. One piece is the user count, not an invented gram weight.",
     "User twice clarified that GREENS CUTTING MUST FOLLOW THE VIDEO. Detailed 0.25-second review shows diagonal cuts through stem/leaf-branch junctions to separate leafy sections, then gathering long leaves and cross-cutting them once or twice. No invented 3 cm length, longitudinal halving, peeling, mandatory separate bowls, or stems-first cooking is used. Keep tender stems, leaves, growing tips and flowering tops.",
     "Weigh 250 g before trimming as a practical interpretation of the purchased half-jin quantity. Yellow/slimy leaves and dry/woody basal ends are discarded, healthy green parts retained. Sorting detail is a requested supplement; the video itself shows a 3-minute water soak and washing. Do not treat a 3-minute soak as sterilisation or guaranteed insect removal.",
     "Source uses ordinary red cured sausage (two visible), oil plus animal fat, crushed garlic, salt, sugar, chicken powder, starch slurry and light soy. It gives no gram/ml amounts or frying durations. Household version uses the requested duck liver sausage and cooking oil 10 ml without added animal fat; salt 0.5 g, sugar 1 g, garlic 6 g, starch 1 g and water 20 ml are assistant trial amounts. Chicken powder and soy are omitted to avoid layering salty seasonings; this is an assistant adaptation to the low-salt request, not a quoted source formula or separately confirmed inventory fact.",
-    "Treat one small refrigerated/thawed link as uncooked. The source off-heat 5-minute soak is replaced by an active gentle boil for a trial 15 minutes after the water returns to the boil. Use a small lidded saucepan and water 750 ml covering the link. Follow a longer package cook time if stated. Core must reach at least 75 C for at least 30 seconds; if lower, simmer 2 minutes more and recheck. Do not infer doneness from liver-sausage colour. A suitable thermometer is a working requirement; household availability is unknown.",
-    "After boiling, lift the whole sausage, discard water, cool about 3 minutes until safe to hold, and slice diagonally about 2 mm thick on a clean board. Slice thickness and cooling time are trial choices. Pan-frying cooked slices for 1 minute is for aroma, not the primary raw-sausage safety step.",
+    "Latest user request replaces the previous 15-minute whole-sausage boil with the source blanch/soak: water 750 ml brought to a boil, whole thawed sausage added, water returned to a boil, heat switched OFF, soak 5 minutes timed from switch-off. This is pretreatment, not a claim of full cooking. User previously said unknown product should be treated as needing cooking; that still applies.",
+    "After blanch/soak, lift, discard water, drain, cool about 3 minutes until safe to handle, and slice diagonally about 2 mm thick. Do not taste. Wash knife, board and hands after handling the not-yet-fully-cooked sausage. Slices are then stir-fried on MEDIUM-LOW for a trial 3 minutes, turning frequently, until fully cooked (centre at least 75 C for at least 30 seconds). If below, continue 1 minute and recheck. Use a thin-tip thermometer suited to thin food; colour and elapsed time alone are not proof. Follow a longer product-label cook time when specified. Slice thickness, cooling time and frying duration are working parameters.",
     "Greens go in together as in the source, HIGH about 2 minutes from all greens being added, then salt and sugar, return the sausage and stir in starch slurry for about 30 seconds from renewed bubbling. If stems are still hard, stir-fry another 30 seconds before returning sausage. Water 20 ml is split: 10 ml with greens and 10 ml in the slurry. No discretionary extra salt while cooking.",
-    "All selected greens prep images are actual unchanged source frames with square display crops; no generated cutting scene is used. Three sausage-related pictures are explicitly labeled source-based AI edits. Source mature choy sum is a reference for the cutting action, not a photo of the user's actual seedlings. Generated pictures do not establish quantity, sausage composition, doneness or a household trial.",
+    "Greens preparation and cut-shape reference use actual unchanged video frames. The added 42.25 sec frame shows the prepared greens at the moment they enter the wok, before the stir-fry develops; it is explicitly a cut-shape reference, not a new instruction to put them in the pan yet. Keep prepared greens in their bowl until cooking. No new cutting shape or generated greens image is introduced. The blanching photo is also an unchanged original video crop, as explicitly requested; the source shows two ordinary red sausages, while the recipe clearly specifies ONE duck-liver link. Three sausage-related pictures are labeled source-based edits; they do not prove quantity, composition or doneness.",
     "Status remains draft. Oil type, scale accuracy, food thermometer, allergy suitability and the exact product label are unconfirmed. Salt 0.5 g requires a scale able to resolve 0.1 g; the household approximate 1 g spoon is not a calibrated substitute."
   ],
   "ingredients": [
@@ -38,7 +38,7 @@
       "quantity": 1,
       "unit": "pieces",
       "kind": "fresh",
-      "prep": "One whole small finger-size link, not one slice. Treat as uncooked; use fully thawed. Remove packaging/string and any casing identified as inedible by its label; retain edible casing. Boil fully, then diagonal thin slices."
+      "prep": "One whole thawed finger-size link. Remove wrapper/string and any inedible casing specified by the label, retain edible skin. Blanch/soak as in the video, then thin diagonal slices; fully cook during the following frying stage before lifting out."
     },
     {
       "id": "garlic",
@@ -95,11 +95,11 @@
     },
     {
       "id": "boil_water",
-      "name": "Water: boil sausage (discard)",
+      "name": "Water: blanch sausage (discard)",
       "quantity": 750,
       "unit": "ml",
       "kind": "water",
-      "prep": "Small lidded saucepan, enough to cover this one small link. Discard after sausage is cooked; never use for greens."
+      "prep": "750 ml in the wok for the whole-link blanch/soak. Discard; never add this water to the greens."
     }
   ],
   "prep_steps": [
@@ -114,16 +114,20 @@
     {
       "seconds": 120,
       "action": "Gather long leafy parts and make 1–2 crosswise cuts to shorten them, as in the source frame. Do not shred. Put all edible stem pieces, leaf pieces, tips and buds together in the cooking bowl. Crush garlic 6 g; measure oil 10 ml, salt 0.5 g and sugar 1 g. Mix starch 1 g with water 10 ml; reserve the other water 10 ml for frying greens."
+    },
+    {
+      "seconds": 30,
+      "action": "Compare prepared greens with the source cut-shape reference: angled stem sections, shorter broad leaf pieces, tender tips and flower buds kept. No fixed length or new cutting method. The reference is the video moment when greens enter the wok, not an instruction to fry now. Keep all prepared greens in the bowl until the greens cooking step."
     }
   ],
   "steps": [
     {
-      "title": "Cook the whole sausage first",
-      "heat": "medium",
-      "seconds": 900,
-      "timer_start": "Water returns to a boil after the whole sausage is added.",
-      "action": "Remove the wrapper and string (keep edible skin); use one fully thawed small link. In a small saucepan bring water 750 ml to a boil, add the sausage and return to a boil. Cover, lower heat to a steady gentle boil and time 15 min. Follow a longer package cook time if stated. Measure the centre: at least 75 C for 30 sec. If lower, simmer 2 min more and recheck.",
-      "cue": "Whole sausage fully cooked; time alone is not a doneness guarantee.",
+      "title": "Blanch, then soak as in the video",
+      "heat": "off",
+      "seconds": 300,
+      "timer_start": "After the water returns to a boil, heat is switched OFF.",
+      "action": "Remove the wrapper and string from one thawed link; keep edible skin. Bring water 750 ml to a boil in the wok, add the whole sausage and bring back to a boil. Switch OFF. Leave the sausage in the hot water for 5 min, starting when heat is switched off.",
+      "cue": "Blanch/soak complete; sausage still needs full cooking after slicing.",
       "uses": [
         {
           "ingredient_id": "sausage",
@@ -136,12 +140,12 @@
       ]
     },
     {
-      "title": "Drain and slice sausage",
+      "title": "Drain and slice thinly",
       "heat": "off",
       "seconds": 180,
-      "timer_start": "Cooked sausage has been lifted out of the boiling water.",
-      "action": "Lift sausage, discard all boiling water, cool about 3 min until safe to hold. On a clean board, curl fingers back and hold knife diagonally. Cut the cooked sausage into thin oval slices about 2 mm thick.",
-      "cue": "Thin diagonal slices; no hot-water soaking step remains.",
+      "timer_start": "The blanched sausage has been lifted from the water.",
+      "action": "Lift sausage, discard all blanching water and drain. Cool about 3 min until safe to hold. Curl fingers back and cut diagonally into thin oval slices about 2 mm thick. Do not taste yet. Wash the knife, board and hands after handling the sausage; use a clean bowl for cooked slices. Dry the emptied wok.",
+      "cue": "Thin diagonal slices ready for full cooking; no raw-sausage residue on clean utensils.",
       "uses": []
     },
     {
@@ -159,12 +163,12 @@
       ]
     },
     {
-      "title": "Fry cooked sausage and lift out",
-      "heat": "low",
-      "seconds": 60,
-      "timer_start": "All cooked sausage slices are in the warm oil.",
-      "action": "Lower to LOW; add all previously cooked sausage slices, stir gently 1 min until fragrant. Lift into a clean bowl. Leave oil and rendered fat in the wok.",
-      "cue": "Fragrant soft slices, not scorched; oil stays in wok.",
+      "title": "Cook sausage slices, then lift out",
+      "heat": "medium",
+      "seconds": 180,
+      "timer_start": "All blanched sausage slices have entered the oil.",
+      "action": "Add all sausage slices. Fry on MEDIUM-LOW for about 3 min, turning frequently and keeping a gentle sizzle. Cook fully before lifting: centre at least 75 C for 30 sec, checked with a thin-tip thermometer suitable for thin food. If below, fry 1 min more and recheck; follow longer packet cook time if specified. Lift cooked slices into a clean bowl. Keep oil and rendered fat in the wok; avoid burning.",
+      "cue": "Slices fully cooked before lifting out; blanching alone was only pretreatment.",
       "uses": []
     },
     {
@@ -226,8 +230,8 @@
       ]
     }
   ],
-  "seasoning_note": "Trial added salt 0.5 g for the whole dish. Sausage salt remains unknown, so this is not a salt-free or verified low-sodium dish. No soy or chicken powder. Sugar 1 g and light starch coating retained from source concepts; grams are trial choices. Oil 10 ml is added once. Water for boiling is discarded; cooking water total 20 ml.",
-  "recovery_note": "For uncooked sausage, follow a longer labelled cook time if present; core at least 75 C for 30 sec. If below target after trial boil time, simmer 2 min more and recheck before slicing. If greens still hard after 2 min, fry 30 sec more before returning sausage. Do not infer safety from cured-meat colour.",
+  "seasoning_note": "Trial added salt 0.5 g for the whole dish. Sausage salt remains unknown, so this is not a salt-free or verified low-sodium dish. No soy or chicken powder. Sugar 1 g and light starch coating retained from source concepts; grams are trial choices. Oil 10 ml is added once. Blanching/soaking water is discarded; cooking water total 20 ml.",
+  "recovery_note": "The 5-minute off-heat soak is source pretreatment, not proof of cooked sausage. Fully cook thin slices during frying: centre at least 75 C for 30 sec; if below after trial 3 min, fry 1 min more and recheck. Follow longer package cook times. Keep a gentle sizzle to avoid scorching. Greens still hard after 2 min: fry 30 sec more before returning cooked sausage.",
   "safety_source": {
     "title": "Hong Kong CFS: Cooking and reheating, core 75 C for at least 30 seconds",
     "url": "https://www.cfs.gov.hk/sc_chi/trade_zone/safe_kitchen/Cooking_and_reheating.html"
@@ -237,12 +241,13 @@
     "kind": "edited_photo",
     "alt": "Source-based finished-dish reference with ordinary red sausage replaced by dark liver sausage; greens cutting retained from source. Not a trial photograph."
   },
-  "image_note": "1–3, 6: original video crops · 4–5, 7: sausage edits / 示意",
+  "image_note": "1–5, 8: original video crops · 6–7, 9: sausage edits / 示意",
   "visual_layout": "rows",
   "visual_photo_width_mm": 50,
   "visual_page_sizes": [
     3,
-    4
+    3,
+    3
   ],
   "show_prep_note": false,
   "approval": null,
@@ -324,17 +329,66 @@
     },
     {
       "source_keys": [
-        "step:1",
+        "prep:4"
+      ],
+      "title": "CHECK THE CUT GREENS",
+      "timing": "ANGLED STEMS · LEAF PIECES · TIPS",
+      "lines": [
+        "Match these shapes: angled stem sections, shorter broad leaves, and tender leafy tips / flower buds.",
+        "Keep ALL edible pieces in the bowl until step 8. This photo is a shape reference; do not start frying yet."
+      ],
+      "state": "Original video: cut greens just entering the wok.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/25-cut-greens-at-pan-entry.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 380,
+          "width": 720,
+          "height": 720
+        }
+      },
+      "photo_width_mm": 75
+    },
+    {
+      "source_keys": [
+        "step:1"
+      ],
+      "title": "BLANCH & SOAK SAUSAGE",
+      "timing": "BOIL AGAIN → OFF → SOAK 5 MIN",
+      "lines": [
+        "Remove wrapper/string from 1 thawed link; keep edible skin. Boil water 750 ml in the wok. Add the whole sausage.",
+        "When water boils again, turn OFF. Start 5 min now; leave the sausage in the hot water."
+      ],
+      "state": "Use ONE link. Source photo shows two; fry slices fully in step 7.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/source-frames/02-soak-sausage.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 350,
+          "width": 720,
+          "height": 720
+        }
+      },
+      "photo_width_mm": 60
+    },
+    {
+      "source_keys": [
         "step:2"
       ],
-      "title": "COOK, THEN SLICE SAUSAGE",
-      "timing": "GENTLE BOIL 15 MIN → THIN SLICES",
+      "title": "DRAIN & SLICE THINLY",
+      "timing": "DIAGONAL SLICES · ABOUT 2 MM",
       "lines": [
-        "Use 1 thawed finger-size link. Remove wrapper/string; keep edible skin. Boil water 750 ml in a small pot; add sausage.",
-        "When water boils again, cover; gently boil 15 min. Follow a longer pack time. Check centre ≥75°C for 30 sec; if lower, boil 2 min more and recheck.",
-        "Lift out; discard water. Cool 3 min until safe to hold. Use a clean board; curl fingers back. Slice diagonally, about 2 mm thin."
+        "Lift out, drain and discard the water. Cool about 3 min until safe to hold. Dry the emptied wok.",
+        "Curl fingers back; slice the sausage diagonally. Do not taste yet.",
+        "Wash knife, board and hands after handling it. Keep a clean bowl ready for the cooked slices."
       ],
-      "state": "Sausage cooked BEFORE frying. Photo shows the slicing step.",
+      "state": "Thin oval slices; full cooking comes next.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/04-slice-sausage.png",
         "kind": "edited_photo",
@@ -346,20 +400,22 @@
           "width": 1254,
           "height": 1254
         }
-      }
+      },
+      "photo_width_mm": 60
     },
     {
       "source_keys": [
         "step:3",
         "step:4"
       ],
-      "title": "FRY SAUSAGE; LIFT OUT",
-      "timing": "LOW · 1 MIN FROM SLICES IN",
+      "title": "COOK SAUSAGE; LIFT OUT",
+      "timing": "MEDIUM-LOW · ABOUT 3 MIN",
       "lines": [
-        "Warm oil 10 ml on MEDIUM for 30 sec; no smoke. Turn LOW. Add all cooked sausage slices.",
-        "Stir gently 1 min until fragrant. Lift into a bowl; KEEP THE OIL in the wok. Do not fry crisp."
+        "Warm oil 10 ml on MEDIUM for 30 sec; no smoke. Add all sausage slices.",
+        "Fry on MEDIUM-LOW for 3 min from slices going in; turn often. Follow a longer packet cook time.",
+        "Cook through: centre ≥75°C for 30 sec. If below, fry 1 min more and recheck. Lift into a CLEAN bowl; KEEP OIL in the wok."
       ],
-      "state": "Sausage saved; fragrant oil stays in this pan.",
+      "state": "Sausage fully cooked before lifting. Keep a gentle sizzle.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-duck-liver-sausage-choy-sum/images/print/05-fry-sausage.png",
         "kind": "edited_photo",

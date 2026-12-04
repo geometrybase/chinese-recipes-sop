@@ -119,8 +119,10 @@
     "duck-liver sausage, one finger-size link, diagonal thin slices",
     "choy sum seedlings 250 g",
     "less added salt because sausage may be salty",
-    "explain sorting and cutting smaller in detail"
+    "explain sorting and cutting smaller in detail",
+    "Revision: blanch/soak whole duck liver sausage like the video, not the previous 15-minute boil",
+    "Show the shape of the greens after cutting; retain source cutting method"
   ],
-  "remaining_uncertainty": "User confirmed treating unknown product as requiring full cooking. Product-specific label, actual weight, salt and composition remain unknown; trial protocol adds active cooking and core temperature check.",
+  "remaining_uncertainty": "Product brand, size, sodium and ready-to-eat status remain unknown. User instructed treating it as requiring cooking. Source blanch/soak is followed by full cooking of thin slices with a printed doneness check; duration is a household trial parameter.",
   "cutting_review_followup": "cutting-review-detailed.json (second-pass finer sampling supersedes coarse cutting/container description)"
 }
