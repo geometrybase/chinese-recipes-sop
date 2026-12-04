@@ -1,0 +1,38 @@
+[
+  {
+    "key": "tomato-prep",
+    "ref": "01-tomatoes.png",
+    "prompt": "Use case: precise-object-edit. Edit this recipe video frame into ONE square 1:1 food reference photo. Preserve the original white plate with red border motif, natural kitchen light, hand holding the plate and realistic camera angle. Change only the tomato preparation to UNPEELED ripe red tomatoes in irregular chunky Chinese roll-cut pieces about 3 cm, showing intact shiny red skin clearly on exterior faces; amount approximately two medium tomatoes. Keep seeds and pulp. Center the whole pile of tomatoes, leave a narrow plate border. Reframe to fit all food in a square without stretching. Remove the Chinese subtitle and any logos or watermark. No labels, no text, no coriander, no herbs, no eggs, no peeled tomatoes. This is an honestly labeled edited recipe reference, not evidence of cooking.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-91bfa9df-f180-454f-81d9-f79242bd51e9.png",
+    "output_path": "images/print/01-prep.png",
+    "target_version": "0.1.0",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "196209230915c65588799356c7378b2b4cb9784e8c6f645d9779fdbcda8c0e9b"
+  },
+  {
+    "key": "tomato-fry",
+    "ref": "08-fry-tomatoes.png",
+    "prompt": "Use case: precise-object-edit. Edit this video frame into ONE square 1:1 cooking reference. Preserve the SAME black wok, red silicone spatula, camera angle, natural light, cooking stage and tomato contents. Center the softened tomatoes and their released orange-red juices in the square, with enough wok rim visible to show the action; fit ALL the food, do not clip it. Remove ONLY the Chinese subtitle and any logos/text/watermarks. Keep visible tomato skins on the chunks, as this family version uses unpeeled irregular chunky tomatoes; pieces partly soften and break down. Do not add eggs, garnish, bottles, labels, hands or ingredients. Not an overhead redesign. Photorealistic local source-based edit; no text anywhere.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-2f7b287b-b9eb-4f52-9700-c4dc908c1449.png",
+    "output_path": "images/print/03-fry-tomatoes.png",
+    "target_version": "0.1.0",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "26d32751b74ebc161c169cef2af4349b244147f5881b382a8cc89aec8b23ab48"
+  },
+  {
+    "key": "tomato-return",
+    "ref": "10-return-eggs.png",
+    "prompt": "Use case: precise-object-edit. Edit this cooking video frame into ONE square 1:1 reference photo. Preserve same black wok and exact camera angle, yellow cooked egg mass just returned ON TOP of the juicy cooked tomatoes, BEFORE mixing, and kitchen lighting. Center all the tomato-and-egg food in the square; show a narrow border of pan, without cutting any food. Keep skins visibly present on tomato pieces, naturally softened. Remove Chinese subtitle and any text, logo or watermark, locally reconstructing the food beneath. No extra ingredients, no coriander or garnish, no bowl or plate, no text. Do not turn this into the mixed finished dish. Source-based photorealistic edit, not a staged replacement.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a23777-86fc-74e0-9c6b-27f6d1ffe5e8/exec-0641db52-2286-4def-8e6e-caf8ebead63a.png",
+    "output_path": "images/print/04-return-eggs.png",
+    "target_version": "0.1.0",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "745095785341b0e6218921c8cca332f36ca795f17117fbc24aaaacca39bfe9f2"
+  }
+]

@@ -1,0 +1,317 @@
+{
+  "id": "tomato-scrambled-eggs",
+  "weekday": "saturday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "short_name_zh": "西红柿炒鸡蛋",
+  "title_zh": "西红柿炒鸡蛋",
+  "title_en": "Tomato & Scrambled Eggs",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared side dish with rice and other dishes. Use 2 whole tomatoes and 3 eggs as requested; do not scale these counts to 3.5 adult-equivalent portions.",
+  "equipment": "Gas stove; 26–28 cm nonstick frying pan or seasoned wok; spatula; knife and board; egg bowl; clean plate for cooked eggs; scale; ml measure; timer. Pan size and oil type are working requirements, not confirmed inventory.",
+  "heat_guide": "MEDIUM for eggs and tomatoes. LOW while adding final seasoning. HIGH briefly for the final toss; keep flame under the pan and stop before the sauce dries.",
+  "assumptions": [
+    "User requested 2 tomatoes and 3 eggs, tomatoes unpeeled and cut into irregular roll-cut chunks, no coriander. Read the typo 周门午餐 as Saturday lunch from the supplied recipes/06-saturday path; stated this interpretation in the conversation.",
+    "Count 2 whole ripe red tomatoes before coring and 3 whole chicken eggs before cracking. Their gram weights and sizes are unknown; 3 cm tomato chunks are an assistant working size, not a source-video measurement.",
+    "The video uses 3 partly peeled tomatoes and 4 eggs. Preserve its sequence: salt and beat eggs; fry and remove; add oil, tomatoes and salt; soften and press some tomatoes; return eggs; LOW for sugar and oyster sauce; HIGH to toss and reduce; turn off.",
+    "Video salt is added twice only: once to eggs, once to tomatoes. Its later seasoning overlay is a list, not a third salt addition; the 27–28 sec subtitle explicitly says no more salt later. Source spoon sizes are undefined.",
+    "Working seasoning quantities are salt 2 g total (1 g eggs + 1 g tomatoes), sugar 5 g, oyster sauce 5 g, oil 25 ml (15 ml eggs + 10 ml tomatoes). These are untested household trial choices, not gram conversions from the source spoons or user-confirmed seasoning amounts.",
+    "The source says ketchup can be omitted; omit it here. Chicken seasoning powder is not confirmed in household inventory and is not added. No light soy, coriander, cooking wine or added cooking water. Oyster sauce remains from the source and confirmed pantry.",
+    "Working times: beat eggs 30 sec, warm egg oil about 30 sec, cook eggs about 1 min, fry unpeeled tomatoes about 5 min, LOW to add seasoning about 20 sec, final HIGH toss about 1 min. Timers start as written; edited clip durations are not cooking times. Extend only to meet the short visible cooking cues.",
+    "Choose ripe tomatoes so they release juice. Keep the tomato skins on; press only some flesh. If the pan starts sticking before tomatoes soften, lower heat and keep stirring. This version does not depend on added water.",
+    "Cook eggs until set throughout with no liquid egg before transferring; use a clean plate, not the raw-egg bowl. FDA egg guidance was checked on 2026-12-04; see notes.md. Photos and time targets do not prove doneness.",
+    "Cooking oil type, scale resolution, oyster sauce sodium label and allergies are not confirmed. Oyster sauce contains salt in addition to the 2 g measured salt. This is a draft, not a household-tested recipe.",
+    "Original video and full frames are retained. Source-based square image edits are labeled AI-edited; tomatoes in the preparation reference are changed to skin-on chunky pieces. Egg-frying and final-dish references use square viewports of unedited source frames. Images show method, not exact count, weight or trial success."
+  ],
+  "ingredients": [
+    {
+      "id": "tomatoes",
+      "name": "Tomatoes (whole; skin ON)",
+      "quantity": 2,
+      "unit": "pieces",
+      "kind": "fresh",
+      "prep": "Count 2 whole ripe red tomatoes. Wash, remove stem cores, keep ALL skin. Halve; place flat side down and turn each piece between diagonal cuts into irregular chunks about 3 cm. Retain seeds and all juices."
+    },
+    {
+      "id": "eggs",
+      "name": "Eggs (whole, before cracking)",
+      "quantity": 3,
+      "unit": "pieces",
+      "kind": "fresh",
+      "prep": "Crack 3 eggs into a bowl. Beat with the first salt 1 g for 30 sec, until yolks and whites are fully combined."
+    },
+    {
+      "id": "oil",
+      "name": "Oil (15 ml + 10 ml)",
+      "quantity": 25,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "Measure 15 ml for eggs and 10 ml for tomatoes; oil type not confirmed."
+    },
+    {
+      "id": "salt",
+      "name": "Salt TOTAL (1 g + 1 g)",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "Separate into 1 g for eggs and 1 g for tomatoes. No salt in the final toss."
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar",
+      "prep": "For the final seasoning."
+    },
+    {
+      "id": "oyster_sauce",
+      "name": "Oyster sauce",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "oyster_sauce",
+      "prep": "For the final seasoning. Weigh 5 g; this is not a spoon or ml conversion."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 300,
+      "action": "Wash 2 whole tomatoes; remove stem cores, keep all skin and seeds. Halve, place flat side down and turn each piece between diagonal cuts into irregular 3 cm chunks. Save all juices. Measure oil 15 ml + 10 ml, salt 1 g + 1 g, sugar 5 g and oyster sauce 5 g. Set out a clean plate for cooked eggs. No coriander."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Beat eggs with salt",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "All 3 eggs and the first salt 1 g are in the bowl.",
+      "action": "Crack 3 eggs into a bowl. Add salt 1 g and beat for 30 sec until evenly yellow, with no separate streaks of white. Wash hands after handling raw eggs.",
+      "cue": "Eggs fully mixed; remaining salt 1 g kept for tomatoes.",
+      "uses": [
+        {
+          "ingredient_id": "eggs",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "title": "Warm the egg oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Heat switched on under the pan with the oil in it.",
+      "action": "Put oil 15 ml in the pan. Heat on MEDIUM for about 30 sec and swirl. Do not let it smoke.",
+      "cue": "Oil flows easily and coats the pan.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Fry eggs and remove",
+      "heat": "medium",
+      "seconds": 60,
+      "timer_start": "All beaten egg has been poured into the pan.",
+      "action": "Pour in ALL beaten eggs. Push the set edges inward, then turn the egg over. Cook for about 1 min until fully set with no liquid egg. If wet egg remains, keep cooking until set. Lift onto a clean plate; keep for the final step. Do not return cooked eggs to the raw-egg bowl.",
+      "cue": "Set, soft egg pieces with no liquid egg.",
+      "uses": []
+    },
+    {
+      "title": "Fry tomatoes until juicy",
+      "heat": "medium",
+      "seconds": 300,
+      "timer_start": "All tomato chunks, their cutting juices and the remaining salt 1 g are in the pan.",
+      "action": "In the same hot pan add oil 10 ml, ALL tomato chunks and cutting juices, and salt 1 g. Fry on MEDIUM for about 5 min, stirring often. Press some tomato flesh with the spatula to release juice; keep some chunks. If still firm, cook 1 min more and check. If sticking, lower heat and stir.",
+      "cue": "Soft tomato chunks sitting in released tomato juice.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "tomatoes",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "title": "Return eggs and season on low",
+      "heat": "low",
+      "seconds": 20,
+      "timer_start": "All cooked eggs, sugar 5 g and oyster sauce 5 g have been added.",
+      "action": "Turn to LOW. Return all cooked eggs and any juices from the plate. Add sugar 5 g and oyster sauce 5 g. Mix gently for about 20 sec. Add no more salt.",
+      "cue": "Sugar and oyster sauce mixed into the tomato juices.",
+      "uses": [
+        {
+          "ingredient_id": "sugar",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "oyster_sauce",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "title": "Toss, reduce and serve",
+      "heat": "high",
+      "seconds": 60,
+      "timer_start": "Heat is raised to HIGH after seasoning is mixed in.",
+      "action": "Raise to HIGH. Toss for about 1 min; break large egg pieces with the spatula. Stop when the sauce lightly thickens and coats the eggs, while still juicy. If very watery, toss 30 sec more and check; do not cook dry. Turn OFF and transfer to a serving plate.",
+      "cue": "Fully set eggs and tender tomatoes coated in a juicy sauce.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "Added salt is 2 g TOTAL: 1 g in eggs + 1 g in tomatoes; no third addition. Oyster sauce adds its own salt. Sugar 5 g and oyster sauce 5 g go in at LOW before the final toss. No coriander, ketchup, chicken seasoning powder or soy sauce.",
+  "recovery_note": "Eggs still liquid: cook until fully set before removing. Tomatoes still firm at 5 min: cook 1 min more and check; if sticking, lower heat and stir. Final sauce very watery: toss 30 sec more, stopping while juicy. Times and seasoning quantities remain trial parameters.",
+  "image": {
+    "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/source-frames/13-finished-dish.png",
+    "kind": "photo",
+    "alt": "Finished tomato and scrambled egg from the supplied video; source quantities differ, no household cooking trial implied."
+  },
+  "image_note": "Video references · Images 1, 3, 4 AI-edited / 示意",
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 60,
+  "visual_page_sizes": [
+    2,
+    2
+  ],
+  "show_prep_note": false,
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1",
+        "step:1"
+      ],
+      "title": "WASH, CUT & BEAT",
+      "timing": "2 TOMATOES · 3 EGGS",
+      "lines": [
+        "Wash tomatoes; remove stem cores. KEEP SKIN ON.",
+        "Halve; place flat side down. Turn each piece between diagonal cuts: 3 cm chunks. Keep seeds and juices.",
+        "Beat 3 eggs + salt 1 g for 30 sec, until evenly yellow. Wash hands.",
+        "Measure oil 15 + 10 ml; salt 1 g left; sugar 5 g; oyster sauce 5 g."
+      ],
+      "state": "Tomatoes and eggs in separate bowls. NO CORIANDER.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/01-prep.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:2",
+        "step:3"
+      ],
+      "title": "FRY EGGS & TAKE OUT",
+      "timing": "OIL 15 ml · MEDIUM · ABOUT 1 MIN",
+      "lines": [
+        "Warm oil on MEDIUM for 30 sec; no smoke.",
+        "Pour in all eggs; start 1 min. Push set edges inward, then turn over.",
+        "Cook until fully set with NO liquid egg. Lift onto a CLEAN plate; keep for step 4."
+      ],
+      "state": "Soft, set eggs. Do not use the raw-egg bowl.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/source-frames/04-fry-eggs.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 430,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "FRY TOMATOES",
+      "timing": "OIL 10 ml + SALT 1 g · MEDIUM · 5 MIN",
+      "lines": [
+        "Same hot pan: add oil, ALL tomatoes and cutting juices, then salt.",
+        "Start 5 min when all is in. Stir often; press some tomato flesh with the spatula.",
+        "Still firm? Cook 1 min more. If sticking, lower heat and stir."
+      ],
+      "state": "Soft chunks in tomato juice. Keep some chunks.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/03-fry-tomatoes.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:5",
+        "step:6"
+      ],
+      "title": "RETURN, SEASON & FINISH",
+      "timing": "LOW: SEASON · HIGH: ABOUT 1 MIN",
+      "lines": [
+        "LOW: return eggs and plate juices.",
+        "Add sugar 5 g + oyster sauce 5 g; mix 20 sec. NO more salt.",
+        "Raise to HIGH; start 1 min. Toss; break large egg pieces.",
+        "Stop when sauce lightly thickens; keep it juicy. Very watery? Toss 30 sec more.",
+        "Heat OFF. Transfer to a serving plate."
+      ],
+      "state": "Eggs fully set; tomatoes tender; sauce coats the eggs.",
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/04-return-eggs.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ],
+  "final_photo": {
+    "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/source-frames/13-finished-dish.png",
+    "width": 720,
+    "height": 1280,
+    "kind": "photo",
+    "crop": {
+      "x": 0,
+      "y": 300,
+      "width": 720,
+      "height": 720
+    }
+  },
+  "final_state": "Soft eggs, tender tomato chunks and enough sauce to spoon over rice."
+}

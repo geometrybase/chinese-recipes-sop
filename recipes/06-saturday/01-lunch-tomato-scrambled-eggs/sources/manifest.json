@@ -1,0 +1,199 @@
+{
+  "source": "User-provided local video",
+  "original_filename": "01ea22c8be4d99f34f0370019e97e0e9b3_258.mp4",
+  "archived_path": "sources/original-video.mp4",
+  "sha256": "077c64d8e10ac408ab0e60a84a80353dddfce57764f3331ce7548a94408cdc83",
+  "size_bytes": 28901005,
+  "duration_seconds": 54.366667,
+  "width": 720,
+  "height": 1280,
+  "source_url": null,
+  "author": null,
+  "provenance_note": "No public source URL or author supplied or clearly visible; do not infer one from the filename. Original retained without transcoding.",
+  "frames": [
+    {
+      "path": "images/source-frames/01-tomatoes.png",
+      "time_seconds": 6,
+      "width": 720,
+      "height": 1280,
+      "sha256": "d8ec74119f707db129331dde1c6666c1ae3f7fa3d9a242f5ba5a405ad0d30008"
+    },
+    {
+      "path": "images/source-frames/02-raw-eggs.png",
+      "time_seconds": 12,
+      "width": 720,
+      "height": 1280,
+      "sha256": "eda2d3096af74eef1d0350dbf5aef87563193054eb0188a3dc00a45aaab1731c"
+    },
+    {
+      "path": "images/source-frames/03-beat-eggs.png",
+      "time_seconds": 14,
+      "width": 720,
+      "height": 1280,
+      "sha256": "7d7d9cbe256b2d145534e04e1fa806f2a7ef06d362ccb98380bf45eeec17bc0b"
+    },
+    {
+      "path": "images/source-frames/04-fry-eggs.png",
+      "time_seconds": 18.8,
+      "width": 720,
+      "height": 1280,
+      "sha256": "70445c8c42ae0759b4f7debacb4c2e414e33341ab776c92993d006693ea31060"
+    },
+    {
+      "path": "images/source-frames/05-lift-eggs.png",
+      "time_seconds": 21.5,
+      "width": 720,
+      "height": 1280,
+      "sha256": "33d39d8901e25c49291edab1bc6bf09b2021496c8f87801651e2796384b3ed1f"
+    },
+    {
+      "path": "images/source-frames/06-salt-tomatoes.png",
+      "time_seconds": 25,
+      "width": 720,
+      "height": 1280,
+      "sha256": "6a0281f6b2b898b0ddcb6ef7b71d065def2ad30decb462595c98f3bc0b232715"
+    },
+    {
+      "path": "images/source-frames/07-no-more-salt.png",
+      "time_seconds": 28,
+      "width": 720,
+      "height": 1280,
+      "sha256": "74c0753f44d2a7fc5da5b99390950886f8ec8bf8da9fab742d8464b2c6c696f9"
+    },
+    {
+      "path": "images/source-frames/08-fry-tomatoes.png",
+      "time_seconds": 33.2,
+      "width": 720,
+      "height": 1280,
+      "sha256": "5605fa03d004f86b31d8eb525a830865f49416dfa620b616b01cadc8d81cf2fc"
+    },
+    {
+      "path": "images/source-frames/09-optional-ketchup.png",
+      "time_seconds": 35.5,
+      "width": 720,
+      "height": 1280,
+      "sha256": "1e0e2287880e652c0685dc9dc42d6b5855c6f2f26f9b5ea2ea62431a3de1821c"
+    },
+    {
+      "path": "images/source-frames/10-return-eggs.png",
+      "time_seconds": 39.5,
+      "width": 720,
+      "height": 1280,
+      "sha256": "7e58c32d885f209ffe3adb064eeab37f637360404594be523fac1a80793eeb32"
+    },
+    {
+      "path": "images/source-frames/11-seasoning-list.png",
+      "time_seconds": 42,
+      "width": 720,
+      "height": 1280,
+      "sha256": "d372fffbc4edf57984ab4e9fd2d1f9ec8bb924b0f58b7cc6f8a67dce66569fe3"
+    },
+    {
+      "path": "images/source-frames/12-reduce-sauce.png",
+      "time_seconds": 51.5,
+      "width": 720,
+      "height": 1280,
+      "sha256": "7b2da74a7688848f7525dc440d447f21f36f2d83bea53150ef99a624e8806ed3"
+    },
+    {
+      "path": "images/source-frames/13-finished-dish.png",
+      "time_seconds": 0,
+      "width": 720,
+      "height": 1280,
+      "sha256": "0f55f518f94b16c53dd71bb9ed870c4c08937565357cdee9b7841c0665ec7d66"
+    }
+  ],
+  "printed_step_references": [
+    {
+      "step": 1,
+      "source_keys": [
+        "prep:1",
+        "step:1"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/01-prep.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 2,
+      "source_keys": [
+        "step:2",
+        "step:3"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/source-frames/04-fry-eggs.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 430,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "step": 3,
+      "source_keys": [
+        "step:4"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/03-fry-tomatoes.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "step": 4,
+      "source_keys": [
+        "step:5",
+        "step:6"
+      ],
+      "photo": {
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/04-return-eggs.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ],
+  "final_reference": {
+    "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/source-frames/13-finished-dish.png",
+    "width": 720,
+    "height": 1280,
+    "kind": "photo",
+    "crop": {
+      "x": 0,
+      "y": 300,
+      "width": 720,
+      "height": 720
+    }
+  },
+  "image_edit_record": "images/print/generation.json",
+  "source_cooking_review": "sources/source-review.json",
+  "household_adaptation_record": "notes.md",
+  "review_date": "2026-12-04"
+}
