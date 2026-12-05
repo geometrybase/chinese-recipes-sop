@@ -177,6 +177,44 @@
       "sha256": "d74584b66e60376b4a2c929cc99b90405434c167a8bfc3de0b0067f6931c94d6",
       "source": "images/print/04-add-mushrooms.png",
       "original_frame": "images/source-frames/04-add-mushrooms.png"
+    },
+    {
+      "id": "prep-long-stems",
+      "recipe_version": "0.3.0",
+      "source": "images/print/prep-two-mushrooms.png",
+      "prompt": "A targeted photoreal edit of the one supplied square kitchen instruction photo. Make the second kind of mushrooms identifiable by shape: long, slender ivory to light tan stems, each visibly several times the diameter of its small domed brown cap; keep cap attached to entire stem. Ordinary supermarket edible mushrooms. Keep the large brown button mushroom slices as a distinct first ingredient. Preserve camera angle, lighting, action, and ingredients. Square image without text, marks or symbols. Replace only the group of chunky miniature button mushrooms in the center of the cutting board. Lay a loose handful of the small brown-capped, slender long-stem mushrooms with stems separated and clearly visible end to end, natural overlapping fan, with a few individual ones for comparison. Keep regular size whole and sliced mushrooms on the left and savoy cabbage on the right.",
+      "saved_path": "images/print/prep-long-stems.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "9cfa6d582bbf3fd422269fcee2513be816ac533e3e683df027442cf541c833bc"
+    },
+    {
+      "id": "add-long-stems",
+      "recipe_version": "0.3.0",
+      "source": "images/print/add-both-mushrooms.png",
+      "prompt": "A targeted photoreal edit of the one supplied square kitchen instruction photo. Make the second kind of mushrooms identifiable by shape: long, slender ivory to light tan stems, each visibly several times the diameter of its small domed brown cap; keep cap attached to entire stem. Ordinary supermarket edible mushrooms. Keep the large brown button mushroom slices as a distinct first ingredient. Preserve camera angle, lighting, action, and ingredients. Square image without text, marks or symbols. Replace ALL the little squat whole button mushrooms on the tilted plate and in the soup by separated long-stem mushrooms with little brown caps. Show the long stems and brown caps of several whole mushrooms distinctly against the white plate next to the thick slices. Show one entering the broth. Preserve all three whole fried eggs in bubbling broth, angled plate, black pan; this is the mushroom addition before tofu or shrimp.",
+      "saved_path": "images/print/add-long-stems.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "632df4740a1b3a03ef186440baeac87eb4165fba669361effdd4709624a2a63a",
+      "original_frame": "images/source-frames/04-add-mushrooms.png"
+    },
+    {
+      "id": "serve-long-stems",
+      "recipe_version": "0.3.0",
+      "source": "images/print/09-serve.png",
+      "prompt": "A targeted photoreal edit of the one supplied square kitchen instruction photo. Make the second kind of mushrooms identifiable by shape: long, slender ivory to light tan stems, each visibly several times the diameter of its small domed brown cap; keep cap attached to entire stem. Ordinary supermarket edible mushrooms. Keep the large brown button mushroom slices as a distinct first ingredient. Preserve camera angle, lighting, action, and ingredients. Square image without text, marks or symbols. In the white ladle show one or two cooked long slender whole mushrooms with small brown caps alongside a regular brown mushroom slice, tofu and some cabbage. A few of the same thin stems with caps can be visible in the soup. Keep the broth, pink peeled shrimp, whole fried eggs and serving action. Keep it natural and easy to see at small print size.",
+      "saved_path": "images/print/serve-long-stems.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "c0d441c41ad8fc6c8cff07895cd1d884d233e1e5c837784f0f036db7da072aa9",
+      "original_frame": "images/source-frames/09-serve.png"
     }
   ]
 }

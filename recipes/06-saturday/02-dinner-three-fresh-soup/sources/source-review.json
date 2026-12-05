@@ -23,7 +23,8 @@
     {
       "time": "5.8–6.8",
       "action": "Add sliced mushrooms",
-      "printed_card": 7
+      "printed_card": 7,
+      "adaptation": "Both portions go in together: sliced regular brown mushrooms and whole long-stem mushrooms with small brown caps."
     },
     {
       "time": "6.8–7.7",
@@ -67,7 +68,8 @@
     "Detailed individual addition steps",
     "8 ready-peeled raw shrimp, ready to cook",
     "One small box of soft tofu",
-    "Half a pack of brown mushrooms plus half a separate pack of small brown mushrooms"
+    "Half a pack of brown mushrooms plus half a separate pack of small brown mushrooms",
+    "The small mushrooms have long, thin stems and small brown caps."
   ],
   "unknowns": [
     "Package weights and exact small mushroom variety unspecified",
@@ -89,10 +91,10 @@
       3,
       4
     ],
-    "version_each_page": "0.2.0",
+    "version_each_page": "0.3.0",
     "overflow_or_overlap_observed": false,
     "household_trial": false,
     "independent_semantic_review": "The v0.1.0 source review verified addition order and timer logic.",
-    "current_revision_review": "The v0.2.0 PDF was checked for the four revised quantities, two mushroom portions added together, eight ready-peeled shrimp in the prep photo and absence of old seafood cleaning actions. All four A4 pages were visually reviewed."
+    "current_revision_review": "All four A4 pages were visually reviewed. The prep, mushroom addition and serving illustrations show long, thin stems with small brown caps alongside the regular mushroom slices. The printed ingredients list half a pack of each, one small box of tofu and eight ready-peeled raw shrimp."
   }
 }

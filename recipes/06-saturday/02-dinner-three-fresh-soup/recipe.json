@@ -2,7 +2,7 @@
   "id": "three-fresh-soup",
   "weekday": "saturday",
   "meal": "dinner",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "draft",
   "title_zh": "三鲜汤 · 煎蛋虾仁蘑菇豆腐",
   "short_name_zh": "三鲜汤",
@@ -17,13 +17,13 @@
     "Source is a 19.7 sec video titled 三鲜汤 with visible COPYRIGHT@WANG WANG credit, no webpage URL supplied. Complete visual sequence sampled every 0.5 sec and key full-size captions independently reviewed. Audio stream not transcribed; no claims about unverified narration.",
     "Three intact eggs are visible; source oil, water and other ingredient quantities are unmeasured. Source clearly shows flip, then jumps to cut eggs in a different pot; cutting and transfer themselves are not filmed. Source caption says hot water, not specifically boiling; boiling water is the user adaptation.",
     "Video addition sequence is mushrooms, tofu, raw peeled shrimp, cook 5 min; mushroom seasoning granules, white pepper, salt; leafy greens, another 2 min. Source does not define timer starts. Household timing starts after all shrimp/all cabbage are added and soup reboils.",
-    "The household supplies 8 ready-peeled raw shrimp, one small box of soft tofu, half a pack of regular brown mushrooms and half a separate pack of small brown mushrooms. Package weights and exact mushroom species are unspecified. Soup water 1000 ml is a trial amount.",
-    "User one-handful savoy cabbage is quantified provisionally as 80 g prepared leaves after removing thick hard ribs, not a universal handful-to-grams conversion. Broad 3 cm leaf pieces, mushroom slices 4 mm, tofu cubes 1.5 cm are added knife guidance. Tender mushroom stems and edible cabbage leaf blades are kept.",
+    "The household supplies 8 ready-peeled raw shrimp, one small box of soft tofu, half a pack of regular brown mushrooms and half a separate pack of mushrooms with long, thin stems and small brown caps. Package weights and exact mushroom species are unspecified. Soup water 1000 ml is a trial amount.",
+    "User one-handful savoy cabbage is quantified provisionally as 80 g prepared leaves after removing thick hard ribs, not a universal handful-to-grams conversion. Broad 3 cm leaf pieces, regular brown mushroom slices 4 mm, tofu cubes 1.5 cm are added knife guidance. Tender mushroom stems and edible cabbage leaf blades are kept.",
     "Optional seasoning clarification was asked; while awaiting any reply, draft assumes salt 1 g only, no mushroom seasoning granules or white pepper. No cooking-time tasting or extra salt is required. This does not globalize the earlier other-dish pepper exclusion or soup salt confirmation.",
     "Oil 15 ml is user-confirmed for this dish; use a suitable nonstick deep pan from the beginning. Do not transfer or cut eggs; preserve natural intact portions, do not force the joined sheet apart. Less oil and uncut eggs may give lighter broth than the source; cloudiness is not a doneness criterion.",
     "Frying trials: warm oil about 30 sec on medium, first side about 2 min from adding eggs, second about 1 min after turning, state checks override clock. Water reboil duration depends on stove. Source 5 min then 2 min retained, with additional 1 min checks only if needed.",
     "Fully cooked egg yolk and opaque firm shrimp checks remain printed. CFS core 75°C for 30 sec is the probe target; its guidance includes firm egg yolks, shellfish boiling 5 min and soup boiling 1 min when no probe. FDA gives shrimp opaque/pearly/firm and fridge thawing. Image colour and elapsed video runtime do not establish doneness.",
-    "The first three pictures are AI prep illustrations. Cooking pictures are AI adaptations of the corresponding video frames. The mushroom addition shows both household portions together. Later pictures illustrate the individual cooking actions. This is an untested draft."
+    "The first three pictures are AI prep illustrations. Cooking pictures are AI adaptations of the corresponding video frames. Prep, addition and serving illustrations distinguish the sliced brown mushrooms from the long, thin stems with small brown caps. Later pictures illustrate the individual cooking actions. This is an untested draft."
   ],
   "ingredients": [
     {
@@ -52,11 +52,11 @@
     },
     {
       "id": "small_brown_mushrooms",
-      "name": "Small brown mushrooms",
+      "name": "Long-stem brown mushrooms",
       "quantity": 0.5,
       "unit": "packs",
       "kind": "fresh",
-      "prep": "Take half of the small brown mushroom pack. Trim the base if joined and separate. Leave bite-size mushrooms whole."
+      "prep": "Take half a pack. Look for small brown caps on long, thin stems. Trim the tough base if attached. Gently separate the mushrooms, keeping each stem and cap together."
     },
     {
       "id": "tofu",
@@ -104,7 +104,7 @@
   "prep_steps": [
     {
       "seconds": 240,
-      "action": "Take half of each mushroom pack. Rinse briefly, trim the dry stem ends and pat dry. Slice the larger mushrooms 4 mm thick. Separate the small ones if joined at the base. Keep the small ones whole. Wash the savoy cabbage leaves inside the folds and drain. Remove thick, hard ribs. Cut 80 g of trimmed leaves (trial amount) into 3 cm pieces."
+      "action": "Take half a pack of each kind. Rinse and pat dry. Trim the dry ends of the larger brown mushrooms and slice them 4 mm thick. Look for long, thin stems with small brown caps on the other mushrooms. Trim the tough base if attached. Gently pull them apart. Keep each stem and cap together. Wash the savoy cabbage leaves inside the folds and drain. Remove thick, hard ribs. Cut 80 g of trimmed leaves (trial amount) into 3 cm pieces."
     },
     {
       "seconds": 180,
@@ -162,7 +162,7 @@
       "heat": "high",
       "seconds": 30,
       "timer_start": "Slide mushrooms into boiling broth; move directly to tofu.",
-      "action": "Slide the larger mushroom slices and the whole small mushrooms into the boiling egg soup together. Press them gently into the broth with a spatula. Leave the eggs whole. Add the tofu straight away.",
+      "action": "Slide the brown mushroom slices and the long-stem mushrooms into the boiling egg soup together. Press them gently into the broth with a spatula. Leave the eggs whole. Add the tofu straight away.",
       "cue": "Both kinds of mushrooms are in the soup.",
       "uses": [
         {
@@ -244,9 +244,9 @@
   "seasoning_note": "Oil 15 ml total. Trial salt 1 g only; omit mushroom seasoning granules and white pepper pending optional clarification. No cooking wine, soy, extra frying oil, tasting or extra salt step.",
   "recovery_note": "Eggs stuck? Wait 20–30 sec, loosen gently; lower heat if browning fast. No added oil. Foam rising? Lower heat but maintain a controlled boil. Thick cabbage still firm after 2 min? Boil another 1 min and recheck. Underdone egg or shrimp? Continue boiling in 1 min increments until done. No counter thawing; begin with fully thawed shrimp.",
   "image": {
-    "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/09-serve.png",
+    "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/serve-long-stems.png",
     "kind": "edited_photo",
-    "alt": "Source-based AI illustration of soup with whole fried eggs, peeled shrimp, brown mushrooms, tofu and savoy cabbage."
+    "alt": "Whole fried eggs, shrimp, tofu and savoy cabbage in soup. The ladle shows a brown mushroom slice beside long, thin stems with small brown caps. AI-edited video illustration."
   },
   "image_note": "Prep: AI illustration / 示意 · Cooking: source-based AI edits · Untested draft",
   "visual_layout": "rows",
@@ -262,15 +262,15 @@
     {
       "source_key": "prep:1",
       "title": "CUT MUSHROOMS & CABBAGE",
-      "timing": "HALF A PACK OF EACH MUSHROOM",
+      "timing": "SLICE THE LARGE MUSHROOMS · KEEP THE THIN STEMS",
       "lines": [
-        "Take half of each mushroom pack. Rinse briefly, trim the dry stem ends and pat dry.",
-        "Slice the larger mushrooms 4 mm thick. Separate the small ones if joined at the base. Keep the small ones whole.",
+        "Take half a pack of each kind. Rinse and pat dry. Trim the dry ends of the larger brown mushrooms and slice them 4 mm thick.",
+        "Look for long, thin stems with small brown caps on the other mushrooms. Trim the tough base if attached. Gently pull them apart. Keep each stem and cap together.",
         "Wash the savoy cabbage leaves inside the folds and drain. Remove thick, hard ribs. Cut 80 g of trimmed leaves (trial amount) into 3 cm pieces."
       ],
       "state": "Keep the two kinds of mushrooms together and the cabbage separate.",
       "photo": {
-        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/prep-two-mushrooms.png",
+        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/prep-long-stems.png",
         "width": 1254,
         "height": 1254,
         "crop": {
@@ -402,13 +402,13 @@
       "title": "ADD BOTH KINDS OF MUSHROOMS",
       "timing": "HALF A PACK OF EACH",
       "lines": [
-        "Slide the larger mushroom slices and the whole small mushrooms into the boiling egg soup together.",
+        "Slide the brown mushroom slices and the long-stem mushrooms into the boiling egg soup together.",
         "Press them gently into the broth with a spatula. Leave the eggs whole.",
         "Add the tofu straight away."
       ],
       "state": "Both kinds of mushrooms are in the soup.",
       "photo": {
-        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/add-both-mushrooms.png",
+        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/add-long-stems.png",
         "width": 1254,
         "height": 1254,
         "crop": {
@@ -524,7 +524,7 @@
       ],
       "state": "Hot soup ready; no extra oil or seasoning added.",
       "photo": {
-        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/09-serve.png",
+        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/serve-long-stems.png",
         "width": 1254,
         "height": 1254,
         "crop": {
