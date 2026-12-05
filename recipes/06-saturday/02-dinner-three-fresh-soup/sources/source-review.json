@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "source": "sources/original-video.mp4",
+  "source_visual_verified": true,
+  "audio_verified": false,
+  "source_actions": [
+    {
+      "time": "1.8–3.3",
+      "action": "3 intact eggs into oiled pan",
+      "printed_card": 4
+    },
+    {
+      "time": "3.3–4.6",
+      "action": "Flip joined eggs",
+      "printed_card": 5
+    },
+    {
+      "time": "4.6–5.8",
+      "action": "Cut eggs already in different pot; add hot water; transfer/cutting not filmed",
+      "printed_card": 6,
+      "adaptation": "User: whole eggs stay in same pan; add boiling water"
+    },
+    {
+      "time": "5.8–6.8",
+      "action": "Add sliced mushrooms",
+      "printed_card": 7
+    },
+    {
+      "time": "6.8–7.7",
+      "action": "Add tofu cubes",
+      "printed_card": 8
+    },
+    {
+      "time": "7.7–8.6",
+      "action": "Add raw peeled shrimp; shared caption says cook 5 minutes",
+      "printed_card": 9
+    },
+    {
+      "time": "8.7–10.2",
+      "action": "Mushroom seasoning granules, white pepper, salt",
+      "printed_card": 10,
+      "adaptation": "Salt1g only is assistant provisional assumption, not confirmed by current user"
+    },
+    {
+      "time": "10.3–12.3",
+      "action": "Add leafy greens; another 2 minutes",
+      "printed_card": 11,
+      "adaptation": "User savoy cabbage replaces napa-looking source leaves; 80g assistant trial target"
+    },
+    {
+      "time": "12.3–19.7",
+      "action": "Boil until leaves soften; ladle soup",
+      "printed_card": 12
+    }
+  ],
+  "assistant_prep_cards": [
+    1,
+    2,
+    3
+  ],
+  "confirmed_user_changes": [
+    "Saturday dinner",
+    "Oil15ml total",
+    "No removing or cutting fried eggs",
+    "Add boiling water directly in same pan",
+    "One handful savoy cabbage instead of unavailable napa",
+    "Detailed individual addition steps"
+  ],
+  "unknowns": [
+    "Other ingredient weights not supplied",
+    "Source mushroom species not named",
+    "Audio narration not transcribed",
+    "Seasoning optional clarification unanswered when drafted",
+    "Pan availability and scale resolution unconfirmed",
+    "No cooking trial"
+  ],
+  "verification": {
+    "recipe_check": "passed",
+    "ingredient_totals": "passed; 8 ingredients, one measured allocation each",
+    "action_mapping": "3 prep +9 cooking =12 cards, order preserved",
+    "square_images": 12,
+    "pdf_a4_pages": 4,
+    "pdf_pages_visually_reviewed": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "version_each_page": "0.1.0",
+    "overflow_or_overlap_observed": false,
+    "household_trial": false,
+    "independent_semantic_review": "Addition order, user changes and timer logic match. Printed savoy weight explicitly marked trial after review; one handful remains the user wording in provenance."
+  }
+}

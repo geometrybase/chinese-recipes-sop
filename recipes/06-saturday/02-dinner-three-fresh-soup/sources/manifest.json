@@ -1,0 +1,63 @@
+{
+  "original_uploaded_path": "recipes/06-saturday/01e8b2daddbd8b554f03700198faac4295_258.mp4",
+  "archive": "sources/original-video.mp4",
+  "duration_seconds": 19.7,
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "bytes": 9533090,
+  "sha256": "b975a70507deb134c760c7095c9ac7d4e47ca836f7303434e14d44e452aa7214",
+  "source_url": null,
+  "visible_credit": "COPYRIGHT@WANG WANG",
+  "title": "三鲜汤",
+  "frames": [
+    {
+      "path": "images/source-frames/01-add-eggs.png",
+      "timestamp_seconds": 2.5
+    },
+    {
+      "path": "images/source-frames/02-flip-eggs.png",
+      "timestamp_seconds": 4.0
+    },
+    {
+      "path": "images/source-frames/03-add-boiling-water.png",
+      "timestamp_seconds": 5.0
+    },
+    {
+      "path": "images/source-frames/04-add-mushrooms.png",
+      "timestamp_seconds": 6.0
+    },
+    {
+      "path": "images/source-frames/05-add-tofu.png",
+      "timestamp_seconds": 7.0
+    },
+    {
+      "path": "images/source-frames/06-add-shrimp.png",
+      "timestamp_seconds": 8.0
+    },
+    {
+      "path": "images/source-frames/07-add-salt.png",
+      "timestamp_seconds": 10.0
+    },
+    {
+      "path": "images/source-frames/08-add-leaves.png",
+      "timestamp_seconds": 11.0
+    },
+    {
+      "path": "images/source-frames/09-serve.png",
+      "timestamp_seconds": 17.0
+    },
+    {
+      "path": "images/source-frames/source-seasoning.png",
+      "timestamp_seconds": 9.0
+    },
+    {
+      "path": "images/source-frames/source-boiling.png",
+      "timestamp_seconds": 14.0
+    }
+  ],
+  "printed_version": "0.1.0",
+  "review_date": "2026-12-05",
+  "sampling": "Full visual sequence at 0.5-second intervals; key frames archived; independent visual/caption review.",
+  "audio": "Audio exists but was not transcribed; narration not verified."
+}

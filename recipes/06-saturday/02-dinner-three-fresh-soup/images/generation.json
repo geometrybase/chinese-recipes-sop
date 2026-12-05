@@ -1,0 +1,147 @@
+{
+  "tool": "Built-in image_gen",
+  "generated_on": "2026-12-05",
+  "images": [
+    {
+      "id": "prep-vegetables",
+      "prompt": "Use case: photorealistic-natural. Create a square realistic household cooking instruction photo, not a collage. On a clean light kitchen worktop, a cutting board shows washed brown button mushrooms, some whole and some neatly sliced 4 mm thick, next to a small portion of dark green deeply crinkled savoy cabbage leaves cut into broad 3 cm pieces. Show a small trimmed tough rib separately. Keep both foods distinct, centered and clear, natural light, overhead oblique angle. No napa cabbage, no shiitake, no other ingredients, no text, numbers, captions or logos. This will be explicitly labeled an AI preparation illustration.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-f258b73c-980d-4add-910b-6b75892bf89a.png",
+      "saved_path": "images/print/prep-vegetables.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "415c37e5a1ec20c35e8b6b88fa34bf2d1e5a9bff5a5a13e234c4bc6a2de7a7f5"
+    },
+    {
+      "id": "prep-tofu-eggs",
+      "prompt": "Use case: photorealistic-natural. Create a square realistic household cooking preparation photo. A clean cutting board with a small rectangular block of soft but sliceable tofu partly cut into 1.5 cm cubes, and a clean small transparent bowl containing exactly three freshly cracked whole eggs with three distinct intact yellow yolks and clear whites, not beaten. Food centered, bright neutral cream worktop, overhead oblique perspective, no hands or knife needed, no unrelated ingredients, no text, numbers, logos. This is an instructional AI illustration.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-de8e84a3-6414-4d71-aa02-6e0cb202ee6e.png",
+      "saved_path": "images/print/prep-tofu-eggs.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "e67831d1f245c83a3573aee4114fa7aee002f0b4d88a7aa7142d491da25fa06b"
+    },
+    {
+      "id": "prep-shrimp",
+      "prompt": "Use case: photorealistic-natural. Square realistic close instructional cooking photograph of a raw peeled grey shrimp being cleaned on a pale cutting board. One hand steadies the shrimp, the other uses a wooden toothpick to gently lift the thin dark intestinal thread out of an already shallow slit running along the curved outer back. Show the dark thread clearly, anatomically accurate small shrimp, tail shell removed, a few other cleaned grey raw shrimp in a small bowl nearby. Clean light worktop, no cross contamination with vegetables, no extra ingredients, no text or captions, no logos. This will be labeled AI illustration.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-f520c707-1d39-45af-b3a7-0c02d3d3f328.png",
+      "saved_path": "images/print/prep-shrimp.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "8e85b2704b1796168683b4e93ff426be91ccefc4096e04ac7a0969b7d149e22e"
+    },
+    {
+      "id": "03-add-boiling-water",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/02-dinner-three-fresh-soup/images/source-frames/03-add-boiling-water.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied video frame to a clean square 1:1 centered close-up for a cooking recipe. Preserve original camera angle, realistic lighting, cream worktop and the exact depicted ingredient-addition action. Remove ALL text, subtitles, credits, watermarks and measuring numbers. Adapt the vessel to a deep round BLACK nonstick saute pan, which is also used to fry the eggs; full pan opening visible. Replace the source's small cut egg squares with three WHOLE golden fried eggs overlapping lightly in the liquid, with intact rounded whites and golden yolk areas, not chopped, not scrambled. As later ingredients cover them only portions of whole eggs may show. Use only brown button mushroom slices (4 mm) wherever mushrooms appear, no shiitake. No new ingredients beyond those listed for this stage. Keep the jug pouring steaming freshly boiling water over the whole fried eggs directly in this pan. ONLY fried eggs and water at this stage; no mushrooms, tofu, shrimp or greens yet. Leave generous headspace; show water pouring close to the pan surface, not from high above.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-1ee703df-d7c0-4e7d-82c3-0c8e6f90ee33.png",
+      "saved_path": "images/print/03-add-boiling-water.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "4c884cdb3c6897314068bcafef484c54b88ee70bb06b2404b5b747c3ff89f415"
+    },
+    {
+      "id": "04-add-mushrooms",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/02-dinner-three-fresh-soup/images/source-frames/04-add-mushrooms.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied video frame to a clean square 1:1 centered close-up for a cooking recipe. Preserve original camera angle, realistic lighting, cream worktop and the exact depicted ingredient-addition action. Remove ALL text, subtitles, credits, watermarks and measuring numbers. Adapt the vessel to a deep round BLACK nonstick saute pan, which is also used to fry the eggs; full pan opening visible. Replace the source's small cut egg squares with three WHOLE golden fried eggs overlapping lightly in the liquid, with intact rounded whites and golden yolk areas, not chopped, not scrambled. As later ingredients cover them only portions of whole eggs may show. Use only brown button mushroom slices (4 mm) wherever mushrooms appear, no shiitake. No new ingredients beyond those listed for this stage. Keep the plate sliding sliced mushrooms into bubbling egg broth. All mushrooms should be sliced brown button mushrooms. ONLY whole fried eggs, water and mushroom slices at this stage; NO tofu, shrimp or greens yet.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-de4aa91e-1e78-4d85-8aa6-e29f6fa1cef6.png",
+      "saved_path": "images/print/04-add-mushrooms.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "5a251b9d04418710df854c8ebd69add01205db416123858d625cf232e61b78d7"
+    },
+    {
+      "id": "05-add-tofu",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/02-dinner-three-fresh-soup/images/source-frames/05-add-tofu.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied video frame to a clean square 1:1 centered close-up for a cooking recipe. Preserve original camera angle, realistic lighting, cream worktop and the exact depicted ingredient-addition action. Remove ALL text, subtitles, credits, watermarks and measuring numbers. Adapt the vessel to a deep round BLACK nonstick saute pan, which is also used to fry the eggs; full pan opening visible. Replace the source's small cut egg squares with three WHOLE golden fried eggs overlapping lightly in the liquid, with intact rounded whites and golden yolk areas, not chopped, not scrambled. As later ingredients cover them only portions of whole eggs may show. Use only brown button mushroom slices (4 mm) wherever mushrooms appear, no shiitake. No new ingredients beyond those listed for this stage. Keep the clear bowl gently sliding soft ivory tofu cubes into the pan near the liquid surface. Show 1.5 cm tofu cubes, sliced brown button mushrooms and the whole fried eggs in lightly cloudy broth. NO shrimp or greens yet.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-711a212d-1f4a-4a4d-be3a-36b69c187614.png",
+      "saved_path": "images/print/05-add-tofu.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "2528ceba94bc229be1d32dfbf88ecce312e6d1547d9822e0833334ce313d7a62"
+    },
+    {
+      "id": "06-add-shrimp",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/02-dinner-three-fresh-soup/images/source-frames/06-add-shrimp.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied video frame to a clean square 1:1 centered close-up for a cooking recipe. Preserve original camera angle, realistic lighting, cream worktop and the exact depicted ingredient-addition action. Remove ALL text, subtitles, credits, watermarks and measuring numbers. Adapt the vessel to a deep round BLACK nonstick saute pan, which is also used to fry the eggs; full pan opening visible. Replace the source's small cut egg squares with three WHOLE golden fried eggs overlapping lightly in the liquid, with intact rounded whites and golden yolk areas, not chopped, not scrambled. As later ingredients cover them only portions of whole eggs may show. Use only brown button mushroom slices (4 mm) wherever mushrooms appear, no shiitake. No new ingredients beyond those listed for this stage. Keep the plate sliding grey raw peeled DEVEINED shrimp without any tails or shells into the pan. The broth already contains sliced brown button mushrooms, ivory tofu cubes and whole fried eggs. NO greens yet. Grey shrimp show raw addition, not the cooked end result.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-ab2a2315-9b74-4340-b672-4acddce58cc8.png",
+      "saved_path": "images/print/06-add-shrimp.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "887ebbe05ce05a8344c5d7943c7ff5c8611a0a826b240375e7664a9058bb6769"
+    },
+    {
+      "id": "07-add-salt",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/02-dinner-three-fresh-soup/images/source-frames/07-add-salt.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied video frame to a clean square 1:1 centered close-up for a cooking recipe. Preserve original camera angle, realistic lighting, cream worktop and the exact depicted ingredient-addition action. Remove ALL text, subtitles, credits, watermarks and measuring numbers. Adapt the vessel to a deep round BLACK nonstick saute pan, which is also used to fry the eggs; full pan opening visible. Replace the source's small cut egg squares with three WHOLE golden fried eggs overlapping lightly in the liquid, with intact rounded whites and golden yolk areas, not chopped, not scrambled. As later ingredients cover them only portions of whole eggs may show. Use only brown button mushroom slices (4 mm) wherever mushrooms appear, no shiitake. No new ingredients beyond those listed for this stage. Keep the wooden spoon adding a tiny light sprinkling of white salt crystals. Reduce the original heaped spoonful to a very small amount. Soup already contains cooked opaque pink shrimp without tails, brown button mushroom slices, tofu cubes and whole fried eggs. NO greens yet. No spice powder, granules or seasoning flecks.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-ddcd1de9-f13d-4e77-bd11-95a75fca7794.png",
+      "saved_path": "images/print/07-add-salt.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "f0b5c7399eba2eb8e72349086fc67ee6e3155e498a4822a54b2cc7b86d3f289a"
+    },
+    {
+      "id": "08-add-leaves",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/02-dinner-three-fresh-soup/images/source-frames/08-add-leaves.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied video frame to a clean square 1:1 centered close-up for a cooking recipe. Preserve original camera angle, realistic lighting, cream worktop and the exact depicted ingredient-addition action. Remove ALL text, subtitles, credits, watermarks and measuring numbers. Adapt the vessel to a deep round BLACK nonstick saute pan, which is also used to fry the eggs; full pan opening visible. Replace the source's small cut egg squares with three WHOLE golden fried eggs overlapping lightly in the liquid, with intact rounded whites and golden yolk areas, not chopped, not scrambled. As later ingredients cover them only portions of whole eggs may show. Use only brown button mushroom slices (4 mm) wherever mushrooms appear, no shiitake. No new ingredients beyond those listed for this stage. Replace the napa leaves with a SMALL handful of deep-green distinctly wrinkled SAVOY CABBAGE leaves, already cut into broad 3 cm pieces without thick white stalks, just added on top of the bubbling soup. Pan contains cooked pink peeled tailless shrimp, sliced brown button mushrooms, tofu cubes and whole fried eggs. Leaf addition should remain clearly visible.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-2180beb9-9285-4e8b-ac69-3c08929d5626.png",
+      "saved_path": "images/print/08-add-leaves.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "25a1dbb2481ecfcf227ed73def72a22bedda4d2560e4ccaef7f28d472c154b7a"
+    },
+    {
+      "id": "09-serve",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/02-dinner-three-fresh-soup/images/source-frames/09-serve.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied video frame to a clean square 1:1 centered close-up for a cooking recipe. Preserve original camera angle, realistic lighting, cream worktop and the exact depicted ingredient-addition action. Remove ALL text, subtitles, credits, watermarks and measuring numbers. Adapt the vessel to a deep round BLACK nonstick saute pan, which is also used to fry the eggs; full pan opening visible. Replace the source's small cut egg squares with three WHOLE golden fried eggs overlapping lightly in the liquid, with intact rounded whites and golden yolk areas, not chopped, not scrambled. As later ingredients cover them only portions of whole eggs may show. Use only brown button mushroom slices (4 mm) wherever mushrooms appear, no shiitake. No new ingredients beyond those listed for this stage. Keep the original white ladle lifting some finished lightly cloudy soup and tofu/mushroom pieces. Replace napa cabbage with tender green deeply crinkled savoy cabbage pieces. Include cooked opaque pink tailless shrimp, brown button mushroom slices, small tofu cubes and intact golden fried eggs partly submerged in the pan. No cut egg squares or small chopped egg pieces. Preserve serving action.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-b1b7c5c6-8099-49ad-aa61-84a4a9c26b53.png",
+      "saved_path": "images/print/09-serve.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "f29e483f993aa2d067b9c9f0b3fd86186362fcba1c20e5e32aeba9358cb4f897"
+    },
+    {
+      "id": "01-add-eggs",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/02-dinner-three-fresh-soup/images/source-frames/01-add-eggs.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied cooking-video frame into a clean 1:1 square centered close-up. Preserve the original photographic view, cooking action, utensils, lighting and cream worktop. Remove all captions, watermarks, credit lines, platform UI and logos. No text or numbers. Frame the food and full pan opening clearly without stretching. This is an AI-edited recipe illustration. Keep exactly three raw unbroken eggs with three distinct intact yolks, just poured into the pan. Use a deep round black nonstick saute pan with room for later soup. Show only a thin light coating of oil, no large deep pool. Preserve the egg-pouring stage; no other ingredients.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-cdf78bdb-ce71-48fe-9c70-acefaab724dc.png",
+      "saved_path": "images/print/01-add-eggs.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "16d9615330652e689807dec8785553c499215a9509940c5e45e6daa33519dd48"
+    },
+    {
+      "id": "02-flip-eggs",
+      "source": "/home/cjl/projects/chinese-recipes-sop/recipes/06-saturday/02-dinner-three-fresh-soup/images/source-frames/02-flip-eggs.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied cooking-video frame into a clean 1:1 square centered close-up. Preserve the original photographic view, cooking action, utensils, lighting and cream worktop. Remove all captions, watermarks, credit lines, platform UI and logos. No text or numbers. Frame the food and full pan opening clearly without stretching. This is an AI-edited recipe illustration. Keep the single connected sheet of three whole fried eggs just flipped, golden brown surface, intact and NOT cut up; preserve the dark spatula and original action. The pan is a deep round black nonstick saute pan with room for soup; little visible oil. No other ingredients.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-44c403ff-88c3-4e1a-8030-deec139f7c01.png",
+      "saved_path": "images/print/02-flip-eggs.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "85c570d85ef245439e27b3fa8ebf0fe01cb04ce3abb3346c436c0f08c084988b"
+    }
+  ]
+}
