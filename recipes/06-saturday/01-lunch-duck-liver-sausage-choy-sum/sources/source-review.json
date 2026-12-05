@@ -124,6 +124,14 @@
     "Show the shape of the greens after cutting; retain source cutting method",
     "After discussing casing separation and crumbling, user chose to trial the existing method and requested a printed risk note: if slices will not hold, chop the sausage into small pieces and stir-fry them in the dish. This fallback is a user addition, not demonstrated in the source video."
   ],
-  "remaining_uncertainty": "Product brand, size, sodium, casing and ready-to-eat status remain unknown. User instructed treating it as requiring cooking. Source blanch/soak is followed by full cooking of slices or chopped pieces with a printed doneness check; duration is a household trial parameter. Whether this product will hold together when sliced after soaking remains untested; user accepts chopping as the fallback.",
-  "cutting_review_followup": "cutting-review-detailed.json (second-pass finer sampling supersedes coarse cutting/container description)"
+  "remaining_uncertainty": "Product brand, size, sodium, casing and ready-to-eat status remain unknown. User instructs treating it as requiring full cooking. The reported preparation misunderstanding does not validate slicing success or doneness; revised version stays draft.",
+  "cutting_review_followup": "cutting-review-detailed.json (second-pass finer sampling supersedes coarse cutting/container description)",
+  "wording_clarification_2026_12_05": {
+    "version": "0.3.2",
+    "reported_outcome": "User explicitly reported that the helper peeled off the sausage casing and chopped the casing alone. Do not infer whether meat was discarded or whether the whole dish was cooked.",
+    "cause": "Old wording placed skin loosening beside chop instructions, omitted a clear object in the printed fallback, and presented slices OR chopped pieces as equivalent outcomes.",
+    "clarification": "Keep edible casing attached; cut through casing AND meat together; retain all meat and good slices. Only meat crumbling during attempted slicing triggers the fallback. A loose casing does not. Product-labelled inedible casing is still removed.",
+    "unchanged": "Ingredients, amounts, temperatures, times, source photos, and the already accepted conditional chopped-meat fallback.",
+    "verification": "Recipe validator and quantitative/heat/time/photo invariants passed. Actual 3-page A4 PDF visually inspected; v0.3.2 and page numbers agree. Printed casing+meat instructions verified and old ambiguous phrases absent. No household trial of the revision."
+  }
 }

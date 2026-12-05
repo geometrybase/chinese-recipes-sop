@@ -215,7 +215,7 @@
   ],
   "archived_video": "sources/original-video.mp4",
   "recorded_on": "2026-12-04",
-  "printed_version": "0.3.1",
+  "printed_version": "0.3.2",
   "display_images": [
     {
       "card": 1,
@@ -417,5 +417,6 @@
       ],
       "method": "Two actual source-frame square crops, each downscaled proportionally to 360 x 360 and placed side by side. Blank top label strip and 8 px white gap only; no AI, repainting, colour edits or changed food geometry. CUT / AFTER CUTTING labels are native print text overlays."
     }
-  ]
+  ],
+  "wording_review_2026_12_05": "Clarified whole-sausage slicing, edible casing and meat together, and conditional meat-crumbling fallback; source and display images unchanged."
 }
