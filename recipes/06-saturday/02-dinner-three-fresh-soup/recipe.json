@@ -2,28 +2,28 @@
   "id": "three-fresh-soup",
   "weekday": "saturday",
   "meal": "dinner",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
   "title_zh": "三鲜汤 · 煎蛋虾仁蘑菇豆腐",
   "short_name_zh": "三鲜汤",
   "title_en": "Egg, Shrimp, Mushroom & Tofu Soup",
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
-  "serving_note": "One shared soup alongside other dishes. Quantities except user-specified oil and source-counted eggs are assistant trial amounts, not confirmed household measurements.",
-  "equipment": "Gas stove; deep nonstick pan at least 3 litres with enough frying area for 3 eggs and headspace for soup; two wide spatulas, ladle, stable board, sharp knife, toothpick, separate raw-seafood board or cleaned tools, scale resolving 1 g, ml measure, kettle and heatproof jug. Fine-tip food probe if available. Pan/probe availability not confirmed.",
+  "serving_note": "A shared soup for the family. Use the household counts and pack sizes listed. Water, salt and the prepared cabbage weight are trial amounts.",
+  "equipment": "Gas stove; deep nonstick pan at least 3 litres with enough frying area for 3 eggs and headspace for soup; two wide spatulas, ladle, stable board, sharp knife, clean bowl for raw shrimp, scale resolving 1 g, ml measure, kettle and heatproof jug. Fine-tip food probe if available. Pan/probe availability not confirmed.",
   "heat_guide": "MEDIUM for frying; OFF briefly to pour boiling water over eggs safely; HIGH to regain boiling after additions, then MEDIUM or lower as needed for a steady controlled boil. Lid off. No additional oil.",
   "assumptions": [
     "User explicitly assigns Saturday dinner and requests detailed coverage of every ingredient-addition action in the local video. User requires oil 15 ml total, no lifting/cutting fried eggs, boiling water directly in the same pan, and one handful of savoy cabbage instead of napa.",
     "Source is a 19.7 sec video titled 三鲜汤 with visible COPYRIGHT@WANG WANG credit, no webpage URL supplied. Complete visual sequence sampled every 0.5 sec and key full-size captions independently reviewed. Audio stream not transcribed; no claims about unverified narration.",
     "Three intact eggs are visible; source oil, water and other ingredient quantities are unmeasured. Source clearly shows flip, then jumps to cut eggs in a different pot; cutting and transfer themselves are not filmed. Source caption says hot water, not specifically boiling; boiling water is the user adaptation.",
     "Video addition sequence is mushrooms, tofu, raw peeled shrimp, cook 5 min; mushroom seasoning granules, white pepper, salt; leafy greens, another 2 min. Source does not define timer starts. Household timing starts after all shrimp/all cabbage are added and soup reboils.",
-    "Source mushroom caption gives no species. Mixed-looking slices are visible but exact types unverified. Trial selects brown button mushrooms familiar from other household dishes, 150 g trimmed. This is not a confirmed current user species choice. Tofu 200 g drained, raw shrimp 150 g cleaned/drained, water 1000 ml are assistant trial amounts.",
+    "The household supplies 8 ready-peeled raw shrimp, one small box of soft tofu, half a pack of regular brown mushrooms and half a separate pack of small brown mushrooms. Package weights and exact mushroom species are unspecified. Soup water 1000 ml is a trial amount.",
     "User one-handful savoy cabbage is quantified provisionally as 80 g prepared leaves after removing thick hard ribs, not a universal handful-to-grams conversion. Broad 3 cm leaf pieces, mushroom slices 4 mm, tofu cubes 1.5 cm are added knife guidance. Tender mushroom stems and edible cabbage leaf blades are kept.",
     "Optional seasoning clarification was asked; while awaiting any reply, draft assumes salt 1 g only, no mushroom seasoning granules or white pepper. No cooking-time tasting or extra salt is required. This does not globalize the earlier other-dish pepper exclusion or soup salt confirmation.",
     "Oil 15 ml is user-confirmed for this dish; use a suitable nonstick deep pan from the beginning. Do not transfer or cut eggs; preserve natural intact portions, do not force the joined sheet apart. Less oil and uncut eggs may give lighter broth than the source; cloudiness is not a doneness criterion.",
     "Frying trials: warm oil about 30 sec on medium, first side about 2 min from adding eggs, second about 1 min after turning, state checks override clock. Water reboil duration depends on stove. Source 5 min then 2 min retained, with additional 1 min checks only if needed.",
     "Fully cooked egg yolk and opaque firm shrimp checks remain printed. CFS core 75°C for 30 sec is the probe target; its guidance includes firm egg yolks, shellfish boiling 5 min and soup boiling 1 min when no probe. FDA gives shrimp opaque/pearly/firm and fridge thawing. Image colour and elapsed video runtime do not establish doneness.",
-    "Three preparation images are generated illustrations; nine cooking images are source-based AI edits showing less oil, a single deep nonstick pan, uncut eggs, brown button mushrooms and savoy cabbage. They are not trial evidence. Recipe remains an untested draft."
+    "The first three pictures are AI prep illustrations. Cooking pictures are AI adaptations of the corresponding video frames. The mushroom addition shows both household portions together. Later pictures illustrate the individual cooking actions. This is an untested draft."
   ],
   "ingredients": [
     {
@@ -36,27 +36,35 @@
     },
     {
       "id": "shrimp",
-      "name": "Raw peeled shrimp (drained)",
-      "quantity": 150,
-      "unit": "g",
+      "name": "Ready-peeled raw shrimp",
+      "quantity": 8,
+      "unit": "pieces",
       "kind": "fresh",
-      "prep": "Fully thawed; after removing heads, shells, tails and dark intestinal threads; drained weight."
+      "prep": "Count 8 ready-to-cook shrimp. If frozen, thaw covered in the fridge. Drain before adding."
     },
     {
       "id": "mushrooms",
-      "name": "Brown button mushrooms",
-      "quantity": 150,
-      "unit": "g",
+      "name": "Brown mushrooms",
+      "quantity": 0.5,
+      "unit": "packs",
       "kind": "fresh",
-      "prep": "After trimming dirty or dry stem tips. Rinse briefly, dry, slice 4 mm."
+      "prep": "Take half of the regular-size brown mushroom pack. Trim dry ends and slice 4 mm thick."
+    },
+    {
+      "id": "small_brown_mushrooms",
+      "name": "Small brown mushrooms",
+      "quantity": 0.5,
+      "unit": "packs",
+      "kind": "fresh",
+      "prep": "Take half of the small brown mushroom pack. Trim the base if joined and separate. Leave bite-size mushrooms whole."
     },
     {
       "id": "tofu",
-      "name": "Soft tofu (drained)",
-      "quantity": 200,
-      "unit": "g",
+      "name": "Soft tofu (small box)",
+      "quantity": 1,
+      "unit": "packs",
       "kind": "fresh",
-      "prep": "Soft but sliceable tofu, not a crumbling silken dessert; drain package water, weigh, cut 1.5 cm cubes."
+      "prep": "Drain the whole small box. Cut all the tofu into 1.5 cm cubes."
     },
     {
       "id": "savoy",
@@ -96,15 +104,15 @@
   "prep_steps": [
     {
       "seconds": 240,
-      "action": "Mushrooms: trim only dirty or dry stem ends. Keep caps and tender stems. Rinse briefly, dry, then weigh 150 g. Put each mushroom flat side down; curl fingers back. Slice through cap and stem, about 4 mm thick. Savoy cabbage: separate leaves; discard damaged parts. Wash both sides and inside the folds, then drain. Cut out only thick, hard central ribs. For this trial, use 80 g prepared leaves from the reserved portion. Stack 2–3 leaves flat; cut into broad 3 cm pieces. Keep separate from mushrooms."
+      "action": "Take half of each mushroom pack. Rinse briefly, trim the dry stem ends and pat dry. Slice the larger mushrooms 4 mm thick. Separate the small ones if joined at the base. Keep the small ones whole. Wash the savoy cabbage leaves inside the folds and drain. Remove thick, hard ribs. Cut 80 g of trimmed leaves (trial amount) into 3 cm pieces."
     },
     {
       "seconds": 180,
-      "action": "Drain tofu package water; weigh 200 g. Put the block flat on a clean board. Cut 1.5 cm slabs, then strips, then cubes. Lift gently onto a plate. Crack 3 eggs one at a time into a small bowl; check for shell. Transfer to a larger bowl. Keep yolks whole; do not beat. Measure oil 15 ml and salt 1 g separately. Boil fresh water in a kettle; keep it ready for step 6. Use a deep nonstick pan, at least 3 litres."
+      "action": "Drain one small box of tofu. Place the whole block flat and cut it into 1.5 cm slices, then strips, then cubes. Slide the cubes onto a plate. Crack 3 eggs one at a time into a small bowl; check for shell. Transfer to a larger bowl. Keep yolks whole; do not beat. Measure oil 15 ml and salt 1 g separately. Boil fresh water in a kettle; keep it ready for step 6. Use a deep nonstick pan, at least 3 litres."
     },
     {
-      "seconds": 300,
-      "action": "Use raw shrimp, fully thawed. If frozen, thaw covered in the fridge before preparation; no icy centres. Remove any heads, shells and tail shells. On a separate board, lay each shrimp flat and steady it. If a dark thread remains, make a shallow slit along the curved outer back. Lift out the thread with a toothpick; do not cut right through. Rinse briefly with cold water, drain and weigh 150 g. Keep covered in the fridge until step 9. Wash hands and clean the knife, board and sink after raw shrimp. Keep cooked-food utensils separate."
+      "seconds": 60,
+      "action": "If frozen, thaw the shrimp in a covered bowl in the fridge. Count out 8 shrimp and drain off any liquid. Cover and keep in the fridge until step 9. Wash your hands and any utensils that touched the raw shrimp."
     }
   ],
   "steps": [
@@ -150,16 +158,20 @@
       ]
     },
     {
-      "title": "ADD MUSHROOMS FIRST",
+      "title": "ADD BOTH KINDS OF MUSHROOMS",
       "heat": "high",
       "seconds": 30,
       "timer_start": "Slide mushrooms into boiling broth; move directly to tofu.",
-      "action": "Slide all mushroom slices into the boiling egg soup. Gently spread the slices with the spatula and press them into the liquid. Keep the eggs whole. Continue directly to the tofu step; do not start the 5 min timer yet.",
-      "cue": "Mushrooms in the soup; tofu goes in next.",
+      "action": "Slide the larger mushroom slices and the whole small mushrooms into the boiling egg soup together. Press them gently into the broth with a spatula. Leave the eggs whole. Add the tofu straight away.",
+      "cue": "Both kinds of mushrooms are in the soup.",
       "uses": [
         {
           "ingredient_id": "mushrooms",
-          "quantity": 150
+          "quantity": 0.5
+        },
+        {
+          "ingredient_id": "small_brown_mushrooms",
+          "quantity": 0.5
         }
       ]
     },
@@ -173,21 +185,21 @@
       "uses": [
         {
           "ingredient_id": "tofu",
-          "quantity": 200
+          "quantity": 1
         }
       ]
     },
     {
-      "title": "ADD SHRIMP; BOIL 5 MIN",
+      "title": "ADD 8 SHRIMP · BOIL 5 MIN",
       "heat": "medium",
       "seconds": 300,
       "timer_start": "Start 5 min only after all shrimp are in and the whole soup returns to a boil.",
-      "action": "Add all raw shrimp from the fridge. Gently separate them and press them into the soup. Bring the whole pan back to a boil on HIGH. NOW start 5 min. Reduce to MEDIUM for a steady, controlled boil, lid off. Move the soup gently once or twice so it heats evenly. Lower the heat if foam rises near the rim; keep it bubbling. Do not start the 5 min from adding mushrooms or from pouring in the cold shrimp.",
+      "action": "Add all 8 raw shrimp. Gently separate them and press them into the soup. Bring the whole pan back to a boil on HIGH. NOW start 5 min. Reduce to MEDIUM for a steady, controlled boil, lid off. Move the soup gently once or twice so it heats evenly. Lower the heat if foam rises near the rim; keep it bubbling. Do not start the 5 min from adding mushrooms or from pouring in the cold shrimp.",
       "cue": "First 5 min finished; shrimp have turned opaque.",
       "uses": [
         {
           "ingredient_id": "shrimp",
-          "quantity": 150
+          "quantity": 8
         }
       ]
     },
@@ -250,16 +262,15 @@
     {
       "source_key": "prep:1",
       "title": "CUT MUSHROOMS & CABBAGE",
-      "timing": "MUSHROOMS 4 MM · LEAVES 3 CM",
+      "timing": "HALF A PACK OF EACH MUSHROOM",
       "lines": [
-        "Mushrooms: trim only dirty or dry stem ends. Keep caps and tender stems. Rinse briefly, dry, then weigh 150 g.",
-        "Put each mushroom flat side down; curl fingers back. Slice through cap and stem, about 4 mm thick.",
-        "Savoy cabbage: separate leaves; discard damaged parts. Wash both sides and inside the folds, then drain.",
-        "Cut out only thick, hard central ribs. For this trial, use 80 g prepared leaves from the reserved portion. Stack 2–3 leaves flat; cut into broad 3 cm pieces. Keep separate from mushrooms."
+        "Take half of each mushroom pack. Rinse briefly, trim the dry stem ends and pat dry.",
+        "Slice the larger mushrooms 4 mm thick. Separate the small ones if joined at the base. Keep the small ones whole.",
+        "Wash the savoy cabbage leaves inside the folds and drain. Remove thick, hard ribs. Cut 80 g of trimmed leaves (trial amount) into 3 cm pieces."
       ],
-      "state": "Two separate bowls; leaves are clean, with no hard ribs.",
+      "state": "Keep the two kinds of mushrooms together and the cabbage separate.",
       "photo": {
-        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/prep-vegetables.png",
+        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/prep-two-mushrooms.png",
         "width": 1254,
         "height": 1254,
         "crop": {
@@ -274,9 +285,9 @@
     {
       "source_key": "prep:2",
       "title": "CUBE TOFU; PREPARE EGGS",
-      "timing": "TOFU 1.5 CM · 3 WHOLE EGGS",
+      "timing": "1 SMALL BOX OF TOFU · 3 WHOLE EGGS",
       "lines": [
-        "Drain tofu package water; weigh 200 g. Put the block flat on a clean board. Cut 1.5 cm slabs, then strips, then cubes. Lift gently onto a plate.",
+        "Drain one small box of tofu. Place the whole block flat and cut it into 1.5 cm slices, then strips, then cubes. Slide the cubes onto a plate.",
         "Crack 3 eggs one at a time into a small bowl; check for shell. Transfer to a larger bowl. Keep yolks whole; do not beat.",
         "Measure oil 15 ml and salt 1 g separately. Boil fresh water in a kettle; keep it ready for step 6. Use a deep nonstick pan, at least 3 litres."
       ],
@@ -296,18 +307,16 @@
     },
     {
       "source_key": "prep:3",
-      "title": "CLEAN THE SHRIMP",
-      "timing": "150 G AFTER CLEANING & DRAINING",
+      "title": "COUNT OUT 8 SHRIMP",
+      "timing": "8 READY-PEELED RAW SHRIMP",
       "lines": [
-        "Use raw shrimp, fully thawed. If frozen, thaw covered in the fridge before preparation; no icy centres.",
-        "Remove any heads, shells and tail shells. On a separate board, lay each shrimp flat and steady it.",
-        "If a dark thread remains, make a shallow slit along the curved outer back. Lift out the thread with a toothpick; do not cut right through.",
-        "Rinse briefly with cold water, drain and weigh 150 g. Keep covered in the fridge until step 9.",
-        "Wash hands and clean the knife, board and sink after raw shrimp. Keep cooked-food utensils separate."
+        "If frozen, thaw the shrimp in a covered bowl in the fridge.",
+        "Count out 8 shrimp and drain off any liquid. Cover and keep in the fridge until step 9.",
+        "Wash your hands and any utensils that touched the raw shrimp."
       ],
-      "state": "No shell, tail shell or dark thread remains.",
+      "state": "All 8 are thawed and ready to add.",
       "photo": {
-        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/prep-shrimp.png",
+        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/ready-shrimp.png",
         "width": 1254,
         "height": 1254,
         "crop": {
@@ -390,16 +399,16 @@
     },
     {
       "source_key": "step:4",
-      "title": "ADD MUSHROOMS FIRST",
-      "timing": "ALL SLICED MUSHROOMS · 150 G",
+      "title": "ADD BOTH KINDS OF MUSHROOMS",
+      "timing": "HALF A PACK OF EACH",
       "lines": [
-        "Slide all mushroom slices into the boiling egg soup.",
-        "Gently spread the slices with the spatula and press them into the liquid. Keep the eggs whole.",
-        "Continue directly to the tofu step; do not start the 5 min timer yet."
+        "Slide the larger mushroom slices and the whole small mushrooms into the boiling egg soup together.",
+        "Press them gently into the broth with a spatula. Leave the eggs whole.",
+        "Add the tofu straight away."
       ],
-      "state": "Mushrooms in the soup; tofu goes in next.",
+      "state": "Both kinds of mushrooms are in the soup.",
       "photo": {
-        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/04-add-mushrooms.png",
+        "path": "recipes/06-saturday/02-dinner-three-fresh-soup/images/print/add-both-mushrooms.png",
         "width": 1254,
         "height": 1254,
         "crop": {
@@ -414,7 +423,7 @@
     {
       "source_key": "step:5",
       "title": "ADD THE TOFU NEXT",
-      "timing": "ALL TOFU CUBES · 200 G",
+      "timing": "ALL THE CUBES FROM 1 SMALL BOX",
       "lines": [
         "Bring the plate close to the soup and gently slide in all tofu cubes.",
         "Push gently from the side to spread the cubes. Do not stir hard or mash them.",
@@ -436,10 +445,10 @@
     },
     {
       "source_key": "step:6",
-      "title": "ADD SHRIMP; BOIL 5 MIN",
-      "timing": "SHRIMP 150 G · 5 MIN FROM REBOILING",
+      "title": "ADD 8 SHRIMP · BOIL 5 MIN",
+      "timing": "START WHEN THE SOUP BOILS AGAIN",
       "lines": [
-        "Add all raw shrimp from the fridge. Gently separate them and press them into the soup.",
+        "Add all 8 raw shrimp. Gently separate them and press them into the soup.",
         "Bring the whole pan back to a boil on HIGH. NOW start 5 min. Reduce to MEDIUM for a steady, controlled boil, lid off.",
         "Move the soup gently once or twice so it heats evenly. Lower the heat if foam rises near the rim; keep it bubbling.",
         "Do not start the 5 min from adding mushrooms or from pouring in the cold shrimp."

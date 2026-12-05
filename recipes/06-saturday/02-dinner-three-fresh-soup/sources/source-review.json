@@ -64,10 +64,13 @@
     "No removing or cutting fried eggs",
     "Add boiling water directly in same pan",
     "One handful savoy cabbage instead of unavailable napa",
-    "Detailed individual addition steps"
+    "Detailed individual addition steps",
+    "8 ready-peeled raw shrimp, ready to cook",
+    "One small box of soft tofu",
+    "Half a pack of brown mushrooms plus half a separate pack of small brown mushrooms"
   ],
   "unknowns": [
-    "Other ingredient weights not supplied",
+    "Package weights and exact small mushroom variety unspecified",
     "Source mushroom species not named",
     "Audio narration not transcribed",
     "Seasoning optional clarification unanswered when drafted",
@@ -76,7 +79,7 @@
   ],
   "verification": {
     "recipe_check": "passed",
-    "ingredient_totals": "passed; 8 ingredients, one measured allocation each",
+    "ingredient_totals": "passed; 9 ingredients, one measured allocation each",
     "action_mapping": "3 prep +9 cooking =12 cards, order preserved",
     "square_images": 12,
     "pdf_a4_pages": 4,
@@ -86,9 +89,10 @@
       3,
       4
     ],
-    "version_each_page": "0.1.0",
+    "version_each_page": "0.2.0",
     "overflow_or_overlap_observed": false,
     "household_trial": false,
-    "independent_semantic_review": "Addition order, user changes and timer logic match. Printed savoy weight explicitly marked trial after review; one handful remains the user wording in provenance."
+    "independent_semantic_review": "The v0.1.0 source review verified addition order and timer logic.",
+    "current_revision_review": "The v0.2.0 PDF was checked for the four revised quantities, two mushroom portions added together, eight ready-peeled shrimp in the prep photo and absence of old seafood cleaning actions. All four A4 pages were visually reviewed."
   }
 }

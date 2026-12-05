@@ -142,6 +142,41 @@
         1254
       ],
       "sha256": "85c570d85ef245439e27b3fa8ebf0fe01cb04ce3abb3346c436c0f08c084988b"
+    },
+    {
+      "id": "prep-two-mushrooms",
+      "recipe_version": "0.2.0",
+      "prompt": "Square 1:1 realistic kitchen prep instructional photograph, overhead, natural light on a light neutral worktop. An uncluttered cutting board with clearly separated groups: on the left a few regular brown button mushrooms including several flat even slices about 4 mm thick; next to them a small distinct group of much smaller brown-capped whole bite-size mushrooms with short trimmed stems; on the right washed deeply crinkled green savoy cabbage leaves freshly cut in broad pieces, a 3 cm piece visible. A believable ordinary home cook has finished prepping. All three foods easy to distinguish. Food fills the frame with a narrow clean margin. No labels, text, watermark, packaging, people or other food.",
+      "saved_path": "images/print/prep-two-mushrooms.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "a0804bb6c821e5ef7b2812562ea1d40c7e3a3b6dbe2a79d752370d4ce036e01f"
+    },
+    {
+      "id": "ready-shrimp",
+      "recipe_version": "0.2.0",
+      "prompt": "Square 1:1 photorealistic home recipe teaching photo, overhead, a wide shallow ivory plate on a clean light worktop. Exactly eight separate, easily countable raw peeled, fully cleaned, shell-free, tail-off shrimp. Arrange precisely in two neat rows, four whole shrimp in the top row and four whole shrimp in the bottom row; leave gaps and margin around the plate. Each is a single translucent grey C-shaped shrimp with natural slight individual variation. No hands, no tools, no toothpicks, no shell, no dark intestinal threads, no text, garnishes or decoration. Warm natural light. The sole action is counting a ready-to-cook portion.",
+      "saved_path": "images/print/ready-shrimp.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "d34885be8d031a61946cb563c1ae8c8e8ce1a88c44f68ab55ea4f3c1c6e33134"
+    },
+    {
+      "id": "add-both-mushrooms",
+      "recipe_version": "0.2.0",
+      "prompt": "Local edit of a cooking instruction photograph. Preserve the entire source square composition, three intact fried eggs in clear boiling broth, same pan, light, camera angle and white plate pouring mushrooms. On the plate replace about half the sliced brown mushrooms with a clearly distinguishable group of whole, small, bite-sized brown mushrooms with brown rounded caps and short trimmed stems, visible especially on upper right of plate. Show a few whole small brown mushrooms just falling in or already afloat, alongside the larger regular mushroom slices. The two distinct sizes and shapes are the teaching point. No tofu, shrimp, greens, package, words, watermarks or decorations. Single realistic photograph.",
+      "saved_path": "images/print/add-both-mushrooms.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "d74584b66e60376b4a2c929cc99b90405434c167a8bfc3de0b0067f6931c94d6",
+      "source": "images/print/04-add-mushrooms.png",
+      "original_frame": "images/source-frames/04-add-mushrooms.png"
     }
   ]
 }
