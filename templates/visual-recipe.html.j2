@@ -15,6 +15,8 @@ header { border-top:3px solid #2f523c; padding:5px 0 8px; }
 h1 { margin:5px 0 4px; font-size:25pt; line-height:1.1; }
 .chinese { font-size:15pt; margin:0 0 4px; }
 .serves { margin:0; font-size:12pt; }
+.time-note { margin:4px 0 0; font-size:12pt; white-space:pre-line; }
+.time-note::first-line { font-weight:bold; }
 .continuation h1 { font-size:19pt; margin-bottom:2px; }
 .ingredients { margin:1mm 0 5mm; }
 .ingredients h2 { font-size:19pt; margin:0 0 6px; }
@@ -109,7 +111,10 @@ footer { margin-top:auto; padding-top:7px; font-size:9pt; line-height:1.2; displ
 <header{% if not loop.first %} class="continuation"{% endif %}>
 <div class="meta"><span>{{ recipe.weekday|upper }}{% if recipe.meal is defined %} · {{ recipe.meal|upper }}{% endif %} · {{ recipe.status|upper }}</span><span>v{{ recipe.version }} · {{ loop.index }} / {{ pages|length }}</span></div>
 <h1>{{ recipe.title_en }}</h1>
-{% if loop.first %}<p class="chinese">{{ recipe.title_zh }}</p><p class="serves">{{ recipe.serving_label|default(recipe.servings ~ ' servings') }} · One shared dish</p>{% endif %}
+{% if loop.first %}
+<p class="chinese">{{ recipe.title_zh }}</p><p class="serves">{{ recipe.serving_label|default(recipe.servings ~ ' servings') }} · One shared dish</p>
+{% if recipe.visual_time_note is defined %}<p class="time-note">{{ recipe.visual_time_note }}</p>{% endif %}
+{% endif %}
 </header>
 {% if loop.first %}
 <section class="ingredients">

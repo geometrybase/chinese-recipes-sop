@@ -56,7 +56,7 @@
       "timestamp_seconds": 14.0
     }
   ],
-  "printed_version": "0.3.0",
+  "printed_version": "0.3.1",
   "review_date": "2026-12-05",
   "sampling": "Full visual sequence at 0.5-second intervals; key frames archived; independent visual/caption review.",
   "audio": "Audio exists but was not transcribed; narration not verified."

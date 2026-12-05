@@ -91,10 +91,10 @@
       3,
       4
     ],
-    "version_each_page": "0.3.0",
+    "version_each_page": "0.3.1",
     "overflow_or_overlap_observed": false,
     "household_trial": false,
     "independent_semantic_review": "The v0.1.0 source review verified addition order and timer logic.",
-    "current_revision_review": "All four A4 pages were visually reviewed. The prep, mushroom addition and serving illustrations show long, thin stems with small brown caps alongside the regular mushroom slices. The printed ingredients list half a pack of each, one small box of tofu and eight ready-peeled raw shrimp."
+    "current_revision_review": "All four A4 pages were visually reviewed. Page 1 shows about 30 min from prep to serving (10 min prep and 20 min cooking), with fridge thawing the night before if using frozen shrimp. Original ingredient portions and cooking timers were verified."
   }
 }

@@ -13,6 +13,9 @@
     ],
     "visual_page_sizes": [
       "visual_cards"
+    ],
+    "visual_time_note": [
+      "visual_cards"
     ]
   },
   "required": [
@@ -85,6 +88,9 @@
       "$ref": "#/$defs/text"
     },
     "serving_note": {
+      "$ref": "#/$defs/text"
+    },
+    "visual_time_note": {
       "$ref": "#/$defs/text"
     },
     "equipment": {
