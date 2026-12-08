@@ -2,7 +2,7 @@
   "id": "clear-braised-beef-shank",
   "weekday": "wednesday",
   "meal": "lunch",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "status": "draft",
   "short_name_zh": "清水卤牛腱子",
   "title_zh": "清水卤牛腱子",
@@ -19,7 +19,7 @@
     "The household specified a stainless steel pot for blanching, then boiling the braising water in a kettle. Transfer the beef directly without rinsing. Use 1 whole star anise and 3 g salt for the batch. Water and other spice amounts are trial quantities.",
     "The user specified a short covered rest and a tight separate wrap while the shanks are warm enough to handle. The freezer shank goes into a lidded glass container. Start slicing the lunch shank around 12:00 noon, using the knife and board reserved for cooked food.",
     "The household photo shows Meat and 25 min on its pressure cooker. This documents the setting used for the recipe. The household has not yet confirmed the texture after chilling.",
-    "The household requested a dip. The soy, cooled drinking water, aged vinegar and minced garlic amounts are a trial blend for one small bowl at lunch."
+    "For the lunch dip, the household specified 15 ml aged vinegar and 2 garlic cloves, finely chopped."
   ],
   "ingredients": [
     {
@@ -91,33 +91,18 @@
       "kind": "water"
     },
     {
-      "id": "dip_soy",
-      "name": "Light soy sauce for dip",
-      "quantity": 10,
-      "unit": "ml",
-      "kind": "pantry",
-      "pantry_id": "light_soy_sauce"
-    },
-    {
-      "id": "dip_water",
-      "name": "Cool drinking water for dip",
-      "quantity": 10,
-      "unit": "ml",
-      "kind": "water"
-    },
-    {
       "id": "dip_vinegar",
       "name": "Aged vinegar for dip",
-      "quantity": 5,
+      "quantity": 15,
       "unit": "ml",
       "kind": "pantry",
       "pantry_id": "aged_vinegar"
     },
     {
       "id": "dip_garlic",
-      "name": "Minced garlic for dip",
+      "name": "Garlic for dip",
       "quantity": 2,
-      "unit": "g",
+      "unit": "pieces",
       "kind": "pantry",
       "pantry_id": "garlic"
     }
@@ -227,20 +212,12 @@
       "phase": "cook",
       "seconds": 180,
       "timer_start": "Start slicing around 12:00 noon.",
-      "action": "Take the lunch shank from the fridge and unwrap it. Use the clean knife and cutting board kept only for cooked food. Slice across the grain, 2–3 mm thick. Overlap the slices on a serving plate. In a small bowl, stir 10 ml light soy sauce, 10 ml cool drinking water, 5 ml aged vinegar and 2 g minced garlic. Serve the dip beside the plate.",
+      "action": "Use the clean knife and cutting board for cooked food. Do not use the raw-meat knife or board. Take the lunch shank from the fridge and unwrap it. Slice across the grain, 2–3 mm thick. Overlap the slices on a plate. Finely chop 2 garlic cloves and mix them with 15 ml aged vinegar in a small bowl. Serve the dip beside the beef.",
       "cue": "Thin, intact slices with the dip in a separate bowl.",
       "uses": [
         {
-          "ingredient_id": "dip_soy",
-          "quantity": 10
-        },
-        {
-          "ingredient_id": "dip_water",
-          "quantity": 10
-        },
-        {
           "ingredient_id": "dip_vinegar",
-          "quantity": 5
+          "quantity": 15
         },
         {
           "ingredient_id": "dip_garlic",
@@ -249,7 +226,7 @@
       ]
     }
   ],
-  "seasoning_note": "All 3 g added salt go into the braising liquid. Light soy sauce in the separate dip also contains salt.",
+  "seasoning_note": "All 3 g of added salt go into the braising liquid. The lunch dip uses 15 ml aged vinegar and 2 minced garlic cloves.",
   "recovery_note": "If the shank rolls while slicing, rest a flat side on the cooked-food cutting board.",
   "safety_source": {
     "title": "FoodSafety.gov · 4 Steps to Food Safety",
@@ -260,7 +237,7 @@
     "kind": "ai_illustration",
     "alt": "Thin slices of cooked beef shank overlap on a white serving plate, with a small bowl of garlic and vinegar dip beside it."
   },
-  "image_note": "Cooking photos from 有神采的西兰花 (REDnote). Step 4 is a household photo. Step 7: AI illustration / 示意.",
+  "image_note": "Cooking photos from 有神采的西兰花 (REDnote). Step 4 is a household photo. Cover and step 7 are AI illustrations / 示意.",
   "visual_layout": "rows",
   "visual_photo_width_mm": 48,
   "visual_page_sizes": [
@@ -408,15 +385,14 @@
     {
       "source_key": "step:6",
       "title": "Slice and plate the beef",
-      "timing": "Around 12:00 noon · slice 2–3 mm thick",
+      "timing": "Around 12:00 noon · slice 2–3 mm thick\nDo not use the raw-meat knife or board.",
       "lines": [
-        "Use the clean knife and cutting board kept only for cooked food.",
-        "Take the beef from the fridge and unwrap. Slice across the grain. Overlap the slices on a plate.",
-        "Mix 10 ml light soy sauce, 10 ml drinking water, 5 ml aged vinegar and 2 g minced garlic in a small bowl."
+        "Take the beef from the fridge and unwrap. Use the clean knife and board for cooked food. Slice across the grain and overlap the slices on a plate.",
+        "Finely chop 2 garlic cloves. Mix with 15 ml aged vinegar in a small bowl."
       ],
       "state": "Serve with the dip on the side. (AI illustration / 示意)",
       "photo": {
-        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/noon-plated-beef-and-dip.png",
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/noon-slicing-and-dip.png",
         "width": 1448,
         "height": 1086,
         "crop": {
@@ -429,5 +405,18 @@
       },
       "photo_width_mm": 72
     }
-  ]
+  ],
+  "reference_photo": {
+    "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/noon-plated-beef-and-dip.png",
+    "width": 1448,
+    "height": 1086,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 1448,
+      "height": 1086
+    },
+    "kind": "ai_illustration"
+  },
+  "reference_photo_position": "header"
 }

@@ -4,6 +4,10 @@
   "type": "object",
   "additionalProperties": false,
   "dependentRequired": {
+    "reference_photo_position": [
+      "reference_photo",
+      "visual_cards"
+    ],
     "final_photo": [
       "visual_cards",
       "final_state"
@@ -148,6 +152,9 @@
     },
     "reference_photo": {
       "$ref": "#/$defs/photo"
+    },
+    "reference_photo_position": {
+      "enum": ["ingredients", "header"]
     },
     "final_photo": {
       "$ref": "#/$defs/photo"
@@ -588,7 +595,7 @@
                     "const": "pantry"
                   },
                   "pantry_id": {
-                    "const": "star_anise"
+                    "enum": ["star_anise", "garlic"]
                   }
                 }
               }

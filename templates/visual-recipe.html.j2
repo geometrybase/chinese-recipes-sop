@@ -66,6 +66,9 @@ h1 { margin:5px 0 4px; font-size:25pt; line-height:1.1; }
 .text-layout .ingredient { font-size:12.5pt; padding:4px 0; }
 .reference { margin:0; }
 .reference figcaption { margin-top:4px; font-size:10pt; color:#596257; }
+.with-header-photo { display:flow-root; }
+.header-photo { float:right; width:62mm; max-width:38%; margin:2mm 0 0 5mm; }
+.header-photo .photo { width:100%; margin:0; }
 .text-layout .cards { grid-template-columns:1fr; gap:3mm; }
 .text-layout .card { padding:2mm 4mm; border-left:3px solid #a5b99c; background:#f4f6ef; }
 .text-layout .card h2 { font-size:18pt; margin-bottom:4px; }
@@ -106,10 +109,17 @@ footer { margin-top:auto; padding-top:7px; font-size:9pt; line-height:1.2; displ
 </div>
 {% endmacro %}
 {% set numbering=namespace(step=0) %}
+{% set photo_in_header = recipe.reference_photo_position|default('ingredients') == 'header' %}
 {% for page in pages %}
 <section class="sheet{% if not loop.first %} compact{% endif %}{% if loop.last and final_photo %} has-final{% endif %}{% if recipe.visual_layout|default('grid') == 'overview' %} overview-layout{% elif recipe.visual_cards|selectattr('photo', 'defined')|list|length == 0 %} text-layout{% elif recipe.visual_layout|default('grid') == 'rows' %} row-layout{% elif pages|length == 1 and page|length == 3 %} three-step{% endif %}">
-<header{% if not loop.first %} class="continuation"{% endif %}>
+<header{% if not loop.first %} class="continuation"{% elif photo_in_header %} class="with-header-photo"{% endif %}>
 <div class="meta"><span>{{ recipe.weekday|upper }}{% if recipe.meal is defined %} · {{ recipe.meal|upper }}{% endif %} · {{ recipe.status|upper }}</span><span>v{{ recipe.version }} · {{ loop.index }} / {{ pages|length }}</span></div>
+{% if loop.first and photo_in_header %}
+<figure class="reference header-photo">
+{{ step_photo(reference_photo, reference_photo.asset_id, 'Finished dish') }}
+<figcaption>Finished dish · {% if reference_photo.kind == 'ai_illustration' %}AI illustration / 示意{% elif reference_photo.kind == 'edited_photo' %}AI-edited / 示意{% else %}Source photo{% endif %}</figcaption>
+</figure>
+{% endif %}
 <h1>{{ recipe.title_en }}</h1>
 {% if loop.first %}
 <p class="chinese">{{ recipe.title_zh }}</p><p class="serves">{{ recipe.serving_label|default(recipe.servings ~ ' servings') }}{% if recipe.meal|default('') != 'breakfast' %} · One shared dish{% endif %}</p>
@@ -124,7 +134,7 @@ footer { margin-top:auto; padding-top:7px; font-size:9pt; line-height:1.2; displ
 <div class="ingredient"><span>{{ ingredient.print_label|default(ingredient.name) }}{% if ingredient.optional|default(false) %} <small>(optional)</small>{% endif %}</span><span class="quantity">{{ ingredient|ingredient_amount }}</span></div>
 {% endfor %}
 </div>
-{% if reference_photo %}{% set crop=reference_photo.crop %}
+{% if reference_photo and not photo_in_header %}{% set crop=reference_photo.crop %}
 <figure class="reference"><div class="photo">
 <svg xmlns="http://www.w3.org/2000/svg" width="{{ crop.width }}" height="{{ crop.height }}" viewBox="{{ crop.x }} {{ crop.y }} {{ crop.width }} {{ crop.height }}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Finished dish reference">
 <use href="#{{ reference_photo.asset_id }}"/>

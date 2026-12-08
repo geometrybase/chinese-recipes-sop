@@ -99,8 +99,10 @@ def duration(seconds):
 
 def ingredient_amount(item):
     quantity, unit = item["quantity"], item["unit"]
+    if unit == "pieces" and item.get("pantry_id") == "garlic":
+        unit = "cloves"
     if quantity == 1:
-        unit = {"pieces": "piece", "packs": "pack", "halves": "half"}.get(unit, unit)
+        unit = {"pieces": "piece", "packs": "pack", "halves": "half", "cloves": "clove"}.get(unit, unit)
     return f"{quantity:g} {unit}"
 
 
