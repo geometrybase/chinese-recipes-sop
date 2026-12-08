@@ -2,7 +2,7 @@
   "id": "clear-braised-beef-shank",
   "weekday": "wednesday",
   "meal": "lunch",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "draft",
   "short_name_zh": "清水卤牛腱子",
   "title_zh": "清水卤牛腱子",
@@ -11,12 +11,12 @@
   "serving_label": "3 adults + 1 child at lunch · freeze the other half",
   "serving_note": "Two raw shanks, 3 lb in total. Divide the cooked batch equally between Wednesday lunch and a second meal within one week. Cooked yield has not been weighed.",
   "visual_time_note": "For a noon lunch, start around 7:00 am. Aim to refrigerate by 9:00 am.\nAllow 1½–2 hours to cook and portion the beef, then 3–4 hours to chill.",
-  "equipment": "Electric pressure rice cooker with a 30-minute Meat setting, blanching pot, clean tongs and skewer, clean knife and board, two shallow food containers and a freezer bag.",
+  "equipment": "Electric pressure rice cooker with a 30-minute Meat setting, kettle, blanching pot, clean tongs and skewer, clean knife and board, two shallow food containers and a freezer bag.",
   "heat_guide": "Bring the cold blanching water to a boil over medium heat. Use the Meat program for pressure cooking. Let the pressure drop naturally and open only when the lid unlocks.",
   "assumptions": [
     "The user specified two shanks weighing 3 lb together, the 30-minute Meat program, Wednesday morning cooking, half for lunch and the other half frozen for use within one week. The user specified unpacking the thawed meat straight into cold water, skipping the soak and cooking wine, and bringing it to a boil over medium heat.",
     "3 lb is about 1361 g; this is a unit conversion, not a household scale reading. The example timetable assumes thawed meat, a single batch in a suitably sized cooker and a noon lunch. Cooker warm-up and release times vary by model and load.",
-    "The post used 1500 g beef and 10 g optional salt. This draft uses 9 g salt and the household’s known star anise, bay and Sichuan peppercorns, with ginger and spring onion. Spring onion is a fresh ingredient for this dish. Quantities of water, aromatics and the smaller-batch spice blend are trial choices.",
+    "The household specified boiling the braising water in a kettle ahead of time, lifting the beef directly from the boiling pot into the pressure cooker, and using 3 g salt for the whole batch. The water and spice quantities are trial amounts.",
     "The 3–4 hour chill is a slicing target for smaller pieces, subject to thickness, starting temperature and fridge performance. The original recipe chilled overnight. Chill promptly and use actual firmness for slicing."
   ],
   "ingredients": [
@@ -69,7 +69,7 @@
     {
       "id": "salt",
       "name": "Salt",
-      "quantity": 9,
+      "quantity": 3,
       "unit": "g",
       "kind": "pantry",
       "pantry_id": "salt"
@@ -92,18 +92,18 @@
   "prep_steps": [
     {
       "seconds": 180,
-      "action": "Unpack both thawed shanks and discard the packing liquid. Put the beef straight into a pot with 2000 ml cold water. Add 15 g spring onion and 10 g sliced ginger. Save the other 10 g ginger for the pressure cooker. Skip the cooking wine."
+      "action": "First, switch on the kettle with 1500 ml fresh water for the pressure cooker. Unpack the two thawed shanks, discard the packing liquid and put the meat straight into a separate pot with 2000 ml cold water. Add 15 g spring onion and 10 g sliced ginger. Reserve the other 10 g ginger. Skip the cooking wine."
     }
   ],
   "steps": [
     {
-      "title": "Blanch and skim",
+      "title": "Boil, skim and transfer the beef",
       "heat": "medium",
       "phase": "cook",
       "seconds": 1500,
-      "timer_start": "The heating estimate starts when the burner is lit. Start the 3-minute check when the water boils.",
-      "action": "Bring the beef and cold water to a boil over medium heat. Skim the grey foam as it rises. Check 3 minutes after the water starts boiling. Keep skimming until very little new foam rises.",
-      "cue": "The heavy grey foam is gone.",
+      "timer_start": "Start heating the cold pot. Allow about 15–25 minutes to reach a boil on medium heat.",
+      "action": "Bring to a boil over medium heat. Skim the grey foam to clear a spot on the surface. Once little foam is left on the beef, use tongs to lift both shanks through that spot while the water is still boiling. Put them straight into the electric pressure cooker without rinsing. Turn off the burner and discard the blanching water, onion and ginger.",
+      "cue": "The shanks have only a few flecks of foam and are in the pressure cooker.",
       "uses": [
         {
           "ingredient_id": "beef",
@@ -124,22 +124,12 @@
       ]
     },
     {
-      "title": "Rinse off the foam",
-      "heat": "off",
-      "phase": "cook",
-      "seconds": 90,
-      "timer_start": "When skimming is finished.",
-      "action": "Lift out the blanched meat. Discard the blanching liquid and aromatics. Gently rinse off the clinging foam in clean warm water, then drain.",
-      "cue": "The blanched meat is clean.",
-      "uses": []
-    },
-    {
-      "title": "Fill the pressure cooker",
+      "title": "Add boiling water and seasonings",
       "heat": "off",
       "phase": "cook",
       "seconds": 240,
       "timer_start": "Before sealing the cooker.",
-      "action": "Put the shanks in the pressure cooker with 10 g fresh sliced ginger, 2 g star anise, 1 g Sichuan peppercorns, 1 g bay leaves and 9 g salt. Add 1500 ml boiling water in a snug insert. The beef should be just covered. Reposition the meat if needed. Respect the model’s liquid minimum and pressure-cook MAX line; if the batch cannot fit, cook in batches that meet those limits.",
+      "action": "Add 10 g fresh sliced ginger, 2 g star anise, 1 g Sichuan peppercorns, 1 g bay leaves and all 3 g salt to the beef. Pour in 1500 ml boiling water from the kettle. Bring it back to a boil first if it has cooled. The liquid should just cover the meat. Reposition the meat if needed. Follow the cooker’s minimum liquid level and pressure MAX line. If the batch does not fit, divide the beef, water and seasonings between batches within those limits.",
       "cue": "The meat is covered and the level is below the pressure limit.",
       "uses": [
         {
@@ -164,7 +154,7 @@
         },
         {
           "ingredient_id": "salt",
-          "quantity": 9
+          "quantity": 3
         }
       ]
     },
@@ -209,7 +199,7 @@
       "uses": []
     }
   ],
-  "seasoning_note": "All 9 g salt goes into the braising liquid. Discard the blanching water and the warm rinse water.",
+  "seasoning_note": "Use 3 g salt in total for both shanks. Add it all to the pressure cooker. The blanching water is unsalted and discarded.",
   "recovery_note": "If the shanks are tough after releasing pressure, continue at a gentle simmer and recheck every 10 minutes. If a cold slice tears, refrigerate for 30 minutes longer. Keep the unopened second portion frozen until its planned meal.",
   "safety_source": {
     "title": "FoodSafety.gov · 4 Steps to Food Safety",
@@ -224,7 +214,7 @@
   "visual_layout": "rows",
   "visual_photo_width_mm": 48,
   "visual_page_sizes": [
-    4,
+    3,
     4
   ],
   "show_prep_note": false,
@@ -232,12 +222,13 @@
   "visual_cards": [
     {
       "source_key": "prep:1",
-      "title": "Put the beef straight into cold water",
-      "timing": "Around 7:00 am · 2,000 ml cold water",
+      "title": "Start the kettle first",
+      "timing": "7:00 am · boil 1,500 ml for the pressure cooker",
       "lines": [
-        "Open the pack. Put both shanks straight into the pot of cold water. Add 15 g spring onion and 10 g sliced ginger. Skip the cooking wine."
+        "Switch on the kettle. In a separate pot, put both shanks straight from the pack into 2,000 ml cold water.",
+        "Add 15 g spring onion and 10 g sliced ginger. Skip the cooking wine."
       ],
-      "state": "Water covers both shanks.",
+      "state": "The beef starts in cold water.",
       "photo": {
         "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-01.png",
         "width": 538,
@@ -250,16 +241,17 @@
         },
         "kind": "photo"
       },
-      "photo_width_mm": 43
+      "photo_width_mm": 54
     },
     {
       "source_key": "step:1",
-      "title": "Bring to a boil and skim",
-      "timing": "Medium heat · check 3 min after boiling",
+      "title": "Boil, skim and lift the beef out",
+      "timing": "Medium heat · lift while the water boils",
       "lines": [
-        "Heat the pot over medium heat. Skim off the grey foam as it rises. Keep skimming until little new foam appears."
+        "Bring to a boil (about 15–25 min). Skim the grey foam. When little foam sticks to the beef, lift it out with tongs.",
+        "Put both shanks straight into the pressure cooker without rinsing. Discard the blanching water."
       ],
-      "state": "Only a few flecks of foam remain.",
+      "state": "A few flecks of foam on the meat are fine.",
       "photo": {
         "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-03.png",
         "width": 620,
@@ -272,39 +264,17 @@
         },
         "kind": "photo"
       },
-      "photo_width_mm": 43
+      "photo_width_mm": 54
     },
     {
       "source_key": "step:2",
-      "title": "Rinse off the foam",
-      "timing": "Use clean warm water",
+      "title": "Add hot water and seasonings",
+      "timing": "1,500 ml boiling water · 3 g salt in total",
       "lines": [
-        "Lift the meat out. Discard the blanching water, onion and ginger. Gently rinse the foam off the meat and drain."
+        "Add 10 g ginger, 2 g star anise, 1 g Sichuan peppercorns, 1 g bay leaves and the salt. Pour in boiling water from the kettle. Reboil first if needed.",
+        "Just cover the meat. Follow the cooker’s minimum and pressure MAX marks. If too full, cook in batches."
       ],
-      "state": "The surface is clean.",
-      "photo": {
-        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-04.png",
-        "width": 620,
-        "height": 486,
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "width": 620,
-          "height": 486
-        },
-        "kind": "photo"
-      },
-      "photo_width_mm": 43
-    },
-    {
-      "source_key": "step:3",
-      "title": "Fill the pressure cooker",
-      "timing": "1,500 ml boiling water · 9 g salt",
-      "lines": [
-        "Add beef, 10 g ginger, 2 g star anise, 1 g Sichuan peppercorns, 1 g bay leaves and the salt. Pour in the boiling water.",
-        "Just cover the meat. Follow the pot’s liquid minimum and pressure MAX line. If too full, cook in batches."
-      ],
-      "state": "Meat is covered. Lid can close safely.",
+      "state": "The beef is covered and below the MAX line.",
       "photo": {
         "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-05.png",
         "width": 620,
@@ -317,10 +287,10 @@
         },
         "kind": "photo"
       },
-      "photo_width_mm": 43
+      "photo_width_mm": 54
     },
     {
-      "source_key": "step:4",
+      "source_key": "step:3",
       "title": "Select Meat and cook",
       "timing": "Meat / 肉类 · 30 min at pressure",
       "lines": [
@@ -343,7 +313,7 @@
       "photo_width_mm": 52
     },
     {
-      "source_key": "step:5",
+      "source_key": "step:4",
       "title": "Split the beef and chill",
       "timing": "Aim for 9:00 am · fridge at 4°C or colder",
       "lines": [
@@ -366,7 +336,7 @@
       "photo_width_mm": 52
     },
     {
-      "source_key": "step:6",
+      "source_key": "step:5",
       "title": "Freeze the second half",
       "timing": "Once cold · use within 7 days",
       "lines": [
@@ -389,7 +359,7 @@
       "photo_width_mm": 62
     },
     {
-      "source_key": "step:7",
+      "source_key": "step:6",
       "title": "Slice the lunch half",
       "timing": "Chill for 3–4 hours · slice 2–3 mm thick",
       "lines": [

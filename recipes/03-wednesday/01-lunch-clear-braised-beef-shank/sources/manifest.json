@@ -74,7 +74,6 @@
         1440
       ],
       "sha256": "d38c04b0bc216b6268416106dccdd036bc94104d236207ddf9a66ae06e48f672",
-      "print_card": 3,
       "crop_source_xyxy": [
         0,
         550,
@@ -82,7 +81,8 @@
         1396
       ],
       "print_file": "images/print/post-04.png",
-      "print_sha256": "881f7ecce85ffc9f5de1d00e8d0ee0079a9a0bba8c20df5b2e3366b0e0a31a5a"
+      "print_sha256": "881f7ecce85ffc9f5de1d00e8d0ee0079a9a0bba8c20df5b2e3366b0e0a31a5a",
+      "archived_print_card_v0_2_0": 3
     },
     {
       "post_image": 5,
@@ -93,7 +93,7 @@
         1440
       ],
       "sha256": "98c50564a2fbcc4e8f75168c0bda2496433aaa238208993be67b72c49a204191",
-      "print_card": 4,
+      "print_card": 3,
       "crop_source_xyxy": [
         0,
         390,
@@ -122,7 +122,7 @@
         1440
       ],
       "sha256": "885695fcdff7e8c52d7e58fa88c986d237fabc8761abe027ffbc083acfbef44c",
-      "print_card": 5,
+      "print_card": 4,
       "crop_source_xyxy": [
         212,
         715,
@@ -141,7 +141,7 @@
         1440
       ],
       "sha256": "e2c7e9e9218d1e7703095b6009881f3d1136c9c71ee55912fd9105554c0790ac",
-      "print_card": 6,
+      "print_card": 5,
       "crop_source_xyxy": [
         0,
         475,
@@ -160,7 +160,7 @@
         1440
       ],
       "sha256": "9bae6d2810df5fa7308df47d21d69cda24c7717aa57b71e79986cd742a03252f",
-      "print_card": 7,
+      "print_card": 6,
       "crop_source_xyxy": [
         0,
         445,
@@ -179,7 +179,7 @@
         1440
       ],
       "sha256": "042ec743d1d85b21fb4153463370c7f0c93b32390b7fbf845e03498c6d962b9d",
-      "print_card": 8,
+      "print_card": 7,
       "crop_source_xyxy": [
         110,
         795,
@@ -190,12 +190,12 @@
       "print_sha256": "2f7ca1d0173f29eba63eee0c5da45348fcd244fd931be900c4ce19c5adbc8fbb"
     }
   ],
-  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. The soaking shot (2) and extra spices (6) are archived references. Photo 7 is cropped to the real Meat button and excludes the author’s 25-minute display; the household uses 30 minutes. Photo 10 is the actual lower cut face, not a fabricated platter.",
+  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. Photo 7 is cropped to the real Meat button and excludes the author’s 25-minute display; the household uses 30 minutes. Photo 10 is the actual lower cut face, not a fabricated platter.",
   "delivery": {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "filename": "周三-中饭-清水卤牛腱子.pdf",
     "pages": 2,
     "format": "A4 portrait",
-    "sha256": "5043563a17ffd0a202b24b1bc6b5c3e3166427fe86990106b2fcf7d82331e10c"
+    "sha256": "854c2b88054597d3c1dc10d5ba617685227d1154aeaad34503dbd82c7ecde3be"
   }
 }
