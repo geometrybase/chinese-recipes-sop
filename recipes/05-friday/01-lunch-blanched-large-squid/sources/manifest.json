@@ -331,7 +331,7 @@
       "transformation": "Square viewBox at original aspect ratio. Full source frame retained."
     },
     {
-      "card": "Blanch & check",
+      "card": "Blanch in 2 or 3 batches",
       "path": "recipes/05-friday/01-lunch-blanched-large-squid/images/source-frames/072-add-squid.png",
       "source_width": 720,
       "source_height": 1280,
@@ -345,13 +345,13 @@
     }
   ],
   "delivery_verification": {
-    "date": "2026-12-03",
-    "recipe_version": "0.2.0",
+    "date": "2026-12-08",
+    "recipe_version": "0.3.0",
     "pdf": "周五-中饭-白灼大鱿鱼.pdf",
     "pages": 4,
     "paper": "portrait A4",
-    "checks": "Schema, ingredient allocations and ordered step coverage passed. Verified four portrait A4 pages and visually reviewed their renderings, their crop windows, cutting diagrams and raw versus cooked states.",
-    "pdf_sha256": "5443ad4f1265a8b93bf62b132e2ffa6cb83092e8d57654642d812a3e5cc7940e",
+    "checks": "Verified ingredient allocations and step coverage. Visually checked all four A4 pages, the finer cutting diagrams and raw piece illustration, the batch timing and the finished dish caption.",
+    "pdf_sha256": "cfd9fb888f98b8c97d579d126bafc55a951d5227e7ccae0b1483bb524a8e389e",
     "status": "draft; no household cooking trial"
   },
   "cutting_guides": {
@@ -365,6 +365,18 @@
     "description": "Companion line drawings explain the direction and depth of each cut. Dimensions are household trial targets. The drawings are schematic."
   },
   "raw_piece_reference": {
+    "path": "images/raw-fine-scored-pieces.png",
+    "kind": "AI illustration",
+    "tool": "Built-in image_gen",
+    "input_images": [
+      "images/raw-scored-pieces-illustration.png",
+      "images/final-scallion-squid.png"
+    ],
+    "prompt": "Edit reference 1, the raw squid on a wooden cutting board, for step 7 of a home cooking recipe. Reference 2 (cooked squid) is ONLY a reference for the fineness of the criss-cross scoring. Return one square photorealistic photo of the THREE UNCOOKED, flat, separate translucent pearly-grey raw squid mantle rectangles, each about 3 by 4 cm, inside face up. Keep the chopping board, lighting, framing, moist raw flesh and thin continuous sheet of connected flesh along the edge. The one important edit is to make the shallow diagonal knife cuts significantly finer and more closely spaced on ALL three pieces: about 3 mm spacing between neighbouring parallel cuts in both directions instead of the previous coarse lattice. Aim for roughly 9 small diamond tips across the 4-cm edge and 7 across the 3-cm edge, visible fine diamond cuts. Score halfway through the raw flesh with delicate slits and an intact underside. Slight real-life variation, let raking light show the grooves clearly in print. Preserve the uncooked raw appearance: flat, clean, unsauced, no curls, garnish, tools, labels, text, arrows or watermark. Show all three pieces in full.",
+    "sha256": "6aea9a045ef4eab1ca0693a756500a1a7b2467c562d26269a4981b0c38012b7e",
+    "purpose": "Step 7 shows the finer shallow scoring on separated, uncooked pieces. The plated image supplied the visual reference for the grid. The 3 mm spacing is a trial cutting guide."
+  },
+  "previous_raw_piece_reference": {
     "path": "images/raw-scored-pieces-illustration.png",
     "kind": "AI illustration",
     "tool": "Built-in image_gen",

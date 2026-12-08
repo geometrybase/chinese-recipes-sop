@@ -12,20 +12,20 @@
     </style>
     <!-- Long axis runs left to right. Use the same outline for both shallow passes. -->
     <path id="sheet" d="M50 52 Q87 75 176 64 C283 51 392 39 478 64 Q527 81 556 132 Q564 148 549 163 C507 211 421 241 326 242 Q213 246 112 235 Q72 232 45 248 Q60 205 58 159 Q57 92 50 52Z"/>
-    <pattern id="first-score" width="52" height="52" patternUnits="userSpaceOnUse">
+    <pattern id="first-score" patternTransform="scale(0.6)" width="52" height="52" patternUnits="userSpaceOnUse">
       <path d="M-2 2l6 -6 M-2 54l56 -56 M48 56l8 -8" fill="none" stroke="#946b47" stroke-width="4.5"/>
     </pattern>
-    <pattern id="previous-score" width="52" height="52" patternUnits="userSpaceOnUse">
+    <pattern id="previous-score" patternTransform="scale(0.6)" width="52" height="52" patternUnits="userSpaceOnUse">
       <path d="M-2 2l6 -6 M-2 54l56 -56 M48 56l8 -8" fill="none" stroke="#ad8d6b" stroke-width="3.5"/>
     </pattern>
-    <pattern id="second-score" width="52" height="52" patternUnits="userSpaceOnUse">
+    <pattern id="second-score" patternTransform="scale(0.6)" width="52" height="52" patternUnits="userSpaceOnUse">
       <path d="M-2 50l6 6 M-2 -2l56 56 M48 -4l8 8" fill="none" stroke="#825c3c" stroke-width="4.5"/>
     </pattern>
-    <pattern id="small-diamonds" width="24" height="24" patternUnits="userSpaceOnUse">
+    <pattern id="small-diamonds" patternTransform="scale(0.45)" width="24" height="24" patternUnits="userSpaceOnUse">
       <rect width="24" height="24" class="flesh"/>
       <path d="M-2 -2l28 28 M-2 26l28 -28" fill="none" stroke="#b99874" stroke-width="2.5"/>
     </pattern>
-    <pattern id="block-diamonds" width="32" height="32" patternUnits="userSpaceOnUse">
+    <pattern id="block-diamonds" patternTransform="scale(0.61)" width="32" height="32" patternUnits="userSpaceOnUse">
       <rect width="32" height="32" class="flesh"/>
       <path d="M-2 -2l36 36 M-2 34l36 -36" fill="none" stroke="#ab8965" stroke-width="3"/>
     </pattern>
@@ -38,10 +38,10 @@
     <use xlink:href="#sheet" fill="url(#first-score)"/>
     <use xlink:href="#sheet" class="outline"/>
     <!-- Enlarged cross-section: a continuous lower half under every groove. -->
-    <path d="M599 121 H638 L647 153 L656 121 H712 L721 153 L730 121 H786 L795 153 L804 121 H851 V185 H599 Z" class="flesh"/>
-    <path d="M599 121 H638 L647 153 L656 121 H712 L721 153 L730 121 H786 L795 153 L804 121 H851 V185 H599 Z" class="outline"/>
-    <path d="M647 83v23 M647 95h74 M721 83v23" class="measure"/>
-    <text x="684" y="66" text-anchor="middle" class="label">5 mm</text>
+    <path d="M599 121 H613 L621 153 L629 121 H657 L665 153 L673 121 H701 L709 153 L717 121 H745 L753 153 L761 121 H789 L797 153 L805 121 H833 L841 153 L849 121 H851 V185 H599 Z" class="flesh"/>
+    <path d="M599 121 H613 L621 153 L629 121 H657 L665 153 L673 121 H701 L709 153 L717 121 H745 L753 153 L761 121 H789 L797 153 L805 121 H833 L841 153 L849 121 H851 V185 H599 Z" class="outline"/>
+    <path d="M665 83v23 M665 95h44 M709 83v23" class="measure"/>
+    <text x="684" y="66" text-anchor="middle" class="label">3 mm</text>
     <path d="M865 121h17 M874 121v32 M865 153h17 M875 155v36l-41 32" class="measure"/>
     <text x="722" y="257" text-anchor="middle" class="label">Half depth</text>
   </g>
