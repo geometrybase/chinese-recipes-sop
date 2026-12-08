@@ -1,0 +1,192 @@
+{
+  "source_type": "User-linked REDnote photo post",
+  "public_url": "https://www.rednote.com/discovery/item/694b3ad3000000001e0323a6",
+  "post_id": "694b3ad3000000001e0323a6",
+  "author": "有神采的西兰花",
+  "title": "被50万人看过的清水卤牛肉保姆级教程来啦～",
+  "published_utc": "2025-12-24T00:58:59Z",
+  "retrieved_date_utc": "2026-12-08",
+  "method": "The original shared page and its structured post text and gallery were inspected. First-party gallery detail images were saved unchanged. No signed links or sharing identifiers stored.",
+  "images": [
+    {
+      "post_image": 1,
+      "stage": "Cover collage",
+      "source_file": "images/source-photos/post-01.jpeg",
+      "original_download_pixels": [
+        1080,
+        1620
+      ],
+      "sha256": "9b415553498e7d804ec1405e18854b4bd8186ffaa1b67248f7b037238f8f721c"
+    },
+    {
+      "post_image": 2,
+      "stage": "Soak raw shanks",
+      "source_file": "images/source-photos/post-02.jpeg",
+      "original_download_pixels": [
+        1080,
+        1440
+      ],
+      "sha256": "6b33a0b96ef109d824320077da2b2ad8a7fb25fc0fde87111c474133a60f09fa",
+      "print_card": 1,
+      "crop_source_xyxy": [
+        0,
+        482,
+        1080,
+        1386
+      ],
+      "print_file": "images/print/post-02.png",
+      "print_sha256": "007e5af6b2f04e8f180c8a0a3eb6da96f62d2e7ec414c0e69e4eb1ea1783b57b"
+    },
+    {
+      "post_image": 3,
+      "stage": "Blanch and skim",
+      "source_file": "images/source-photos/post-03.jpeg",
+      "original_download_pixels": [
+        1080,
+        1440
+      ],
+      "sha256": "79df654c75124e8f15fe0d4615d5378e7405e4f61c6c17394a13f9f77a78ddef",
+      "print_card": 2,
+      "crop_source_xyxy": [
+        0,
+        418,
+        1080,
+        1396
+      ],
+      "print_file": "images/print/post-03.png",
+      "print_sha256": "822264ec42d869044a695a3a37a3dc5470ca2510147d8364c78c6ede168b644c"
+    },
+    {
+      "post_image": 4,
+      "stage": "Warm rinse",
+      "source_file": "images/source-photos/post-04.jpeg",
+      "original_download_pixels": [
+        1080,
+        1440
+      ],
+      "sha256": "d38c04b0bc216b6268416106dccdd036bc94104d236207ddf9a66ae06e48f672",
+      "print_card": 3,
+      "crop_source_xyxy": [
+        0,
+        550,
+        1080,
+        1396
+      ],
+      "print_file": "images/print/post-04.png",
+      "print_sha256": "881f7ecce85ffc9f5de1d00e8d0ee0079a9a0bba8c20df5b2e3366b0e0a31a5a"
+    },
+    {
+      "post_image": 5,
+      "stage": "Add boiling water to cover",
+      "source_file": "images/source-photos/post-05.jpeg",
+      "original_download_pixels": [
+        1080,
+        1440
+      ],
+      "sha256": "98c50564a2fbcc4e8f75168c0bda2496433aaa238208993be67b72c49a204191",
+      "print_card": 4,
+      "crop_source_xyxy": [
+        0,
+        390,
+        1080,
+        1400
+      ],
+      "print_file": "images/print/post-05.png",
+      "print_sha256": "77341e06f662760859db8fd78b9c555ac73e562219acaf020d411386712940bb"
+    },
+    {
+      "post_image": 6,
+      "stage": "Original spice mix",
+      "source_file": "images/source-photos/post-06.jpeg",
+      "original_download_pixels": [
+        1080,
+        1440
+      ],
+      "sha256": "6cf496f940e11acce25c3c9d6597e250fcc054ba55d4fc5dbadce8a8c712dacb"
+    },
+    {
+      "post_image": 7,
+      "stage": "Pressure cooker panel",
+      "source_file": "images/source-photos/post-07.jpeg",
+      "original_download_pixels": [
+        1080,
+        1440
+      ],
+      "sha256": "885695fcdff7e8c52d7e58fa88c986d237fabc8761abe027ffbc083acfbef44c",
+      "print_card": 5,
+      "crop_source_xyxy": [
+        212,
+        715,
+        870,
+        1120
+      ],
+      "print_file": "images/print/post-07.png",
+      "print_sha256": "22a379bbaa15e9f752f47ebc306fa9954d77f84eb3b6addb41aa62ebd9c65614"
+    },
+    {
+      "post_image": 8,
+      "stage": "Remove cooked shanks",
+      "source_file": "images/source-photos/post-08.jpeg",
+      "original_download_pixels": [
+        1080,
+        1440
+      ],
+      "sha256": "e2c7e9e9218d1e7703095b6009881f3d1136c9c71ee55912fd9105554c0790ac",
+      "print_card": 6,
+      "crop_source_xyxy": [
+        0,
+        475,
+        1080,
+        1395
+      ],
+      "print_file": "images/print/post-08.png",
+      "print_sha256": "b835bec916ef6dae7987dc4f94df87919b3612a5a20501deafc9da6a90486c81"
+    },
+    {
+      "post_image": 9,
+      "stage": "Wrapped and chilled shanks",
+      "source_file": "images/source-photos/post-09.jpeg",
+      "original_download_pixels": [
+        1080,
+        1440
+      ],
+      "sha256": "9bae6d2810df5fa7308df47d21d69cda24c7717aa57b71e79986cd742a03252f",
+      "print_card": 7,
+      "crop_source_xyxy": [
+        0,
+        445,
+        1080,
+        1392
+      ],
+      "print_file": "images/print/post-09.png",
+      "print_sha256": "61825b4e321b91ab9167ff7b63f49eb010d9655593bf7d871cdcac503dead659"
+    },
+    {
+      "post_image": 10,
+      "stage": "Cooked cross-section",
+      "source_file": "images/source-photos/post-10.jpeg",
+      "original_download_pixels": [
+        1080,
+        1440
+      ],
+      "sha256": "042ec743d1d85b21fb4153463370c7f0c93b32390b7fbf845e03498c6d962b9d",
+      "print_card": 8,
+      "crop_source_xyxy": [
+        110,
+        795,
+        906,
+        1392
+      ],
+      "print_file": "images/print/post-10.png",
+      "print_sha256": "2f7ca1d0173f29eba63eee0c5da45348fcd244fd931be900c4ce19c5adbc8fbb"
+    }
+  ],
+  "print_method": "Non-generative crops and aspect-preserving resizing only. Numbers 1 and 6 are archived references. Photo 7 is cropped to the real Meat button and excludes the author’s 25-minute display; the household uses 30 minutes. Photo 10 is the actual lower cut face, not a fabricated platter.",
+  "delivery": {
+    "version": "0.1.0",
+    "filename": "周三-中饭-清水卤牛腱子.pdf",
+    "pages": 2,
+    "format": "A4 portrait",
+    "sha256": "7719d8814aabf870a7c575a82e3cd9122e1be9788b43d97d9f98424537686597"
+  }
+}

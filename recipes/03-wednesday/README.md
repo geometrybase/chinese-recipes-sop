@@ -1,5 +1,5 @@
 # 周三 / Wednesday
 
-尚未指定菜名。由用户指定后，在本目录新增 `<recipe-id>/recipe.json`，并登记到 `context/weekly-menu.json` 当天的 `recipes`。
+## 中饭 / Lunch
 
-Dish names are pending the user’s choice. Each dish keeps its recipe, images and print files in one folder.
+- [清水卤牛腱子（PDF）](01-lunch-clear-braised-beef-shank/周三-中饭-清水卤牛腱子.pdf)

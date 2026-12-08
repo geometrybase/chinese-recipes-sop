@@ -1,0 +1,416 @@
+{
+  "id": "clear-braised-beef-shank",
+  "weekday": "wednesday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "short_name_zh": "清水卤牛腱子",
+  "title_zh": "清水卤牛腱子",
+  "title_en": "Beef Shank in Clear Broth",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child at lunch · freeze the other half",
+  "serving_note": "Two raw shanks, 3 lb in total. Divide the cooked batch equally between Wednesday lunch and a second meal within one week. Cooked yield has not been weighed.",
+  "visual_time_note": "For a noon lunch: start at 6:00 am. Aim to refrigerate by 9:00 am.\nAllow about 2½–3 hours through cooking and cooling prep, then 3–4 hours in the fridge.",
+  "equipment": "Electric pressure rice cooker with a 30-minute Meat setting, blanching pot, clean tongs and skewer, clean knife and board, two shallow food containers and a freezer bag.",
+  "heat_guide": "Use high heat to blanch. Use the pressure cooker Meat program and natural pressure release. Only open when pressure has fully released according to the model instructions.",
+  "assumptions": [
+    "The user specified two shanks weighing 3 lb together, the 30-minute Meat program, Wednesday morning cooking, half for lunch and the other half frozen for use within one week.",
+    "3 lb is about 1361 g; this is a unit conversion, not a household scale reading. The example timetable assumes thawed meat, a single batch in a suitably sized cooker and a noon lunch. Cooker warm-up and release times vary by model and load.",
+    "The post used 1500 g beef and 10 g optional salt. This draft uses 9 g salt and the household’s known star anise, bay and Sichuan peppercorns, with ginger and spring onion. Spring onion is a fresh ingredient for this dish. The original cooking wine is omitted. Quantities of water, aromatics and the smaller-batch spice blend are trial choices.",
+    "The 3–4 hour chill is a slicing target for smaller pieces, subject to thickness, starting temperature and fridge performance. The original recipe chilled overnight. Chill promptly and use actual firmness for slicing."
+  ],
+  "ingredients": [
+    {
+      "id": "beef",
+      "name": "Beef shank (2 pieces / 3 lb)",
+      "quantity": 1361,
+      "unit": "g",
+      "kind": "fresh"
+    },
+    {
+      "id": "scallions",
+      "name": "Spring onion",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "fresh"
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger, sliced",
+      "quantity": 20,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger"
+    },
+    {
+      "id": "star_anise",
+      "name": "Star anise",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "star_anise"
+    },
+    {
+      "id": "sichuan_peppercorns",
+      "name": "Sichuan peppercorns",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sichuan_peppercorns"
+    },
+    {
+      "id": "bay_leaf",
+      "name": "Bay leaves",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "bay_leaf"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 9,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt"
+    },
+    {
+      "id": "blanch_water",
+      "name": "Cold water for blanching",
+      "quantity": 2000,
+      "unit": "ml",
+      "kind": "water"
+    },
+    {
+      "id": "hot_water",
+      "name": "Boiling water for braising",
+      "quantity": 1500,
+      "unit": "ml",
+      "kind": "water"
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 3600,
+      "action": "Start with the two thawed raw shanks, 3 lb total. Submerge in cold water, cover and refrigerate for one hour. Drain and rinse gently. Slice 20 g ginger and divide it into two 10 g portions. Set out the spring onion, salt and spices."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Blanch and skim",
+      "heat": "high",
+      "phase": "cook",
+      "seconds": 1000,
+      "timer_start": "Start heating the cold water and beef together.",
+      "action": "Put the drained shanks in 2000 ml fresh cold water with 15 g spring onion and 10 g sliced ginger. Bring to a boil on high heat. Skim the foam. Check 3 minutes from boiling and continue until very little new foam forms.",
+      "cue": "The heavy grey foam is gone.",
+      "uses": [
+        {
+          "ingredient_id": "beef",
+          "quantity": 1361
+        },
+        {
+          "ingredient_id": "blanch_water",
+          "quantity": 2000
+        },
+        {
+          "ingredient_id": "scallions",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "ginger",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Rinse off the foam",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 90,
+      "timer_start": "When skimming is finished.",
+      "action": "Lift out the blanched meat. Discard the blanching liquid and aromatics. Gently rinse off the clinging foam in clean warm water, then drain.",
+      "cue": "The blanched meat is clean.",
+      "uses": []
+    },
+    {
+      "title": "Fill the pressure cooker",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 240,
+      "timer_start": "Before sealing the cooker.",
+      "action": "Put the shanks in the pressure cooker with 10 g fresh sliced ginger, 2 g star anise, 1 g Sichuan peppercorns, 1 g bay leaves and 9 g salt. Add 1500 ml boiling water in a snug insert. The beef should be just covered. Reposition the meat if needed. Respect the model’s liquid minimum and pressure-cook MAX line; if the batch cannot fit, cook in batches that meet those limits.",
+      "cue": "The meat is covered and the level is below the pressure limit.",
+      "uses": [
+        {
+          "ingredient_id": "hot_water",
+          "quantity": 1500
+        },
+        {
+          "ingredient_id": "ginger",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "star_anise",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "sichuan_peppercorns",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "bay_leaf",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 9
+        }
+      ]
+    },
+    {
+      "title": "Pressure cook and check",
+      "heat": "high",
+      "phase": "cook",
+      "seconds": 1800,
+      "timer_start": "The Meat program counts 30 minutes under pressure, after pressure builds.",
+      "action": "Seal the electric pressure rice cooker. Select Meat and 30 min. When the program ends, cancel Keep Warm and let the pressure drop naturally. Open only after the pressure indicator falls and the lid unlocks. Insert a clean skewer into the thickest part of each shank. If still tough, simmer in the broth in an open saucepan and recheck every 10 min.",
+      "cue": "Skewer slides in easily and the meat holds its shape.",
+      "uses": []
+    },
+    {
+      "title": "Divide and chill promptly",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 300,
+      "timer_start": "Start cooling as soon as the meat comes out of the broth.",
+      "action": "Remove both shanks with clean tongs. Divide the cooked batch in half. Cut each portion crosswise into smaller lengths with a clean knife. Lay the pieces separately in two loosely covered shallow containers, in a single layer. Put both in a fridge at 4°C or colder promptly, within 2 hours of cooking, or 1 hour if the room is above 32°C. Keep the broth separate.",
+      "cue": "Two small portions are cooling in the fridge.",
+      "uses": []
+    },
+    {
+      "title": "Freeze the second half",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 120,
+      "timer_start": "Once the freezer portion has chilled all the way through.",
+      "action": "Wrap the cold pieces tightly, seal in a freezer bag and label with the cooking date. Freeze the same day at −18°C or colder. Use within 7 days of cooking. The night before use, thaw in the fridge. If serving hot, reheat to at least 74°C throughout.",
+      "cue": "The second portion is sealed, dated and frozen.",
+      "uses": []
+    },
+    {
+      "title": "Slice the lunch half",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 180,
+      "timer_start": "Count 3–4 hours of chilling from the time the lunch portion enters the refrigerator.",
+      "action": "When cold all the way through and firm, cut a test slice across the grain on a clean board. Aim for 2–3 mm. If it tears, refrigerate another 30 minutes and try again. If lunch cannot wait, slice more thickly and reheat thoroughly to 74°C for a warm dish.",
+      "cue": "Thin slices hold together and show the tendon pattern.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "9 g salt goes into the braising liquid only. The liquid is not all eaten. Water for soaking and rinsing is discarded and is separate from the measured cooking water.",
+  "recovery_note": "If the shanks are tough after releasing pressure, continue at a gentle simmer and recheck every 10 minutes. If a cold slice tears, refrigerate for 30 minutes longer. Keep the unopened second portion frozen until its planned meal.",
+  "safety_source": {
+    "title": "FoodSafety.gov · 4 Steps to Food Safety",
+    "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+  },
+  "image": {
+    "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-10.png",
+    "kind": "photo",
+    "alt": "Cut face of a chilled cooked shank from the original recipe, showing the tendons."
+  },
+  "image_note": "Photos from the REDnote recipe by 有神采的西兰花 · Source photos cropped for this card",
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 48,
+  "visual_page_sizes": [
+    4,
+    4
+  ],
+  "show_prep_note": false,
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_key": "prep:1",
+      "title": "Soak the two shanks",
+      "timing": "6:00 am · 1 hour in the fridge",
+      "lines": [
+        "Cover both shanks with cold water. Refrigerate for 1 hour. Drain and rinse gently in a clean bowl."
+      ],
+      "state": "The meat is ready to blanch.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-02.png",
+        "width": 620,
+        "height": 519,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 519
+        },
+        "kind": "photo"
+      },
+      "photo_width_mm": 43
+    },
+    {
+      "source_key": "step:1",
+      "title": "Boil and skim",
+      "timing": "Start in cold water · high heat",
+      "lines": [
+        "Put the meat in 2,000 ml fresh cold water. Add 15 g spring onion and 10 g sliced ginger. Bring to a boil.",
+        "Skim the foam. Check after 3 min of boiling."
+      ],
+      "state": "Very little new foam rises.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-03.png",
+        "width": 620,
+        "height": 561,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 561
+        },
+        "kind": "photo"
+      },
+      "photo_width_mm": 43
+    },
+    {
+      "source_key": "step:2",
+      "title": "Rinse off the foam",
+      "timing": "Use clean warm water",
+      "lines": [
+        "Lift the meat out. Discard the blanching water, onion and ginger. Gently rinse the foam off the meat and drain."
+      ],
+      "state": "The surface is clean.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-04.png",
+        "width": 620,
+        "height": 486,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 486
+        },
+        "kind": "photo"
+      },
+      "photo_width_mm": 43
+    },
+    {
+      "source_key": "step:3",
+      "title": "Fill the pressure cooker",
+      "timing": "1,500 ml boiling water · 9 g salt",
+      "lines": [
+        "Add beef, 10 g ginger, 2 g star anise, 1 g Sichuan peppercorns, 1 g bay leaves and the salt. Pour in the boiling water.",
+        "Just cover the meat. Follow the pot’s liquid minimum and pressure MAX line. If too full, cook in batches."
+      ],
+      "state": "Meat is covered. Lid can close safely.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-05.png",
+        "width": 620,
+        "height": 580,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 580
+        },
+        "kind": "photo"
+      },
+      "photo_width_mm": 43
+    },
+    {
+      "source_key": "step:4",
+      "title": "Select Meat and cook",
+      "timing": "Meat / 肉类 · 30 min at pressure",
+      "lines": [
+        "Seal and select Meat for 30 min. Allow extra time to build pressure. At the beep, cancel Keep Warm. Let pressure drop naturally. Open only when unlocked.",
+        "Test the thickest part of both shanks with a skewer. If tough, simmer in the broth in an open pot. Check every 10 min."
+      ],
+      "state": "Skewer slides in easily. Meat holds together.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-07.png",
+        "width": 620,
+        "height": 382,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 382
+        },
+        "kind": "photo"
+      },
+      "photo_width_mm": 52
+    },
+    {
+      "source_key": "step:5",
+      "title": "Split the beef and chill",
+      "timing": "Aim for 9:00 am · fridge at 4°C or colder",
+      "lines": [
+        "Lift out the meat. Divide in half. Cut each half into smaller pieces. Put each portion in its own shallow container, in one layer.",
+        "Cover loosely and refrigerate right away. The limit is 2 hours out of the pot, or 1 hour if the room is above 32°C."
+      ],
+      "state": "One box for lunch, one for the freezer.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-08.png",
+        "width": 620,
+        "height": 528,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 528
+        },
+        "kind": "photo"
+      },
+      "photo_width_mm": 52
+    },
+    {
+      "source_key": "step:6",
+      "title": "Freeze the second half",
+      "timing": "Once cold · use within 7 days",
+      "lines": [
+        "Wrap tightly, seal in a freezer bag and write the cooking date on it. Freeze today at −18°C or colder.",
+        "Thaw in the fridge the night before eating. If serving hot, reheat to 74°C throughout."
+      ],
+      "state": "One dated portion for next week.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-09.png",
+        "width": 620,
+        "height": 544,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 544
+        },
+        "kind": "photo"
+      },
+      "photo_width_mm": 62
+    },
+    {
+      "source_key": "step:7",
+      "title": "Slice the lunch half",
+      "timing": "Chill for 3–4 hours · slice 2–3 mm thick",
+      "lines": [
+        "When the centre is cold and firm, slice across the grain with a clean knife. Try one slice first.",
+        "If it tears, chill 30 min longer. For lunch now, cut thicker slices and reheat to 74°C."
+      ],
+      "state": "The slice holds together and shows the tendon pattern.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-10.png",
+        "width": 620,
+        "height": 465,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 465
+        },
+        "kind": "photo"
+      },
+      "photo_width_mm": 62
+    }
+  ]
+}

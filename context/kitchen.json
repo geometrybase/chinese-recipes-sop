@@ -1,5 +1,5 @@
 {
-  "context_version": "0.5.38",
+  "context_version": "0.5.39",
   "updated_on": "2026-12-08",
   "confirmed": {
     "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
@@ -309,6 +309,12 @@
         "cheesy-egg-toast"
       ],
       "egg_toast_instruction": "周二早餐用普通吐司片、奶酪、鸡蛋、牛奶、酸奶和百香果，参考用户视频做煎蛋吐司。"
+    },
+    "wednesday_lunch": {
+      "recipes": [
+        "clear-braised-beef-shank"
+      ],
+      "beef_shank_instruction": "清水卤牛腱子用两根生牛腱、合计3磅。周三早上用电压力饭煲的肉类30分钟档制作，半份冷藏供当天午餐，半份冷冻并在一周内吃。香料取舍、具体用量和冷藏定型时长记录在单菜。"
     }
   },
   "unknown": {
