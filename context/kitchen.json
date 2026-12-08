@@ -1,5 +1,5 @@
 {
-  "context_version": "0.5.37",
+  "context_version": "0.5.38",
   "updated_on": "2026-12-08",
   "confirmed": {
     "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
@@ -32,17 +32,18 @@
       ],
       "assignment_source": "由用户在生成时指定每天做什么，未指定不自行安排。",
       "manifest": "context/weekly-menu.json",
-      "file_organization": "先按星期，再按带英文餐次前缀的菜谱目录；中饭01-lunch-<id>，晚饭02-dinner-<id>，文件列表按餐次分组；未指定餐次保留原<id>目录。每道菜的配方、图片、HTML和中文命名PDF集中在同一目录。",
+      "file_organization": "先按星期，再按带英文餐次前缀的菜谱目录；早餐00-breakfast-<id>，中饭01-lunch-<id>，晚饭02-dinner-<id>，文件列表按餐次分组；未指定餐次保留原<id>目录。每道菜的配方、图片、HTML和中文命名PDF集中在同一目录。",
       "recipe_directory_naming": {
         "pattern": "{meal_prefix}{id}",
         "meal_prefixes": {
+          "breakfast": "00-breakfast-",
           "lunch": "01-lunch-",
           "dinner": "02-dinner-"
         },
         "missing_meal_prefix": "",
         "example": "recipes/04-thursday/01-lunch-poached-tiger-prawns/",
         "id_rule": "目录前缀用于显示和排序；recipe.id保持稳定的英文菜谱ID，不含餐次前缀。",
-        "unknown_meal_rule": "未指定餐次不加前缀，不猜测中饭或晚饭；确认后移动整菜并同步路径。",
+        "unknown_meal_rule": "未指定餐次不加前缀，不猜测早餐、中饭或晚饭；确认后移动整菜并同步路径。",
         "scope": "文件夹餐次前缀用英文；PDF文件名按中文规则保持。"
       }
     },
@@ -193,6 +194,7 @@
           "unassigned": "待安排"
         },
         "meal_labels": {
+          "breakfast": "早餐",
           "lunch": "中饭",
           "dinner": "晚饭"
         },
@@ -301,6 +303,12 @@
       ],
       "garlic_scape_pork_instruction": "用户提供209.33秒蒜苔炒肉视频，指定周六晚餐，要求详细说明肉怎么切、蒜苔等如何准备；进一步明确不放白胡椒粉。沿用家中没有料酒、老抽的已确认库存事实。肉丝细度、蒜苔长度、各250 g净重、调味克数与非原片明说的时长均为单菜试做设定，不作为用户确认量。保留原片肉先炒、姜丝后下、再下生蒜苔、加碗汁小火盖盖焖3分钟、最后大火收汁的顺序。",
       "three_fresh_soup_instruction": "用户指定周六晚餐三鲜汤：煎蛋＋虾仁＋蘑菇＋豆腐；煎蛋油总量15 ml，比视频少油；不用起锅切块，直接在原锅加开水煮。没有白菜，留一把皱皮包菜用于此汤。要求尽量体现视频每次加菜操作，步骤详细。虾仁用已处理好的8个，免去虾线；豆腐一小盒、棕色蘑菇半包、小蘑菇选细长柄、棕色小菇帽的，另取半包。包装净重未指定。盐、调味删减及一把的克数为单菜草稿假设，不能记作确认。"
+    },
+    "tuesday_breakfast": {
+      "recipes": [
+        "cheesy-egg-toast"
+      ],
+      "egg_toast_instruction": "周二早餐用普通吐司片、奶酪、鸡蛋、牛奶、酸奶和百香果，参考用户视频做煎蛋吐司。"
     }
   },
   "unknown": {
@@ -378,8 +386,8 @@
     "新增或修改菜谱统一执行 docs/recipe-standard.md：核对全部截图、定量、对应配图、简短英文、分层排版、实际产物验收；单菜特例不推广。",
     "最终只交付 PDF；HTML 可保留为中间文件，images/ 全部源图、步骤图和参考图保留。--pdf 生成 PDF 与 HTML，不输出整页 PNG，不增加 PNG 开关；PDF 每页仍需视觉检查，必要渲染只放临时目录用于内部检查。",
     "味极鲜已确认家中没有，不默认使用；不要误删已有生抽库存。当前蒜炒西洋菜无姜无酱油。",
-    "PDF文件名统一为“星期-餐次-菜名简写.pdf”，例如“周四-中饭-白灼虾.pdf”；餐次用中饭/晚饭，未安排写待安排/餐次未定；recipe.short_name_zh记录简名。HTML可保持card.html，不能再把card.pdf作为最终交付文件名。",
-    "菜谱文件夹在星期目录下按英文餐次前缀分组：01-lunch-<id>、02-dinner-<id>；未指定餐次沿用<id>。recipe.id不变；移动整目录时同步菜单、图片路径、下载链接及其他路径记录。PDF文件名仍用中文。",
+    "PDF文件名统一为“星期-餐次-菜名简写.pdf”，例如“周四-中饭-白灼虾.pdf”；餐次用早餐/中饭/晚饭，未安排写待安排/餐次未定；recipe.short_name_zh记录简名。HTML可保持card.html，不能再把card.pdf作为最终交付文件名。",
+    "菜谱文件夹在星期目录下按英文餐次前缀分组：00-breakfast-<id>、01-lunch-<id>、02-dinner-<id>；未指定餐次沿用<id>。recipe.id不变；移动整目录时同步菜单、图片路径、下载链接及其他路径记录。PDF文件名仍用中文。",
     "视频来源菜谱的默认截图方式执行confirmed.visual_card_standard.video_frame_workflow：方形、主体居中、去标识，保留对应动作和原始素材；缺图补示意并标明。不能把某菜页数、图宽或图片分辨率当通用要求。"
   ],
   "provenance": [

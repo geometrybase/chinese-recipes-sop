@@ -9,7 +9,9 @@
     {
       "weekday": "tuesday",
       "directory": "recipes/02-tuesday",
-      "recipes": []
+      "recipes": [
+        "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/recipe.json"
+      ]
     },
     {
       "weekday": "wednesday",

@@ -112,7 +112,7 @@ footer { margin-top:auto; padding-top:7px; font-size:9pt; line-height:1.2; displ
 <div class="meta"><span>{{ recipe.weekday|upper }}{% if recipe.meal is defined %} · {{ recipe.meal|upper }}{% endif %} · {{ recipe.status|upper }}</span><span>v{{ recipe.version }} · {{ loop.index }} / {{ pages|length }}</span></div>
 <h1>{{ recipe.title_en }}</h1>
 {% if loop.first %}
-<p class="chinese">{{ recipe.title_zh }}</p><p class="serves">{{ recipe.serving_label|default(recipe.servings ~ ' servings') }} · One shared dish</p>
+<p class="chinese">{{ recipe.title_zh }}</p><p class="serves">{{ recipe.serving_label|default(recipe.servings ~ ' servings') }}{% if recipe.meal|default('') != 'breakfast' %} · One shared dish{% endif %}</p>
 {% if recipe.visual_time_note is defined %}<p class="time-note">{{ recipe.visual_time_note }}</p>{% endif %}
 {% endif %}
 </header>

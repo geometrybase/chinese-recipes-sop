@@ -1,0 +1,194 @@
+{
+  "source": "original-video.mp4",
+  "original_name": "01eac9afc08cc5b14f037001a123d74543_258 (1).mp4",
+  "sha256": "3baa2c960cbed3b379992b87b2285fad2b1c7ef3410f70b9db55cbca019abdc9",
+  "duration_s": 66.57,
+  "pixels": [
+    720,
+    1280
+  ],
+  "fps": 30,
+  "review": "Reviewed frames across the complete clip at one-second intervals, on-screen cooking captions, and the selected full-resolution action frames. Local speech recognition returned no usable speech. Timestamps are clip positions, not cook times.",
+  "frame_paths_relative_to": "recipe directory",
+  "print_processing": "Square crop for each source still. Four frames received the documented ingredient edits. Lanczos resize to 512 px for steps or 688 px for FINAL, approximately 300 ppi at print size. Full original stills are retained.",
+  "frames": [
+    {
+      "key": "pour",
+      "timestamp_s": 1.2,
+      "path": "images/source-frames/0120-pour.png",
+      "crop": {
+        "x": 0,
+        "y": 315,
+        "width": 720,
+        "height": 720
+      },
+      "sha256": "e8b165507737b9cc690dcb2cc401cf1200516bd6eb69f803759fb0a7b4a25c5d",
+      "card": 1,
+      "print_asset": "images/print/pour.png",
+      "print_sha256": "fce8d7b655e42e80bbe8347d28e00663ee6d85662438428b4fd5b86a3cb7d02e",
+      "tool": "Square crop of the source frame; no AI alteration."
+    },
+    {
+      "key": "push",
+      "timestamp_s": 3.3,
+      "path": "images/source-frames/0330-push.png",
+      "crop": {
+        "x": 0,
+        "y": 320,
+        "width": 720,
+        "height": 720
+      },
+      "sha256": "208ddd6972b0d5d083c671531d805ff263dc55cee931bcb872e99d2d13b1f63a",
+      "card": 2,
+      "print_asset": "images/print/push.png",
+      "print_sha256": "038b532235a36dd945b09d36292a08c4876caab2fb2c82a90cec05ac0251ecfa",
+      "tool": "Square crop of the source frame; no AI alteration."
+    },
+    {
+      "key": "wrap",
+      "timestamp_s": 12.3,
+      "path": "images/source-frames/1230-wrap.png",
+      "crop": {
+        "x": 0,
+        "y": 300,
+        "width": 720,
+        "height": 720
+      },
+      "sha256": "301256083374debb54e55be7a1c7e6fdac725f3b0745728557317b60b57689a5",
+      "card": 3,
+      "print_asset": "images/print/wrap.png",
+      "print_sha256": "fd05929f48cdf77b31756dc6aaf2a3a510987586757fa4d462b1dabf7f21a582",
+      "tool": "Square crop of the source frame; no AI alteration."
+    },
+    {
+      "key": "round",
+      "timestamp_s": 18.4,
+      "path": "images/source-frames/1840-round.png",
+      "crop": {
+        "x": 0,
+        "y": 308,
+        "width": 720,
+        "height": 720
+      },
+      "sha256": "1df3893ed46aaca738429a58e7ca6ffd57aff8831fccfe6416728ca9fbb0aa10",
+      "role": "Reference frame of the formed egg before cheese"
+    },
+    {
+      "key": "cheese",
+      "timestamp_s": 21.1,
+      "path": "images/source-frames/2110-cheese.png",
+      "crop": {
+        "x": 0,
+        "y": 354,
+        "width": 720,
+        "height": 720
+      },
+      "sha256": "251981bc6eaf8c47d63e94948687383f30666e3c148e11000ef519ba525f9bbc",
+      "card": 4,
+      "print_asset": "images/print/cheese.png",
+      "print_sha256": "f74f98bf52980fd8d5b1b4a883955b0a19e800df5ce2aa9025e2486b32a41587",
+      "tool": "Square crop of the source frame; no AI alteration."
+    },
+    {
+      "key": "toast",
+      "timestamp_s": 39.4,
+      "path": "images/source-frames/3940-toast.png",
+      "crop": {
+        "x": 0,
+        "y": 355,
+        "width": 720,
+        "height": 720
+      },
+      "sha256": "8e6ba578667caa2abed2454df53ff5465227a75aecf5eea42975c8e327f788ee",
+      "card": 5,
+      "print_asset": "images/print/toast.png",
+      "print_sha256": "fcca131e185e992e4318a4f6e9c967380b4d2344a8ca5d00a6d702adc613d2e3",
+      "edited_asset": "images/toast-adapted.png",
+      "edit_sha256": "818d16b31bee91050cc2ac3c6da3d32c78e59b03cc2e50c5706d62acaf711951",
+      "tool": "Built-in image_gen, square source-frame crop as edit input",
+      "edit_prompt": "One square photorealistic local edit of this real cooking video frame, for an instructional A4 breakfast card. Preserve the black nonstick skillet with copper centre rings, gas hob and the black kitchen tongs raising and turning the slice. Remove all three pink ham slices from the pan; expose the clean pan in their place. Replace the fancy garlic-butter-topped marbled bread with exactly one ordinary square slice of white sandwich bread, thin brown crust, evenly light golden toasted face with fine even crumb. No butter spread, garlic, herbs, oil pool, greens, cheese or ham. Make the turning slice easily legible and central inside the skillet, keep authentic smartphone angle and light. No text, captions or graphic elements. Return only the edited square image."
+    },
+    {
+      "key": "top",
+      "timestamp_s": 48.7,
+      "path": "images/source-frames/4870-top.png",
+      "crop": {
+        "x": 0,
+        "y": 300,
+        "width": 720,
+        "height": 720
+      },
+      "sha256": "e7f04841a1c86aa174a4fa261cd1deb6f68b0cf6e36d184abedb11f29c574fb0",
+      "card": 6,
+      "print_asset": "images/print/top.png",
+      "print_sha256": "64238706ae4bf1d5ce6e17f2761609a90e21ac0fb26305a77122656a5cf91c0d",
+      "edited_asset": "images/top-adapted.png",
+      "edit_sha256": "15eec4686d55f686f7cb80ff1fb631855f33ce6ce522664d6f43787594786cba",
+      "tool": "Built-in image_gen, square source-frame crop as edit input",
+      "edit_prompt": "One square photorealistic local edit of this real cooking video frame, for an instructional A4 breakfast card. Keep the green ceramic plate, dark counter, yellow spatula and naturally folded spiral egg with melted pale cheese. The spatula is lowering that egg onto ONE lightly toasted square slice of ordinary white sandwich bread. Remove every trace of greens, ham, garlic butter or spread from underneath. Let the four corners of the simple bread be visible beneath the egg. No second slice on top. Preserve the distinctive soft folded ribbons of the cooked egg with melted cheese just like the reference. No text, captions or graphic elements. Return only the edited square image."
+    },
+    {
+      "key": "yogurt",
+      "timestamp_s": 55.5,
+      "path": "images/source-frames/5550-yogurt.png",
+      "crop": {
+        "x": 65,
+        "y": 656,
+        "width": 600,
+        "height": 600
+      },
+      "sha256": "08ca20a7a083043ed045cdc2c7e1d6b726a6bb800893c1332320f66c228883c5",
+      "card": 7,
+      "print_asset": "images/print/yogurt.png",
+      "print_sha256": "af03ac8b0b3b6bde88c322df551809f670abb211bf6ced10a0c1bde4e8d81f43",
+      "tool": "Square crop of the source frame; no AI alteration."
+    },
+    {
+      "key": "passion",
+      "timestamp_s": 60.4,
+      "path": "images/source-frames/6040-passion.png",
+      "crop": {
+        "x": 0,
+        "y": 442,
+        "width": 720,
+        "height": 720
+      },
+      "sha256": "b3e5c2fdca8920028f2fc7c44f35da1fec8a59ae22416d62d9083de4a4921375",
+      "card": 8,
+      "print_asset": "images/print/passion.png",
+      "print_sha256": "0ca35199b1a207f692e00acd7f433185effbf9ca4adf95a81605aea36e15f3b8",
+      "edited_asset": "images/passion-adapted.png",
+      "edit_sha256": "45f5ea14b72c818a835586867f9732b4b58dbabc16f63efb4df15fe343f485dd",
+      "tool": "Built-in image_gen, square source-frame crop as edit input",
+      "edit_prompt": "One square photorealistic local edit of this real cooking video frame, for an instructional A4 breakfast card. Keep the close-up action: spoonful of yellow passion-fruit pulp with black seeds above WHITE YOGURT in the little white bowl, hand holding halved passion fruit at right. Remove all cubed mango or other fruits and any granola; the bowl contains white yogurt and only a small splash of the yellow pulp with seeds. Remove Chinese text at the top. If green plate is visible behind, depict only one plain white sandwich toast topped with a round folded egg and melted cheese; remove any green leaves or ham. Centre bowl and spoon action; stay true to natural home video appearance. No text, captions or graphic elements. Return only the edited square image."
+    },
+    {
+      "key": "final",
+      "timestamp_s": 65.7,
+      "path": "images/source-frames/6570-final.png",
+      "crop": {
+        "x": 0,
+        "y": 243,
+        "width": 720,
+        "height": 720
+      },
+      "sha256": "a4db16f7d9d5121f420e40c9492d9356d35dc1330ea7dc54a33362a01c4dc428",
+      "card": "FINAL",
+      "print_asset": "images/print/final.png",
+      "print_sha256": "20ef573c7ae22bcadeaba1e802322303c9ed10ca50ff74fc99543c95949a56fb",
+      "edited_asset": "images/final-adapted.png",
+      "edit_sha256": "a9face6796fd4519bc33033fb1205773bc71e7df5d7649a084dc657167e9a21d",
+      "tool": "Built-in image_gen, square source-frame crop as edit input",
+      "edit_prompt": "One square photorealistic local edit of this real cooking video frame, for an instructional A4 breakfast card. Keep the SAME green ceramic plate, white side bowl at back, light, camera angle and dark counter from this exact frame, with the whole breakfast clearly framed square. The plate has exactly one ordinary square lightly toasted white sandwich bread slice, with its corners visible. On it is only the cooked round of folded egg topped with a little melted pale yellow cheese, preserving its layered rose-like shape from the source. Under the egg remove ham, greens and any spreads, on top remove black pepper. The white bowl contains only white yogurt with a small pool of bright golden passion-fruit pulp and its black seeds. Remove mango cubes, cereal/granola, nuts, berries and any other fruit pieces. No additional garnish, cutlery or ingredients. Reframe modestly wider to keep entire green plate and white bowl visible. No printed words, logos or watermarks. No text, captions or graphic elements. Return only the edited square image."
+    }
+  ],
+  "delivery": {
+    "date": "2026-12-08",
+    "version": "0.1.0",
+    "pdf": "周二-早餐-奶酪煎蛋吐司.pdf",
+    "sha256": "9d5ddb7fcc7a8e7d6c95c923b815a3b76fdecc1f037fe10bfe9293ba1e9fc062",
+    "pages": 2,
+    "format": "A4 portrait",
+    "status": "draft; no household trial"
+  }
+}

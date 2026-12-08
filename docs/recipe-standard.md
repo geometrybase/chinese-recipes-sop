@@ -81,7 +81,7 @@
 
 ### 文件与构建
 
-- 目录为 `recipes/01-monday` 至 `recipes/06-saturday`，每天再按带英文餐次前缀的菜名分目录：中饭 `01-lunch-<id>`、晚饭 `02-dinner-<id>`，使文件列表按餐次排序。餐次未知时保留 `<id>`，不猜测。规则统一维护在 `context/kitchen.json` → `confirmed.menu_schedule.recipe_directory_naming`；`recipe.id` 保持原英文 ID，不包含目录前缀。不复制每周日期目录，不自行安排未指定菜、餐次或周日。
+- 目录为 `recipes/01-monday` 至 `recipes/06-saturday`，每天再按带英文餐次前缀的菜名分目录：早餐 `00-breakfast-<id>`、中饭 `01-lunch-<id>`、晚饭 `02-dinner-<id>`，使文件列表按餐次排序。餐次未知时保留 `<id>`，不猜测。规则统一维护在 `context/kitchen.json` → `confirmed.menu_schedule.recipe_directory_naming`；`recipe.id` 保持原英文 ID，不包含目录前缀。不复制每周日期目录，不自行安排未指定菜、餐次或周日。
 - 每菜保存 `recipe.json`、`images/`、`notes.md` 和按规则命名的 PDF；`card.html` 可作为中间文件保留，不归档或交付整页 PNG 预览。`images/` 中全部源图、步骤图和参考图继续保留，包括 PNG。未指定星期先放 `00-unassigned`。
 - PDF 命名规则统一维护在 `context/kitchen.json` → `confirmed.delivery.pdf_naming`：`{星期}-{餐次}-{菜名简写}.pdf`，如 `周四-中饭-白灼虾.pdf` 或 `周四-晚饭-水浸银鲳.pdf`。简名取单菜 `short_name_zh`；没有简名时取 `title_zh` 中 `·` 前的菜名。未安排星期写“待安排”，未指定餐次写“餐次未定”，不可为文件名猜测安排。重导出自动沿用此规则，改名同步全部链接。
 - 星期或餐次确定/变动后，移动整菜目录并同步 `weekday` / `meal`、全部图片路径、菜单索引和下载链接；同一天多道菜遵循索引顺序。目录前缀与 `meal` 必须一致。同菜跨星期若用独立目录，修改不能假定自动同步。

@@ -1,0 +1,426 @@
+{
+  "id": "cheesy-egg-toast",
+  "weekday": "tuesday",
+  "meal": "breakfast",
+  "version": "0.1.0",
+  "status": "draft",
+  "short_name_zh": "奶酪煎蛋吐司",
+  "title_zh": "奶酪煎蛋吐司配百香果酸奶",
+  "title_en": "Cheesy Egg Toast & Passion Fruit Yogurt",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child · 4 toasts + 4 small yogurt bowls",
+  "serving_note": "One open toast and one small yogurt bowl per person. Quantities for this four-plate household breakfast are trial amounts.",
+  "visual_time_note": "Allow 25–30 min for all four · about 5 min prep + 20–25 min at the stove.",
+  "equipment": "Gas stove, small 16–20 cm nonstick frying pan with lid, flexible spatula, clean plate, fork and bowl, scale, ml measure, four small bowls.",
+  "heat_guide": "Low heat for the folded egg and melting cheese. Medium heat for plain toast. Lower the heat between portions.",
+  "assumptions": [
+    "The user specified Tuesday breakfast, six available foods, and a video-based egg toast. Four individual toasts and bowls serve the usual household. Quantities, pan size, times, cheese form and the decision to mix milk into the egg are trial choices.",
+    "Optional cooking oil is for the pan. Its availability has not been confirmed. A sound nonstick surface is assumed if the cook omits it.",
+    "The quantities in the ingredient list and step allocations cover four portions. Egg, cheese and toasting times shown are for one portion. The stove-top estimate includes repeating the sequence four times. The cold side uses the two whole fruits regardless of yield."
+  ],
+  "ingredients": [
+    {
+      "id": "bread",
+      "name": "Plain sandwich bread (slices)",
+      "quantity": 4,
+      "unit": "pieces",
+      "kind": "fresh"
+    },
+    {
+      "id": "eggs",
+      "name": "Eggs",
+      "quantity": 4,
+      "unit": "pieces",
+      "kind": "fresh"
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "quantity": 60,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Grated or torn small."
+    },
+    {
+      "id": "milk",
+      "name": "Milk",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "fresh"
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt",
+      "quantity": 320,
+      "unit": "g",
+      "kind": "fresh"
+    },
+    {
+      "id": "fruit",
+      "name": "Passion fruit (whole)",
+      "quantity": 2,
+      "unit": "pieces",
+      "kind": "fresh"
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 8,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "optional": true
+    },
+    {
+      "id": "salt",
+      "name": "Added salt",
+      "quantity": 0,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt"
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 180,
+      "action": "Set out four bread slices, four eggs, 20 ml milk and four small bowls. Grate or tear 60 g cheese into small pieces. Keep the yogurt chilled until serving."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pour one egg into the pan",
+      "heat": "low",
+      "phase": "cook",
+      "seconds": 50,
+      "timer_start": "Start warming the pan for each portion.",
+      "action": "For each of four rounds, beat one egg with 5 ml milk until even. Warm the nonstick pan over low heat for 30 seconds. If using oil, brush the pan with 2 ml before pouring in the beaten egg.",
+      "cue": "The egg covers the base in one thin layer.",
+      "uses": [
+        {
+          "ingredient_id": "eggs",
+          "quantity": 4
+        },
+        {
+          "ingredient_id": "milk",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "oil",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "title": "Push and tilt",
+      "heat": "low",
+      "phase": "cook",
+      "seconds": 30,
+      "timer_start": "Watch the edge from the moment the egg goes in.",
+      "action": "After about 15–20 seconds, when the edge starts to set, push the cooked egg to one side. Tilt the pan so liquid egg flows onto the bare pan.",
+      "cue": "Soft folds form beside a thin layer of egg.",
+      "uses": []
+    },
+    {
+      "title": "Wrap the egg into a round",
+      "heat": "low",
+      "phase": "cook",
+      "seconds": 60,
+      "timer_start": "Start when the first folds form.",
+      "action": "Turn the pan a little at a time. As each thin strip sets, guide it around the centre with the spatula. Cook for 30–60 seconds, then open the thickest fold. If still wet inside, keep on low and check every 15 seconds.",
+      "cue": "The round holds together and the egg is set inside.",
+      "uses": []
+    },
+    {
+      "title": "Melt the cheese",
+      "heat": "low",
+      "phase": "cook",
+      "seconds": 45,
+      "timer_start": "Start when the cheese is on the egg and the pan is covered.",
+      "action": "Scatter 15 g cheese over each cooked egg. Cover for 30–60 seconds on low until the cheese melts. Transfer the round to a clean plate.",
+      "cue": "Cheese has melted over the folded egg.",
+      "uses": [
+        {
+          "ingredient_id": "cheese",
+          "quantity": 60
+        }
+      ]
+    },
+    {
+      "title": "Toast the bread",
+      "heat": "medium",
+      "phase": "cook",
+      "seconds": 120,
+      "timer_start": "Time each side from when it touches the pan.",
+      "action": "Put one plain bread slice in the same pan over medium heat. Check after 1 minute. Turn when lightly golden and crisp. Toast the other side for about 1 minute. If it darkens too quickly, lower the heat.",
+      "cue": "Lightly golden on both sides.",
+      "uses": [
+        {
+          "ingredient_id": "bread",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "title": "Put the egg on the toast",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 15,
+      "timer_start": "As soon as the toast is ready.",
+      "action": "Plate the toast. Slide the egg onto it, cheese side up. For the other three portions, return the pan to low heat and repeat steps 1–6.",
+      "cue": "One folded egg sits on each slice.",
+      "uses": []
+    },
+    {
+      "title": "Divide the yogurt",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 30,
+      "timer_start": "When the four small bowls are ready.",
+      "action": "Divide 320 g chilled yogurt among four bowls, 80 g in each.",
+      "cue": "Each person gets a small bowl of yogurt.",
+      "uses": [
+        {
+          "ingredient_id": "yogurt",
+          "quantity": 320
+        }
+      ]
+    },
+    {
+      "title": "Spoon on the passion fruit",
+      "heat": "off",
+      "phase": "cook",
+      "seconds": 45,
+      "timer_start": "After rinsing and halving the two fruits.",
+      "action": "Rinse and halve two passion fruits. Spoon the pulp and seeds from one half over each bowl of yogurt. Serve with the warm cheese and egg toast.",
+      "cue": "Golden pulp and seeds sit on the white yogurt.",
+      "uses": [
+        {
+          "ingredient_id": "fruit",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Added salt 0 g. Cheese supplies seasoning. Optional oil totals 8 ml when used for all four eggs.",
+  "recovery_note": "If the egg is still wet inside, keep it over low heat and check again after 15 seconds. Lower the heat if bread browns before the minute is up.",
+  "safety_source": {
+    "title": "FDA: What You Need to Know About Egg Safety",
+    "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety"
+  },
+  "image": {
+    "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/final.png",
+    "kind": "edited_photo",
+    "alt": "Folded egg and melted cheese on one slice of plain toast, with a bowl of passion fruit yogurt."
+  },
+  "image_note": "Video frames · Steps 5, 6, 8 and FINAL: AI-edited / 示意",
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 43,
+  "visual_page_sizes": [
+    4,
+    4
+  ],
+  "show_prep_note": false,
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1",
+        "step:1"
+      ],
+      "title": "Beat and pour",
+      "timing": "1 egg + 5 ml milk per toast",
+      "lines": [
+        "Grate the cheese or tear it into small pieces. Beat one egg with the milk.",
+        "Warm a small nonstick pan on LOW for 30 sec. Brush with 2 ml oil if using. Pour in the egg."
+      ],
+      "state": "The egg spreads into a thin layer.",
+      "photo": {
+        "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/pour.png",
+        "width": 512,
+        "height": 512,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:2"
+      ],
+      "title": "Push and tilt",
+      "timing": "Low heat · watch the edge",
+      "lines": [
+        "After 15–20 sec, push the set edge to one side with a soft spatula. Tilt the pan so liquid egg fills the gap."
+      ],
+      "state": "Soft folds form on one side.",
+      "photo": {
+        "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/push.png",
+        "width": 512,
+        "height": 512,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "Wrap the egg into a round",
+      "timing": "Low heat · 30–60 sec",
+      "lines": [
+        "Turn the pan a little. As each strip sets, wrap it around the centre.",
+        "Open the thickest fold. If still wet, cook on LOW and check every 15 sec."
+      ],
+      "state": "A round of soft folds, fully set inside.",
+      "photo": {
+        "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/wrap.png",
+        "width": 512,
+        "height": 512,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "Melt the cheese",
+      "timing": "15 g cheese · cover for 30–60 sec",
+      "lines": [
+        "Sprinkle cheese over the cooked egg. Cover on LOW until it melts. Slide the egg onto a clean plate."
+      ],
+      "state": "The cheese is soft and melted.",
+      "photo": {
+        "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/cheese.png",
+        "width": 512,
+        "height": 512,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:5"
+      ],
+      "title": "Toast the bread",
+      "timing": "Medium heat · about 1 min per side",
+      "lines": [
+        "Put one plain slice in the same pan. Turn when the first side is golden. Toast the other side. Lower the heat if it browns too fast."
+      ],
+      "state": "Both sides are lightly golden.",
+      "photo": {
+        "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/toast.png",
+        "width": 512,
+        "height": 512,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:6"
+      ],
+      "title": "Slide the egg onto the toast",
+      "timing": "Cheese side up",
+      "lines": [
+        "Put the toast on a plate. Slide the egg on top. Turn the heat back to LOW and repeat steps 1–6 for the other three toasts."
+      ],
+      "state": "One egg per slice.",
+      "photo": {
+        "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/top.png",
+        "width": 512,
+        "height": 512,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:7"
+      ],
+      "title": "Divide the cold yogurt",
+      "timing": "80 g per bowl",
+      "lines": [
+        "Spoon the yogurt into four small bowls."
+      ],
+      "state": "Four bowls, ready for the fruit.",
+      "photo": {
+        "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/yogurt.png",
+        "width": 512,
+        "height": 512,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:8"
+      ],
+      "title": "Add the passion fruit",
+      "timing": "Half a fruit per bowl",
+      "lines": [
+        "Rinse both fruits and cut each in half. Scoop the pulp and seeds onto the yogurt. Serve with the warm toast."
+      ],
+      "state": "Golden pulp on white yogurt.",
+      "photo": {
+        "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/passion.png",
+        "width": 512,
+        "height": 512,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 512,
+          "height": 512
+        }
+      }
+    }
+  ],
+  "final_photo": {
+    "path": "recipes/02-tuesday/00-breakfast-cheesy-egg-toast/images/print/final.png",
+    "width": 688,
+    "height": 688,
+    "kind": "edited_photo",
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 688,
+      "height": 688
+    }
+  },
+  "final_state": "Golden toast with a folded cheesy egg. Serve with cold passion fruit yogurt."
+}

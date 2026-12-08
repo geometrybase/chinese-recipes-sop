@@ -1,5 +1,5 @@
 # 周二 / Tuesday
 
-尚未指定菜名。由用户指定后，在本目录新增 `<recipe-id>/recipe.json`，并登记到 `context/weekly-menu.json` 当天的 `recipes`。
+## 早餐 / Breakfast
 
-Dish names are pending the user’s choice. Each dish keeps its recipe, images and print files in one folder.
+- [奶酪煎蛋吐司配百香果酸奶（PDF）](00-breakfast-cheesy-egg-toast/周二-早餐-奶酪煎蛋吐司.pdf)
