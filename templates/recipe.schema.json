@@ -569,14 +569,30 @@
           },
           "then": {
             "properties": {
-              "kind": {
-                "const": "fresh"
-              },
               "quantity": {
                 "type": "integer",
                 "minimum": 1
               }
-            }
+            },
+            "anyOf": [
+              {
+                "properties": {
+                  "kind": {
+                    "const": "fresh"
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "kind": {
+                    "const": "pantry"
+                  },
+                  "pantry_id": {
+                    "const": "star_anise"
+                  }
+                }
+              }
+            ]
           }
         }
       ]

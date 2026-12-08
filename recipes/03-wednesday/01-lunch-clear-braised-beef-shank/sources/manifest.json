@@ -190,13 +190,13 @@
       "print_sha256": "2f7ca1d0173f29eba63eee0c5da45348fcd244fd931be900c4ce19c5adbc8fbb"
     }
   ],
-  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. The source post’s cooker photo (7) is archived. Card 4 uses the household panel crop with its original 30 min display and separate instructions to set 25 min. Photo 10 is the actual lower cut face, not a fabricated platter.",
+  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. The source post’s cooker photo (7) is archived. Card 4 uses the new household panel photo with the original Meat indicator, 25 min display and Start button. The earlier 30 min panel photo is archived. Photo 10 is the actual lower cut face, not a fabricated platter.",
   "delivery": {
-    "version": "0.4.1",
+    "version": "0.5.0",
     "filename": "周三-中饭-清水卤牛腱子.pdf",
     "pages": 2,
     "format": "A4 portrait",
-    "sha256": "17be639078f0654f3aa48fb06d4fd1062632d30a625cfcae111b5b88b653e598"
+    "sha256": "e9f589eba67b3ee39104bc85fd56b844941d6ae9ea1245d612145a9f8a87b6e3"
   },
   "household_photos": [
     {
@@ -208,7 +208,6 @@
         2275
       ],
       "sha256": "70545752457c3ceeaf896a0b2a9b41c1b9a990a7d543d72e9a730c5c12608fa2",
-      "print_card": 4,
       "crop_source_xyxy": [
         330,
         565,
@@ -216,7 +215,8 @@
         1735
       ],
       "print_file": "images/print/panasonic-panel.png",
-      "print_sha256": "82acd5aefcf732c63b7ccc7cf17b3b9852bbee4a0878ceac8b43037a7df5d03b"
+      "print_sha256": "82acd5aefcf732c63b7ccc7cf17b3b9852bbee4a0878ceac8b43037a7df5d03b",
+      "archived_print_card_v0_4_1": 4
     },
     {
       "source": "Household photo supplied with the pressure-time revision",
@@ -227,6 +227,25 @@
         2270
       ],
       "sha256": "7317534b4a21bb288a8e868060cf21452cd53ac4a25f19cf8dbe964599aa1c49"
+    },
+    {
+      "source": "Household supplied a new panel photo showing Meat set to 25 minutes.",
+      "stage": "Meat program set to 25 min",
+      "source_file": "images/household/panasonic-panel-25min.jpeg",
+      "original_pixels": [
+        1279,
+        2275
+      ],
+      "sha256": "ee4fd088597d0c3e215c111885e3025f57f1af3d3bbc50e11cca207819e80ca9",
+      "print_card": 4,
+      "crop_source_xyxy": [
+        280,
+        580,
+        1040,
+        1640
+      ],
+      "print_file": "images/print/pressure-cooker-25min.png",
+      "print_sha256": "47e25eaec4e43840a0aa77eaac0977c5bd29cfa5996eb5ef80c3d1a0ae77df6e"
     }
   ]
 }
