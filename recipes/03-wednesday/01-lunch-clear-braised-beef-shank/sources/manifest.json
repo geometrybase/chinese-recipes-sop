@@ -192,11 +192,11 @@
   ],
   "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. The source post’s cooker photo (7) is archived. Card 4 uses the household panel crop with its original 30 min display and separate instructions to set 25 min. Photo 10 is the actual lower cut face, not a fabricated platter.",
   "delivery": {
-    "version": "0.4.0",
+    "version": "0.4.1",
     "filename": "周三-中饭-清水卤牛腱子.pdf",
     "pages": 2,
     "format": "A4 portrait",
-    "sha256": "7ece875ed513e09bd22b4fcacc82f5813efa83f40821099d224f169b5fa357e6"
+    "sha256": "17be639078f0654f3aa48fb06d4fd1062632d30a625cfcae111b5b88b653e598"
   },
   "household_photos": [
     {

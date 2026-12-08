@@ -2,7 +2,7 @@
   "id": "clear-braised-beef-shank",
   "weekday": "wednesday",
   "meal": "lunch",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "status": "draft",
   "short_name_zh": "清水卤牛腱子",
   "title_zh": "清水卤牛腱子",
@@ -11,14 +11,14 @@
   "serving_label": "3 adults + 1 child at lunch · freeze the other half",
   "serving_note": "Two raw shanks, 3 lb in total. Divide the cooked batch equally between Wednesday lunch and a second meal within one week. Cooked yield has not been weighed.",
   "visual_time_note": "For a noon lunch, start around 7:00 am. Aim to refrigerate by 9:00 am.\nAllow 1½–2 hours to cook and portion the beef, then 3–4 hours to chill.",
-  "equipment": "Panasonic electric pressure cooker with Meat and Time controls, kettle, blanching pot, clean tongs, a skewer and a food thermometer, clean knife and board, two shallow food containers and a freezer bag.",
+  "equipment": "Panasonic SR-PE502-S, 5 L IH electric pressure cooker with Meat and Time controls, kettle, blanching pot, clean tongs, a skewer and a food thermometer, clean knife and board, two shallow food containers and a freezer bag.",
   "heat_guide": "Bring the cold blanching water to a boil over medium heat. For this slicing trial use 25 minutes at pressure, followed by a full natural release.",
   "assumptions": [
     "The user specified two shanks weighing 3 lb together, the Panasonic Meat program, Wednesday morning cooking, half for lunch and the other half frozen for use within one week. The user specified unpacking the thawed meat straight into cold water, skipping the soak and cooking wine, and bringing it to a boil over medium heat.",
     "3 lb is about 1361 g; this is a unit conversion, not a household scale reading. The example timetable assumes thawed meat, a single batch in a suitably sized cooker and a noon lunch. Cooker warm-up and release times vary by model and load.",
     "The household specified boiling the braising water in a kettle ahead of time, lifting the beef directly from the boiling pot into the pressure cooker, and using 3 g salt for the whole batch. The water and spice quantities are trial amounts.",
     "The 3–4 hour chill is a slicing target for smaller pieces, subject to thickness, starting temperature and fridge performance. The original recipe chilled overnight. Chill promptly and use actual firmness for slicing.",
-    "The household panel photo shows 30 min. The first trial uses 25 min at pressure for firmer chilled slices. The exact model and shank diameters are unknown. Judge each shank separately after a full natural release."
+    "The household panel photo shows 30 min. The first trial uses 25 min at pressure for firmer chilled slices. The household identified its cooker as the 5 L Panasonic SR-PE502-S. Shank diameters have not been measured. Judge each shank separately after a full natural release."
   ],
   "ingredients": [
     {
@@ -165,7 +165,7 @@
       "phase": "cook",
       "seconds": 1500,
       "timer_start": "The 25 minutes start when the cooker reaches pressure and its cooking countdown begins. Allow extra time to heat up and release pressure.",
-      "action": "Lock the lid. Select Meat, use Time to set 25 min, then press Start. If the Meat time is fixed, select High Pressure and set 25 min before starting. When cooking ends, turn off Keep Warm if it is on. Let pressure release naturally. Open only when the pressure pin is down and the lid unlocks. Test the thickest part of each shank. A skewer should reach the centre with slight resistance and the meat should stay together. If tough, simmer that piece in the broth in an open saucepan and check every 5 minutes. Check that each centre reaches at least 63°C, then rest for 3 minutes before cutting.",
+      "action": "Lock the lid. Select Meat and use Time to adjust the cooking time. Check that the display reads 25 min, then press Start. When cooking ends, turn off Keep Warm if it is on. Let pressure release naturally. Open only when the pressure pin is down and the lid unlocks. Test the thickest part of each shank. A skewer should reach the centre with slight resistance and the meat should stay together. If tough, simmer that piece in the broth in an open saucepan and check every 5 minutes. Check that each centre reaches at least 63°C, then rest for 3 minutes before cutting.",
       "cue": "The skewer reaches the centre. The shank stays in one piece when lifted.",
       "uses": []
     },
@@ -292,10 +292,10 @@
     },
     {
       "source_key": "step:3",
-      "title": "Set the cooker to 25 min",
+      "title": "Set the Panasonic to 25 min",
       "timing": "Meat 肉类 → Time 时间 → 25 min → Start 开",
       "lines": [
-        "Lock the lid. Change the pictured 30 to 25 before starting. If Meat has a fixed time, use High Pressure (高压) for 25 min.",
+        "Lock the lid on the 5 L SR-PE502-S. Select Meat. Use Time to change the pictured 30 to 25. Check the display, then press Start.",
         "Timing starts at pressure. At the end, turn off Keep Warm. Let pressure drop naturally. Open when the pin drops and the lid unlocks.",
         "Test each thick end with a skewer. If tough, simmer that piece in an open pan. Check every 5 min. Centre at least 63°C, then rest 3 min."
       ],

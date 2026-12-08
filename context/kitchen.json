@@ -1,5 +1,5 @@
 {
-  "context_version": "0.5.42",
+  "context_version": "0.5.43",
   "updated_on": "2026-12-08",
   "confirmed": {
     "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
@@ -19,7 +19,10 @@
     "stove": "gas",
     "electric_pressure_cooker": {
       "brand": "Panasonic",
-      "model": null,
+      "model": "SR-PE502-S",
+      "nominal_capacity_l": 5,
+      "heating": "IH",
+      "identification_source": "用户提供的商品型号与标称容量",
       "panel_observation": "家庭实拍显示时间键、开键、低压／中压／高压选项，用户说明肉类档照片上显示30分钟。"
     },
     "scale_available": true,
