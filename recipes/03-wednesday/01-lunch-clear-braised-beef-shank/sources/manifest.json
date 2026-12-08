@@ -190,13 +190,13 @@
       "archived_print_card_v0_5_0": 7
     }
   ],
-  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. The source post’s cooker photo (7) is archived. Card 4 uses the new household panel photo with the original Meat indicator, 25 min display and Start button. The earlier 30 min panel photo is archived. Photo 10, the original cut face, is retained as the visual reference for the new lunch illustration.",
+  "print_method": "Source photographs use non-generative crops and aspect-preserving resizing. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. The source post’s cooker photo (7) is archived. Card 4 uses the new household panel photo with the original Meat indicator, 25 min display and Start button. The earlier 30 min panel photo is archived. Photo 10, the original cut face, is retained as the visual reference for the plated lunch illustration on card 7. The previous slicing illustration is archived.",
   "delivery": {
-    "version": "0.6.0",
+    "version": "0.7.0",
     "filename": "周三-中饭-清水卤牛腱子.pdf",
     "pages": 2,
     "format": "A4 portrait",
-    "sha256": "054364eb44522e536a09bb09db54583d33f89b463e1d334226003415dd963a29"
+    "sha256": "b27d04f43b8829fe83122bdb2aba4de3525d770ea18fc6d2ade1c2a26cd9dd1f"
   },
   "household_photos": [
     {
@@ -250,7 +250,6 @@
   ],
   "illustrations": [
     {
-      "print_card": 7,
       "kind": "ai_illustration",
       "source": "OpenAI image generation using original photo 10 as a reference for shank colour and tendons.",
       "description": "A chilled whole shank being sliced across the grain, thin overlapping slices and a separate small bowl of soy, aged vinegar and garlic dip.",
@@ -260,7 +259,21 @@
         1448,
         1086
       ],
-      "print_sha256": "18310d6baa32677ed1c29ac9e9baafb1b8abca50cef5d1ceca214dd1c89693ab"
+      "print_sha256": "18310d6baa32677ed1c29ac9e9baafb1b8abca50cef5d1ceca214dd1c89693ab",
+      "archived_print_card_v0_6_0": 7
+    },
+    {
+      "print_card": 7,
+      "kind": "ai_illustration",
+      "source": "OpenAI image generation using original photo 10 as a reference for shank colour and tendons.",
+      "description": "The finished lunch shank, sliced thinly and arranged on a serving plate, with the garlic, soy and aged vinegar dip in a separate bowl.",
+      "reference_file": "images/print/post-10.png",
+      "print_file": "images/print/noon-plated-beef-and-dip.png",
+      "pixels": [
+        1448,
+        1086
+      ],
+      "print_sha256": "7565b0394dacf4bfa956b70fb82fb8f3adad0cf6a3cabe2500b509c817f4cbcf"
     }
   ]
 }

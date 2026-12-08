@@ -2,7 +2,7 @@
   "id": "clear-braised-beef-shank",
   "weekday": "wednesday",
   "meal": "lunch",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "status": "draft",
   "short_name_zh": "清水卤牛腱子",
   "title_zh": "清水卤牛腱子",
@@ -10,14 +10,14 @@
   "servings": 3.5,
   "serving_label": "3 adults + 1 child at lunch · 1 whole shank for the freezer",
   "serving_note": "Two whole raw shanks, 3 lb together. Serve one shank for Wednesday lunch. Freeze the other whole and eat it within one week of cooking.",
-  "visual_time_note": "For a noon lunch, start around 7:00 am. Aim to refrigerate by 9:00 am.\nAllow about 1½–2 hours to cook and wrap. Slice when cold and firm.",
-  "equipment": "Stainless steel pot, kettle, electric pressure cooker, clean tongs, shallow heatproof glass food container with lid, food wrap suitable for warm food and freezing, lidded freezer-safe container, clean knife and board, small dipping bowl.",
+  "visual_time_note": "Start around 7:00 am. Allow about 1½–2 hours to cook and wrap.\nAim to refrigerate by 9:00 am. Start slicing around 12:00 noon.",
+  "equipment": "Stainless steel pot, kettle, electric pressure cooker, clean tongs, shallow heatproof glass food container with lid, food wrap suitable for warm food and freezing, lidded freezer-safe glass container, knife and cutting board reserved for cooked food, small dipping bowl.",
   "heat_guide": "Start the beef in cold water in a stainless steel pot. Bring to a boil over medium heat. Use the Meat setting for 25 minutes.",
   "assumptions": [
     "The user specified two shanks weighing 3 lb together, the Panasonic Meat program, Wednesday morning cooking, one whole shank for lunch and the other whole shank frozen for use within one week. The user specified unpacking the thawed meat straight into cold water, skipping the soak and cooking wine, and bringing it to a boil over medium heat.",
     "3 lb is about 1361 g; this is a unit conversion, not a household scale reading. The example timetable assumes thawed meat, a single batch in a suitably sized cooker and a noon lunch. Cooker warm-up and release times vary by model and load.",
     "The household specified a stainless steel pot for blanching, then boiling the braising water in a kettle. Transfer the beef directly without rinsing. Use 1 whole star anise and 3 g salt for the batch. Water and other spice amounts are trial quantities.",
-    "The user specified a short covered rest and a tight separate wrap while the shanks are warm enough to handle. Chilling time for a whole shank depends on thickness and fridge performance. Noon is the serving target. Check that the lunch shank is cold in the centre and firm.",
+    "The user specified a short covered rest and a tight separate wrap while the shanks are warm enough to handle. The freezer shank goes into a lidded glass container. Start slicing the lunch shank around 12:00 noon, using the knife and board reserved for cooked food.",
     "The household photo shows Meat and 25 min on its pressure cooker. This documents the setting used for the recipe. The household has not yet confirmed the texture after chilling.",
     "The household requested a dip. The soy, cooled drinking water, aged vinegar and minced garlic amounts are a trial blend for one small bowl at lunch."
   ],
@@ -217,17 +217,17 @@
       "phase": "cook",
       "seconds": 120,
       "timer_start": "As soon as each shank is wrapped.",
-      "action": "Put the lunch roll in the fridge at 4°C or colder. Place the other roll in a freezer-safe food container, seal, label with the cooking date and freeze at −18°C or colder. Eat the frozen shank within 7 days of cooking. Thaw it in the fridge before use. Refrigerate or freeze promptly, within 2 hours of cooking, or within 1 hour if the room is hotter than 32°C.",
-      "cue": "One roll in the fridge for noon. One dated container in the freezer.",
+      "action": "Put the lunch roll in the fridge at 4°C or colder. Place the other roll in a freezer-safe glass container, close the lid, label with the cooking date and freeze at −18°C or colder. Eat the frozen shank within 7 days of cooking. Thaw it in the fridge before use. Refrigerate or freeze promptly, within 2 hours of cooking, or within 1 hour if the room is hotter than 32°C.",
+      "cue": "One roll in the fridge for lunch. One dated glass container in the freezer.",
       "uses": []
     },
     {
-      "title": "Slice for lunch and mix the dip",
+      "title": "Slice, plate and serve with dip",
       "heat": "off",
       "phase": "cook",
       "seconds": 180,
-      "timer_start": "Around noon, when the refrigerated shank is cold through and firm.",
-      "action": "Take the lunch shank from the fridge and unwrap it. Slice across the grain, 2–3 mm thick, on a clean board. Arrange the slices on a plate. In a small bowl, stir 10 ml light soy sauce, 10 ml cool drinking water, 5 ml aged vinegar and 2 g minced garlic. Serve the dip beside the beef. If the centre is still warm or the slices tear, return the shank to the fridge and try again when cold and firm.",
+      "timer_start": "Start slicing around 12:00 noon.",
+      "action": "Take the lunch shank from the fridge and unwrap it. Use the clean knife and cutting board kept only for cooked food. Slice across the grain, 2–3 mm thick. Overlap the slices on a serving plate. In a small bowl, stir 10 ml light soy sauce, 10 ml cool drinking water, 5 ml aged vinegar and 2 g minced garlic. Serve the dip beside the plate.",
       "cue": "Thin, intact slices with the dip in a separate bowl.",
       "uses": [
         {
@@ -250,15 +250,15 @@
     }
   ],
   "seasoning_note": "All 3 g added salt go into the braising liquid. Light soy sauce in the separate dip also contains salt.",
-  "recovery_note": "If the lunch shank is still warm in the centre or tears when sliced, return it to the fridge and slice when cold and firm.",
+  "recovery_note": "If the shank rolls while slicing, rest a flat side on the cooked-food cutting board.",
   "safety_source": {
     "title": "FoodSafety.gov · 4 Steps to Food Safety",
     "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
   },
   "image": {
-    "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/noon-slicing-and-dip.png",
+    "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/noon-plated-beef-and-dip.png",
     "kind": "ai_illustration",
-    "alt": "A knife cuts thin slices across a chilled beef shank, with a separate bowl of soy, vinegar and garlic dip."
+    "alt": "Thin slices of cooked beef shank overlap on a white serving plate, with a small bowl of garlic and vinegar dip beside it."
   },
   "image_note": "Cooking photos from 有神采的西兰花 (REDnote). Step 4 is a household photo. Step 7: AI illustration / 示意.",
   "visual_layout": "rows",
@@ -387,7 +387,7 @@
       "title": "Chill one and freeze one",
       "timing": "Store both rolls right away",
       "lines": [
-        "Put one roll in the fridge (4°C or colder) for lunch. Seal the other in a freezer-safe container, date it and freeze (−18°C or colder).",
+        "Put one roll in the fridge (4°C or colder). Put the other in a freezer-safe glass container. Close the lid, write the date and freeze (−18°C or colder).",
         "Eat the frozen shank within 7 days. Thaw it in the fridge."
       ],
       "state": "Both stored within 2 hours of cooking (1 hour if above 32°C).",
@@ -407,15 +407,16 @@
     },
     {
       "source_key": "step:6",
-      "title": "Slice the beef and serve with dip",
-      "timing": "Around noon · cut across the grain · 2–3 mm",
+      "title": "Slice and plate the beef",
+      "timing": "Around 12:00 noon · slice 2–3 mm thick",
       "lines": [
-        "Take the cold, firm shank from the fridge. Unwrap, slice thinly and plate. If the centre is still warm, chill longer.",
+        "Use the clean knife and cutting board kept only for cooked food.",
+        "Take the beef from the fridge and unwrap. Slice across the grain. Overlap the slices on a plate.",
         "Mix 10 ml light soy sauce, 10 ml drinking water, 5 ml aged vinegar and 2 g minced garlic in a small bowl."
       ],
-      "state": "Thin slices with dip on the side. (AI illustration / 示意)",
+      "state": "Serve with the dip on the side. (AI illustration / 示意)",
       "photo": {
-        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/noon-slicing-and-dip.png",
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/noon-plated-beef-and-dip.png",
         "width": 1448,
         "height": 1086,
         "crop": {
