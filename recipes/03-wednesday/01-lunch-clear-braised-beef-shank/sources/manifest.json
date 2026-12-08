@@ -16,7 +16,16 @@
         1080,
         1620
       ],
-      "sha256": "9b415553498e7d804ec1405e18854b4bd8186ffaa1b67248f7b037238f8f721c"
+      "sha256": "9b415553498e7d804ec1405e18854b4bd8186ffaa1b67248f7b037238f8f721c",
+      "print_card": 1,
+      "crop_source_xyxy": [
+        542,
+        110,
+        1080,
+        552
+      ],
+      "print_file": "images/print/post-01.png",
+      "print_sha256": "715bea41839e9705283f2f5449c5435c053f7fea115a7eba1a5e00532acccf56"
     },
     {
       "post_image": 2,
@@ -27,7 +36,6 @@
         1440
       ],
       "sha256": "6b33a0b96ef109d824320077da2b2ad8a7fb25fc0fde87111c474133a60f09fa",
-      "print_card": 1,
       "crop_source_xyxy": [
         0,
         482,
@@ -35,7 +43,8 @@
         1386
       ],
       "print_file": "images/print/post-02.png",
-      "print_sha256": "007e5af6b2f04e8f180c8a0a3eb6da96f62d2e7ec414c0e69e4eb1ea1783b57b"
+      "print_sha256": "007e5af6b2f04e8f180c8a0a3eb6da96f62d2e7ec414c0e69e4eb1ea1783b57b",
+      "archived_print_card_v0_1_0": 1
     },
     {
       "post_image": 3,
@@ -181,12 +190,12 @@
       "print_sha256": "2f7ca1d0173f29eba63eee0c5da45348fcd244fd931be900c4ce19c5adbc8fbb"
     }
   ],
-  "print_method": "Non-generative crops and aspect-preserving resizing only. Numbers 1 and 6 are archived references. Photo 7 is cropped to the real Meat button and excludes the author’s 25-minute display; the household uses 30 minutes. Photo 10 is the actual lower cut face, not a fabricated platter.",
+  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. The soaking shot (2) and extra spices (6) are archived references. Photo 7 is cropped to the real Meat button and excludes the author’s 25-minute display; the household uses 30 minutes. Photo 10 is the actual lower cut face, not a fabricated platter.",
   "delivery": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "filename": "周三-中饭-清水卤牛腱子.pdf",
     "pages": 2,
     "format": "A4 portrait",
-    "sha256": "7719d8814aabf870a7c575a82e3cd9122e1be9788b43d97d9f98424537686597"
+    "sha256": "5043563a17ffd0a202b24b1bc6b5c3e3166427fe86990106b2fcf7d82331e10c"
   }
 }

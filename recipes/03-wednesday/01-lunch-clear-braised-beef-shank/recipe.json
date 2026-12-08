@@ -2,7 +2,7 @@
   "id": "clear-braised-beef-shank",
   "weekday": "wednesday",
   "meal": "lunch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
   "short_name_zh": "清水卤牛腱子",
   "title_zh": "清水卤牛腱子",
@@ -10,13 +10,13 @@
   "servings": 3.5,
   "serving_label": "3 adults + 1 child at lunch · freeze the other half",
   "serving_note": "Two raw shanks, 3 lb in total. Divide the cooked batch equally between Wednesday lunch and a second meal within one week. Cooked yield has not been weighed.",
-  "visual_time_note": "For a noon lunch: start at 6:00 am. Aim to refrigerate by 9:00 am.\nAllow about 2½–3 hours through cooking and cooling prep, then 3–4 hours in the fridge.",
+  "visual_time_note": "For a noon lunch, start around 7:00 am. Aim to refrigerate by 9:00 am.\nAllow 1½–2 hours to cook and portion the beef, then 3–4 hours to chill.",
   "equipment": "Electric pressure rice cooker with a 30-minute Meat setting, blanching pot, clean tongs and skewer, clean knife and board, two shallow food containers and a freezer bag.",
-  "heat_guide": "Use high heat to blanch. Use the pressure cooker Meat program and natural pressure release. Only open when pressure has fully released according to the model instructions.",
+  "heat_guide": "Bring the cold blanching water to a boil over medium heat. Use the Meat program for pressure cooking. Let the pressure drop naturally and open only when the lid unlocks.",
   "assumptions": [
-    "The user specified two shanks weighing 3 lb together, the 30-minute Meat program, Wednesday morning cooking, half for lunch and the other half frozen for use within one week.",
+    "The user specified two shanks weighing 3 lb together, the 30-minute Meat program, Wednesday morning cooking, half for lunch and the other half frozen for use within one week. The user specified unpacking the thawed meat straight into cold water, skipping the soak and cooking wine, and bringing it to a boil over medium heat.",
     "3 lb is about 1361 g; this is a unit conversion, not a household scale reading. The example timetable assumes thawed meat, a single batch in a suitably sized cooker and a noon lunch. Cooker warm-up and release times vary by model and load.",
-    "The post used 1500 g beef and 10 g optional salt. This draft uses 9 g salt and the household’s known star anise, bay and Sichuan peppercorns, with ginger and spring onion. Spring onion is a fresh ingredient for this dish. The original cooking wine is omitted. Quantities of water, aromatics and the smaller-batch spice blend are trial choices.",
+    "The post used 1500 g beef and 10 g optional salt. This draft uses 9 g salt and the household’s known star anise, bay and Sichuan peppercorns, with ginger and spring onion. Spring onion is a fresh ingredient for this dish. Quantities of water, aromatics and the smaller-batch spice blend are trial choices.",
     "The 3–4 hour chill is a slicing target for smaller pieces, subject to thickness, starting temperature and fridge performance. The original recipe chilled overnight. Chill promptly and use actual firmness for slicing."
   ],
   "ingredients": [
@@ -91,18 +91,18 @@
   ],
   "prep_steps": [
     {
-      "seconds": 3600,
-      "action": "Start with the two thawed raw shanks, 3 lb total. Submerge in cold water, cover and refrigerate for one hour. Drain and rinse gently. Slice 20 g ginger and divide it into two 10 g portions. Set out the spring onion, salt and spices."
+      "seconds": 180,
+      "action": "Unpack both thawed shanks and discard the packing liquid. Put the beef straight into a pot with 2000 ml cold water. Add 15 g spring onion and 10 g sliced ginger. Save the other 10 g ginger for the pressure cooker. Skip the cooking wine."
     }
   ],
   "steps": [
     {
       "title": "Blanch and skim",
-      "heat": "high",
+      "heat": "medium",
       "phase": "cook",
-      "seconds": 1000,
-      "timer_start": "Start heating the cold water and beef together.",
-      "action": "Put the drained shanks in 2000 ml fresh cold water with 15 g spring onion and 10 g sliced ginger. Bring to a boil on high heat. Skim the foam. Check 3 minutes from boiling and continue until very little new foam forms.",
+      "seconds": 1500,
+      "timer_start": "The heating estimate starts when the burner is lit. Start the 3-minute check when the water boils.",
+      "action": "Bring the beef and cold water to a boil over medium heat. Skim the grey foam as it rises. Check 3 minutes after the water starts boiling. Keep skimming until very little new foam rises.",
       "cue": "The heavy grey foam is gone.",
       "uses": [
         {
@@ -209,7 +209,7 @@
       "uses": []
     }
   ],
-  "seasoning_note": "9 g salt goes into the braising liquid only. The liquid is not all eaten. Water for soaking and rinsing is discarded and is separate from the measured cooking water.",
+  "seasoning_note": "All 9 g salt goes into the braising liquid. Discard the blanching water and the warm rinse water.",
   "recovery_note": "If the shanks are tough after releasing pressure, continue at a gentle simmer and recheck every 10 minutes. If a cold slice tears, refrigerate for 30 minutes longer. Keep the unopened second portion frozen until its planned meal.",
   "safety_source": {
     "title": "FoodSafety.gov · 4 Steps to Food Safety",
@@ -232,21 +232,21 @@
   "visual_cards": [
     {
       "source_key": "prep:1",
-      "title": "Soak the two shanks",
-      "timing": "6:00 am · 1 hour in the fridge",
+      "title": "Put the beef straight into cold water",
+      "timing": "Around 7:00 am · 2,000 ml cold water",
       "lines": [
-        "Cover both shanks with cold water. Refrigerate for 1 hour. Drain and rinse gently in a clean bowl."
+        "Open the pack. Put both shanks straight into the pot of cold water. Add 15 g spring onion and 10 g sliced ginger. Skip the cooking wine."
       ],
-      "state": "The meat is ready to blanch.",
+      "state": "Water covers both shanks.",
       "photo": {
-        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-02.png",
-        "width": 620,
-        "height": 519,
+        "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-01.png",
+        "width": 538,
+        "height": 442,
         "crop": {
           "x": 0,
           "y": 0,
-          "width": 620,
-          "height": 519
+          "width": 538,
+          "height": 442
         },
         "kind": "photo"
       },
@@ -254,13 +254,12 @@
     },
     {
       "source_key": "step:1",
-      "title": "Boil and skim",
-      "timing": "Start in cold water · high heat",
+      "title": "Bring to a boil and skim",
+      "timing": "Medium heat · check 3 min after boiling",
       "lines": [
-        "Put the meat in 2,000 ml fresh cold water. Add 15 g spring onion and 10 g sliced ginger. Bring to a boil.",
-        "Skim the foam. Check after 3 min of boiling."
+        "Heat the pot over medium heat. Skim off the grey foam as it rises. Keep skimming until little new foam appears."
       ],
-      "state": "Very little new foam rises.",
+      "state": "Only a few flecks of foam remain.",
       "photo": {
         "path": "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/images/print/post-03.png",
         "width": 620,
