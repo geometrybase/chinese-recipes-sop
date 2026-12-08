@@ -179,7 +179,6 @@
         1440
       ],
       "sha256": "042ec743d1d85b21fb4153463370c7f0c93b32390b7fbf845e03498c6d962b9d",
-      "print_card": 7,
       "crop_source_xyxy": [
         110,
         795,
@@ -187,16 +186,17 @@
         1392
       ],
       "print_file": "images/print/post-10.png",
-      "print_sha256": "2f7ca1d0173f29eba63eee0c5da45348fcd244fd931be900c4ce19c5adbc8fbb"
+      "print_sha256": "2f7ca1d0173f29eba63eee0c5da45348fcd244fd931be900c4ce19c5adbc8fbb",
+      "archived_print_card_v0_5_0": 7
     }
   ],
-  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. The source post’s cooker photo (7) is archived. Card 4 uses the new household panel photo with the original Meat indicator, 25 min display and Start button. The earlier 30 min panel photo is archived. Photo 10 is the actual lower cut face, not a fabricated platter.",
+  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. The source post’s cooker photo (7) is archived. Card 4 uses the new household panel photo with the original Meat indicator, 25 min display and Start button. The earlier 30 min panel photo is archived. Photo 10, the original cut face, is retained as the visual reference for the new lunch illustration.",
   "delivery": {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "filename": "周三-中饭-清水卤牛腱子.pdf",
     "pages": 2,
     "format": "A4 portrait",
-    "sha256": "e9f589eba67b3ee39104bc85fd56b844941d6ae9ea1245d612145a9f8a87b6e3"
+    "sha256": "054364eb44522e536a09bb09db54583d33f89b463e1d334226003415dd963a29"
   },
   "household_photos": [
     {
@@ -246,6 +246,21 @@
       ],
       "print_file": "images/print/pressure-cooker-25min.png",
       "print_sha256": "47e25eaec4e43840a0aa77eaac0977c5bd29cfa5996eb5ef80c3d1a0ae77df6e"
+    }
+  ],
+  "illustrations": [
+    {
+      "print_card": 7,
+      "kind": "ai_illustration",
+      "source": "OpenAI image generation using original photo 10 as a reference for shank colour and tendons.",
+      "description": "A chilled whole shank being sliced across the grain, thin overlapping slices and a separate small bowl of soy, aged vinegar and garlic dip.",
+      "reference_file": "images/print/post-10.png",
+      "print_file": "images/print/noon-slicing-and-dip.png",
+      "pixels": [
+        1448,
+        1086
+      ],
+      "print_sha256": "18310d6baa32677ed1c29ac9e9baafb1b8abca50cef5d1ceca214dd1c89693ab"
     }
   ]
 }
