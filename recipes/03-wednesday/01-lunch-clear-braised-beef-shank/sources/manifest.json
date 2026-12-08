@@ -122,7 +122,6 @@
         1440
       ],
       "sha256": "885695fcdff7e8c52d7e58fa88c986d237fabc8761abe027ffbc083acfbef44c",
-      "print_card": 4,
       "crop_source_xyxy": [
         212,
         715,
@@ -130,7 +129,8 @@
         1120
       ],
       "print_file": "images/print/post-07.png",
-      "print_sha256": "22a379bbaa15e9f752f47ebc306fa9954d77f84eb3b6addb41aa62ebd9c65614"
+      "print_sha256": "22a379bbaa15e9f752f47ebc306fa9954d77f84eb3b6addb41aa62ebd9c65614",
+      "archived_print_card_v0_3_0": 4
     },
     {
       "post_image": 8,
@@ -190,12 +190,43 @@
       "print_sha256": "2f7ca1d0173f29eba63eee0c5da45348fcd244fd931be900c4ce19c5adbc8fbb"
     }
   ],
-  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. Photo 7 is cropped to the real Meat button and excludes the author’s 25-minute display; the household uses 30 minutes. Photo 10 is the actual lower cut face, not a fabricated platter.",
+  "print_method": "Non-generative crops and aspect-preserving resizing only. Card 1 uses the upper-right panel of the cover, showing both shanks, ginger and spring onion in the pot before heating. Card 2 shows the blanching pot and card 3 shows boiling water going into the cooker after the transfer. Photos 2 (soaking), 4 (rinsing) and 6 (extra spices) are archived references. The source post’s cooker photo (7) is archived. Card 4 uses the household panel crop with its original 30 min display and separate instructions to set 25 min. Photo 10 is the actual lower cut face, not a fabricated platter.",
   "delivery": {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "filename": "周三-中饭-清水卤牛腱子.pdf",
     "pages": 2,
     "format": "A4 portrait",
-    "sha256": "854c2b88054597d3c1dc10d5ba617685227d1154aeaad34503dbd82c7ecde3be"
-  }
+    "sha256": "7ece875ed513e09bd22b4fcacc82f5813efa83f40821099d224f169b5fa357e6"
+  },
+  "household_photos": [
+    {
+      "source": "Household photo supplied with the pressure-time revision",
+      "stage": "panel",
+      "source_file": "images/household/panasonic-panel.jpeg",
+      "original_pixels": [
+        1279,
+        2275
+      ],
+      "sha256": "70545752457c3ceeaf896a0b2a9b41c1b9a990a7d543d72e9a730c5c12608fa2",
+      "print_card": 4,
+      "crop_source_xyxy": [
+        330,
+        565,
+        1050,
+        1735
+      ],
+      "print_file": "images/print/panasonic-panel.png",
+      "print_sha256": "82acd5aefcf732c63b7ccc7cf17b3b9852bbee4a0878ceac8b43037a7df5d03b"
+    },
+    {
+      "source": "Household photo supplied with the pressure-time revision",
+      "stage": "front",
+      "source_file": "images/household/panasonic-front.jpeg",
+      "original_pixels": [
+        1276,
+        2270
+      ],
+      "sha256": "7317534b4a21bb288a8e868060cf21452cd53ac4a25f19cf8dbe964599aa1c49"
+    }
+  ]
 }
