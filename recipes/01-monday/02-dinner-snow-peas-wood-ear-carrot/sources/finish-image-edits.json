@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "recipe_id": "snow-peas-wood-ear-carrot",
+  "method": "Built-in image_gen.imagegen edit, referenced_image_paths; no CLI/API fallback",
+  "description": "Source-photo-derived illustration edits replacing thick sugar snap peas with flat snow peas for the new Monday dinner recipe. No household trial or exact measured portions are implied.",
+  "input_chain": "Wednesday images derive from archived original Rednote photos; the Wednesday archives remain unchanged.",
+  "edits": [
+    {
+      "step": 4,
+      "input": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/04-stir-fry-v2.png",
+      "output": "images/print/04-stir-fry.png",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Use case: precise-object-edit. Edit target: the attached existing vertical cooking photograph. Replace EVERY thick, plump sugar snap pea pod with a genuine flat, thin snow pea (荷兰豆): broad flat leaf-like edible green pods, faint small immature seed outlines, no round swelling. Preserve the whole original 3:4 portrait frame, exact kitchen and camera angle, black wok, orange thin carrot slices, dark ruffled wood ear mushrooms, garlic, amber cooking oil bottle, water glass, bowl, countertop, lighting, and food quantity. Preserve stage: vegetables being stir-fried in the wok. Only change green pea pods. Dish uses salt, water and oil only; do not add brown soy/oyster sauce, dark condiment bottles or new props. No text, labels, arrows, borders or overlays. Natural realistic photography, no transparency.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a259ce-ea16-7a91-937c-980485d7b6ab/exec-a67bb8d8-09e0-40f5-81c5-44c96398bc17.png",
+      "visual_review": "Viewed input and generated output. Pods are flat and broad, black wok and kitchen framing preserved, carrot/wood ear/garlic retained, amber oil bottle remains, no dark soy bottle or brown gravy added. Whole 3:4 frame preserved."
+    },
+    {
+      "step": 5,
+      "input": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/05-plate.png",
+      "output": "images/print/05-plate.png",
+      "width": 1086,
+      "height": 1448,
+      "prompt": "Use case: precise-object-edit. Edit target: the attached vertical photo of plated cooked vegetables. Replace EVERY thick swollen sugar snap pea pod in BOTH the front white plate and back wok with genuine flat thin snow peas (荷兰豆). Each pod broad and flat, leaf-like, with only faint small immature seed outlines; not cylindrical or swollen. Keep original full 3:4 portrait frame and exact dish presentation, angle, white plate, orange carrot slices, dark ruffled wood ear, pale garlic pieces, wok in background, countertop, wood board and lighting. No changes to ingredient amounts or other objects. Natural lightly oiled vegetables only, no brown soy/oyster sauce or brown gravy added. No text, numbers, captions, logos, arrows, borders or transparency. Realistic kitchen photo; change only green pea species/shape.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a259ce-ea16-7a91-937c-980485d7b6ab/exec-2b3b71a9-c147-460e-b216-5b0bdaa16282.png",
+      "visual_review": "Viewed input and generated output. Flat green snow pea pods in both foreground plate and background wok; white plate, carrots, dark wood ear, garlic and whole 3:4 frame preserved. No text or brown gravy."
+    }
+  ]
+}

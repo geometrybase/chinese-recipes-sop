@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "method": "built-in image_gen edit",
+  "edit_target": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/01-remove-strings.png",
+  "output": "images/print/01-remove-strings.png",
+  "prompt": "Use case: precise-object-edit. Edit this two-panel square cooking-preparation illustration. Replace ONLY the plump sugar snap pea pod in BOTH panels with a recognizably FLAT, thin, broad snow pea pod (荷兰豆), with small immature peas faintly visible inside, NO round bulging peas and NO thick inflated pod. Keep the pod closed. Preserve the exact two-panel structure, wood cutting board, hands and finger positions, realistic macro photography style, lighting and full square frame. Left panel clearly shows bending/snapping the tiny stem tip while holding the whole pod; right panel clearly shows the thin string attached to the detached stem being pulled down along one side seam. The other seam stays intact for a subsequent step. Keep anatomical hands realistic and preserve all key actions. No text, labels, arrows, logos or watermark. Output an exact square image, clean bright colors, no cropping of the hands or peeling string.",
+  "classification": "AI illustration edited from the earlier illustration; not a source photograph",
+  "generated_path": "/home/cjl/.codex/generated_images/01a258a6-a8e6-7c73-b9f3-7e0613947a14/exec-ae9ab14c-8a57-4377-90c0-28aae1cc5485.png",
+  "visual_review": {
+    "square_full_frame": true,
+    "flat_snow_peas": true,
+    "closed_pods": true,
+    "stem_and_side_string_actions_visible": true,
+    "all_hands_preserved": true,
+    "no_added_text": true
+  }
+}

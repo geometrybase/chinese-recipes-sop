@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "method": "Built-in image_gen.imagegen; precise-object-edit",
+  "source": "Original source photos already show flat snow peas; only caption overlays removed.",
+  "source_url": "https://www.rednote.com/discovery/item/6af9ba69000000002b004e39",
+  "source_author": "好好吃饭研究所",
+  "scope": "Monday dinner snow-pea recipe; no edits made to Wednesday recipe assets",
+  "images": [
+    {
+      "role": "prep",
+      "input": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/source-photos/post-03.webp",
+      "output": "images/print/02-prep.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a259ce-cf4a-7e73-b8a5-8bb35d010700/exec-c551c2bc-45a6-4196-bcb8-cac1dedb349d.png",
+      "prompt": "Use case: precise-object-edit. Edit the attached recipe preparation photograph. Remove only all overlaid Chinese text, green tick icons, yellow highlight and white/black caption strokes from the upper part, seamlessly restoring the kitchen countertop beneath. Preserve the entire original 3:4 portrait frame, camera angle, bowl positions, original FLAT SNOW PEAS (荷兰豆, not plump sugar snap peas), dark wood ear, thin orange carrot slices, minced garlic, discarded pea tips and strings, wooden chopping board, light, colours, and every food object. Do not change ingredients, amounts, tools or arrangement. No text, no labels, no numbers, no watermark. Photorealistic source-photo edit, full original composition, no cropping.",
+      "transparent_background": false,
+      "width": 1086,
+      "height": 1448,
+      "aspect_ratio": "3:4",
+      "visual_checks": {
+        "flat_snow_peas": true,
+        "no_overlaid_caption_text": true,
+        "full_frame_preserved": true,
+        "ingredient_and_cookware_match_source": true
+      },
+      "label": "Source-photo AI edit / 示意; not a cooking trial or quantity measurement",
+      "input_sha256": "112e8ed3a82f801b2546b626382cacaf31cfc3ff6f51ccf73fe343de7120963b",
+      "output_sha256": "418b48fbd327ffa1d227e90896e96a868147de7a0cf829132a6f10f3abe851ad"
+    },
+    {
+      "role": "blanch",
+      "input": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/source-photos/post-04.webp",
+      "output": "images/print/03-blanch.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a259ce-cf4a-7e73-b8a5-8bb35d010700/exec-b34cb9de-0d4e-4e51-8377-ae94499a0900.png",
+      "prompt": "Use case: precise-object-edit. Edit the attached cooking photograph. Remove only all overlaid Chinese text and yellow highlight from the upper part, seamlessly restoring the kitchen backsplash and counter beneath. Preserve the entire original 3:4 portrait frame, original saucepan/wok and stove, camera angle, boiling water bubbles, original thin FLAT SNOW PEAS (荷兰豆, not plump sugar snap peas), dark wood ear and orange carrot slices. Preserve all ingredient shapes, positions, colours, doneness appearance and lighting. Do not change ingredients or arrange a new scene. No text, labels, numbers or watermark. Photorealistic source-photo edit; full original composition, no cropping.",
+      "transparent_background": false,
+      "width": 1086,
+      "height": 1448,
+      "aspect_ratio": "3:4",
+      "visual_checks": {
+        "flat_snow_peas": true,
+        "no_overlaid_caption_text": true,
+        "full_frame_preserved": true,
+        "ingredient_and_cookware_match_source": true
+      },
+      "label": "Source-photo AI edit / 示意; not a cooking trial or quantity measurement",
+      "input_sha256": "e8c7a62b0addf92cc3875ab44afd815291af3bfacaae7a7751b69be684bdd141",
+      "output_sha256": "71191c20dd6ce6c74938d29d04a8583fe6c45056215a4663bf427312397f6861"
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "id": "snow-peas-wood-ear-carrot",
+  "weekday": "monday",
+  "meal": "dinner",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "荷兰豆炒木耳胡萝卜片",
+  "short_name_zh": "荷兰豆炒木耳胡萝卜片",
+  "title_en": "Snow Peas, Wood Ear & Carrot",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared vegetable side dish with rice and other dishes.",
+  "visual_time_note": "Wood ear: start soaking at room temperature 1 hour before blanching.",
+  "equipment": "Gas stove; large pot or deep wok holding at least 4 L; wok or wide frying pan; colander; clean covered bowl; peeler; knife and cutting board; spatula; scale; ml measure; timer. Required sizes and scale precision are working assumptions, not confirmed household equipment.",
+  "heat_guide": "HIGH for boiling water; keep a steady boil without spilling. MEDIUM to warm oil, LOW for garlic, MEDIUM-HIGH for the stir-fry. Keep turning the vegetables.",
+  "assumptions": [
+    "The user requested a NEW Monday dinner recipe for snow peas, wood ear and carrot, referring to the latest Wednesday snap-pea recipe v0.6.1. This is a separate dish and directory; Wednesday remains unchanged. Snow peas are broad, flat edible pods, not plump sugar snap peas. Keep the pods whole, trim ends and remove any tough seam strings before washing.",
+    "The reference recipe amounts are carried over: half of one whole carrot, about 15 dried wood ear pieces, oil 15 ml, salt 1 g, blanching water 1500 ml; no light soy sauce or oyster sauce. Snow peas 350 g before trimming, peeled garlic 10 g and finishing water 50 ml are inherited untested working quantities, not newly measured or separately confirmed amounts. Garlic 10 g is not a conversion from two cloves. Family serving remains one shared side dish for 3 adults and 1 child.",
+    "Count about 15 dried wood ear pieces before soaking, not the smaller torn pieces afterward. Piece size and soaked weight vary; no estimated gram conversion is used. Use the entire prepared batch. Dried wood ear and cooking oil are not confirmed pantry stock. Oil type, actual pot capacity, scale resolution and allergies remain unknown.",
+    "Start room-temperature wood-ear soaking 1 hour before its planned addition to the boiling pot. Rinse first, cover with clean water by 3 cm in a clean bowl and time from adding water. The full internal preparation retains the existing expansion/softness check, 10 min extensions within a maximum 2 h at room temperature, and refrigeration for longer soaking. The printed second card intentionally omits the checking/extension paragraph as the user requested; it retains the 1-hour plan and compact spoilage/time-limit instructions. Drain, rinse, trim hard bases, tear small and use promptly; discard if slimy or abnormal-smelling. Soaking and rinsing water are discarded and excluded from cooking-water totals.",
+    "Retain the reference blanch sequence: carrot and soaked wood ear together for 3 min after reboiling, then add the flat snow peas for 1 min after reboiling, then immediately drain all vegetables. The source post instead blanched snow peas first for 1-2 min and added carrot/wood ear for a further 1-2 min; that historical sequence is not used. The retained 3-plus-1 sequence is adapted from the user-revised Wednesday recipe, not newly tested or independently user-confirmed for this Monday dish.",
+    "Because flat snow peas cook quickly, reduce the later vegetable stir-fry from the reference 2 min to about 1 min, and reduce the finishing-water stage from 1 min to about 30 sec after boiling. UMaine Extension recommends brief 1-2 min stir-frying for edible pea pods; OSU distinguishes thinner snow peas from thicker sugar snap peas in blanching guidance. These sources support shorter cooking qualitatively; the exact combined 1-min blanch plus 1-min stir-fry plus 30-sec water finish is an untested adaptation for this mixed dish, not a published validated schedule. Finish by hot-through/tender-with-a-little-bite checks and add 30 sec only if needed, rather than relying on green colour.",
+    "Oil warm-up remains about 30 sec on medium and minced garlic about 15 sec on low. The dry stir-fry and water finish use medium-high heat. Carrot slices remain 2 mm thick. Finishing water 50 ml is separate from blanching water 1500 ml. No salt or oil is added to the blanching pot. At the end add salt 1 g once, toss 10 sec and plate promptly. No other sauce, sugar, starch or chili is added.",
+    "Step 1 uses a clearly marked illustration of trimming a flat snow-pea pod and removing a seam string. Steps 2-5 use edits of the archived source photos 03-06; retain flat snow-pea shape, clear obsolete captions and remove sauce bottles/obvious dark sauce where relevant. Source photos and text remain archived separately. Pictures do not prove weights, exact counts, cooked texture or a household trial."
+  ],
+  "ingredients": [
+    {
+      "id": "snow_peas",
+      "name": "Snow peas (before trimming)",
+      "quantity": 350,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Keep flat pods closed. FIRST trim tiny ends and remove any tough strings along both seams, THEN wash under running water and drain. Do not shell."
+    },
+    {
+      "id": "wood_ear",
+      "name": "Dried wood ear",
+      "quantity": 15,
+      "unit": "pieces",
+      "kind": "pantry",
+      "pantry_id": "dried_wood_ear",
+      "prep": "Count about 15 dried pieces BEFORE soaking, not pieces torn after soaking. Start 1 hour before blanching: rinse, soak in clean room-temperature water until fully expanded and soft, then drain/rinse, trim hard bases and tear into bite-size pieces. No gram conversion.",
+      "print_label": "Dried wood ear (approx.)"
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "quantity": 1,
+      "unit": "halves",
+      "kind": "fresh",
+      "prep": "Use HALF of one whole carrot, not half a slice. Wash and peel. Split this half lengthwise; place flat side down and cut diagonal slices 2 mm thick."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic (peeled)",
+      "quantity": 10,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Mince finely."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "All for the stir-fry; none in blanching water."
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "One fixed final addition."
+    },
+    {
+      "id": "sauce_water",
+      "name": "Water for finishing",
+      "quantity": 50,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Add plain water after stir-frying the drained vegetables; no soy or oyster sauce."
+    },
+    {
+      "id": "blanch_water",
+      "name": "Water for blanching (discard)",
+      "quantity": 1500,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Use in a pot/deep wok of at least 4 L; discard after draining."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 300,
+      "action": "Weigh snow peas 350 g before trimming. Hold a flat pod closed. Bend off the tiny stem; if a string comes with it, pull along the side seam. Turn the pod, trim the other tiny tip and remove any string along the second seam. Discard only tips and strings; keep the whole pod and small peas inside. THEN wash under running water and drain."
+    },
+    {
+      "seconds": 300,
+      "action": "Start 1 hour before the wood ear is due to go into the boiling pot: count about 15 DRIED wood ear pieces, then rinse under running water. Put in a clean bowl; add clean room-temperature water to cover by 3 cm. Cover and start a 60 min timer when the water is added. After 60 min, check that every piece is fully expanded and soft with no dry hard centre. If still firm, soak 10 min more and check again; total room-temperature soaking must not exceed 2 h. Drain and rinse; cut off hard bases and tear into bite-size pieces. Cook promptly. Discard if slimy or abnormal-smelling. Active preparation is about 5 min; the soaking wait is separate."
+    },
+    {
+      "seconds": 300,
+      "action": "Use HALF of one whole carrot. Wash and peel this half. Split lengthwise for a stable flat side. Place flat side down; cut diagonal slices about 2 mm thick. Mince peeled garlic 10 g. Measure oil 15 ml, salt 1 g, finishing water 50 ml and blanching water 1500 ml."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Bring blanching water to a full boil",
+      "heat": "high",
+      "seconds": 300,
+      "timer_start": "Heat is switched on under the pot with water.",
+      "action": "Put blanching water 1500 ml in a large pot or deep wok holding at least 4 L. Bring to a full boil. Add no salt or oil.",
+      "cue": "Water bubbles across the surface.",
+      "uses": [
+        {
+          "ingredient_id": "blanch_water",
+          "quantity": 1500
+        }
+      ]
+    },
+    {
+      "title": "Blanch carrot and wood ear together",
+      "heat": "high",
+      "seconds": 180,
+      "timer_start": "Water returns to a full boil after all carrot slices and soaked wood ear have been added together.",
+      "action": "Add ALL slices from HALF of one carrot and ALL drained wood ear prepared from approximately 15 dried pieces TOGETHER. When water boils again, start 3 min. Keep it boiling. Leave both vegetables in the pot when adding snow peas next.",
+      "cue": "Carrot slices have begun to soften; keep carrot and wood ear in the pot.",
+      "uses": [
+        {
+          "ingredient_id": "wood_ear",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "carrot",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "title": "Add snow peas for one minute",
+      "heat": "high",
+      "seconds": 60,
+      "timer_start": "Water returns to a full boil after all prepared snow peas have been added.",
+      "action": "Add ALL prepared snow peas from the 350 g before-trimming batch. Keep the carrot and wood ear in the pot. When water boils again, start 1 min; keep it boiling.",
+      "cue": "All three vegetables are blanched and ready to drain; stir-frying follows.",
+      "uses": [
+        {
+          "ingredient_id": "snow_peas",
+          "quantity": 350
+        }
+      ]
+    },
+    {
+      "title": "Drain immediately",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "The final 1 min blanch after adding snow peas is complete.",
+      "action": "Turn off the heat and drain all three vegetables in a colander. Shake off water well. Do not leave them sitting in the hot water. Continue straight to stir-frying.",
+      "cue": "Vegetables well drained; no bowl of blanching water remains.",
+      "uses": []
+    },
+    {
+      "title": "Warm oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Heat is switched on under the dry wok with oil.",
+      "action": "Dry the wok. Add oil 15 ml and warm on MEDIUM for about 30 sec; swirl. Do not let it smoke.",
+      "cue": "Oil flows easily without smoking.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Fry garlic briefly",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All minced garlic is in the oil.",
+      "action": "Turn to LOW. Add minced garlic 10 g and stir for 15 sec, keeping it pale. Immediately add the vegetables next.",
+      "cue": "Garlic smells fragrant and remains pale.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Stir-fry the vegetables",
+      "heat": "medium-high",
+      "seconds": 60,
+      "timer_start": "All drained vegetables are in the wok.",
+      "action": "Add ALL drained snow peas, wood ear and carrot. Raise heat to MEDIUM-HIGH. Toss and turn for about 1 min, timed from all vegetables being added.",
+      "cue": "Vegetables are hot and evenly mixed; garlic has not burnt.",
+      "uses": []
+    },
+    {
+      "title": "Add water and finish cooking",
+      "heat": "medium-high",
+      "seconds": 30,
+      "timer_start": "The added water comes to a boil.",
+      "action": "Add plain water 50 ml. Toss about 30 sec from the water boiling. Check a snow-pea pod and a carrot slice: both should be hot through and tender, with a little bite. If still hard, cook another 30 sec and check again. Keep stirring so the liquid coats the vegetables lightly.",
+      "cue": "A snow-pea pod and carrot slice are tender and hot through, with a little bite; wood ear is hot throughout.",
+      "uses": [
+        {
+          "ingredient_id": "sauce_water",
+          "quantity": 50
+        }
+      ]
+    },
+    {
+      "title": "Add fixed salt and serve",
+      "heat": "medium-high",
+      "seconds": 10,
+      "timer_start": "All 1 g salt has been sprinkled into the cooked vegetables.",
+      "action": "Add salt 1 g. Toss for 10 sec to distribute it evenly. Turn OFF and transfer to a serving plate immediately.",
+      "cue": "Vegetables evenly seasoned, plated and ready to eat.",
+      "uses": [
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Stir-fry oil 15 ml; finishing water 50 ml; final salt 1 g. No soy or oyster sauce. No salt or oil in blanching water. No sugar, starch or chili.",
+  "recovery_note": "After the 60 min room-temperature soak, wood ear must be fully expanded and soft with no dry hard centre. If still firm, soak 10 min more and check again; keep total room-temperature soaking within 2 h. Use promptly and discard if slimy or abnormal-smelling. Restart each blanch timer only after reboiling. Drain all vegetables immediately after the snow peas' 1 min. After adding finishing water, if a snow-pea pod or carrot slice remains hard, stir-fry 30 sec more and check again. Do not use green colour alone as the completion test.",
+  "safety_source": {
+    "title": "Hong Kong CFS — Soaking Mushrooms and Food Safety (March 2023)",
+    "url": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_200_04.html"
+  },
+  "image": {
+    "path": "recipes/01-monday/02-dinner-snow-peas-wood-ear-carrot/images/print/05-plate.png",
+    "kind": "edited_photo",
+    "alt": "Source-based edited plating reference: flat snow-pea pods, wood ear, carrot slices and garlic; not a household trial."
+  },
+  "approval": null,
+  "show_prep_note": false,
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 54,
+  "visual_page_sizes": [
+    2,
+    3
+  ],
+  "image_note": "1: AI illustration · 2–5: source-photo edits / 示意",
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "TRIM ENDS; REMOVE STRINGS",
+      "timing": "TRIM FIRST → WASH",
+      "lines": [
+        "Weigh 350 g before trimming. Hold one flat pod CLOSED; bend off the tiny stem.",
+        "If a string comes with it, pull along the side seam to remove it.",
+        "Turn the pod; trim the other tiny tip and remove any string on that seam.",
+        "Discard tips and strings. Keep the whole pod and peas inside. THEN wash under running water; drain."
+      ],
+      "state": "Ends and tough strings removed; whole pods washed.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-snow-peas-wood-ear-carrot/images/print/01-remove-strings.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 70
+    },
+    {
+      "source_keys": [
+        "prep:2",
+        "prep:3"
+      ],
+      "title": "SOAK WOOD EAR; SLICE CARROT",
+      "timing": "ROOM TEMPERATURE · SOAK 1 HOUR",
+      "lines": [
+        "Rinse about 15 DRIED wood ear pieces. In a clean bowl, cover with water by 3 cm; start a 1-hour timer.",
+        "Drain and rinse; trim hard bases and tear small. Use promptly. Max 2 hours soaking; discard if slimy or bad-smelling.",
+        "Wash and peel HALF a carrot. Split lengthwise; flat side down, slice diagonally 2 mm thick.",
+        "Mince peeled garlic 10 g. Measure seasonings and cooking water."
+      ],
+      "state": "Vegetables and garlic prepared.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-snow-peas-wood-ear-carrot/images/print/02-prep.png",
+        "width": 1086,
+        "height": 1448,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1086,
+          "height": 1448
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2",
+        "step:3",
+        "step:4"
+      ],
+      "title": "BLANCH — SNOW PEAS LAST",
+      "timing": "CARROT + WOOD EAR: 3 MIN → PEAS: 1 MIN",
+      "lines": [
+        "Boil water 1500 ml in a large pot (at least 4 L). Add ALL carrot slices and soaked wood ear TOGETHER.",
+        "When the water boils again, start 3 min. Keep both vegetables in the pot.",
+        "Add ALL snow peas. When the water boils again, start 1 min.",
+        "Heat OFF. Drain ALL vegetables immediately; shake off water well. Do not leave them in hot water."
+      ],
+      "state": "Well drained. Snow peas are only pre-cooked; finish in the wok.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-snow-peas-wood-ear-carrot/images/print/03-blanch.png",
+        "width": 1086,
+        "height": 1448,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1086,
+          "height": 1448
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:5",
+        "step:6",
+        "step:7",
+        "step:8"
+      ],
+      "title": "GARLIC, VEGETABLES, THEN WATER",
+      "timing": "LOW FOR GARLIC · MED-HIGH TO FRY",
+      "lines": [
+        "Dry wok. MEDIUM: warm oil 15 ml for 30 sec; no smoke. LOW: garlic 10 g, stir 15 sec; keep pale.",
+        "Add ALL drained vegetables. MED-HIGH: toss 1 min from all vegetables being in.",
+        "Add plain water 50 ml. Toss 30 sec from the water boiling.",
+        "Check a pod and carrot slice: tender and hot through, with a little bite. Still hard? Cook 30 sec more; check again."
+      ],
+      "state": "Wood ear hot through; vegetables tender and lightly moistened.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-snow-peas-wood-ear-carrot/images/print/04-stir-fry.png",
+        "width": 1086,
+        "height": 1448,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1086,
+          "height": 1448
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:9"
+      ],
+      "title": "ADD SALT; PLATE",
+      "timing": "SALT 1 g · TOSS 10 SEC",
+      "lines": [
+        "When the vegetables are ready, add salt 1 g.",
+        "Toss 10 sec from adding the salt. Heat OFF; plate immediately."
+      ],
+      "state": "Whole snow-pea pods, soft wood ear and tender carrot slices.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-snow-peas-wood-ear-carrot/images/print/05-plate.png",
+        "width": 1086,
+        "height": 1448,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1086,
+          "height": 1448
+        }
+      }
+    }
+  ]
+}

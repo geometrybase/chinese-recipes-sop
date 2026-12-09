@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-09",
+  "retrieved_at_utc": "2026-12-09 07:58 UTC",
+  "request_summary": "Create a new Monday dinner snow-pea, wood-ear and carrot recipe based on the latest Wednesday snap-pea recipe.",
+  "base_recipe_path": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/recipe.json",
+  "base_recipe_version": "0.6.1",
+  "source_post_url": "https://www.rednote.com/discovery/item/6af9ba69000000002b004e39",
+  "all_six_source_images_reviewed": true,
+  "changes": {
+    "ingredient": "Flat snow peas replace plump sugar snap peas.",
+    "schedule": "Monday dinner, new recipe; Wednesday unchanged.",
+    "retained": "All amounts; no soy or oyster sauce; 1-hour soaking; trim before washing; simplified printed step 2; carrot/wood-ear then peas blanching.",
+    "untested_timing_adaptation": "Retain 3 min carrot/wood-ear blanch + 1 min snow-pea blanch (both after reboil). Shorten subsequent stir-fry from 2 min to 1 min, and 50 ml water finish from 1 min to 30 sec after boiling. Retain texture/hot-through endpoint and 30 sec recovery."
+  },
+  "web_fallback_reason": "Practical cooking guidance is outside the previously inspected data-hub catalogue. Existing source article and official extension guidance were used; no claims of data-hub data.",
+  "sources": [
+    {
+      "url": "https://extension.umaine.edu/publications/4256e/",
+      "date_available": "Copyright 2008; update date not stated",
+      "checked_claim": "Brief 1-2 min stir-frying for snow/sugar-snap pea pods.",
+      "limitations": "Not a validation of this mixed recipe or its cumulative blanch-plus-fry schedule."
+    },
+    {
+      "url": "https://extension.oregonstate.edu/food/preservation/preserving-peas-edible-pea-pods",
+      "date_available": "Revised July 2024",
+      "checked_claim": "Snow peas have broad flat pods; freezing blanch guidance distinguishes thin snow peas and thicker snap peas.",
+      "limitations": "Freezing guidance is used only as supporting comparison; its water ratio and timing convention are not copied into this household recipe."
+    }
+  ],
+  "status": "draft; structural checks and actual two-page A4 PDF visual inspection complete; no household cooking trial",
+  "verification": {
+    "all_eight_amounts_match_base": true,
+    "simplified_printed_step_2_preserved": true,
+    "source_photos_byte_identical": 6,
+    "image_count": 5,
+    "pdf_pages": 2,
+    "pdf_page_size": "A4 portrait",
+    "visual_review": "Each PDF page reviewed: correct Monday dinner header, v0.1.0 and continuous page numbers; no overflow; flat snow peas in every step image."
+  }
+}

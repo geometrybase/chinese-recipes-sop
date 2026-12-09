@@ -6,7 +6,8 @@
       "directory": "recipes/01-monday",
       "recipes": [
         "recipes/01-monday/01-lunch-red-braised-pork-ribs/recipe.json",
-        "recipes/01-monday/02-dinner-red-braised-yellow-croaker/recipe.json"
+        "recipes/01-monday/02-dinner-red-braised-yellow-croaker/recipe.json",
+        "recipes/01-monday/02-dinner-snow-peas-wood-ear-carrot/recipe.json"
       ]
     },
     {
