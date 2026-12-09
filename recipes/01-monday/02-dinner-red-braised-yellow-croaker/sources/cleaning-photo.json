@@ -1,0 +1,31 @@
+{
+  "retrieved_on": "2026-12-09",
+  "page": "https://greensnakediary.tistory.com/1350",
+  "author": "라비키친 (Rabi Kitchen)",
+  "published_on": "2022-09-06",
+  "title": "조기구이 조기 굽는법 부세조기 손질법 생선 반찬 프라이팬 생선굽기",
+  "license": "CC BY-NC-ND 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "species_as_named_in_source": "부세조기 / 부세",
+  "species_crosscheck": "https://nifs.go.kr/contents/actionContentsCons0088.do",
+  "species_crosscheck_result": "Korea National Institute of Fisheries Science identifies 부세 as Larimichthys crocea, large yellow croaker. Photo attribution relies on original author identification, not a DNA examination.",
+  "original": "images/references/croaker-belly-original.jpg",
+  "display": "images/print/01-real-croaker-belly.png",
+  "dimensions": [
+    900,
+    600
+  ],
+  "original_sha256": "8d2f208b8ee136e4adf9e7890f46bc6e36f3678dd9437d282dbdea64f6221363",
+  "modifications": "JPEG-to-PNG encoding only. Complete image, watermark, framing and decoded pixels retained unchanged. No square crop or recolouring.",
+  "use": "Step 1 location reference for existing belly opening, BEFORE full cleaning; not a completed-clean or knife-action photograph.",
+  "rejected_alternatives": [
+    {
+      "page": "https://food.ltn.com.tw/article/8862/1",
+      "reason": "Sea bass, user rejected different fish species; not included."
+    },
+    {
+      "page": "https://www.sohu.com/a/509229661_120397236",
+      "reason": "Unverified species and too widely opened; not included."
+    }
+  ]
+}

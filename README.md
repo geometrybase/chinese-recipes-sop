@@ -6,6 +6,7 @@
 ## 查看样稿与菜单
 
 - [周一午餐：红烧排骨 A4 样稿](recipes/01-monday/01-lunch-red-braised-pork-ribs/周一-中饭-红烧排骨.pdf)
+- [周一晚餐：红烧黄鱼（甜椒丝版，详细清鱼步骤）](recipes/01-monday/02-dinner-red-braised-yellow-croaker/周一-晚饭-红烧黄鱼.pdf)
 - [周二早餐：奶酪煎蛋吐司配百香果酸奶](recipes/02-tuesday/00-breakfast-cheesy-egg-toast/周二-早餐-奶酪煎蛋吐司.pdf)
 - [周三午餐：清水卤牛腱子](recipes/03-wednesday/01-lunch-clear-braised-beef-shank/周三-中饭-清水卤牛腱子.pdf)
 - [周三午餐：甜豆炒木耳胡萝卜片](recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/周三-中饭-甜豆炒木耳胡萝卜片.pdf)

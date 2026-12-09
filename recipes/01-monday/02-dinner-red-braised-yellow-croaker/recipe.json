@@ -1,0 +1,610 @@
+{
+  "id": "red-braised-yellow-croaker",
+  "weekday": "monday",
+  "meal": "dinner",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "红烧黄鱼 · 甜椒丝版",
+  "short_name_zh": "红烧黄鱼",
+  "title_en": "Red-Braised Yellow Croaker",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish. User specifies 2 already gutted fish, about 800–900 g combined including heads and bones; gills also removed. Deep-clean remaining fat, film and clots. Other measured amounts are trial parameters.",
+  "visual_time_note": "ALLOW ABOUT 1 HOUR · START 1 HOUR BEFORE DINNER\n2 fish, about 800–900 g total; gills and guts already removed.\nUse a kitchen knife to deep-clean. No wine, chili or pepper powder.\nIf frozen, thaw in the fridge the night before.",
+  "equipment": "Gas stove; wide seasoned or nonstick wok about 30–32 cm with a lid, big enough for both fish to lie flat; ordinary full-size kitchen cleaver, stable non-slip raw-fish board, vegetable board, kitchen paper, trays, bowls, two wide spatulas or spatula and cooking chopsticks, clean fork, scale and ml measure, kettle and heatproof jug. No tweezers, pliers, spoon or scissors are required for fish cleaning. Actual pan dimensions and scale resolution are unconfirmed.",
+  "heat_guide": "MEDIUM frying both sides and ginger/garlic; LOW briefly when pouring water; HIGH to return to a boil; LOW covered simmer with small continuous bubbles; HIGH uncovered finishing, lowering if sauce reduces too fast.",
+  "assumptions": [
+    "2026-12-09 user assigns this video to Monday dinner and clarifies 2 fish, about 800–900 g combined, already gutted with gills removed. User wants further deep cleaning of residual tissue, loose belly fat, any dark inner membrane and blood clots, using an ordinary household knife; no pliers/tweezers. Hot chili is replaced by sweet bell pepper strips, and both cooking wine and pepper powder are excluded.",
+    "The 800–900 g is the user’s approximate total for the supplied whole fish, with heads and bones; no exact post-deep-clean weight is claimed. Retain the count as 2 pieces, not an invented measured midpoint. Cleaning uses the existing belly opening and checks both gill spaces; only remaining tissue is removed. Loose fat is gently cut free at its thin attachment with a knife, without cutting the firm belly wall.",
+    "Video title is 红烧黄鱼; it shows 2 fish and starts with fish already cleaned. Source specifies score both sides, salt generously inside/out, rest 10 min, rinse salt away, paper dry, MEDIUM frying to golden on both sides, push aside, fry ginger/garlic, cooking wine, freshly boiled water, dried chili, sugar, pepper powder, oyster sauce, half a cooking-ladle of light soy, cover LOW 5 min, garlic leaves, HIGH reduction. No separate added braising salt was identified in the captioned sequence; the visible white granules are captioned white sugar. Source quantities in spoons/ladles are not converted as standard measures.",
+    "Full 88.2 sec visual timeline inspected at 1–2 sec intervals and key captions at full size. Audio stream present but not independently transcribed. Cleaning actions and vegetable knife work are added guidance, not actions claimed to have appeared in the video.",
+    "Fish count and approximate total weight are user-specified; all other ingredient amounts are assistant trial quantities. Pre-salt 8 g is rinsed off and does not represent 8 g eaten; retained salt cannot be quantified. Light soy and oyster sauce add salt; no extra braising salt. Chili replaced with 60 g prepared red sweet pepper strips at the final uncovered stage, a deliberate timing adaptation to avoid long-softened strips. Pepper powder and cooking wine are explicitly excluded by the user.",
+    "Use green garlic leaves (大蒜叶/青蒜叶), as the video specifies, not garlic scapes or an unrecorded scallion substitution. All fresh ingredients are recipe shopping requirements, not confirmed pantry inventory.",
+    "Cleaning text uses FRDC/FAO references. Dark membrane varies by species; remove any visible dark inner lining, never strip the outer skin. Spine blood line includes kidney tissue, distinct from the thin abdominal lining. Gill covers/head/ribs remain. Loose fat removal follows the user’s preference, not a claim that all fish fat is unsafe; Iowa DNR mentions yellow/white fat, while Ontario guidance distinguishes remaining cavity flesh/fat/bone from unwanted organs. Do not peel or cut the belly meat away.",
+    "Frying 3–4 min plus about 3 min, aromatic frying 30–45 sec, and finishing 2–3 min are trial starting points. Source 10 min salt rest and 5 min LOW covered braise retained with explicit timer starts; fish thickness and stove vary. Check opaque, readily flaking centre against the backbone on both fish; no probe is required. Optional boiling reserve 100 ml is a single shared maximum across any recovery stage. For 2 larger fish totalling 800–900 g, allow a wok large enough to lie both flat, and use the source 5 min covered stage as an initial stage, not a promise of doneness. The later centre checks and 2 min extension loop determine completion; do not multiply cooking time by weight. Seasoning/oil/water changes from the first provisional smaller-batch draft are untested working estimates.",
+    "User rejected the generated fish-cavity anatomy and undersized knives, then rejected a sea-bass demonstration. All AI fish-cleaning pictures and other-species cleaning pictures are excluded from the PDF. Step 1 uses an unchanged real large-yellow-croaker belly-opening photo credited to Rabi Kitchen (라비키친), CC BY-NC-ND 4.0; the picture is before complete cleaning and is explicitly labelled only as an opening/location reference. Steps 2–4 remain detailed text because reliable matching photos were not obtained. Step 5 is an AI vegetable-prep illustration; steps 6–14 are edits of corresponding supplied video frames. Earlier rejected outputs remain internal references, never instructions or trial evidence."
+  ],
+  "ingredients": [
+    {
+      "id": "fish",
+      "name": "Yellow croaker (800–900 g total)",
+      "quantity": 2,
+      "unit": "pieces",
+      "kind": "fresh",
+      "prep": "2 whole fish, about 800–900 g total as supplied, heads and bones included; gills and guts already removed. Weight is the user’s approximation, not a new weighing after deep cleaning."
+    },
+    {
+      "id": "bell_pepper",
+      "name": "Red SWEET bell pepper, prepared",
+      "quantity": 60,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Stem, seeds and white ribs removed; 3 mm x 4 cm strips."
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger, peeled",
+      "quantity": 20,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "Cut into 5 mm dice.",
+      "pantry_id": "ginger"
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic, peeled",
+      "quantity": 25,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "Coarsely chop into 5 mm pieces.",
+      "pantry_id": "garlic"
+    },
+    {
+      "id": "green_garlic",
+      "name": "Green garlic leaves, trimmed",
+      "quantity": 20,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "大蒜叶 / 青蒜叶, not garlic scapes; wash between leaves and cut diagonally into 3 cm pieces."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 30,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "salt",
+      "name": "Salt — rub, then RINSE OFF",
+      "quantity": 8,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "All for the 10 min pre-salt; rinse away before frying. No extra cooking salt.",
+      "pantry_id": "salt"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar"
+    },
+    {
+      "id": "oyster_sauce",
+      "name": "Oyster sauce",
+      "quantity": 10,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "oyster_sauce"
+    },
+    {
+      "id": "light_soy_sauce",
+      "name": "Light soy sauce",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "water",
+      "name": "BOILING water",
+      "quantity": 600,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Freshly boil immediately before adding."
+    },
+    {
+      "id": "reserve_water",
+      "name": "BOILING water, reserve only",
+      "quantity": 100,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Use once only if sauce gets too shallow before fish is cooked.",
+      "optional": true
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 180,
+      "action": "Use 2 fully thawed fish, about 800–900 g total. Gills and guts have already been removed; spread the existing belly opening, without cutting a new one. Lift each hard gill cover and check BOTH spaces. If red gill fragments remain, hold them clear and use the front corner of the cleaver to lift them; cut only the small attachment. Check the belly near the head and along both walls. Use the front corner of the cleaver to lift out any loose gut remnants. Keep the head, gill covers and fish flesh. Keep the fish steady on a non-slip board and fingers out of the blade path. Check for leftover scales; scrape only those away, from tail toward head. Real croaker photo: belly opening BEFORE final cleaning; not the finished clean state."
+    },
+    {
+      "seconds": 120,
+      "action": "Spread the existing belly opening. Look for obvious loose, soft fatty lumps inside, often white or pale yellow. Lift a loose lump with the front corner of the cleaver. Hold the blade almost flat against its thin attachment and gently slice the attachment; remove the lump. Work in short, light movements, with the blade clear of your fingers. Do not dig into the firm belly wall or cut away a strip of meat. Colour alone is not enough: keep firm pale fish flesh, ribs and outer skin. If there is no obvious loose fat, continue to step 3."
+    },
+    {
+      "seconds": 120,
+      "action": "Hold the belly open under good light. Look for any dark grey or black film on the INNER belly walls, including near the head. Hold the front of the cleaver blade nearly flat against the film. Use short, gentle scraping strokes to lift the loose film; rinse it away with cold water. Do not stab, chop, dig into pale flesh or scrape ribs away. Keep your holding fingers above and away from the blade. This is the INNER lining. Keep the golden OUTER skin intact. If there is no dark film, move straight to the blood line."
+    },
+    {
+      "seconds": 180,
+      "action": "Look deep inside the belly along the backbone. Find the dark red line and any clots lodged in that groove. Lay the front corner of the cleaver shallow against that groove. Gently loosen and scrape away the dark line and clots in short strokes. Follow the backbone without cutting into the meat or removing bones. Gently rinse the belly and BOTH empty gill spaces with cold water. Recheck: no gut or gill remnants, loose fatty lumps, loose dark film or blood clots remain. Drain well. Cover and refrigerate the 2 fish. Wash hands; clean and sanitize tools, board and sink before preparing vegetables."
+    },
+    {
+      "seconds": 300,
+      "action": "Wash the red sweet bell pepper. Cut it open; remove stem, seeds and white ribs. Weigh 60 g. Lay flat panels skin-side down. Curl fingers back. Slice into 3 mm strips, then shorten to about 4 cm. Keep separate until the final simmer. Peel ginger 20 g and garlic 25 g. Cut ginger into 5 mm dice; coarsely chop garlic into 5 mm pieces. Wash green garlic leaves, including between layers; trim dry ends. Weigh 20 g and cut diagonally into 3 cm pieces. Measure the seasonings, oil and water."
+    }
+  ],
+  "steps": [
+    {
+      "title": "SCORE; RUB WITH SALT",
+      "heat": "off",
+      "seconds": 600,
+      "timer_start": "After both fish are rubbed with salt, covered and refrigerated.",
+      "action": "On the raw-fish board, hold the fish steady with fingers away from the blade. Make 3–4 diagonal cuts on EACH side, about 2 cm apart. Cut through the skin and a little flesh, about 3 mm deep; stop before the backbone. Do not cut the fish into pieces. Rub all 8 g salt over both fish: both sides, shallow cuts and the belly. Put in a bowl, cover and refrigerate. Start the 10 min timer after salting both fish. This salt will be rinsed away in the next step.",
+      "cue": "Both fish remain whole; 10 min in the fridge completed.",
+      "uses": [
+        {
+          "ingredient_id": "fish",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 8
+        }
+      ],
+      "phase": "marinate"
+    },
+    {
+      "title": "RINSE SALT; DRY VERY WELL",
+      "heat": "off",
+      "seconds": 180,
+      "timer_start": "After removing the fish from the 10 min salt rest.",
+      "action": "After 10 min, briefly rinse both fish under gentle cold water, including the cuts and belly, to remove surface salt. Discard the salty water. Drain. Press clean kitchen paper onto both sides, into the belly and around the head until there is no dripping water. Wash hands and raw-fish tools. Keep a clean serving plate and clean checking utensils ready. Boil the measured water before step 11.",
+      "cue": "Fish surfaces, cuts and belly are well dried before frying.",
+      "uses": []
+    },
+    {
+      "title": "FRY THE FIRST SIDE",
+      "heat": "medium",
+      "seconds": 285,
+      "timer_start": "45 sec oil warm-up, then 3–4 min from laying fish in the wok.",
+      "action": "Use a dry wide wok that holds both fish flat, side by side. Add all 30 ml oil; heat on MEDIUM for about 45 sec until the oil flows freely, without smoking. Lower each dry fish close to the oil, laying it away from you. Leave space between them. Time 3–4 min from placing the fish in. Leave them still until the underside is golden and releases with a spatula. Do not scrape or force a stuck fish.",
+      "cue": "First side golden and set; wait another 30 sec if it still sticks.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 30
+        }
+      ]
+    },
+    {
+      "title": "TURN; FRY THE OTHER SIDE",
+      "heat": "medium",
+      "seconds": 180,
+      "timer_start": "After turning both fish onto their second side.",
+      "action": "Slide a wide spatula under each fish. Support it with a second spatula or cooking chopsticks and gently roll it over once. Fry about 3 min from turning, until the second side is golden and firm. Lower the heat if the skin darkens quickly. Keep both fish in the wok. Golden skin alone does not mean the centre is cooked.",
+      "cue": "Both sides golden; fish stay whole in the wok.",
+      "uses": []
+    },
+    {
+      "title": "PUSH ASIDE; FRY GINGER + GARLIC",
+      "heat": "medium",
+      "seconds": 45,
+      "timer_start": "When ginger and garlic touch the exposed oil.",
+      "action": "Gently push the fish to one side, exposing a pool of oil in the wok. Keep MEDIUM heat. Add all diced ginger 20 g and chopped garlic 25 g into that oil. Stir the aromatics only for 30–45 sec from adding, until fragrant and lightly golden. Leave fish in the wok. No cooking wine is added; proceed directly to boiling water.",
+      "cue": "Ginger and garlic smell fragrant and are not burnt.",
+      "uses": [
+        {
+          "ingredient_id": "ginger",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "garlic",
+          "quantity": 25
+        }
+      ]
+    },
+    {
+      "title": "POUR IN BOILING WATER",
+      "heat": "high",
+      "seconds": 90,
+      "timer_start": "After pouring 600 ml boiling water into the wok.",
+      "action": "Reduce to LOW briefly. Hold a heatproof jug close to the inside edge and pour in all 600 ml freshly boiled water. Keep hands clear of steam. Spread the fish flat again. Turn HIGH until the liquid boils around both fish; spoon hot liquid over their tops. Use the 100 ml boiling-water reserve only if the sauce later becomes very shallow before the fish is cooked. Do not add it now.",
+      "cue": "Fish and aromatics are in bubbling liquid; ready to season.",
+      "uses": [
+        {
+          "ingredient_id": "water",
+          "quantity": 600
+        }
+      ]
+    },
+    {
+      "title": "SEASON; COVER AND SIMMER",
+      "heat": "low",
+      "seconds": 300,
+      "timer_start": "After seasoning, with the lid on and a gentle simmer re-established.",
+      "action": "Add sugar 2 g, then oyster sauce 10 g, then light soy sauce 20 ml into the liquid. Gently mix the liquid around the fish to dissolve. No cooking wine, chili, pepper powder or extra salt. Sweet pepper goes in AFTER the covered simmer. Return to a gentle simmer, cover, and turn LOW. Start 5 min when the lid is on and small bubbles continue around the fish. Keep gentle bubbling. If liquid becomes very shallow, add the one 100 ml BOILING reserve and reduce the heat; if almost dry again, turn OFF and reassess. The optional reserve allocation is counted here once; if not needed in this or later steps, leave it unused. Never add it more than once.",
+      "cue": "First 5 min covered simmer completed; check final doneness in step 14.",
+      "uses": [
+        {
+          "ingredient_id": "sugar",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "oyster_sauce",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "light_soy_sauce",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "reserve_water",
+          "quantity": 100
+        }
+      ]
+    },
+    {
+      "title": "ADD SWEET PEPPER + GARLIC LEAVES",
+      "heat": "high",
+      "seconds": 180,
+      "timer_start": "After all sweet pepper and green garlic leaves are added and the liquid bubbles again.",
+      "action": "Uncover. Add all sweet pepper strips 60 g, then green garlic leaves 20 g. Spoon sauce over them and gently press them into the liquid. Turn HIGH for a steady uncovered boil. Cook about 2–3 min from the liquid bubbling again; spoon sauce over the fish instead of stirring the fish apart. Stop when pepper strips are tender, leaves have softened and the sauce lightly coats a spoon, with shallow juice left. Check the fish as in step 14. If cooked but sauce is watery, lift fish out and reduce sauce separately.",
+      "cue": "Sweet pepper and leaves tender; sauce reduced but not dry.",
+      "uses": [
+        {
+          "ingredient_id": "bell_pepper",
+          "quantity": 60
+        },
+        {
+          "ingredient_id": "green_garlic",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "title": "CHECK THE CENTRE; SERVE",
+      "heat": "off",
+      "seconds": 120,
+      "timer_start": "After the finishing simmer; extra cooking is conditional on the centre checks.",
+      "action": "Use clean chopsticks or a fork to open the thickest flesh just behind the head, down to the backbone. Check BOTH fish. The centre must be opaque throughout, flake easily and separate from the bone. If any centre is translucent or will not flake, cover and gently simmer 2 min more; check again. Keep enough sauce for simmering; use the 100 ml reserve only if not already used. Turn OFF once done. Support each fish onto a clean plate and spoon sauce and vegetables over it. Separate out bones carefully when serving, especially the child’s portion.",
+      "cue": "Fully cooked, moist flesh; serve hot with shallow sauce.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "Salt 8 g total is used only for the 10 min pre-salt, then rinsed away. No extra braising salt. Sugar 2 g, oyster sauce 10 g and light soy 20 ml enter after boiling water. No wine or chili. No pepper powder, as the user confirmed. Sweet pepper 60 g and garlic leaves 20 g enter after the covered 5 min simmer.",
+  "recovery_note": "If fish sticks, leave it another 30 sec before gently loosening; do not tear it away. If skin or aromatics darken rapidly, lower the heat. If sauce gets very shallow while cooking/rechecking, use one optional 100 ml freshly boiled reserve, once total. If almost dry again, turn OFF and reassess. Check both fish at thickest flesh near the head down to backbone: opaque and flaking easily. Any translucent/non-flaking centre: covered gentle simmer 2 min more, then recheck. If cooked fish is ready but sauce watery, lift fish out and reduce sauce separately.",
+  "safety_source": {
+    "title": "Florida Department of Agriculture — Seafood How-To Tips: fish opaque and flakes easily at thickest part",
+    "url": "https://www.fdacs.gov/Consumer-Resources/Buy-Fresh-From-Florida/Seafood-How-To-Tips"
+  },
+  "image": {
+    "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/14-done.png",
+    "kind": "edited_photo",
+    "alt": "AI-edited video frame: cooked yellow croaker opened to show white flakes, chili replaced by sweet bell pepper strips; not household doneness evidence."
+  },
+  "approval": null,
+  "show_prep_note": false,
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 54,
+  "visual_page_sizes": [
+    1,
+    3,
+    3,
+    4,
+    3
+  ],
+  "image_note": "Belly photo: 라비키친 · CC BY-NC-ND 4.0 · greensnakediary.tistory.com/1350 · License: creativecommons.org/licenses/by-nc-nd/4.0/ | Step 5: AI illustration; steps 6–14: edited video frames.",
+  "visual_cards": [
+    {
+      "source_key": "prep:1",
+      "title": "RECHECK GILL SPACES + BELLY",
+      "timing": "ALREADY GUTTED · REMOVE ONLY REMNANTS",
+      "lines": [
+        "Use 2 fully thawed fish, about 800–900 g total. Gills and guts have already been removed; spread the existing belly opening, without cutting a new one.",
+        "Lift each hard gill cover and check BOTH spaces. If red gill fragments remain, hold them clear and use the front corner of the cleaver to lift them; cut only the small attachment.",
+        "Check the belly near the head and along both walls. Use the front corner of the cleaver to lift out any loose gut remnants. Keep the head, gill covers and fish flesh.",
+        "Keep the fish steady on a non-slip board and fingers out of the blade path. Check for leftover scales; scrape only those away, from tail toward head.",
+        "Real croaker photo: belly opening BEFORE final cleaning; not the finished clean state."
+      ],
+      "state": "Both gill spaces and the belly checked; no visible gill or gut remnants.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/01-real-croaker-belly.png",
+        "width": 900,
+        "height": 600,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 900,
+          "height": 600
+        }
+      },
+      "photo_width_mm": 65
+    },
+    {
+      "source_key": "prep:2",
+      "title": "REMOVE LOOSE BELLY FAT",
+      "timing": "CLEAVER CORNER + SHALLOW CUT · KEEP BELLY MEAT",
+      "lines": [
+        "Spread the existing belly opening. Look for obvious loose, soft fatty lumps inside, often white or pale yellow.",
+        "Lift a loose lump with the front corner of the cleaver. Hold the blade almost flat against its thin attachment and gently slice the attachment; remove the lump.",
+        "Work in short, light movements, with the blade clear of your fingers. Do not dig into the firm belly wall or cut away a strip of meat.",
+        "Colour alone is not enough: keep firm pale fish flesh, ribs and outer skin. If there is no obvious loose fat, continue to step 3."
+      ],
+      "state": "Loose fatty lumps removed; the belly meat and outside skin remain whole."
+    },
+    {
+      "source_key": "prep:3",
+      "title": "CLEAN THE INNER MEMBRANE",
+      "timing": "LIGHT SCRAPES · INNER FILM ONLY",
+      "lines": [
+        "Hold the belly open under good light. Look for any dark grey or black film on the INNER belly walls, including near the head.",
+        "Hold the front of the cleaver blade nearly flat against the film. Use short, gentle scraping strokes to lift the loose film; rinse it away with cold water.",
+        "Do not stab, chop, dig into pale flesh or scrape ribs away. Keep your holding fingers above and away from the blade.",
+        "This is the INNER lining. Keep the golden OUTER skin intact. If there is no dark film, move straight to the blood line."
+      ],
+      "state": "Inner belly walls are clean, with no loose dark film left."
+    },
+    {
+      "source_key": "prep:4",
+      "title": "REMOVE BLOOD LINE + CLOTS",
+      "timing": "CLEAVER CORNER · LIGHT STROKES ALONG THE GROOVE",
+      "lines": [
+        "Look deep inside the belly along the backbone. Find the dark red line and any clots lodged in that groove.",
+        "Lay the front corner of the cleaver shallow against that groove. Gently loosen and scrape away the dark line and clots in short strokes. Follow the backbone without cutting into the meat or removing bones.",
+        "Gently rinse the belly and BOTH empty gill spaces with cold water. Recheck: no gut or gill remnants, loose fatty lumps, loose dark film or blood clots remain.",
+        "Drain well. Cover and refrigerate the 2 fish. Wash hands; clean and sanitize tools, board and sink before preparing vegetables."
+      ],
+      "state": "Clean gill spaces and belly; no loose fat or clots remain."
+    },
+    {
+      "source_key": "prep:5",
+      "title": "CUT THE VEGETABLES",
+      "timing": "SWEET PEPPER 60 G · NO CHILI",
+      "lines": [
+        "Wash the red sweet bell pepper. Cut it open; remove stem, seeds and white ribs. Weigh 60 g. Lay flat panels skin-side down.",
+        "Curl fingers back. Slice into 3 mm strips, then shorten to about 4 cm. Keep separate until the final simmer.",
+        "Peel ginger 20 g and garlic 25 g. Cut ginger into 5 mm dice; coarsely chop garlic into 5 mm pieces.",
+        "Wash green garlic leaves, including between layers; trim dry ends. Weigh 20 g and cut diagonally into 3 cm pieces. Measure the seasonings, oil and water."
+      ],
+      "state": "Separate bowls: ginger + garlic; sweet pepper strips; green garlic leaves.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/05-prep-veg.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "ai_illustration"
+      }
+    },
+    {
+      "source_key": "step:1",
+      "title": "SCORE; RUB WITH SALT",
+      "timing": "SALT 8 G TOTAL · CHILL 10 MIN",
+      "lines": [
+        "On the raw-fish board, hold the fish steady with fingers away from the blade. Make 3–4 diagonal cuts on EACH side, about 2 cm apart.",
+        "Cut through the skin and a little flesh, about 3 mm deep; stop before the backbone. Do not cut the fish into pieces.",
+        "Rub all 8 g salt over both fish: both sides, shallow cuts and the belly. Put in a bowl, cover and refrigerate.",
+        "Start the 10 min timer after salting both fish. This salt will be rinsed away in the next step."
+      ],
+      "state": "Both fish remain whole; 10 min in the fridge completed.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/06-score.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_key": "step:2",
+      "title": "RINSE SALT; DRY VERY WELL",
+      "timing": "RINSE INSIDE + OUT · DISCARD THE WATER",
+      "lines": [
+        "After 10 min, briefly rinse both fish under gentle cold water, including the cuts and belly, to remove surface salt. Discard the salty water.",
+        "Drain. Press clean kitchen paper onto both sides, into the belly and around the head until there is no dripping water.",
+        "Wash hands and raw-fish tools. Keep a clean serving plate and clean checking utensils ready. Boil the measured water before step 11."
+      ],
+      "state": "Fish surfaces, cuts and belly are well dried before frying.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/07-dry.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_key": "step:3",
+      "title": "FRY THE FIRST SIDE",
+      "timing": "OIL 30 ML TOTAL · MEDIUM · 3–4 MIN",
+      "lines": [
+        "Use a dry wide wok that holds both fish flat, side by side. Add all 30 ml oil; heat on MEDIUM for about 45 sec until the oil flows freely, without smoking.",
+        "Lower each dry fish close to the oil, laying it away from you. Leave space between them.",
+        "Time 3–4 min from placing the fish in. Leave them still until the underside is golden and releases with a spatula. Do not scrape or force a stuck fish."
+      ],
+      "state": "First side golden and set; wait another 30 sec if it still sticks.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/08-fry.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_key": "step:4",
+      "title": "TURN; FRY THE OTHER SIDE",
+      "timing": "MEDIUM · ABOUT 3 MIN AFTER TURNING",
+      "lines": [
+        "Slide a wide spatula under each fish. Support it with a second spatula or cooking chopsticks and gently roll it over once.",
+        "Fry about 3 min from turning, until the second side is golden and firm. Lower the heat if the skin darkens quickly.",
+        "Keep both fish in the wok. Golden skin alone does not mean the centre is cooked."
+      ],
+      "state": "Both sides golden; fish stay whole in the wok.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/09-turn.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_key": "step:5",
+      "title": "PUSH ASIDE; FRY GINGER + GARLIC",
+      "timing": "GINGER 20 G + GARLIC 25 G · 30–45 SEC",
+      "lines": [
+        "Gently push the fish to one side, exposing a pool of oil in the wok. Keep MEDIUM heat.",
+        "Add all diced ginger 20 g and chopped garlic 25 g into that oil. Stir the aromatics only for 30–45 sec from adding, until fragrant and lightly golden.",
+        "Leave fish in the wok. No cooking wine is added; proceed directly to boiling water."
+      ],
+      "state": "Ginger and garlic smell fragrant and are not burnt.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/10-aromatics.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_key": "step:6",
+      "title": "POUR IN BOILING WATER",
+      "timing": "BOILING WATER 600 ML · RETURN TO A BOIL",
+      "lines": [
+        "Reduce to LOW briefly. Hold a heatproof jug close to the inside edge and pour in all 600 ml freshly boiled water. Keep hands clear of steam.",
+        "Spread the fish flat again. Turn HIGH until the liquid boils around both fish; spoon hot liquid over their tops.",
+        "Use the 100 ml boiling-water reserve only if the sauce later becomes very shallow before the fish is cooked. Do not add it now."
+      ],
+      "state": "Fish and aromatics are in bubbling liquid; ready to season.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/11-water.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_key": "step:7",
+      "title": "SEASON; COVER AND SIMMER",
+      "timing": "SUGAR 2 G · OYSTER 10 G · SOY 20 ML\nLOW · COVERED · 5 MIN",
+      "lines": [
+        "Add sugar 2 g, then oyster sauce 10 g, then light soy sauce 20 ml into the liquid. Gently mix the liquid around the fish to dissolve.",
+        "No cooking wine, chili, pepper powder or extra salt. Sweet pepper goes in AFTER the covered simmer.",
+        "Return to a gentle simmer, cover, and turn LOW. Start 5 min when the lid is on and small bubbles continue around the fish.",
+        "Keep gentle bubbling. If liquid becomes very shallow, add the one 100 ml BOILING reserve and reduce the heat; if almost dry again, turn OFF and reassess."
+      ],
+      "state": "First 5 min covered simmer completed; check final doneness in step 14.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/12-cover.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_key": "step:8",
+      "title": "ADD SWEET PEPPER + GARLIC LEAVES",
+      "timing": "PEPPER 60 G + LEAVES 20 G · LID OFF",
+      "lines": [
+        "Uncover. Add all sweet pepper strips 60 g, then green garlic leaves 20 g. Spoon sauce over them and gently press them into the liquid.",
+        "Turn HIGH for a steady uncovered boil. Cook about 2–3 min from the liquid bubbling again; spoon sauce over the fish instead of stirring the fish apart.",
+        "Stop when pepper strips are tender, leaves have softened and the sauce lightly coats a spoon, with shallow juice left. Check the fish as in step 14. If cooked but sauce is watery, lift fish out and reduce sauce separately."
+      ],
+      "state": "Sweet pepper and leaves tender; sauce reduced but not dry.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/13-pepper-leaves.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    },
+    {
+      "source_key": "step:9",
+      "title": "CHECK THE CENTRE; SERVE",
+      "timing": "CHECK BOTH FISH · REMOVE BONES TO EAT",
+      "lines": [
+        "Use clean chopsticks or a fork to open the thickest flesh just behind the head, down to the backbone. Check BOTH fish.",
+        "The centre must be opaque throughout, flake easily and separate from the bone. If any centre is translucent or will not flake, cover and gently simmer 2 min more; check again.",
+        "Keep enough sauce for simmering; use the 100 ml reserve only if not already used. Turn OFF once done. Support each fish onto a clean plate and spoon sauce and vegetables over it.",
+        "Separate out bones carefully when serving, especially the child’s portion."
+      ],
+      "state": "Fully cooked, moist flesh; serve hot with shallow sauce.",
+      "photo": {
+        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/14-done.png",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        },
+        "kind": "edited_photo"
+      }
+    }
+  ]
+}

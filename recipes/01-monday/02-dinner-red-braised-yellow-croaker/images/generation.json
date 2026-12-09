@@ -1,0 +1,333 @@
+{
+  "created_on": "2026-12-09",
+  "tool": "Built-in image_gen.imagegen",
+  "selection_note": "All generated fish-cleaning images rejected after user feedback. Only vegetable preparation and source-based cooking edits are selected; real unchanged croaker belly reference recorded separately.",
+  "records": [
+    {
+      "id": "01-gut",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": null,
+      "prompt": "Square photorealistic culinary teaching illustration, overhead close-up of preparing one small whole yellow croaker, golden silver outer skin, intact head and tail, resting belly upward in a clean shallow stainless tray. The belly has a neat shallow longitudinal opening from vent toward gill area. One hand gently spreads belly wall, other hand uses blunt kitchen tweezers to lift the compact attached viscera out of the cavity without cutting into organs; modest natural raw-fish detail, no spraying blood or excessive gore. Show belly cavity inside the body, ribs intact, preserve fish outer skin and flesh. Sink prep setting, bright clear light. Scientifically plausible fish anatomy, realistic fingers/tools. No text, labels, arrows, logos, seasoning, score cuts or cooking. Center fish and crucial action, square composition.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-06a19ab8-f59d-43c5-92b5-5c918d8b2510.png",
+      "selected": false,
+      "status": "rejected_or_superseded",
+      "path": "images/references/01-gut.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "f255b710b43a85b6d8a19b7f81653e1970c6d6674c3e61496007b30a28f508c9"
+    },
+    {
+      "id": "02-gills",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": null,
+      "prompt": "Square photorealistic instructional close-up for a household fish recipe: whole raw yellow croaker lying on its side in stainless tray, head on left. One hand lifts the natural hinged gill cover behind the eye, exposing the compact fan of red feathery gill arches underneath. Other hand uses small kitchen scissors to snip the visible attachment at the lower base of the gill fan, blades pointing away from holding fingers. Show clearly gills under gill cover, not guts pulled out of mouth. One side demonstration, other side remains unaltered to be repeated. Fish outer skin intact, realistic small yellow croaker, modest raw detail, no excessive blood. Close-up enough gill fan dominates, all tools needed in frame. Bright clean kitchen, no text or labels, no logos, no arrows.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-a0f619b2-b1bf-40c6-9009-aaf967e04617.png",
+      "selected": false,
+      "status": "rejected_or_superseded",
+      "path": "images/references/02-gills.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "6643673385af6621063678a67865933074c5750fd988d09564e5fe2bf53c03c3"
+    },
+    {
+      "id": "03-membrane",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": null,
+      "prompt": "Square realistic culinary instructional photograph-style illustration, close overhead view INSIDE opened belly of one whole small yellow croaker in a stainless tray, golden silver external skin intact. Hands gently hold apart the two belly walls revealing inner ribs and pale flesh. A small blunt teaspoon gently scrapes a patch of THIN dark grey inner abdominal lining from inside one belly wall, contrasting exposed clean pale tissue underneath. The dark lining is a thin adherent film not a large organ or external fish skin; do not show removing skin, no flaying, no head removal, no slicing meat. Keep realistic fish anatomy and hand positions, near-head end and spine visible for orientation. Clean neutral kitchen lighting, no exaggerated gore, no words labels arrows or logos.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-f41229d8-f0ce-459a-9163-c04bbe403191.png",
+      "selected": false,
+      "status": "rejected_or_superseded",
+      "path": "images/references/03-membrane.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "430d27a6c51d2f8109e08d4946a273d42c09d5e9956a082bec4603c3a769c28f"
+    },
+    {
+      "id": "04-bloodline",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": null,
+      "prompt": "Square realistic culinary teaching photograph-style illustration, extreme clear overhead close-up into the OPEN EMPTY abdominal cavity of a whole small yellow croaker in stainless tray. Hands gently spread the belly walls. Show a narrow dark red kidney/blood line running LENGTHWISE in the natural groove directly against the inside backbone, between intact rib bones. A small blunt teaspoon scrapes out a small portion of dark clot from that groove; already-clean pale section beside the remaining dark portion makes the target easy to see. Most guts and gills already removed, no pile of intestines. Preserve outside silver golden fish skin and ribs, no cut fillets, no tearing flesh. Anatomically plausible compact fish belly, natural modest raw detail, no extra blood. Close camera, crisp focus and clear bright light. No text labels arrows logos.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-30240ab7-3798-43c5-b6f0-2bcc33e6684e.png",
+      "selected": false,
+      "status": "rejected_or_superseded",
+      "path": "images/references/04-bloodline.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "bbd2961a8934c86fa4fed538f88baa4f6bc792d0ab9335fb86233301e4e061d8"
+    },
+    {
+      "id": "05-prep-veg",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": null,
+      "prompt": "Square realistic household knife-skills teaching photograph, overhead of a clean wooden board and three small separate prep bowls. Hands in safe claw grip cut a flat panel of RED SWEET BELL PEPPER, skin side down, into thin long strips about 3 mm wide and 4 cm long, several finished strips beside it. The other half of bell pepper clearly shows its wide hollow lobed body with stem/seed core and white ribs already removed; no chili. Nearby separate bowls hold small diced peeled ginger and coarsely chopped garlic, and washed GREEN GARLIC LEAVES sliced diagonally into 3 cm sections, flat strap-shaped leaves, not hollow scallion tubes and not garlic scapes. Clean bright kitchen, practical realistic proportions, no fish on board, no labels text logos or measurements.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-9f88a106-01a1-4474-b484-13e8635c5111.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/05-prep-veg.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "842d1f376a27baba1e00b7f1dca4a3473a47b4e0ed27178f5dec424d46c6d9cf"
+    },
+    {
+      "id": "06-score",
+      "kind": "edited_photo",
+      "source_frame": "images/source-frames/score.png",
+      "reference_image": null,
+      "prompt": "Edit the supplied source cooking frame into one clean SQUARE 1:1 realistic recipe photograph. Preserve original fish, cooking stage, hand action, utensils, viewpoint and natural textures. Center the important food/action and show the full relevant action; extend surroundings naturally when needed, never squash or stretch. Remove all Chinese captions, text, creator marks, platform logos and UI. No added labels or writing. Keep exactly the shallow diagonal knife-scoring action on the raw whole yellow croaker on the round wooden board. Whole fish remains connected, head tail and outer skin preserved. Fingers curled clear of sharp edge. No removed fillets.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-53dac69f-7046-4c37-9e31-1f06a67a6622.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/06-score.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "163f7f6849ea6225bd42b66e1d3c5f40683ffe3652622271d38e17c021e93a1f"
+    },
+    {
+      "id": "07-dry",
+      "kind": "edited_photo",
+      "source_frame": "images/source-frames/dry.png",
+      "reference_image": null,
+      "prompt": "Edit the supplied source cooking frame into one clean SQUARE 1:1 realistic recipe photograph. Preserve original fish, cooking stage, hand action, utensils, viewpoint and natural textures. Center the important food/action and show the full relevant action; extend surroundings naturally when needed, never squash or stretch. Remove all Chinese captions, text, creator marks, platform logos and UI. No added labels or writing. Reframe into a close-up of BOTH hands pressing clean white kitchen paper onto the whole fish on its plate over the wooden board. Keep original drying action and fish; face and upper torso unnecessary. Ensure fish outlines and paper are visible, not completely hidden. Do not show cooked fish.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-df5bd380-03fd-4c8d-8c9a-d11dc4ed27a6.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/07-dry.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "85a25c580bfd61e5da500a140f4bc49154662ff5b71ea45939a3ce3f618b9fdf"
+    },
+    {
+      "id": "08-fry",
+      "kind": "edited_photo",
+      "source_frame": "images/source-frames/fry.png",
+      "reference_image": null,
+      "prompt": "Edit the supplied source cooking frame into one clean SQUARE 1:1 realistic recipe photograph. Preserve original fish, cooking stage, hand action, utensils, viewpoint and natural textures. Center the important food/action and show the full relevant action; extend surroundings naturally when needed, never squash or stretch. Remove all Chinese captions, text, creator marks, platform logos and UI. No added labels or writing. Keep TWO whole raw yellow croakers side by side with shallow score cuts in the black wok starting to fry in a shallow layer of oil, no sauce or aromatics yet. Show intact heads and tails. Preserve pan geometry, no golden cooked upper surfaces yet.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-d681ca7e-cf28-4512-aa9b-d524892a588f.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/08-fry.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "a51a048b08cef0cbfd6a69ae855d519f9715ab86d158f48cbcf0a4d61a4e0ce5"
+    },
+    {
+      "id": "09-turn",
+      "kind": "edited_photo",
+      "source_frame": "images/source-frames/turn.png",
+      "reference_image": null,
+      "prompt": "Edit the supplied source cooking frame into one clean SQUARE 1:1 realistic recipe photograph. Preserve original fish, cooking stage, hand action, utensils, viewpoint and natural textures. Center the important food/action and show the full relevant action; extend surroundings naturally when needed, never squash or stretch. Remove all Chinese captions, text, creator marks, platform logos and UI. No added labels or writing. Keep TWO whole golden yellow croakers, one being gently turned with the original wide spatula plus chopsticks. Show the crisp golden first side and support beneath the fish. Preserve two fish whole, no sauce or vegetables.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-dc4f40b7-5f06-4f99-9c23-c7ea97f0ab48.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/09-turn.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "accf705fe01335c1f6da36f645d50d2e798f4cd1d9992b0e6d5e2ee986c68bcd"
+    },
+    {
+      "id": "10-aromatics",
+      "kind": "edited_photo",
+      "source_frame": "images/source-frames/aromatics.png",
+      "reference_image": null,
+      "prompt": "Edit the supplied source cooking frame into one clean SQUARE 1:1 realistic recipe photograph. Preserve original fish, cooking stage, action, utensils, viewpoint and natural textures. Center food/action; extend surroundings naturally to keep important fish and tools in frame, never stretch. Remove all Chinese captions, text, logos and UI. No added writing. Preserve the two whole fried golden yellow croakers gently pushed aside in black wok and diced ginger/chopped garlic being stir-fried in exposed oil beside the fish. No water or sauce yet. Keep fish heads and tails visible.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-7fc3e784-3146-49d0-bf00-289b696cb67c.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/10-aromatics.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "e451d3ec9945a2c6e9ae4d62ef4187d9010ed4df2206998970c09fb7f1f56b72"
+    },
+    {
+      "id": "11-water",
+      "kind": "edited_photo",
+      "source_frame": "images/source-frames/boiling-water.png",
+      "reference_image": null,
+      "prompt": "Edit the supplied source cooking frame into one clean SQUARE 1:1 realistic recipe photograph. Preserve original fish, cooking stage, action, utensils, viewpoint and natural textures. Center food/action; extend surroundings naturally to keep important fish and tools in frame, never stretch. Remove all Chinese captions, text, logos and UI. No added writing. Preserve freshly boiled clear water pouring from a heatproof jug into the wok with two golden fried whole yellow croakers and ginger/garlic. The water is just beginning to form a pale bubbling broth. Do not add chili, soy sauce, bell pepper or leaves at this stage. Full pair of fish with heads/tails.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-799c3265-9b15-4b75-80aa-75d3654fe05b.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/11-water.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "0b3f188e6a4e7a18c40c9fd33f52f9f532f6dede691d2cbb8972e3252e5b1325"
+    },
+    {
+      "id": "12-cover",
+      "kind": "edited_photo",
+      "source_frame": "images/source-frames/cover.png",
+      "reference_image": null,
+      "prompt": "Edit the supplied source cooking frame into one clean SQUARE 1:1 realistic recipe photograph. Preserve original fish, cooking stage, action, utensils, viewpoint and natural textures. Center food/action; extend surroundings naturally to keep important fish and tools in frame, never stretch. Remove all Chinese captions, text, logos and UI. No added writing. Keep hand lowering the glass lid with wooden knob onto the black wok, TWO whole golden-braised fish beneath lid in light brown broth, ginger and garlic only. REMOVE all small red chili pieces from underneath the glass. No chili, bell pepper or leaves at this stage. Keep meaningful visible steam but do not conceal the food completely.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-d7d8c632-a9f1-4afe-b5cb-4ced46a071e2.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/12-cover.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "760a22ab3108697dd6a007eb0c4aa6a0b47049ce49c4e13ac6cb43d824b3da94"
+    },
+    {
+      "id": "13-pepper-leaves",
+      "kind": "edited_photo",
+      "source_frame": "images/source-frames/garlic-leaves.png",
+      "reference_image": null,
+      "prompt": "Edit the supplied source cooking frame into one clean SQUARE 1:1 realistic recipe photograph. Preserve original fish, cooking stage, action, utensils, viewpoint and natural textures. Center food/action; extend surroundings naturally to keep important fish and tools in frame, never stretch. Remove all Chinese captions, text, logos and UI. No added writing. Preserve two whole yellow croakers in bubbling amber sauce and hand adding short flat GREEN GARLIC LEAF sections. Replace ALL tiny dried red chili pieces with clearly recognizable long thin red SWEET BELL PEPPER strips about 3 mm wide and 4 cm long. Use a modest scattering of bell pepper strips among fish and leaves, no chili rounds or seeds. Keep flat green garlic leaves, no scallion replacement. This is the final uncovered cooking stage.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-05df3537-6976-4b72-9683-7a0636c8d135.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/13-pepper-leaves.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "46051d154f41cbd70897dd215c630dfdd849a0dd759e0432370f89ea3cfa256b"
+    },
+    {
+      "id": "14-done",
+      "kind": "edited_photo",
+      "source_frame": "images/source-frames/serve.png",
+      "reference_image": null,
+      "prompt": "Edit the supplied source cooking frame into one clean SQUARE 1:1 realistic recipe photograph. Preserve original fish, cooking stage, action, utensils, viewpoint and natural textures. Center food/action; extend surroundings naturally to keep important fish and tools in frame, never stretch. Remove all Chinese captions, text, logos and UI. No added writing. Keep the close-up serving plate and chopsticks gently opening the thick fish flesh to show moist opaque white flakes beside the backbone. Replace every dried red chili piece with thin long red sweet bell pepper strips. Preserve green garlic leaves, golden whole yellow croaker, amber sauce and white plate. Clear natural white opaque flesh, not translucent raw flesh, no invented thermometer. No chilies or seeds.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-65fa819f-b922-45d3-a949-ab8e22dd2f7c.png",
+      "selected": true,
+      "status": "selected",
+      "path": "images/print/14-done.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "17724fb059f22c72ea952db3744e817ca1bc1150b4c16252153fffed05aa5e0f"
+    },
+    {
+      "id": "01-recheck-v2",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": "images/references/02-gills.png",
+      "prompt": "Edit this square AI fish-cleaning illustration for a fish that has ALREADY HAD ALL GILLS AND GUTS REMOVED by a fishmonger. Remove ALL red feathery gill tissue, leaving the anatomically plausible empty pale gill chamber under the lifted hard gill cover. Remove scissors entirely. A second hand gently points at the empty chamber with a single fingertip, inspecting for remnants, without cutting. Keep whole fish body with natural golden outer skin, intact head, hard gill cover, fin and stainless tray. Do not remove flesh from the head. Remove decorative ingredient bowls from background. Bright realistic close-up teaching photo, only two hands, square, no words labels arrows logos.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-326e15b3-ca6e-46b1-affe-8a6ab21165a1.png",
+      "selected": false,
+      "status": "rejected_or_superseded",
+      "path": "images/references/01-recheck-v2.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "4afe11afe3be7da93fe7d1a418ab140cc39907e5987bc6144d322f830aaaa20c"
+    },
+    {
+      "id": "02-fat-v2",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": "images/references/01-gut.png",
+      "prompt": "Edit this AI culinary illustration, square 1:1. Keep the WHOLE yellow croaker with intact head, tail, outer skin, thick side flesh and narrow existing VENTRAL belly slit, stainless tray and realistic kitchen light. This fish has ALREADY been gutted and gills removed by the shop. NO cutting a new slit, NO butterflying, NO peeling a side off the fish, NO filleting. Only the existing belly opening is gently spread with one supporting hand; other hand operates tool. Two hands total. No text labels logos or arrows. Replace the viscera and tweezers action with a mostly EMPTY belly cavity and a small blunt tweezer gently lifting just ONE small soft cream-yellow fatty lump loosely attached INSIDE the belly wall. No whole internal organs, intestines, liver or bile sac left. Keep all firm pale pink belly meat attached, do not strip skin or flatten the fish into a butterfly. Cavity is only in the forward abdomen, tail section uncut. Make a modest loose fatty clump clearly distinct from the large firm belly flesh wall. Crop composition slightly closer to existing belly opening so the action is legible but orientation clear.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-28958933-20c3-402b-b774-bc64f73585b2.png",
+      "selected": false,
+      "status": "rejected_or_superseded",
+      "path": "images/references/02-fat-v2.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "94bd5664cdf19c73aae8ac47b40c5c088c5e56351a1f780d5f66344e3e825946"
+    },
+    {
+      "id": "03-membrane-v2",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": "images/references/01-gut.png",
+      "prompt": "Edit this AI culinary illustration, square 1:1. Keep the WHOLE yellow croaker with intact head, tail, outer skin, thick side flesh and narrow existing VENTRAL belly slit, stainless tray and realistic kitchen light. This fish has ALREADY been gutted and gills removed by the shop. NO cutting a new slit, NO butterflying, NO peeling a side off the fish, NO filleting. Only the existing belly opening is gently spread with one supporting hand; other hand operates tool. Two hands total. No text labels logos or arrows. Remove all viscera. The fish is lying belly-up as in reference; gently spread ONLY the existing narrow abdominal slit, not the outer side of the fish. Inside the small cavity show a thin dark grey patch of inner lining on one INNER belly wall. A small blunt teaspoon rubs a small edge of this dark FILM away, revealing pale tissue beneath. The spoon is partly INSIDE the narrow cavity. No big dark organ, no loose external skin, no slicing flesh, no butterfly flat fish. Focus close on the abdomen while head and tail direction remain obvious.",
+      "generated_path": null,
+      "selected": false,
+      "status": "generation_failed",
+      "failure": "Image generation service rejected the output; no image returned."
+    },
+    {
+      "id": "04-bloodline-v2",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": "images/references/01-gut.png",
+      "prompt": "Edit this AI culinary illustration, square 1:1. Keep the WHOLE yellow croaker with intact head, tail, outer skin, thick side flesh and narrow existing VENTRAL belly slit, stainless tray and realistic kitchen light. This fish has ALREADY been gutted and gills removed by the shop. NO cutting a new slit, NO butterflying, NO peeling a side off the fish, NO filleting. Only the existing belly opening is gently spread with one supporting hand; other hand operates tool. Two hands total. No text labels logos or arrows. Remove all viscera. The fish is belly-up as in reference, narrow existing ventral slit gently held open. DEEP at the bottom of this belly cavity, directly against the backbone, show a thin dark red kidney/blood line with one small dark clot. A SMALL blunt teaspoon reaches INSIDE the cavity, scraping a short section of that dark line from the backbone groove. Do not open the fish's side like a fillet or butterfly the fish; entire outer flesh wall remains thick and connected. No large exposed full-body skeleton. Close enough to see the dark line and spoon, natural anatomical proportions, no exaggerated gore.",
+      "generated_path": null,
+      "selected": false,
+      "status": "generation_failed",
+      "failure": "Image generation service rejected the output; no image returned."
+    },
+    {
+      "id": "02-fat-knife",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": "images/references/02-fat-v2.png",
+      "prompt": "Edit the supplied kitchen-preparation illustration of an already cleaned food fish. Replace the tweezers with an ordinary household kitchen knife. Show the front portion of the knife blade laid almost flat INSIDE the existing belly opening, gently separating the small cream-coloured loose fatty lump from its thin attachment, keeping the sharp edge clear of the supporting fingertips. Keep the rest of the whole fish, belly flesh, head, tail and outer skin unchanged. No further body opening, no removed fillets, no other tools. Clean ordinary food preparation, modest details, square composition and no text.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-6ec19d68-e075-47af-9b4a-a8171fd693cc.png",
+      "selected": false,
+      "status": "rejected_or_superseded",
+      "path": "images/references/02-fat-knife.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "5e264728e964469c15569e45733f9840a695b68ebfd864d6b3226745185da027"
+    },
+    {
+      "id": "03-membrane-knife",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": "images/references/02-fat-v2.png",
+      "prompt": "Create a simple NON-GRAPHIC coloured culinary instruction illustration based on the whole already-cleaned food fish's shape and belly-up orientation in this reference. Clean smooth pale inner belly surface, intact silver-gold external skin, head and tail remain connected. A hand holds ONLY the existing belly opening gently apart; another hand holds an ordinary kitchen knife with the front blade nearly flat against a SMALL GREY FILM PATCH on the INNER wall. The film is just a flat grey shaded patch, not an organ; a tiny curled edge shows gentle scraping. Keep all firm belly meat and outside skin attached. Simplify internal detail: NO red tissue, NO blood, NO viscera, NO exposed full skeleton or anatomical gore. No tweezers, spoon or scissors. Instructional cooking diagram style with soft clean shading on white, square composition, clear knife placement away from fingers, no text or labels.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-be145780-afdf-4044-a553-01f71c80a8b6.png",
+      "selected": false,
+      "status": "rejected_or_superseded",
+      "path": "images/references/03-membrane-knife.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "f02b46c9c23eb943fa3f1b5fca54dc539f6c8419f43f2fb218e116ea01c6af1e"
+    },
+    {
+      "id": "04-bloodline-knife",
+      "kind": "ai_illustration",
+      "source_frame": null,
+      "reference_image": "images/references/02-fat-v2.png",
+      "prompt": "Create a simple NON-GRAPHIC coloured culinary instruction illustration based on the whole already-cleaned food fish's shape and belly-up orientation in this reference. Preserve whole body, intact head, tail, outer golden-silver skin and existing small belly opening only. Clean smooth pale cavity, no organs. Depict the narrow groove deep INSIDE the belly beside the backbone with a short DARK BROWN shaded line that marks material to gently scrape away. A supporting hand spreads the belly opening; another holds an ordinary kitchen knife almost flat, using the very front section to carefully clean that groove. Show a short pale cleaned section next to the dark shaded line. No red tissue, blood, viscera, graphic anatomy, exposed entire skeleton or detached flesh. No spoon/tweezers/scissors. Simple clean kitchen-training diagram style, not photorealistic dissection, soft shading on white, square, no words or labels.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a23786-7429-7c72-9285-8c1066bcd701/exec-cb886b86-ebe3-48fe-a22f-380695619f1f.png",
+      "selected": false,
+      "status": "rejected_or_superseded",
+      "path": "images/references/04-bloodline-knife.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "273eec34b9cfb2c378870620cb50c51f3cdfa1a987ca4394c525730fa0ef02a8"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "received_on": "2026-12-09",
+  "original_upload_name": "01eac72dad052cee01037001a11a0c3901_258.mp4",
+  "video": "sources/original-video.mp4",
+  "sha256": "f87e015c066b9e3fbf11322d7a5a353264ff72ff39b46081006484bc5347ff0b",
+  "duration_seconds": 88.2,
+  "dimensions": [
+    720,
+    1280
+  ],
+  "title": "红烧黄鱼",
+  "author": "not identified; video apron reads 好好生活 好好吃饭",
+  "source_url": null,
+  "review": "Visual timeline inspected at 1–2 second intervals including all phases and key seasoning captions at full resolution. Audio stream present but not separately transcribed. Do not claim unseen cleaning was filmed.",
+  "frames": [
+    {
+      "id": "score",
+      "time_seconds": 20.0,
+      "path": "images/source-frames/score.png"
+    },
+    {
+      "id": "salt",
+      "time_seconds": 25.0,
+      "path": "images/source-frames/salt.png"
+    },
+    {
+      "id": "rinse",
+      "time_seconds": 34.0,
+      "path": "images/source-frames/rinse.png"
+    },
+    {
+      "id": "dry",
+      "time_seconds": 37.0,
+      "path": "images/source-frames/dry.png"
+    },
+    {
+      "id": "fry",
+      "time_seconds": 44.0,
+      "path": "images/source-frames/fry.png"
+    },
+    {
+      "id": "turn",
+      "time_seconds": 47.0,
+      "path": "images/source-frames/turn.png"
+    },
+    {
+      "id": "aromatics",
+      "time_seconds": 51.5,
+      "path": "images/source-frames/aromatics.png"
+    },
+    {
+      "id": "wine",
+      "time_seconds": 55.0,
+      "path": "images/source-frames/wine.png"
+    },
+    {
+      "id": "boiling-water",
+      "time_seconds": 58.0,
+      "path": "images/source-frames/boiling-water.png"
+    },
+    {
+      "id": "chili",
+      "time_seconds": 65.0,
+      "path": "images/source-frames/chili.png"
+    },
+    {
+      "id": "sugar",
+      "time_seconds": 66.5,
+      "path": "images/source-frames/sugar.png"
+    },
+    {
+      "id": "pepper",
+      "time_seconds": 68.0,
+      "path": "images/source-frames/pepper.png"
+    },
+    {
+      "id": "oyster",
+      "time_seconds": 69.0,
+      "path": "images/source-frames/oyster.png"
+    },
+    {
+      "id": "soy",
+      "time_seconds": 70.5,
+      "path": "images/source-frames/soy.png"
+    },
+    {
+      "id": "cover",
+      "time_seconds": 73.0,
+      "path": "images/source-frames/cover.png"
+    },
+    {
+      "id": "garlic-leaves",
+      "time_seconds": 75.0,
+      "path": "images/source-frames/garlic-leaves.png"
+    },
+    {
+      "id": "reduce",
+      "time_seconds": 79.0,
+      "path": "images/source-frames/reduce.png"
+    },
+    {
+      "id": "serve",
+      "time_seconds": 83.0,
+      "path": "images/source-frames/serve.png"
+    }
+  ]
+}
