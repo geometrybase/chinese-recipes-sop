@@ -2,7 +2,7 @@
   "id": "snap-peas-wood-ear-carrot",
   "weekday": "wednesday",
   "meal": "lunch",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "draft",
   "title_zh": "甜豆炒木耳胡萝卜片",
   "short_name_zh": "甜豆炒木耳胡萝卜片",
@@ -14,12 +14,12 @@
   "equipment": "Gas stove; large pot or deep wok holding at least 4 L; wok or wide frying pan; colander; clean covered bowl; peeler; knife and cutting board; spatula; scale; ml measure; timer. Required sizes and scale precision are working assumptions, not confirmed household equipment.",
   "heat_guide": "HIGH for boiling water; keep a steady boil without spilling. MEDIUM to warm oil, LOW for garlic, MEDIUM-HIGH for the stir-fry. Keep turning the vegetables.",
   "assumptions": [
-    "User assigned Wednesday lunch, replaced the source snow peas with thick, plump sugar snap peas, and requested first-step stem/string removal illustrations. On 2026-12-09 the user specified half a carrot, about 15 dried wood ear pieces, oil 15 ml, blanching water 1500 ml, oyster sauce 5 ml and soy sauce 5 ml. The existing light soy sauce is retained. No household cooking trial has been approved. The user later specified trimming/destringing snap peas before washing, and starting room-temperature wood-ear soaking 30 min before the wood ear goes into the pot, not 30 min before the meal.",
+    "User assigned Wednesday lunch, replaced the source snow peas with thick, plump sugar snap peas, and requested first-step stem/string removal illustrations. On 2026-12-09 the user specified half a carrot, about 15 dried wood ear pieces, oil 15 ml, blanching water 1500 ml, oyster sauce 5 ml and soy sauce 5 ml. The existing light soy sauce is retained. No household cooking trial has been approved. The user later specified trimming/destringing snap peas before washing, and starting room-temperature wood-ear soaking 30 min before the wood ear goes into the pot, not 30 min before the meal. The user then specified blanching carrot and wood ear together for 3 min, followed by snap peas for 1 min.",
     "Current amounts follow the user-specified six revisions for this shared dish. Snap peas 350 g before trimming, peeled garlic 10 g, salt 1 g and sauce water 50 ml remain untested working quantities from the earlier draft; they are not scaled again. Garlic 10 g is not a claimed conversion of the source cloves. Carrot is half of one whole carrot; no estimated gram weight is substituted.",
     "Count about 15 dried wood ear pieces BEFORE soaking, not the smaller pieces torn after soaking. The structured quantity 15 is the target for the user's approximate piece count, not a measured weight or a new exact-count requirement. Use all of that prepared batch. Dry-piece size and final wet weight vary; neither is converted to grams. Dried wood ear and cooking oil are not confirmed pantry stock. Oil type, sauce brands/salinity, actual pot size, scale resolution and allergies remain unknown.",
     "Start soaking the dried wood ear 30 min before its planned addition to the boiling pot. Rinse the dried pieces, then cover with clean room-temperature water by 3 cm in a clean bowl. Start the 30 min timer when water is added. It must be fully expanded and soft with no dry hard centre before cooking; 30 min is the user-specified starting plan, not a guarantee for every thickness. If still firm, continue 10 min and check again, keeping total room-temperature soaking within 2 h. Longer soaking requires refrigeration per CFS guidance. Drain, rinse, trim hard bases, tear small and cook promptly. Discard if slimy or abnormal-smelling. This preliminary soaking water and rinse water are discarded and excluded from cooking-water totals. Prep seconds are active-work estimates and exclude the soaking wait.",
-    "Source blanching puts snow peas first for 1–2 min, then wood ear/carrot for 1–2 min more. For snap-pea texture this draft changes only that order and timing: soaked wood ear first, 3 min after reboiling; carrot next, 1 min after reboiling; snap peas last, 30 sec after reboiling. All stay in the pot until the final drain. The wood ear therefore receives additional boiling during the later additions. The initial 3 min is a recipe working parameter, not a universal safety guarantee.",
-    "The large-pot blanch uses 1500 ml water, kept separate from the 50 ml eaten sauce water. No salt or oil is added to blanching water. Bring back to a full boil after each addition before restarting the next timer; drain immediately after the final 30 sec. Do not extend the sweet peas' boil merely to match the original snow-pea timing.",
+    "Source blanching puts snow peas first for 1–2 min, then wood ear/carrot for 1–2 min more. The current user-specified sequence is carrot slices and all soaked wood ear TOGETHER first for 3 min, then snap peas for 1 min, keeping carrot and wood ear in the pot. For a clear timer start, each period begins when water returns to a full boil after that addition. Drain all three vegetables together immediately after the snap peas' 1 min. These are user-selected recipe timings, not proof of a household trial or a universal safety guarantee.",
+    "The large-pot blanch uses 1500 ml water, kept separate from the 50 ml eaten sauce water. No salt or oil is added to blanching water. Bring back to a full boil after each addition before starting its timer; drain immediately after the final 1 min. Carrot and wood ear remain in the pot while snap peas blanch.",
     "After blanching, source-style stir-frying is retained: briefly fry garlic, stir-fry drained vegetables about 2 min, then add soy, oyster sauce and water. The added 30 sec oil warm-up, 15 sec garlic, 1 min bubbling sauce, 2 mm carrot slices and 30 sec recovery checks are untested working details. Finish by texture and heat-through checks, not green colour alone.",
     "The source's approximate optional final salt is replaced with a fixed 1 g addition for repeatable helper instructions. It is not a tasting instruction and does not mean the dish has only 1 g total salt, because soy and oyster sauce also contain salt. No sugar, starch, chili, blanching salt or blanching oil is introduced.",
     "Step 1 uses a newly generated AI illustration of snapping the stem and drawing out a seam string. Later images are edits of source photos 03–06, changing flat snow peas to plump snap peas and clearing Chinese overlays. All source photos and source text are retained. Images do not prove weights, doneness or a household cooking trial.",
@@ -142,27 +142,17 @@
       ]
     },
     {
-      "title": "Boil wood ear first",
+      "title": "Blanch carrot and wood ear together",
       "heat": "high",
       "seconds": 180,
-      "timer_start": "Water returns to a full boil after all soaked wood ear has been added.",
-      "action": "Add ALL drained wood ear prepared from the approximately 15 dried pieces. When water boils again, start 3 min. Keep it boiling. Leave wood ear in the pot for the later additions.",
-      "cue": "Wood ear is heating throughout; do not drain yet.",
+      "timer_start": "Water returns to a full boil after all carrot slices and soaked wood ear have been added together.",
+      "action": "Add ALL slices from HALF of one carrot and ALL drained wood ear prepared from approximately 15 dried pieces TOGETHER. When water boils again, start 3 min. Keep it boiling. Leave both vegetables in the pot when adding snap peas next.",
+      "cue": "Carrot slices have begun to soften; keep carrot and wood ear in the pot.",
       "uses": [
         {
           "ingredient_id": "wood_ear",
           "quantity": 15
-        }
-      ]
-    },
-    {
-      "title": "Add carrot",
-      "heat": "high",
-      "seconds": 60,
-      "timer_start": "Water returns to a full boil after all carrot slices have been added.",
-      "action": "Add ALL slices from HALF of one carrot. When water boils again, start 1 min. Keep wood ear in the pot.",
-      "cue": "Thin carrot slices begin to soften.",
-      "uses": [
+        },
         {
           "ingredient_id": "carrot",
           "quantity": 1
@@ -170,12 +160,12 @@
       ]
     },
     {
-      "title": "Add snap peas briefly",
+      "title": "Add snap peas for one minute",
       "heat": "high",
-      "seconds": 30,
+      "seconds": 60,
       "timer_start": "Water returns to a full boil after all prepared snap peas have been added.",
-      "action": "Add ALL prepared snap peas from the 350 g before-trimming batch. When water boils again, start 30 sec. Keep the wood ear and carrots in the pot.",
-      "cue": "Snap peas are briefly blanched and still firm; stir-frying will finish them.",
+      "action": "Add ALL prepared snap peas from the 350 g before-trimming batch. Keep the carrot and wood ear in the pot. When water boils again, start 1 min; keep it boiling.",
+      "cue": "All three vegetables are blanched and ready to drain; stir-frying follows.",
       "uses": [
         {
           "ingredient_id": "snap_peas",
@@ -187,7 +177,7 @@
       "title": "Drain immediately",
       "heat": "off",
       "seconds": 30,
-      "timer_start": "The final 30 sec blanch is complete.",
+      "timer_start": "The final 1 min blanch after adding snap peas is complete.",
       "action": "Turn off the heat and drain all three vegetables in a colander. Shake off water well. Do not leave them sitting in the hot water. Continue straight to stir-frying.",
       "cue": "Vegetables well drained; no bowl of blanching water remains.",
       "uses": []
@@ -267,7 +257,7 @@
     }
   ],
   "seasoning_note": "Stir-fry oil 15 ml; light soy sauce 5 ml; oyster sauce 5 ml; sauce water 50 ml; final salt 1 g. No salt or oil in blanching water. Soy and oyster sauce also contain salt; total sodium is not calculated. No sugar, starch or chili.",
-  "recovery_note": "After the 30 min room-temperature soak, wood ear must be fully expanded and soft with no dry hard centre. If still firm, soak 10 min more and check again; keep total room-temperature soaking within 2 h. Use promptly and discard if slimy or abnormal-smelling. Restart each blanch timer only after reboiling. Drain immediately after the snap peas' 30 sec. At the sauce stage, if a thick pod or carrot slice remains hard, stir-fry 30 sec more and check again. Do not use green colour alone as the completion test.",
+  "recovery_note": "After the 30 min room-temperature soak, wood ear must be fully expanded and soft with no dry hard centre. If still firm, soak 10 min more and check again; keep total room-temperature soaking within 2 h. Use promptly and discard if slimy or abnormal-smelling. Restart each blanch timer only after reboiling. Drain all vegetables immediately after the snap peas' 1 min. At the sauce stage, if a thick pod or carrot slice remains hard, stir-fry 30 sec more and check again. Do not use green colour alone as the completion test.",
   "safety_source": {
     "title": "Hong Kong CFS — Soaking Mushrooms and Food Safety (March 2023)",
     "url": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_200_04.html"
@@ -347,15 +337,14 @@
         "step:1",
         "step:2",
         "step:3",
-        "step:4",
-        "step:5"
+        "step:4"
       ],
       "title": "BLANCH — SNAP PEAS LAST",
-      "timing": "REBOIL BEFORE EACH TIMER",
+      "timing": "CARROT + WOOD EAR: 3 MIN → PEAS: 1 MIN",
       "lines": [
-        "Boil water 1500 ml in a large pot (at least 4 L). Add all soaked wood ear. REBOIL, then cook 3 min.",
-        "Keep wood ear in. Add carrot slices. REBOIL, then cook 1 min.",
-        "Add snap peas. REBOIL, then cook 30 sec.",
+        "Boil water 1500 ml in a large pot (at least 4 L). Add ALL carrot slices and soaked wood ear TOGETHER.",
+        "When the water boils again, start 3 min. Keep both vegetables in the pot.",
+        "Add ALL snap peas. When the water boils again, start 1 min.",
         "Heat OFF. Drain ALL vegetables immediately; shake off water well. Do not leave them in hot water."
       ],
       "state": "Well drained. Snap peas are only pre-cooked; finish in the wok.",
@@ -374,10 +363,10 @@
     },
     {
       "source_keys": [
+        "step:5",
         "step:6",
         "step:7",
-        "step:8",
-        "step:9"
+        "step:8"
       ],
       "title": "GARLIC, VEGETABLES, THEN SAUCE",
       "timing": "LOW FOR GARLIC · MED-HIGH TO FRY",
@@ -403,7 +392,7 @@
     },
     {
       "source_keys": [
-        "step:10"
+        "step:9"
       ],
       "title": "ADD SALT; PLATE",
       "timing": "SALT 1 g · TOSS 10 SEC",
