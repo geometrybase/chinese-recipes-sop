@@ -2,7 +2,7 @@
   "id": "red-braised-pork-ribs",
   "weekday": "monday",
   "meal": "lunch",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "status": "draft",
   "title_zh": "红烧排骨",
   "short_name_zh": "红烧排骨",
@@ -10,7 +10,7 @@
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared dish with rice and vegetables. User-specified ribs: 750 g, bone-in.",
-  "visual_time_note": "STAINLESS WOK: blanch · PINK CAST IRON (BLACK INSIDE): fry + braise",
+  "visual_time_note": "ESTIMATED TOTAL: 1 HR 45 MIN–2 HR · START 2 HOURS BEFORE LUNCH\nUse fully thawed ribs. Allow extra time if they need longer to soften.\nSTAINLESS WOK: blanch · PINK CAST IRON (BLACK INSIDE): fry + braise",
   "equipment": "Gas stove; wide stainless-steel wok with a long handle (working capacity at least 4 L); slotted ladle; stainless bowl; colander; kitchen paper; pink cast-iron pot with black interior and lid (working size about 22–24 cm, at least 3 L); heatproof spatula; white electric kettle with a side handle for boiling water; clean knife; fork; tongs; scale; ml measure; timer. The wok shape and the pink pot's black interior are confirmed by the user's photos. Actual dimensions and capacities, brand/model and coating type are unconfirmed; listed sizes remain working assumptions.",
   "heat_guide": "MEDIUM from cold water for blanching in stainless steel. LOW to melt rock sugar gently in the pink cast-iron pot, MEDIUM to coat ribs, then MEDIUM-LOW with the lid on for a gentle braise. MEDIUM, lid off, for the final reduction. Do not heat the cast-iron pot empty on high heat.",
   "assumptions": [
@@ -26,7 +26,8 @@
     "User specified MEDIUM-LOW heat for covered braising on 2026-12-09. Cover and maintain a gentle simmer on MEDIUM-LOW; start the 60 min timer only after simmering resumes and the lid is closed. Check/stir the bottom and turn ribs at 20 and 40 min. The user requests no food probe in Step 7. At 60 min, a fork should enter the thickest meat easily and the meat should loosen from the bone. Cut open a thick piece with a clean knife and use the combined checks: steaming hot inside, no pink/raw flesh and clear meat juices. Check the meat and its juices, not the brown sauce. If any check fails, continue covered on MEDIUM-LOW at a gentle simmer in 10 min increments and recheck. The 60 min duration is a working estimate; fork tenderness or colour alone is not a measured core-temperature result. The checking step's stored 30 sec estimates active handling, not a temperature-holding requirement.",
     "Because cast iron retains heat, use MEDIUM rather than the source's final HIGH heat to reduce the sauce. At about one-third of the starting liquid depth, remove the 2 braising scallion sections, 2 braising ginger slices, cinnamon piece, star anise and bay leaf; if already there when uncovering, remove them then. Keep the softened garlic in the sauce. Keeping garlic is an editorial choice extending the source's removal of whole aromatics to the new ingredient list, not an explicit user instruction. Continue to a thin glossy coating and shallow juice; do not reduce dry. Heat off and plate promptly.",
     "All eight process pictures are AI illustrations, with the cookware appearance revised to follow the user's reference photos: a wide long-handled stainless-steel wok and a pink cast-iron pot with black interior. They remain illustrations, not source-recipe photos, photographs of the household cooking process, or evidence of an exact pot brand/model or coating type. No image proves actual weights, heat, doneness or a cooking trial. Status remains draft; no household trial or approval has occurred.",
-    "The user's kettle photo shows a white cylindrical electric kettle with a flat round lid, side handle, short spout, round dark display near the lower front and separate base. Step 6's illustration follows these visible features; exact model and capacity are not inferred. The photo's displayed 94°C is only the captured display reading, not a new boiling-water target. The kettle correction did not change the boiling-water requirement or quantities."
+    "The user's kettle photo shows a white cylindrical electric kettle with a flat round lid, side handle, short spout, round dark display near the lower front and separate base. Step 6's illustration follows these visible features; exact model and capacity are not inferred. The photo's displayed 94°C is only the captured display reading, not a new boiling-water target. The kettle correction did not change the boiling-water requirement or quantities.",
+    "The first-page planning estimate is about 1 hr 45 min–2 hr including preparation, starting with fully thawed ribs. The stored preparation and cooking estimates total 102.5 min; the printed phase ranges sum to about 84.5–102.5 min. The planning range adds allowance for bringing the braising liquid back to a simmer and handling between steps. Start 2 hours before lunch, but allow more time if ribs need extra 10-min covered-simmer cycles. Thawing time is excluded. This is an editorial planning estimate from existing trial timings, not a timed household trial or a guarantee of readiness; no recipe step time is changed."
   ],
   "ingredients": [
     {
