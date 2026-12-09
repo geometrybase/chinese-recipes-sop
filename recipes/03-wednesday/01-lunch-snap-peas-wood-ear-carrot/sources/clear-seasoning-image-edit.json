@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-09",
+  "method": "Built-in image_gen.imagegen, precise-object-edit",
+  "input": "images/print/04-stir-fry.png",
+  "output": "images/print/04-stir-fry-v2.png",
+  "prompt": "Use case: precise-object-edit. Edit this exact portrait 3:4 recipe photograph illustration with only two narrowly scoped corrections for a clear-seasoned vegetable stir-fry. First, REMOVE ONLY the dark nearly black soy-sauce bottle in the upper-right background (the bottle to the RIGHT of the amber cooking-oil bottle, behind the small garlic bowl and next to the clear drinking glass). Fill its footprint naturally with the existing pale kitchen wall/counter background. KEEP the amber cooking-oil bottle on the left, its blank label, the clear water glass and small white bowl of chopped garlic unchanged. Second, if any brown sauce pooling, brown glazing or dark condiment residue is visible on the wok or on vegetables, replace only that sauce with a very thin clear water-and-oil sheen. The recipe now uses cooking oil, water and salt, with NO light soy sauce or oyster sauce. Preserve bright natural green plump sugar snap peas, orange carrot slices and pale yellow-white chopped garlic. CRITICAL: the wood ear mushrooms are naturally dark brown to black and MUST RETAIN their original dark colour, shapes, folded texture and gloss; do not mistake mushrooms for dark sauce, bleach them, remove them or recolour them. Preserve the exact food composition, approximate counts, individual ingredient shapes and placements, wok, stove, perspective, original lighting and the FULL original 3:4 portrait framing. Do not crop, stretch, squash, rearrange the dish or turn the image into a square. Output the same 1086-by-1448 portrait dimensions if possible, otherwise an exact 3:4 portrait ratio. Do not add salt granules, new bottles, new ingredients, text, subtitles, numbers, labels, arrows, logos or watermarks. This is a local AI recipe-illustration edit, not a new real household photograph.",
+  "transparent_background": false,
+  "input_width": 1086,
+  "input_height": 1448,
+  "output_width": 1086,
+  "output_height": 1448,
+  "scope": "Remove the dark soy-sauce bottle and show clear oil/water sheen to match removal of light soy and oyster sauce. Existing final-plating image 05 is retained unchanged.",
+  "label": "AI-edited illustration / 局部AI修改示意; not a real household photo or proof of measured quantities.",
+  "visual_checks": {
+    "inspected": true,
+    "exact_3_to_4_portrait_ratio": true,
+    "full_frame_preserved_no_cropping_or_squashing": true,
+    "dark_soy_sauce_bottle_removed": true,
+    "amber_oil_bottle_retained": true,
+    "water_glass_retained": true,
+    "garlic_bowl_retained": true,
+    "natural_green_snap_peas_orange_carrot_and_pale_garlic": true,
+    "wood_ear_natural_dark_brown_black_colour_preserved": true,
+    "no_obvious_brown_sauce_pooling_or_coating": true,
+    "thin_clear_oil_water_sheen": true,
+    "ingredient_shapes_and_composition_preserved": true,
+    "wok_camera_angle_and_cooking_state_preserved": true,
+    "no_added_text_or_subtitles": true,
+    "old_image_preserved": true,
+    "final_plating_image_05_not_modified": true
+  }
+}
