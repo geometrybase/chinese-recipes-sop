@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "recipe_version": "0.5.0",
+  "method": "Built-in image_gen edits using existing full-square illustrations; old assets retained.",
+  "edits": [
+    {
+      "input": "images/print/01-prep-v2.png",
+      "output": "images/print/01-prep-v3.png",
+      "generated_source": "/home/cjl/.codex/generated_images/01a258a6-a8e6-7c73-b9f3-7e0613947a14/exec-56a61d08-8e3a-4898-a592-ad7b8b8c4398.png",
+      "prompt": "Use case: precise-object-edit. Edit this square ingredient-preparation illustration with the smallest possible change: add ONE small clear glass condiment cup containing a shallow small amount of transparent very pale rice vinegar, representing 10 ml. Place the additional fifth condiment container on available countertop space to the left of the stainless rib bowl, behind the existing rock-sugar bowl, without hiding any food. Preserve all four existing bowls (rock sugar, dark soy sauce, white salt, golden oil) and every item on the board: exactly THREE thick pale large-green-onion finger-length cut sections, THREE ginger slices, SIX lightly cracked peeled garlic cloves, ONE whole star anise, ONE little-finger-size cinnamon-bark piece, and ONE dried bay leaf. Keep raw ribs, steel bowl, board, background, camera angle and warm photographic style unchanged. Do not add extra aromatics or replace a bowl. Do not add a label or text. Keep the full square frame and no cropping. The only new object is the small vinegar cup.",
+      "visual_checks": [
+        "One small cup of pale rice vinegar added behind the sugar bowl.",
+        "Existing four condiment bowls and 3 onion sections, 3 ginger slices, 6 garlic cloves and 1 of each whole spice retained.",
+        "Square composition, rib bowl and ingredient visibility preserved. Amounts are specified by text, not measured from this illustration."
+      ]
+    },
+    {
+      "input": "images/print/05-coat-ribs-v2.png",
+      "initial_generated_source": "/home/cjl/.codex/generated_images/01a258a6-a8e6-7c73-b9f3-7e0613947a14/exec-e82dd587-d82b-4e2e-970f-ffe2e81ffceb.png",
+      "prompt": "Use case: precise-object-edit. Edit this square photo-style cooking illustration. This is step 5: the ribs have already been coated in caramel and the cook is now stir-frying the aromatics with those ribs BEFORE adding braising water. Preserve the same pink double-handled cast-iron pot with BLACK interior, wooden spatula stirring, hand, stovetop, camera angle and full square composition. Add these aromatics naturally among the existing coated ribs: exactly TWO thick pale large Chinese green-onion sections each about finger-length, TWO ginger slices, SIX peeled lightly smashed garlic cloves (each still a recognizable clove, not minced), ONE whole star anise, ONE small little-finger-size cinnamon bark piece, ONE dried bay leaf. These ingredients are lightly sautéed and just starting to become fragrant: pale green/white onion with lightly golden edges, firm lightly golden garlic, not braised-soft or charred. All belong in the pot, no scallion knot or chopped thin scallion. Keep the small amount of caramel as a thin coating, with black pot base visible between ingredients; no deep oil, no broth, no water or soup. The action is stirring aromatics with caramel-coated ribs. The measured vinegar and soy are added next in the printed instructions; do not add a kettle or pouring hand here. No smoke, no text, no labels, no cropping. Preserve the existing ribs and cookware as much as possible.",
+      "initial_review": "Frying stage, pot and specified onion/ginger/spices are correct, but 8 garlic cloves were visible; initial output is not used in the PDF.",
+      "final_output": "images/print/05-fry-aromatics-v3.png",
+      "targeted_correction_record": "sources/fry-aromatics-correction.json"
+    }
+  ],
+  "water_step_record": "sources/aromatics-before-water-edit.json"
+}

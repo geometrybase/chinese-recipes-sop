@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "method": "Built-in image_gen.imagegen, precise-object-edit",
+  "input": "/home/cjl/.codex/generated_images/01a258a6-a8e6-7c73-b9f3-7e0613947a14/exec-e82dd587-d82b-4e2e-970f-ffe2e81ffceb.png",
+  "output": "images/print/05-fry-aromatics-v3.png",
+  "prompt": "Use case: precise-object-edit. Make ONLY TWO very small object-removal edits to this existing 1254x1254 square recipe illustration. There are eight garlic cloves but the recipe requires six. Remove (1) the garlic clove at the very bottom, touching the front inside pot edge, centered approximately x=550,y=1040; and (2) the upper-right-of-centre garlic clove sitting immediately ABOVE the wooden spatula and below-left of the upper ginger slice, centered approximately x=741,y=409. Fill each removed clove's tiny area naturally with the surrounding black pot/sauce or adjacent rib texture. Preserve the OTHER SIX garlic cloves EXACTLY where they are (approximately x340,y400; x538,y385; x930,y540; x930,y710; x783,y932; x288,y739). Keep every other ingredient and action unchanged: two thick straight Chinese large-green-onion segments (not knots), two ginger slices, one star anise, one small cinnamon bark piece, one bay leaf, all glazed pork ribs, wooden spatula, hand, pink cast-iron pot with black interior, stove, lighting and square crop. Do NOT add garlic or replace another ingredient. Do NOT alter the number or appearance of onion segments, ginger slices or spices. Do NOT repaint or rearrange the dish; this is only removal of those two specified excess cloves. No text, labels, arrows, logos or watermarks. Retain square 1:1 dimensions and all source details as closely as possible.",
+  "transparent_background": false,
+  "output_width": 1254,
+  "output_height": 1254,
+  "scope": "Remove only two extra garlic cloves from the first generated step-5 image, leaving six. Initial generation prompt is recorded separately by the parent task.",
+  "label": "AI-edited illustration / 局部AI修改示意; not an actual household photograph.",
+  "visual_checks": {
+    "inspected": true,
+    "square_1_to_1": true,
+    "requested_bottom_clove_removed": true,
+    "requested_upper_right_of_centre_clove_removed": true,
+    "six_remaining_garlic_cloves_visually_counted": true,
+    "two_thick_onion_segments_preserved": true,
+    "two_ginger_slices_preserved": true,
+    "one_star_anise_cinnamon_piece_and_bay_leaf_preserved": true,
+    "no_scallion_knots": true,
+    "pork_ribs_pink_pot_black_interior_wooden_spatula_hand_and_lighting_preserved": true,
+    "no_text_labels_or_watermarks": true
+  }
+}

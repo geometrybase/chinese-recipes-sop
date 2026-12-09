@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "method": "Built-in image_gen.imagegen, precise-object-edit",
+  "input": "images/print/06-boiling-water-v3.png",
+  "output": "images/print/06-boiling-water-v4.png",
+  "prompt": "Use case: precise-object-edit. Make a minimal local addition INSIDE THE POT ONLY in this supplied square recipe illustration. The cooking sequence has changed: before this moment, the browned pork ribs have already been stir-fried with aromatics and coated with rice vinegar and light soy sauce; ONLY NOW is boiling water being poured in. Add the previously fried aromatics naturally among the existing sauce-coated ribs and brown liquid: exactly TWO separate finger-length thick Chinese LARGE GREEN ONION stalk segments (da cong: straight stout white/pale-green cylinders about 7 cm long and 2 cm diameter, lightly browned from frying, NOT thin scallions and NOT a knot), exactly TWO broad thin ginger slices, SIX lightly smashed peeled garlic cloves, ONE whole star anise, ONE little-finger-sized small piece of cinnamon bark and ONE bay leaf. Naturally distribute them among the ribs; some garlic or other pieces may be partially submerged or hidden by ribs, and do not exceed these counts. Keep the food looking recently stir-fried and glossy, now being diluted by the incoming hot water. No new oil or sugar, no extra seasonings being poured and no additional ingredients. Preserve the existing pork ribs, cooking action and everything outside the pot: the correct white electric kettle with black circular display window and white handle, held fully OFF ITS BASE with NO cord or cable attached; the same clear stream of BOILING WATER, person, hands, cloth protecting the right hand, apron, pink cast-iron pot with BLACK inside, pink matching lid with GOLD knob, stove and flame. Maintain the precise square 1:1 framing, perspective, lighting and kettle geometry. Absolutely no scallion knots, thin green onion bundles or chopped onion rings. No text, numbers, arrows, captions, labels, logos or watermarks. This is a localized AI recipe-illustration edit, not a real household photograph.",
+  "transparent_background": false,
+  "output_width": 1254,
+  "output_height": 1254,
+  "scope": "Show the already fried aromatics in the pot before the boiling-water addition, reflecting the revised order of operations. No recipe, notes or context changed.",
+  "label": "AI-edited illustration / 局部AI修改示意; not an actual household photograph or measured-quantity evidence.",
+  "visual_checks": {
+    "inspected": true,
+    "square_1_to_1": true,
+    "exactly_two_thick_finger_length_onion_segments_visible": true,
+    "no_scallion_knots_or_thin_scallions": true,
+    "two_ginger_slices_visible": true,
+    "six_lightly_smashed_garlic_cloves_visible": true,
+    "one_star_anise_visible": true,
+    "one_small_cinnamon_piece_visible": true,
+    "one_bay_leaf_visible": true,
+    "sauce_coated_ribs_retained": true,
+    "no_extra_oil_or_sugar_addition": true,
+    "white_electric_kettle_with_black_round_display_preserved": true,
+    "kettle_held_off_base_without_cord": true,
+    "pouring_water_action_preserved": true,
+    "pink_cast_iron_pot_black_interior_and_gold_lid_knob_preserved": true,
+    "hands_cloth_apron_stove_lighting_preserved": true,
+    "no_text_labels_or_watermarks": true
+  }
+}
