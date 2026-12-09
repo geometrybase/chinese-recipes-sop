@@ -1,0 +1,19 @@
+{
+  "title": "Food Standards Agency: Cooking your food — checks without a thermometer",
+  "url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food",
+  "requested_url": "https://www.food.gov.uk/safety-hygiene/cooking-your-food",
+  "publisher": "Food Standards Agency",
+  "published_on": "2017-12-18",
+  "retrieved_at_utc": "2026-12-09T06:48:19Z",
+  "access": "Direct official reference retrieval; old FSA URL redirected to the GOV.UK publication and its HTML document.",
+  "sections": [
+    "2.1 Using visual cues to check food is cooked properly",
+    "4.1 Cooking poultry and pork"
+  ],
+  "paraphrase": [
+    "Use a combination of checks when a thermometer is not used.",
+    "For pork, cut into the thickest part with a clean knife: the interior should release steam, there should be no raw pink flesh, and meat juices should be clear."
+  ],
+  "application_to_recipe": "User explicitly removed the probe requirement. Step 7 combines these checks with the existing fork-tenderness and meat-loosening-from-bone checks after the covered simmer. Repeat covered medium-low cooking in 10-minute increments if checks fail. The browning of exterior soy/caramel sauce is not a doneness test. Quantities and the established simmer schedule are unchanged.",
+  "limitations": "These are practical non-instrument checks, not a measured core-temperature result or evidence that the household recipe has been trialled."
+}

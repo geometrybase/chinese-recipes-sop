@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "recipe_version": "0.4.0",
+  "method": "Built-in image_gen image edit; original full-square step illustration used as reference. Output copied without cropping, rescaling or external pixel edits.",
+  "input": "images/print/04-caramel-v2.png",
+  "output": "images/print/04-caramel-v3.png",
+  "generated_source": "/home/cjl/.codex/generated_images/01a258a6-a8e6-7c73-b9f3-7e0613947a14/exec-10ed7a69-83ac-4e0b-afe3-21ce1e4b69cd.png",
+  "user_request": "Reduce the visually exaggerated quantity of oil and sugar in step 4 relative to the pot.",
+  "dimension_note": "User described the pot as 26寸. Unit and measurement method have not been confirmed; no new numerical pot dimension was used or inferred.",
+  "prompt": "Use case: precise-object-edit.\nAsset: step 4 illustration for a home cooking PDF.\nEdit target: the attached square photo-style illustration of a pink cast-iron pot with black interior and a wooden spatula.\nPrimary change: the current amount of golden oil/caramel looks like a large deep pool and is much too much for this pot. Make the oil and melted sugar visibly MUCH smaller in volume, consistent in appearance with just 15 ml oil and 20 g rock sugar in a wide household cast-iron pot. Do not change the recipe quantities; correct only the visual exaggeration.\nShow a small, very shallow irregular patch of light golden/amber melted sugar and a thin clear oil sheen around the spatula tip, occupying roughly one quarter of the flat bottom. Most of the flat black pot base (roughly two thirds or more) must be clearly exposed and visibly black. A few thin glossy stirring trails may extend from the small patch across the black base. No large lake, no deep liquid layer, no high liquid level or raised meniscus, no thick oily glaze across the whole bottom, no extra liquid. Keep the colour light golden, not dark brown or burnt; gentle heat with no smoke. The scale of the small caramel patch against the wide pot and wooden spatula is the central point of the edit.\nPreserve everything else as closely as possible: exact full-square composition, same pink double-handled cast-iron pot, BLACK interior, pot diameter in the frame, stove, countertop, hands, wooden spatula and its stirring action, camera angle, natural light and photorealistic style. Do not resize the pot to solve the amount problem. Keep the entire image without cropping or stretching. No text, labels, measurement graphics or watermarks.",
+  "visual_checks": [
+    "The large deep-looking pool is replaced by a small shallow light-golden patch around the spatula tip, with thin stirring trails.",
+    "Most of the flat black base is exposed; no deep oil level, dark burnt colour or smoke.",
+    "Pink double handles, black interior, full square framing, wooden spatula, hands and cooking action are retained.",
+    "The image is illustrative and is not evidence of measured volume; recipe oil remains 15 ml and rock sugar 20 g."
+  ],
+  "original_retained": true
+}
