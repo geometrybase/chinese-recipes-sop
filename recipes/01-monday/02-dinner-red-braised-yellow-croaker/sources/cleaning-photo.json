@@ -17,7 +17,7 @@
   ],
   "original_sha256": "8d2f208b8ee136e4adf9e7890f46bc6e36f3678dd9437d282dbdea64f6221363",
   "modifications": "JPEG-to-PNG encoding only. Complete image, watermark, framing and decoded pixels retained unchanged. No square crop or recolouring.",
-  "use": "Step 1 location reference for existing belly opening, BEFORE full cleaning; not a completed-clean or knife-action photograph.",
+  "use": "Archived reference only; removed from the printed recipe in v0.1.1 on 2026-12-09 after the user found the cleaning pictures unsuitable and requested one concise cleaning step. Previously used in v0.1.0 as a belly-opening location reference before full cleaning.",
   "rejected_alternatives": [
     {
       "page": "https://food.ltn.com.tw/article/8862/1",

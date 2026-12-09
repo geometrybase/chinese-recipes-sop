@@ -2,7 +2,7 @@
   "id": "red-braised-yellow-croaker",
   "weekday": "monday",
   "meal": "dinner",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "draft",
   "title_zh": "红烧黄鱼 · 甜椒丝版",
   "short_name_zh": "红烧黄鱼",
@@ -22,7 +22,7 @@
     "Use green garlic leaves (大蒜叶/青蒜叶), as the video specifies, not garlic scapes or an unrecorded scallion substitution. All fresh ingredients are recipe shopping requirements, not confirmed pantry inventory.",
     "Cleaning text uses FRDC/FAO references. Dark membrane varies by species; remove any visible dark inner lining, never strip the outer skin. Spine blood line includes kidney tissue, distinct from the thin abdominal lining. Gill covers/head/ribs remain. Loose fat removal follows the user’s preference, not a claim that all fish fat is unsafe; Iowa DNR mentions yellow/white fat, while Ontario guidance distinguishes remaining cavity flesh/fat/bone from unwanted organs. Do not peel or cut the belly meat away.",
     "Frying 3–4 min plus about 3 min, aromatic frying 30–45 sec, and finishing 2–3 min are trial starting points. Source 10 min salt rest and 5 min LOW covered braise retained with explicit timer starts; fish thickness and stove vary. Check opaque, readily flaking centre against the backbone on both fish; no probe is required. Optional boiling reserve 100 ml is a single shared maximum across any recovery stage. For 2 larger fish totalling 800–900 g, allow a wok large enough to lie both flat, and use the source 5 min covered stage as an initial stage, not a promise of doneness. The later centre checks and 2 min extension loop determine completion; do not multiply cooking time by weight. Seasoning/oil/water changes from the first provisional smaller-batch draft are untested working estimates.",
-    "User rejected the generated fish-cavity anatomy and undersized knives, then rejected a sea-bass demonstration. All AI fish-cleaning pictures and other-species cleaning pictures are excluded from the PDF. Step 1 uses an unchanged real large-yellow-croaker belly-opening photo credited to Rabi Kitchen (라비키친), CC BY-NC-ND 4.0; the picture is before complete cleaning and is explicitly labelled only as an opening/location reference. Steps 2–4 remain detailed text because reliable matching photos were not obtained. Step 5 is an AI vegetable-prep illustration; steps 6–14 are edits of corresponding supplied video frames. Earlier rejected outputs remain internal references, never instructions or trial evidence."
+    "2026-12-09 user requests one concise fish-cleaning step with the key points emphasized, and permits omission of unsuitable cleaning pictures. The four cleaning cards are combined into one text-only card; no cleaning photo is printed. Step 2 is an AI vegetable-prep illustration; steps 3–11 are edits of corresponding supplied video frames. Earlier generated cleaning images and the real belly-opening reference remain archived with their provenance, but are not used in this PDF. Ingredient amounts, cooking actions and timings are unchanged."
   ],
   "ingredients": [
     {
@@ -128,20 +128,8 @@
   ],
   "prep_steps": [
     {
-      "seconds": 180,
-      "action": "Use 2 fully thawed fish, about 800–900 g total. Gills and guts have already been removed; spread the existing belly opening, without cutting a new one. Lift each hard gill cover and check BOTH spaces. If red gill fragments remain, hold them clear and use the front corner of the cleaver to lift them; cut only the small attachment. Check the belly near the head and along both walls. Use the front corner of the cleaver to lift out any loose gut remnants. Keep the head, gill covers and fish flesh. Keep the fish steady on a non-slip board and fingers out of the blade path. Check for leftover scales; scrape only those away, from tail toward head. Real croaker photo: belly opening BEFORE final cleaning; not the finished clean state."
-    },
-    {
-      "seconds": 120,
-      "action": "Spread the existing belly opening. Look for obvious loose, soft fatty lumps inside, often white or pale yellow. Lift a loose lump with the front corner of the cleaver. Hold the blade almost flat against its thin attachment and gently slice the attachment; remove the lump. Work in short, light movements, with the blade clear of your fingers. Do not dig into the firm belly wall or cut away a strip of meat. Colour alone is not enough: keep firm pale fish flesh, ribs and outer skin. If there is no obvious loose fat, continue to step 3."
-    },
-    {
-      "seconds": 120,
-      "action": "Hold the belly open under good light. Look for any dark grey or black film on the INNER belly walls, including near the head. Hold the front of the cleaver blade nearly flat against the film. Use short, gentle scraping strokes to lift the loose film; rinse it away with cold water. Do not stab, chop, dig into pale flesh or scrape ribs away. Keep your holding fingers above and away from the blade. This is the INNER lining. Keep the golden OUTER skin intact. If there is no dark film, move straight to the blood line."
-    },
-    {
-      "seconds": 180,
-      "action": "Look deep inside the belly along the backbone. Find the dark red line and any clots lodged in that groove. Lay the front corner of the cleaver shallow against that groove. Gently loosen and scrape away the dark line and clots in short strokes. Follow the backbone without cutting into the meat or removing bones. Gently rinse the belly and BOTH empty gill spaces with cold water. Recheck: no gut or gill remnants, loose fatty lumps, loose dark film or blood clots remain. Drain well. Cover and refrigerate the 2 fish. Wash hands; clean and sanitize tools, board and sink before preparing vegetables."
+      "seconds": 600,
+      "action": "Open the existing belly cut and both gill covers. Remove any remaining gill or gut pieces. Use the front corner of a kitchen cleaver: trim loose belly fat; lightly scrape any dark inner film and the blood line/clots along the backbone. Use short, shallow strokes with fingers clear. Keep the outer skin, bones and firm flesh. Scrape off any leftover scales. Rinse inside and out with gentle cold water; drain, cover and refrigerate. Wash hands; clean and sanitize the knife, board and sink before preparing vegetables."
     },
     {
       "seconds": 300,
@@ -173,7 +161,7 @@
       "heat": "off",
       "seconds": 180,
       "timer_start": "After removing the fish from the 10 min salt rest.",
-      "action": "After 10 min, briefly rinse both fish under gentle cold water, including the cuts and belly, to remove surface salt. Discard the salty water. Drain. Press clean kitchen paper onto both sides, into the belly and around the head until there is no dripping water. Wash hands and raw-fish tools. Keep a clean serving plate and clean checking utensils ready. Boil the measured water before step 11.",
+      "action": "After 10 min, briefly rinse both fish under gentle cold water, including the cuts and belly, to remove surface salt. Discard the salty water. Drain. Press clean kitchen paper onto both sides, into the belly and around the head until there is no dripping water. Wash hands and raw-fish tools. Keep a clean serving plate and clean checking utensils ready. Boil the measured water before step 8.",
       "cue": "Fish surfaces, cuts and belly are well dried before frying.",
       "uses": []
     },
@@ -238,7 +226,7 @@
       "seconds": 300,
       "timer_start": "After seasoning, with the lid on and a gentle simmer re-established.",
       "action": "Add sugar 2 g, then oyster sauce 10 g, then light soy sauce 20 ml into the liquid. Gently mix the liquid around the fish to dissolve. No cooking wine, chili, pepper powder or extra salt. Sweet pepper goes in AFTER the covered simmer. Return to a gentle simmer, cover, and turn LOW. Start 5 min when the lid is on and small bubbles continue around the fish. Keep gentle bubbling. If liquid becomes very shallow, add the one 100 ml BOILING reserve and reduce the heat; if almost dry again, turn OFF and reassess. The optional reserve allocation is counted here once; if not needed in this or later steps, leave it unused. Never add it more than once.",
-      "cue": "First 5 min covered simmer completed; check final doneness in step 14.",
+      "cue": "First 5 min covered simmer completed; check final doneness in step 11.",
       "uses": [
         {
           "ingredient_id": "sugar",
@@ -263,7 +251,7 @@
       "heat": "high",
       "seconds": 180,
       "timer_start": "After all sweet pepper and green garlic leaves are added and the liquid bubbles again.",
-      "action": "Uncover. Add all sweet pepper strips 60 g, then green garlic leaves 20 g. Spoon sauce over them and gently press them into the liquid. Turn HIGH for a steady uncovered boil. Cook about 2–3 min from the liquid bubbling again; spoon sauce over the fish instead of stirring the fish apart. Stop when pepper strips are tender, leaves have softened and the sauce lightly coats a spoon, with shallow juice left. Check the fish as in step 14. If cooked but sauce is watery, lift fish out and reduce sauce separately.",
+      "action": "Uncover. Add all sweet pepper strips 60 g, then green garlic leaves 20 g. Spoon sauce over them and gently press them into the liquid. Turn HIGH for a steady uncovered boil. Cook about 2–3 min from the liquid bubbling again; spoon sauce over the fish instead of stirring the fish apart. Stop when pepper strips are tender, leaves have softened and the sauce lightly coats a spoon, with shallow juice left. Check the fish as in step 11. If cooked but sauce is watery, lift fish out and reduce sauce separately.",
       "cue": "Sweet pepper and leaves tender; sauce reduced but not dry.",
       "uses": [
         {
@@ -304,76 +292,25 @@
   "visual_page_sizes": [
     1,
     3,
-    3,
     4,
     3
   ],
-  "image_note": "Belly photo: 라비키친 · CC BY-NC-ND 4.0 · greensnakediary.tistory.com/1350 · License: creativecommons.org/licenses/by-nc-nd/4.0/ | Step 5: AI illustration; steps 6–14: edited video frames.",
+  "image_note": "Step 2: AI illustration; steps 3–11: edited video frames.",
   "visual_cards": [
     {
       "source_key": "prep:1",
-      "title": "RECHECK GILL SPACES + BELLY",
-      "timing": "ALREADY GUTTED · REMOVE ONLY REMNANTS",
+      "title": "RECHECK & CLEAN THE FISH",
+      "timing": "REMOVE REMNANTS · LOOSE FAT · INNER FILM · BLOOD CLOTS",
       "lines": [
-        "Use 2 fully thawed fish, about 800–900 g total. Gills and guts have already been removed; spread the existing belly opening, without cutting a new one.",
-        "Lift each hard gill cover and check BOTH spaces. If red gill fragments remain, hold them clear and use the front corner of the cleaver to lift them; cut only the small attachment.",
-        "Check the belly near the head and along both walls. Use the front corner of the cleaver to lift out any loose gut remnants. Keep the head, gill covers and fish flesh.",
-        "Keep the fish steady on a non-slip board and fingers out of the blade path. Check for leftover scales; scrape only those away, from tail toward head.",
-        "Real croaker photo: belly opening BEFORE final cleaning; not the finished clean state."
+        "Open the existing belly cut and both gill covers. Remove any remaining gill or gut pieces.",
+        "Use the front corner of a kitchen cleaver: trim loose belly fat; lightly scrape any dark inner film and the blood line/clots along the backbone.",
+        "Use short, shallow strokes with fingers clear. Keep the outer skin, bones and firm flesh. Scrape off any leftover scales.",
+        "Rinse inside and out with gentle cold water; drain, cover and refrigerate. Wash hands; clean and sanitize the knife, board and sink before preparing vegetables."
       ],
-      "state": "Both gill spaces and the belly checked; no visible gill or gut remnants.",
-      "photo": {
-        "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/01-real-croaker-belly.png",
-        "width": 900,
-        "height": 600,
-        "kind": "photo",
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "width": 900,
-          "height": 600
-        }
-      },
-      "photo_width_mm": 65
+      "state": "Both fish rechecked, rinsed and drained."
     },
     {
       "source_key": "prep:2",
-      "title": "REMOVE LOOSE BELLY FAT",
-      "timing": "CLEAVER CORNER + SHALLOW CUT · KEEP BELLY MEAT",
-      "lines": [
-        "Spread the existing belly opening. Look for obvious loose, soft fatty lumps inside, often white or pale yellow.",
-        "Lift a loose lump with the front corner of the cleaver. Hold the blade almost flat against its thin attachment and gently slice the attachment; remove the lump.",
-        "Work in short, light movements, with the blade clear of your fingers. Do not dig into the firm belly wall or cut away a strip of meat.",
-        "Colour alone is not enough: keep firm pale fish flesh, ribs and outer skin. If there is no obvious loose fat, continue to step 3."
-      ],
-      "state": "Loose fatty lumps removed; the belly meat and outside skin remain whole."
-    },
-    {
-      "source_key": "prep:3",
-      "title": "CLEAN THE INNER MEMBRANE",
-      "timing": "LIGHT SCRAPES · INNER FILM ONLY",
-      "lines": [
-        "Hold the belly open under good light. Look for any dark grey or black film on the INNER belly walls, including near the head.",
-        "Hold the front of the cleaver blade nearly flat against the film. Use short, gentle scraping strokes to lift the loose film; rinse it away with cold water.",
-        "Do not stab, chop, dig into pale flesh or scrape ribs away. Keep your holding fingers above and away from the blade.",
-        "This is the INNER lining. Keep the golden OUTER skin intact. If there is no dark film, move straight to the blood line."
-      ],
-      "state": "Inner belly walls are clean, with no loose dark film left."
-    },
-    {
-      "source_key": "prep:4",
-      "title": "REMOVE BLOOD LINE + CLOTS",
-      "timing": "CLEAVER CORNER · LIGHT STROKES ALONG THE GROOVE",
-      "lines": [
-        "Look deep inside the belly along the backbone. Find the dark red line and any clots lodged in that groove.",
-        "Lay the front corner of the cleaver shallow against that groove. Gently loosen and scrape away the dark line and clots in short strokes. Follow the backbone without cutting into the meat or removing bones.",
-        "Gently rinse the belly and BOTH empty gill spaces with cold water. Recheck: no gut or gill remnants, loose fatty lumps, loose dark film or blood clots remain.",
-        "Drain well. Cover and refrigerate the 2 fish. Wash hands; clean and sanitize tools, board and sink before preparing vegetables."
-      ],
-      "state": "Clean gill spaces and belly; no loose fat or clots remain."
-    },
-    {
-      "source_key": "prep:5",
       "title": "CUT THE VEGETABLES",
       "timing": "SWEET PEPPER 60 G · NO CHILI",
       "lines": [
@@ -427,7 +364,7 @@
       "lines": [
         "After 10 min, briefly rinse both fish under gentle cold water, including the cuts and belly, to remove surface salt. Discard the salty water.",
         "Drain. Press clean kitchen paper onto both sides, into the belly and around the head until there is no dripping water.",
-        "Wash hands and raw-fish tools. Keep a clean serving plate and clean checking utensils ready. Boil the measured water before step 11."
+        "Wash hands and raw-fish tools. Keep a clean serving plate and clean checking utensils ready. Boil the measured water before step 8."
       ],
       "state": "Fish surfaces, cuts and belly are well dried before frying.",
       "photo": {
@@ -545,7 +482,7 @@
         "Return to a gentle simmer, cover, and turn LOW. Start 5 min when the lid is on and small bubbles continue around the fish.",
         "Keep gentle bubbling. If liquid becomes very shallow, add the one 100 ml BOILING reserve and reduce the heat; if almost dry again, turn OFF and reassess."
       ],
-      "state": "First 5 min covered simmer completed; check final doneness in step 14.",
+      "state": "First 5 min covered simmer completed; check final doneness in step 11.",
       "photo": {
         "path": "recipes/01-monday/02-dinner-red-braised-yellow-croaker/images/print/12-cover.png",
         "width": 1254,
@@ -566,7 +503,7 @@
       "lines": [
         "Uncover. Add all sweet pepper strips 60 g, then green garlic leaves 20 g. Spoon sauce over them and gently press them into the liquid.",
         "Turn HIGH for a steady uncovered boil. Cook about 2–3 min from the liquid bubbling again; spoon sauce over the fish instead of stirring the fish apart.",
-        "Stop when pepper strips are tender, leaves have softened and the sauce lightly coats a spoon, with shallow juice left. Check the fish as in step 14. If cooked but sauce is watery, lift fish out and reduce sauce separately."
+        "Stop when pepper strips are tender, leaves have softened and the sauce lightly coats a spoon, with shallow juice left. Check the fish as in step 11. If cooked but sauce is watery, lift fish out and reduce sauce separately."
       ],
       "state": "Sweet pepper and leaves tender; sauce reduced but not dry.",
       "photo": {
