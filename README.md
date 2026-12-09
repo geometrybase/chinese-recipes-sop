@@ -9,6 +9,7 @@
 - [周一晚餐：红烧黄鱼（甜椒丝版，详细清鱼步骤）](recipes/01-monday/02-dinner-red-braised-yellow-croaker/周一-晚饭-红烧黄鱼.pdf)
 - [周一晚餐：荷兰豆炒木耳胡萝卜片](recipes/01-monday/02-dinner-snow-peas-wood-ear-carrot/周一-晚饭-荷兰豆炒木耳胡萝卜片.pdf)
 - [周二早餐：奶酪煎蛋吐司配百香果酸奶](recipes/02-tuesday/00-breakfast-cheesy-egg-toast/周二-早餐-奶酪煎蛋吐司.pdf)
+- [周二午餐：板栗羊肚菌桂圆鸡汤](recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/周二-中饭-板栗羊肚菌桂圆鸡汤.pdf)
 - [周三午餐：清水卤牛腱子](recipes/03-wednesday/01-lunch-clear-braised-beef-shank/周三-中饭-清水卤牛腱子.pdf)
 - [周三午餐：甜豆炒木耳胡萝卜片](recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/周三-中饭-甜豆炒木耳胡萝卜片.pdf)
 - [周四：豉汁蒸排骨（南瓜垫底）A4 样稿](recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/周四-中饭-豉汁蒸排骨.pdf)

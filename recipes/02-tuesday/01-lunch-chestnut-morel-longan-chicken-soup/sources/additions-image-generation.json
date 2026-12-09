@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "records": [
+    {
+      "output": "images/print/01-prepare-additions.png",
+      "method": "built-in image_gen generation",
+      "inputs": [],
+      "prompt": "Use case: photorealistic-natural. Create a square realistic instructional cooking photograph for a home soup recipe, ingredient preparation stage. On a clean gray home-kitchen counter show three separate small bowls: a bowl with peeled raw yellow chestnut kernels (no shells or brown skins), a clear bowl with rehydrating brown TRUE MOREL mushrooms in clean warm water (distinct hollow tapered honeycomb caps with a few pale stems, not button mushrooms), and a small white dish containing eight small wrinkled amber-brown pieces of dried longan FLESH, without shells or shiny black seeds. A few of the soaked morels have been split LENGTHWISE and their hollow interiors can be clearly seen on a clean board beside the bowl, with a small kitchen knife laid safely flat. The picture should convey counting eight dried mushrooms before soaking, rinsing grit and splitting after soaking, without pretending the picture proves exact ingredient weights. Arrange naturally with the bowls and food large enough to recognize at 50 mm printing. Modest realistic kitchen lighting, natural food colors, not glossy advertising. No chicken in this picture. No red dates, no bamboo, no white button mushrooms, no herbs, no extra ingredients. Full square frame, food centered; no text, numbers, arrows, labels, logos or watermark.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a258a6-a8e6-7c73-b9f3-7e0613947a14/exec-82068298-071a-4fe4-b021-9e3425af15a9.png",
+      "classification": "AI illustration; not a photograph of a tested household recipe",
+      "sha256": "88cfa3e57f4068b1a6cd5f7de2fc129b22bb6ab9f8667ac0e2670921ea87f389",
+      "width": 1254,
+      "height": 1254,
+      "visual_review": "Reviewed: recognizable peeled chestnuts, honeycomb morels and pitted longan flesh; square full composition; no added text. Illustrative food quantities are not measured evidence."
+    },
+    {
+      "output": "images/print/07-add-chestnuts-morels-longan.png",
+      "method": "built-in image_gen source-based edit",
+      "inputs": [
+        "/home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/source-frames/12-finished-soup.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Edit the supplied chicken soup photograph into an illustrative ADDING INGREDIENTS step. Preserve the black earthenware soup pot, original chicken pieces in golden broth, stove and camera angle. Reframe as a clean square with the WHOLE round pot visible and centered; remove all platform logos, author labels and subtitles. Replace the metal ladle with a hand gently tipping a plain white bowl just above the pot, adding peeled raw golden-yellow chestnut kernels, soaked brown TRUE MOREL mushrooms with recognizable honeycomb caps (some split lengthwise) and a few small amber pieces of pitted dried longan flesh. Show the three new ingredients landing together into the chicken soup, at their addition stage before the last 30-minute simmer. Do not add red dates, bamboo, white/button mushrooms, greens or sauces. Soup should be natural golden chicken broth, no dark brown sauce. Preserve realistic photographic style and proportions, keep key hand/bowl/food action intact. No text, timer, arrows, labels, brand, logos or watermark.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a258a6-a8e6-7c73-b9f3-7e0613947a14/exec-977b2f34-3812-4fe9-b5ca-b9bfff94685b.png",
+      "classification": "AI illustration; not a photograph of a tested household recipe",
+      "sha256": "905ada1e6dfec074e8159448ac497690e9c29cd264bf6799b613e5739c208f7a",
+      "width": 1254,
+      "height": 1254,
+      "visual_review": "Reviewed: recognizable peeled chestnuts, honeycomb morels and pitted longan flesh; square full composition; no added text. Illustrative food quantities are not measured evidence."
+    }
+  ]
+}

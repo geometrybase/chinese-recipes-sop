@@ -1,0 +1,418 @@
+{
+  "id": "chestnut-morel-longan-chicken-soup",
+  "weekday": "tuesday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "板栗羊肚菌桂圆鸡汤",
+  "short_name_zh": "板栗羊肚菌桂圆鸡汤",
+  "title_en": "Chestnut, Morel & Longan Chicken Soup",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared soup with other dishes. Use all pieces from one shop-cut half chicken.",
+  "visual_time_note": "Allow about 2 h 15 min. Start 2½ hours before lunch; soak morels while preparing the chicken.",
+  "equipment": "Gas stove; wok; deep covered soup pot of at least 4 L; clean soaking bowl; strainer; knife and board; scale and ml measure; timer. Pot size and scale precision are working requirements, not confirmed household equipment.",
+  "heat_guide": "MEDIUM for chicken; LOW for ginger. Bring soup to a boil, then keep a steady uncovered boil for 10 min. For covered simmering use LOW with small active bubbles, not an unheated soak.",
+  "assumptions": [
+    "The user requested a new Tuesday lunch chestnut chicken soup with 8 morels and 8 dried longans, based on the Friday mushroom-bamboo chicken soup v0.2.2. This is a separate recipe; the Friday recipe remains unchanged. The user-specified counts remain pieces and are not converted to invented gram weights.",
+    "The user confirmed raw chestnuts already shelled and peeled, dried morels, and dried longan flesh already shelled and pitted. Chestnuts 300 g follow the proposed recipe amount after removing shell and inner skin; this is not a reported measured batch weight. The 8 morels are counted whole and dry before soaking or halving; the 8 longan pieces are whole fruit portions, not random torn fragments. Ingredient-form confirmation does not establish pantry stock.",
+    "Use all the shop-cut skin-on, bone-in pieces from half a chicken as in the reference. Half a chicken and the final 4 g soup salt follow the reference household instructions. Ginger 15 g, hot soup water 1800 ml, about 8 min frying and 1 min ginger frying are inherited trial parameters. A regular tender chicken half is assumed; an unusually large or old stewing chicken needs longer cooking.",
+    "Chestnuts, morels and longan replace the reference bamboo, button mushrooms and red dates. Red dates are omitted to keep this new longan-based ingredient list simple; their omission is an adaptation, not a new user statement about red dates. There is no bamboo blanching, no 1500 ml blanch water and no discarded 3 g blanch salt in this recipe. Only the final 4 g salt enters the soup.",
+    "For dried morels, rinse, soak in warm water for 30 min timed from adding water, halve lengthwise and rinse the cavities and folds. About 40°C and 20–30 min soaking are described by a Beijing edible-fungi expert; the printed card uses plain warm-water wording without requiring a probe. Soaking is preparation, not cooking. Discarding this gritty soak water is this draft's clean-soup choice, not a universal safety requirement. If soaking is finished well before use, cover and refrigerate the drained morels. Soaking time overlaps chicken preparation and cooking.",
+    "The source chicken workflow is retained: gentle rinse and drain, dry-fry without blanching or added oil, fry ginger, add fresh hot water, boil uncovered 10 min, then simmer covered for 90 min. This draft splits the covered stage into 60 min chicken alone plus 30 min after chestnuts, soaked morels and longan are added. Start each covered timer only after small active bubbles resume. Reheating time is additional.",
+    "UAF Extension says dried morels in liquid-rich dishes such as soup need at least 20 min cooking. The final 30 min of active simmering is a working schedule for this soup, not a guarantee that every mushroom or preparation is risk-free. Morels must not be eaten raw or merely soaked. Use commercially sold edible morels, not unidentified or false morels. The chestnut 30 min target is informed by OSU chestnut guidance; the published simmer example is for in-shell nuts and does not validate this mixed soup. Check that a fork passes easily through a chestnut centre; if hard, simmer 10 min more and check again.",
+    "The source rinses raw chicken. Preserve gentle flow without splashing, then hand washing and cleaning/sanitizing the sink and chicken-contact tools. Official advice generally discourages rinsing raw chicken; these are the source household workflow's retained precautions, not a claim that rinsing is needed. No new probe or child deboning instruction is added.",
+    "Use a suitably deep soup pot in which 1800 ml water covers the chicken and there is room to add the chestnuts, morels and longan later. Actual pot shape, ingredient size and evaporation vary. The 2 h 15 min estimate includes overlapping soaking and preparation; starting 2½ hours before lunch allows a buffer. It is an estimate, not a measured household cooking time.",
+    "Cards 2–4 and 6 retain source-video chicken actions with square crop windows. New ingredient preparation, boiling without the source red dates, ingredient addition and the finished soup need clearly labelled illustrative edits. Source photos/video must remain preserved. Images are not proof of weights, counts or a household trial."
+  ],
+  "ingredients": [
+    {
+      "id": "chicken",
+      "name": "Chicken (pre-cut, skin & bone)",
+      "quantity": 1,
+      "unit": "halves",
+      "kind": "fresh",
+      "prep": "Use every raw skin-on, bone-in piece from one shop-cut half chicken."
+    },
+    {
+      "id": "chestnuts",
+      "name": "Raw chestnuts (shelled & peeled)",
+      "quantity": 300,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh after removing the hard shell and brown inner skin. This draft uses already peeled raw kernels; rinse and keep whole."
+    },
+    {
+      "id": "morels",
+      "name": "Dried morels (count before soaking)",
+      "quantity": 8,
+      "unit": "pieces",
+      "kind": "pantry",
+      "pantry_id": "dried_morels",
+      "prep": "Count 8 whole dried edible morels before soaking and halving. Rinse, soak in warm water for 30 min, split lengthwise and rinse the cavities and folds. Discard soak water; drain. Cook in the soup for the full final 30 min."
+    },
+    {
+      "id": "longan",
+      "name": "Dried longan flesh (pitted)",
+      "quantity": 8,
+      "unit": "pieces",
+      "kind": "pantry",
+      "pantry_id": "dried_longan",
+      "prep": "Use 8 whole dried longan flesh portions, each from one fruit; no shells or pits. Rinse briefly."
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger (peeled)",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger",
+      "prep": "Peeled weight; slice about 2 mm thick."
+    },
+    {
+      "id": "soup_water",
+      "name": "Hot water for soup",
+      "quantity": 1800,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Fresh hot water; do not use mushroom soaking water."
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 4,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "All added once at the end."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 300,
+      "action": "Count 8 DRIED morels. Rinse gently, then cover with clean warm water in a clean bowl. Start a 30 min timer when water is added; continue with chicken preparation while they soak. After soaking, halve each morel lengthwise; rinse inside and between the folds to remove grit. Discard the soaking water and drain. Cover and refrigerate the drained morels until the final soup stage. Active preparation is about 5 min; the soaking wait overlaps other work."
+    },
+    {
+      "seconds": 180,
+      "action": "Weigh 300 g already shelled and peeled RAW chestnuts; rinse. Count 8 whole dried longan flesh portions with no shells or pits; rinse briefly. Keep these additions separate from raw chicken."
+    },
+    {
+      "seconds": 300,
+      "action": "Slice peeled ginger 15 g. Use every pre-cut piece from half a chicken. Rinse gently without splashing and drain well. Wash hands; clean and sanitize the sink and chicken-contact tools. Measure hot soup water 1800 ml and keep salt 4 g for the end."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Fry chicken without oil",
+      "heat": "medium",
+      "seconds": 480,
+      "timer_start": "All drained chicken pieces are in the wok; 8 min is an estimate, not the endpoint.",
+      "action": "Put all pieces from the half chicken in a clean wok. Do not blanch chicken or add oil. Fry on MEDIUM, turning regularly, for about 8 min. Water comes out first. Keep frying until pooled water has evaporated and chicken fat appears.",
+      "cue": "No pooled water; rendered chicken fat visible.",
+      "uses": [
+        {
+          "ingredient_id": "chicken",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "title": "Fry ginger",
+      "heat": "low",
+      "seconds": 60,
+      "timer_start": "All ginger slices are added to the wok.",
+      "action": "Turn to LOW. Add ginger 15 g and stir for 1 min until fragrant; do not burn.",
+      "cue": "Ginger fragrant.",
+      "uses": [
+        {
+          "ingredient_id": "ginger",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Transfer and add hot water",
+      "heat": "high",
+      "seconds": 300,
+      "timer_start": "Heat is on under the soup pot; heating duration is an estimate. Wait for boiling.",
+      "action": "Move chicken, ginger and rendered chicken fat to a deep soup pot of at least 4 L. Add fresh hot water 1800 ml. Water must cover the chicken; use a suitably narrow pot. Leave room for the additions. Bring to a boil.",
+      "cue": "Chicken covered with water; soup boiling.",
+      "uses": [
+        {
+          "ingredient_id": "soup_water",
+          "quantity": 1800
+        }
+      ]
+    },
+    {
+      "title": "Boil uncovered",
+      "heat": "medium-high",
+      "seconds": 600,
+      "timer_start": "The soup reaches a boil.",
+      "action": "Leave the lid OFF. Boil for 10 min, adjusting the flame to keep a steady boil without spilling.",
+      "cue": "10-minute uncovered boil complete.",
+      "uses": []
+    },
+    {
+      "title": "Cover and simmer chicken",
+      "heat": "low",
+      "seconds": 3600,
+      "timer_start": "The lid is on and the soup is gently simmering with small active bubbles.",
+      "action": "Cover the pot and turn to LOW. Keep small active bubbles. Start a 60 min timer once the covered soup is gently simmering.",
+      "cue": "60-minute first covered simmer complete.",
+      "uses": []
+    },
+    {
+      "title": "Add chestnuts, morels and longan",
+      "heat": "low",
+      "seconds": 1800,
+      "timer_start": "After all three additions, the soup returns to a gentle active simmer and the lid is on.",
+      "action": "Add all chestnuts 300 g, all prepared morels from the 8 dried pieces and all 8 dried longan flesh pieces. Bring back to a gentle active simmer, cover and keep LOW for a full 30 min. Keep small bubbles throughout; soaking alone does not cook morels. At the end, a fork should pass easily through a chestnut centre. If still hard, simmer 10 min more and check again.",
+      "cue": "Morels have cooked in actively simmering soup for 30 min; chestnuts tender and chicken cooked through.",
+      "uses": [
+        {
+          "ingredient_id": "chestnuts",
+          "quantity": 300
+        },
+        {
+          "ingredient_id": "morels",
+          "quantity": 8
+        },
+        {
+          "ingredient_id": "longan",
+          "quantity": 8
+        }
+      ]
+    },
+    {
+      "title": "Season and serve",
+      "heat": "low",
+      "seconds": 30,
+      "timer_start": "All 4 g salt is added after the final simmer.",
+      "action": "Add salt 4 g. Stir for 30 sec, turn off the heat and ladle the soup into bowls.",
+      "cue": "Salt dissolved; soup ready to serve warm.",
+      "uses": [
+        {
+          "ingredient_id": "salt",
+          "quantity": 4
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "No added oil, cooking wine or red dates. Salt is 4 g total, all at the end. Discard morel soaking water; add fresh hot soup water 1800 ml.",
+  "recovery_note": "Fry chicken until pooled water is gone before adding ginger. Keep the covered soup actively simmering with small bubbles. Morels must complete the final 30 min cooking after reheating, never be served raw or merely soaked. If a chestnut centre is still hard, simmer 10 min more and check again.",
+  "image": {
+    "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-soup.png",
+    "kind": "edited_photo",
+    "alt": "Source-based edited reference of chestnut, morel, dried longan and chicken soup; not a photograph of a household cooking trial."
+  },
+  "image_note": "2–4, 6: video frames · 1: AI illustration · 5, 7–8: AI edits / 示意",
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 45,
+  "visual_page_sizes": [
+    3,
+    5
+  ],
+  "show_prep_note": false,
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1",
+        "prep:2"
+      ],
+      "title": "SOAK MORELS; PREPARE ADDITIONS",
+      "timing": "DRIED MORELS 8 · SOAK 30 MIN",
+      "lines": [
+        "Rinse 8 DRIED morels. Cover with warm water; start 30 min. Prepare the chicken while they soak.",
+        "Then halve lengthwise; rinse inside and between folds. Discard soak water; drain. Refrigerate until step 7.",
+        "Rinse raw peeled chestnuts 300 g and 8 pitted dried longan flesh pieces."
+      ],
+      "state": "Three additions ready; keep separate from raw chicken.",
+      "photo": {
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/01-prepare-additions.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "prep:3"
+      ],
+      "title": "PREPARE CHICKEN & GINGER",
+      "timing": "HALF CHICKEN · GINGER 15 g",
+      "lines": [
+        "Slice peeled ginger 15 g. Use all pre-cut pieces from HALF a chicken.",
+        "Rinse chicken gently without splashing; drain well.",
+        "Wash hands. Clean and sanitize the sink and chicken tools."
+      ],
+      "state": "Chicken drained; ginger sliced.",
+      "photo": {
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/source-frames/01-rinse-chicken.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 120,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2"
+      ],
+      "title": "FRY CHICKEN; ADD GINGER",
+      "timing": "MEDIUM ≈ 8 MIN → LOW 1 MIN",
+      "lines": [
+        "Put ALL chicken in the wok. No blanching; no added oil.",
+        "MEDIUM: turn regularly, about 8 min from adding chicken. Continue until pooled water is gone and chicken fat appears.",
+        "LOW: add ginger 15 g; stir 1 min until fragrant."
+      ],
+      "state": "Chicken fat visible; ginger fragrant.",
+      "photo": {
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/source-frames/04-render-chicken-fat.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 180,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "TRANSFER & ADD HOT WATER",
+      "timing": "FRESH HOT WATER 1800 ml",
+      "lines": [
+        "Move chicken, ginger and chicken fat into a deep soup pot (at least 4 L).",
+        "Add hot water 1800 ml to cover the chicken. Leave room for the additions. Bring to a boil."
+      ],
+      "state": "Chicken covered; soup boiling.",
+      "photo": {
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/source-frames/07-add-hot-water.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 250,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "BOIL WITHOUT LID",
+      "timing": "LID OFF · 10 MIN",
+      "lines": [
+        "Start 10 min when the soup boils.",
+        "Keep a steady boil with the lid OFF; adjust heat so it does not spill."
+      ],
+      "state": "10-minute uncovered boil complete.",
+      "photo": {
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/05-boil-no-dates.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:5"
+      ],
+      "title": "COVER & SIMMER CHICKEN",
+      "timing": "LOW · 60 MIN",
+      "lines": [
+        "Cover and turn to LOW. Keep small active bubbles.",
+        "Start 60 min once the covered soup is gently simmering."
+      ],
+      "state": "First 60-minute covered simmer complete.",
+      "photo": {
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/source-frames/10-cover-simmer-ninety-minutes.png",
+        "width": 720,
+        "height": 1280,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 280,
+          "width": 720,
+          "height": 720
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:6"
+      ],
+      "title": "ADD CHESTNUTS, MORELS & LONGAN",
+      "timing": "LOW · 30 MIN AFTER REHEATING",
+      "lines": [
+        "Add chestnuts 300 g, ALL soaked morels and 8 dried longan flesh pieces.",
+        "Return to a gentle simmer; cover. Start 30 min and keep small bubbles for the full time.",
+        "A fork should pass easily through a chestnut centre. Still hard? Simmer 10 min more; check again."
+      ],
+      "state": "Chestnuts tender; morels cooked for the full 30 min.",
+      "photo": {
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/07-add-chestnuts-morels-longan.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:7"
+      ],
+      "title": "SEASON & SERVE",
+      "timing": "SALT 4 g · STIR 30 SEC",
+      "lines": [
+        "After the final simmer, add salt 4 g. Stir 30 sec.",
+        "Turn off the heat and ladle the soup into bowls."
+      ],
+      "state": "Salt dissolved. Serve warm.",
+      "photo": {
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-soup.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ]
+}

@@ -594,7 +594,7 @@
                     "const": "pantry"
                   },
                   "pantry_id": {
-                    "enum": ["star_anise", "garlic", "dried_wood_ear", "ginger", "cinnamon", "bay_leaf"]
+                    "enum": ["star_anise", "garlic", "dried_wood_ear", "ginger", "cinnamon", "bay_leaf", "dried_morels", "dried_longan"]
                   }
                 }
               }

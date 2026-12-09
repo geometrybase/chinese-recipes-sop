@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-09",
+  "base_recipe_path": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/recipe.json",
+  "base_recipe_version": "0.2.2",
+  "base_source_manifest": "recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/sources/manifest.json",
+  "source_post_url": "https://www.rednote.com/discovery/item/69a53707000000001503b708",
+  "video": {
+    "path": "sources/original-video.mp4",
+    "sha256": "56257ed9bf465f0dd1f84c36c601cf21e0a6ed7a3494d469ab009f6858769195",
+    "modifications": "None; original source video preserved byte-for-byte."
+  },
+  "frames": [
+    {
+      "path": "images/source-frames/01-rinse-chicken.jpg",
+      "sha256": "51616a24e299d9b11b746610dbee624e18cb47c7d8150ae5eba4716723ce55f8",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/01-rinse-chicken.png",
+      "sha256": "daac3137cb80d96b8b851e66862aa54e2177da6d2b1533068ae47feabb2a8448",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/02-no-blanch-no-added-oil.jpg",
+      "sha256": "af85b35d3481351b8c9befbedd8221492dcdfca6b871b6aa672cdca4f2e734b9",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/02-no-blanch-no-added-oil.png",
+      "sha256": "65e4aa941ac871be6a35b847e54c4145b49330f00f21cfecc0dcbc016fdc041d",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/03-stir-fry-dry.jpg",
+      "sha256": "a0b567511a8826d97be77896313ad8fa2f7d3a38fcc63082192d3846dd9586c1",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/03-stir-fry-dry.png",
+      "sha256": "89e575cf4bd2ee4ed3428bea2ee0e25d77fcc4597d66dcf9f95707f892c36a02",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/04-render-chicken-fat.jpg",
+      "sha256": "3b0f1c91593518cf638830784ad71d47b6a74ece360f9f10ae95793995c97b63",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/04-render-chicken-fat.png",
+      "sha256": "9f071ee7a8ceb87ae8b6988e2a7ddfb5f12c903b63517f35254d84197c3776d0",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/05-add-ginger.jpg",
+      "sha256": "18a98a6eb5680f9f0792609b0f343358d3e61d6c2b2c969849cd315a1e48640c",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/05-add-ginger.png",
+      "sha256": "17929d2f3ab89018b005e261c38646a5cc616ff2c1c8095aaa29a3bf3d43d4eb",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/06-transfer-to-stew-pot.jpg",
+      "sha256": "e8df41eef7ab754e9220750acde886a0e7cf46176a669afa42af47a836c41ddb",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/06-transfer-to-stew-pot.png",
+      "sha256": "ab0efee707bb6cf8509a5d04a1dbb212ed952e96b97babfcc5fbf39774116472",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/07-add-hot-water.jpg",
+      "sha256": "0b178cf2673690df13ee7905e6ce3d434f118b0727f27b21eca8c0148e5ba9e2",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/07-add-hot-water.png",
+      "sha256": "e173a91e6630a416726605dfb2a98d52ceb9a889ccf1e95675b5401fad800552",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/08-add-two-red-dates.jpg",
+      "sha256": "b25035ff78c716800fb33cc749baa1e2b3d758e485afb40dafd2829e10252fff",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/08-add-two-red-dates.png",
+      "sha256": "466ecbd849233ef00783fc8475e9eec9073994e8264caa524a8cddc41710f154",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/09-boil-uncovered-ten-minutes.jpg",
+      "sha256": "7816b7286b1de4bff0e383ab9b1d4cf1050eb0097383208fe5f198036339e546",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/09-boil-uncovered-ten-minutes.png",
+      "sha256": "9ecbeff0b6b0448ef233ea93e42995b030074e4a18c862c10869cd6d9ed84126",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/10-cover-simmer-ninety-minutes.jpg",
+      "sha256": "0e16a2237749c104de3e334ecdbd6963b6bf773cc0187d3d03c168144b1435ce",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/10-cover-simmer-ninety-minutes.png",
+      "sha256": "6413f53efa563d030202aca4cb5aa4d5bd9d238790c6385191f0e854b8c728c1",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/11-add-salt.jpg",
+      "sha256": "a4873153466d85d961f32183c116fa979fd0fb785357116ca7ab5463226be803",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/11-add-salt.png",
+      "sha256": "ae422b417712f32b31d60ba3c2679298357fd7c82ddd48e61c111c736e3820a3",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/12-finished-soup.jpg",
+      "sha256": "3a5bd5099778c8c1eca3db0f283a0220d4170b47e10b69616cd192a8cbe97534",
+      "modifications": "None; full source frame retained."
+    },
+    {
+      "path": "images/source-frames/12-finished-soup.png",
+      "sha256": "97e568525bb550de7de60d342b9c9b6ed399fff8f523b0de2e64f51c2e6f2939",
+      "modifications": "None; full source frame retained."
+    }
+  ],
+  "adaptation": "New Tuesday soup uses chestnuts, dried morels and pitted dried longan instead of bamboo, button mushrooms and red dates. Sources retain original facts; generated/edited images are marked illustrations."
+}

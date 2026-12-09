@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "method": "built-in image_gen precise-object-edit",
+  "scope": "Tuesday lunch chestnut, morel and dried-longan chicken soup; illustrative recipe assets, not household cooking-trial evidence",
+  "assets": [
+    {
+      "id": "05-boil-no-dates",
+      "input": "/home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/source-frames/09-boil-uncovered-ten-minutes.png",
+      "prompt": "Use case: precise-object-edit. This is an edit of the attached original chicken-soup video frame for a recipe instruction card. Make a clean 1:1 SQUARE photograph composition centered on the same black soup pot, showing the full pot rim and the actively boiling soup from the same oblique overhead angle. Remove BOTH red dates floating at upper left of the soup; replace those small areas with matching boiling pale-golden broth and bubbles. At this stage the soup contains ONLY the existing skin-on bone-in chicken pieces, ginger slices and water, with natural chicken-fat droplets. Do NOT add chestnuts, mushrooms, longan, vegetables or any other ingredients yet. Preserve the pot shape, handles, stove, chicken pieces, photographic lighting, broth colour and vigorous uncovered boiling. Remove all platform logos, author/avatar overlays, Chinese subtitles and UI text; do not add any text, labels, symbols, watermark or decorative props. Keep food and pot centered, realistic and recognizable, with minimal background.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a25aeb-d287-7ac3-a186-9f4208897c80/exec-a992c51d-3835-440b-9aac-5c81346e8a14.png",
+      "output": "images/print/05-boil-no-dates.png",
+      "visual_review": {
+        "square": true,
+        "pot_centered": true,
+        "no_red_dates": true,
+        "only_chicken_ginger_broth": true,
+        "uncovered_boil_visible": true,
+        "no_text_or_platform_marks": true
+      },
+      "input_sha256": "9ecbeff0b6b0448ef233ea93e42995b030074e4a18c862c10869cd6d9ed84126",
+      "output_sha256": "2f96c12d244cd379ba5af84fbd377346b9db978d48f1782696544292f72ed73e",
+      "output_size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "08-finished-soup",
+      "input": "/home/cjl/projects/chinese-recipes-sop/recipes/05-friday/01-lunch-mushroom-bamboo-chicken-soup/images/source-frames/12-finished-soup.png",
+      "prompt": "Use case: precise-object-edit. Edit this original chicken-soup video frame into a clean square 1:1 recipe illustration of finished chestnut, morel and dried-longan chicken soup. Keep the same black soup pot, existing bone-in skin-on chicken pieces, silver ladle at right, camera angle, stove setting and natural photographic lighting. Make the pot and food centered and show its full rim. Add cooked golden-yellow peeled chestnut kernels, a few recognizably morel mushrooms with elongated conical brown HONEYCOMB caps and stems, and small amber translucent wrinkled pieces of cooked pitted dried-longan FLESH, naturally distributed and partly submerged in pale-golden chicken broth. Some ingredients can remain submerged; visible counts are illustrative, not a measured display. Keep enough broth visible and a soup consistency, not a dry stew; retain subtle chicken-fat droplets. Remove any red dates; no bamboo shoots, button mushrooms, red dates, shells, longan pits, herbs or garnish. Preserve the original chicken and ladle character; do not replace with a different pot or staged restaurant table. Remove all platform logos, avatar/author overlays and Chinese subtitles. No writing, labels, numbers, watermark or UI.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a25aeb-d287-7ac3-a186-9f4208897c80/exec-260b8ec6-7661-407b-af0c-e97a07d572ed.png",
+      "output": "images/print/08-finished-soup.png",
+      "visual_review": {
+        "square": true,
+        "pot_and_ladle_retained": true,
+        "peeled_chestnuts_visible": true,
+        "honeycomb_morels_visible": true,
+        "pitted_longan_flesh_visible": true,
+        "no_red_dates_bamboo_or_button_mushrooms": true,
+        "no_text_or_platform_marks": true,
+        "visible_counts_not_exact_portion_measurement": true
+      },
+      "input_sha256": "97e568525bb550de7de60d342b9c9b6ed399fff8f523b0de2e64f51c2e6f2939",
+      "output_sha256": "7a95284b5ad25ef66158bbe2dff9d825b9fd10bed09b27f399553aa78a655999",
+      "output_size": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}
