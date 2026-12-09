@@ -1,0 +1,177 @@
+{
+  "recipe_version": "0.2.0",
+  "source": "Household cooking session. Capture times from EXIF DateTimeOriginal, SubSecTimeOriginal and OffsetTimeOriginal. The photographed session supplies intervals, not a scheduled lunch time.",
+  "archive": "Original HEICs remain in the local recipe folder. Full-frame, full-resolution sRGB JPEG copies archived here omit private camera/location metadata. Each print pair uses two complete upright frames with a narrow divider; no AI edits.",
+  "frames": [
+    {
+      "original": "IMG_5508.HEIC",
+      "original_sha256": "e25e78f708975e239403e3a36110139c62fe2153256db82415646297f54a62ef",
+      "capture_time": "2026-12-09T17:41:20.886+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5508.jpg",
+      "source_sha256": "c6ae3a61df68b5ac66f437ba544d229bcc7f0c2375bf72c707e715fa6381e3eb",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Prepared ingredients. Trimmed pointed tips and diagonal stalk slices are in separate bowls; sliced brown mushrooms and aromatics are ready."
+    },
+    {
+      "original": "IMG_5509.HEIC",
+      "original_sha256": "60be9d843c7bd6229b9ac3318fa79cd4fd15b5ffbb0e8cab0e6bf0f942316248",
+      "capture_time": "2026-12-09T17:56:53.546+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5509.jpg",
+      "source_sha256": "7a28d03b8e1ba4d7fa945c4b739f436bca05ebcf876d4626a9b44db56a163444",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Close view of saved tender tips alongside scallion sections and chopped garlic."
+    },
+    {
+      "original": "IMG_5510.HEIC",
+      "original_sha256": "0fc0ae119295c51027a873c24bc42fd201e29f4088746e54b5a7bdb58fcc56f5",
+      "capture_time": "2026-12-09T17:56:55.727+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5510.jpg",
+      "source_sha256": "e782032f9076008e5ff4339ca3763dd2d356117af9db23de9237ce0e937abcbd",
+      "width": 3024,
+      "height": 4032,
+      "observation": "Sliced brown mushrooms in the tray. Their count and weight cannot be read from this image."
+    },
+    {
+      "original": "IMG_5511.HEIC",
+      "original_sha256": "390fdab01e62e3f2f46121b9f367b496287d76b4f736fac3c0e58649a78757e3",
+      "capture_time": "2026-12-09T17:59:39.282+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5511.jpg",
+      "source_sha256": "e44bb21e670ed1694b05db7ec2f0d3a6c0e894561e5b6fce131aa45c1dd1946f",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Scallion and garlic are sizzling in oil. Adding sugar to the oil first is reported by the cook; no separate sugar photo."
+    },
+    {
+      "original": "IMG_5512.HEIC",
+      "original_sha256": "90e819a689d907aee58900ae026cf75492cb2d99641b53be435ee968d7fac972",
+      "capture_time": "2026-12-09T17:59:53.207+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5512.jpg",
+      "source_sha256": "576ec797237b66bcbb233b29831618aafb69bc8ab243c202c2e92c2077fa89a8",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Mushroom slices have just been added; the pale cut surfaces are visible."
+    },
+    {
+      "original": "IMG_5513.HEIC",
+      "original_sha256": "907dc4b786bde00ec4665da0db329a1cb7811eaa9069e4ebf2b774cd9d0c2b0b",
+      "capture_time": "2026-12-09T18:00:28.716+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5513.jpg",
+      "source_sha256": "229de7bdfb9fbdb5c223086aa6578aa5fece02c7789e672ebc90021cdc050ff8",
+      "width": 4284,
+      "height": 5712,
+      "observation": "White measuring spoon over mushrooms. The cook confirmed this is the salt addition."
+    },
+    {
+      "original": "IMG_5514.HEIC",
+      "original_sha256": "95128575a05a49339ec93008de369ea3d1b2bd3a2ab3dbf2c008842083129bda",
+      "capture_time": "2026-12-09T18:02:12.002+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5514.jpg",
+      "source_sha256": "023141173a931e428b6b357f69d48338589c8e1c85d9dc976d5a33dcc14e2af4",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Bottle held over visibly softened, smaller mushrooms. The cook identified the seasoning as soy sauce."
+    },
+    {
+      "original": "IMG_5515.HEIC",
+      "original_sha256": "dbbbed03ccebc17b39f07c80958fc479d1b39bbdbf6ed00a62fb5d58ac762501",
+      "capture_time": "2026-12-09T18:02:23.312+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5515.jpg",
+      "source_sha256": "dd71e95498ee594935f000474e4049a37e1feaad8ffafa6181779238808ecc32",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Asparagus stalk slices and pointed tips are being added to the seasoned mushrooms."
+    },
+    {
+      "original": "IMG_5516.HEIC",
+      "original_sha256": "777cc0d45ae98fe492dbd02ba7f9fa73e5ed5affa9e6552ce99d2f7418807828",
+      "capture_time": "2026-12-09T18:02:47.909+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5516.jpg",
+      "source_sha256": "e46be9311abdad3d30a415ca190f066e9b79b2765de196bf29513b94ba53e766",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Early toss: the raw asparagus is distributed among the mushroom slices."
+    },
+    {
+      "original": "IMG_5517.HEIC",
+      "original_sha256": "174c37963703ebc78d06f7b6d31a5fe564933b2c4ced35cb1f6d65b2453c8b4e",
+      "capture_time": "2026-12-09T18:04:13.140+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5517.jpg",
+      "source_sha256": "424e28a95ffe27fd2b546d47863572b30d296d3dcefdff25c6a6461bfb815234",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Mid-stir-fry check: the asparagus is bright green, with cut stalks and tender tips visible."
+    },
+    {
+      "original": "IMG_5518.HEIC",
+      "original_sha256": "3164fbf71e9dac2e5a9d2ac581f89ac918a4ad1c39d5af60b8c6612d00a92e53",
+      "capture_time": "2026-12-09T18:04:48.869+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5518.jpg",
+      "source_sha256": "5e542e9f68eedeb1b0a2f65c284a8a08c7505355494ea2746e975382dbdcbf6d",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Last pan photo: asparagus and mushroom slices are mixed and glossy. Exact heat-off time is not pictured."
+    },
+    {
+      "original": "IMG_5519.HEIC",
+      "original_sha256": "ceaf09f1b01413ead02adcb42e7c0f2068707ea2ba2168b8cd17959ed0c1540a",
+      "capture_time": "2026-12-09T18:05:30.473+08:00",
+      "source_photo": "sources/home-cook-2026-12-09/IMG_5519.jpg",
+      "source_sha256": "6f4a400a58eef31c67fb32c5581b02728897ec62066dd9500ba63099c8a713bd",
+      "width": 4284,
+      "height": 5712,
+      "observation": "Finished dish on a white serving plate."
+    }
+  ],
+  "print_pairs": [
+    {
+      "path": "images/home-cook-2026-12-09/01-prepared-vegetables.png",
+      "frames": [
+        "IMG_5508.HEIC",
+        "IMG_5510.HEIC"
+      ],
+      "sha256": "2ca4185a43f0d7e6bc39bccd517800385202e74d4680f958eb3c32ec473a1cff"
+    },
+    {
+      "path": "images/home-cook-2026-12-09/02-fry-aromatics.png",
+      "frames": [
+        "IMG_5509.HEIC",
+        "IMG_5511.HEIC"
+      ],
+      "sha256": "49506639602e83797a7805d14e9fdb37359d201f87282043e572537b5299b1e4"
+    },
+    {
+      "path": "images/home-cook-2026-12-09/03-mushrooms-and-salt.png",
+      "frames": [
+        "IMG_5512.HEIC",
+        "IMG_5513.HEIC"
+      ],
+      "sha256": "cb1a6a72547b8b2ae55c7ccdb3eb289af5a092eb0e7b01f9edd73263da00683b"
+    },
+    {
+      "path": "images/home-cook-2026-12-09/04-soy-then-asparagus.png",
+      "frames": [
+        "IMG_5514.HEIC",
+        "IMG_5515.HEIC"
+      ],
+      "sha256": "af33baf2bbb1cbcdab3daa3de489bc16a774622d7ca091942b7672b35f878612"
+    },
+    {
+      "path": "images/home-cook-2026-12-09/05-stir-fry-asparagus.png",
+      "frames": [
+        "IMG_5516.HEIC",
+        "IMG_5517.HEIC"
+      ],
+      "sha256": "372df62750cdbce7a62e13281bc76215cda6cb201df4286425113479e12e6724"
+    },
+    {
+      "path": "images/home-cook-2026-12-09/06-pan-to-plate.png",
+      "frames": [
+        "IMG_5518.HEIC",
+        "IMG_5519.HEIC"
+      ],
+      "sha256": "224a940bd22bb97e6da6f4b21cb912c5e967734317199295be41bc0a71bf61e3"
+    }
+  ]
+}
