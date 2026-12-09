@@ -2,7 +2,7 @@
   "id": "asparagus-brown-mushrooms",
   "weekday": "saturday",
   "meal": "lunch",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "trial",
   "short_name_zh": "芦笋炒褐蘑菇",
   "title_zh": "芦笋炒褐蘑菇",
@@ -11,12 +11,12 @@
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared side dish with rice and other dishes. Use the user-specified asparagus 250 g and 10 whole button-size brown mushrooms.",
   "equipment": "Gas stove, wok, spatula, knife, board, peeler, bowls, scale and measuring spoon.",
-  "heat_guide": "Start on medium-low to keep the sugar and garlic pale. Use medium-high for the mushrooms and asparagus; keep the wok uncovered.",
+  "heat_guide": "Preheat the empty wok on medium-low. Keep the heat there for the sugar, scallion and garlic. Use medium-high from the mushrooms onward. Cook uncovered.",
   "assumptions": [
-    "The user remade the Saturday dish and supplied 12 timestamped home photos. The cook confirmed that salt goes in early with the mushrooms and soy goes in after the mushrooms soften. The sugar goes into the oil before the scallion and garlic, per the cook. There is no separate sugar frame.",
+    "The 12 household photos show the ingredients and cooking stages. For this revision the cook specified the intervals for preheating, sugar in oil, mushrooms before and after salt, frying soy sauce and stir-frying asparagus. There is no separate photo of the empty wok or the sugar going in.",
     "The original portions stand: 250 g asparagus before trimming and 10 whole button-size brown mushrooms. Keep every tender tip, peel only tough lower skin and cut the stalks on the diagonal. No blanching. The prep dimensions are working guides.",
     "Oil 15 ml, sugar 1 g, scallion 5 g, garlic 6 g and salt 1 g carry over from the previous Saturday card. Light soy sauce 5 ml is a starting amount for this batch (also used in the same-size Friday version). The photos do not establish these seasoning quantities. No fixed water addition is indicated in the household method.",
-    "Timing starts from ingredient entry. About 35 seconds to salt and about 2 minutes 20 seconds to soy both start from adding the mushrooms. About 10 seconds later the asparagus goes in. Last pan to plate spans about 42 seconds and the switch-off moment is not photographed. Readiness is judged by texture. Burner settings and about 10 minutes of prep are working estimates; the first photo already shows prepared vegetables."
+    "About 15 seconds for the scallion and garlic is retained as a guide from the photographed cook. Use the aroma as the cue. About 10 minutes of prep, burner settings and plating time are estimates. The earlier camera timestamps remain in the source notes."
   ],
   "ingredients": [
     {
@@ -77,7 +77,7 @@
       "unit": "g",
       "kind": "pantry",
       "pantry_id": "salt",
-      "prep": "Use once, when the mushrooms have been in the wok for about 35 seconds."
+      "prep": "Add once, after frying the mushroom slices for 15 seconds."
     },
     {
       "id": "light_soy",
@@ -101,12 +101,21 @@
   ],
   "steps": [
     {
-      "title": "Sugar in oil, then scallion and garlic",
+      "title": "Preheat the empty wok",
       "heat": "medium-low",
-      "seconds": 15,
-      "timer_start": "Scallion and garlic enter the wok.",
-      "action": "Warm 15 ml oil over medium-low heat. Stir in 1 g sugar, then immediately add 5 g scallion and 6 g chopped garlic. Stir for about 15 seconds.",
-      "cue": "Scallion and garlic smell fragrant; garlic is still pale.",
+      "seconds": 60,
+      "timer_start": "The burner is turned on under the empty wok.",
+      "action": "Heat the empty wok on medium-low for 60 seconds.",
+      "cue": "Wok is warm and ready for oil.",
+      "uses": []
+    },
+    {
+      "title": "Stir sugar into the oil",
+      "heat": "medium-low",
+      "seconds": 30,
+      "timer_start": "Sugar goes into the oil.",
+      "action": "Add 15 ml oil, then 1 g sugar. Stir for about 30 seconds.",
+      "cue": "Sugar is mixed through the oil.",
       "uses": [
         {
           "ingredient_id": "oil",
@@ -115,7 +124,17 @@
         {
           "ingredient_id": "sugar",
           "quantity": 1
-        },
+        }
+      ]
+    },
+    {
+      "title": "Fry the scallion and garlic",
+      "heat": "medium-low",
+      "seconds": 15,
+      "timer_start": "Scallion and garlic enter the wok.",
+      "action": "Add 5 g scallion and 6 g chopped garlic. Stir until fragrant, about 15 seconds.",
+      "cue": "Garlic smells fragrant and is still pale.",
+      "uses": [
         {
           "ingredient_id": "scallion",
           "quantity": 5
@@ -127,17 +146,27 @@
       ]
     },
     {
-      "title": "Add the mushrooms; salt early",
+      "title": "Fry the mushroom slices",
       "heat": "medium-high",
-      "seconds": 140,
-      "timer_start": "Mushroom slices enter the wok.",
-      "action": "Raise the heat to medium-high. Add all the mushroom slices. After about 35 seconds of stirring, add 1 g salt. Keep stirring until the mushrooms are soft and juicy, about 2 minutes 20 seconds in total from when they went in.",
-      "cue": "Mushrooms have shrunk, the cut faces are golden and there is juice in the wok.",
+      "seconds": 15,
+      "timer_start": "The sliced mushrooms enter the wok.",
+      "action": "Raise the heat to medium-high. Add all the mushroom slices and stir-fry for 15 seconds.",
+      "cue": "Slices are coated with oil.",
       "uses": [
         {
           "ingredient_id": "mushrooms",
           "quantity": 10
-        },
+        }
+      ]
+    },
+    {
+      "title": "Salt the mushrooms",
+      "heat": "medium-high",
+      "seconds": 120,
+      "timer_start": "Salt is added to the mushrooms.",
+      "action": "Add 1 g salt. Stir-fry for 2 minutes from adding the salt.",
+      "cue": "Mushrooms have softened and released some juice.",
+      "uses": [
         {
           "ingredient_id": "salt",
           "quantity": 1
@@ -145,17 +174,27 @@
       ]
     },
     {
-      "title": "Soy sauce first, then raw asparagus",
+      "title": "Fry the soy sauce",
       "heat": "medium-high",
-      "seconds": 10,
-      "timer_start": "Soy sauce goes onto the soft mushrooms.",
-      "action": "Stir 5 ml light soy sauce through the mushrooms for about 10 seconds. Add all the raw asparagus slices and tips.",
-      "cue": "Mushrooms coated before the asparagus goes in.",
+      "seconds": 15,
+      "timer_start": "Light soy sauce goes into the wok.",
+      "action": "Add 5 ml light soy sauce to the mushrooms. Stir-fry for 15 seconds until fragrant.",
+      "cue": "The soy sauce smells fragrant and coats the mushrooms.",
       "uses": [
         {
           "ingredient_id": "light_soy",
           "quantity": 5
-        },
+        }
+      ]
+    },
+    {
+      "title": "Add the raw asparagus",
+      "heat": "medium-high",
+      "seconds": 180,
+      "timer_start": "The raw asparagus tips and sliced stalks enter the wok.",
+      "action": "Add all the asparagus. Stir-fry uncovered for 3 minutes, then check a thick slice. If still hard, cook for 20 seconds more and check again.",
+      "cue": "Asparagus is bright green and tender with a little bite.",
+      "uses": [
         {
           "ingredient_id": "asparagus",
           "quantity": 250
@@ -163,25 +202,16 @@
       ]
     },
     {
-      "title": "Toss the asparagus",
-      "heat": "medium-high",
-      "seconds": 145,
-      "timer_start": "The asparagus slices and tips are in the wok.",
-      "action": "Toss uncovered over medium-high heat. Check at about 2½ minutes: the thickest slice should be tender with a little bite.",
-      "cue": "The asparagus looks bright green and glossy. A thick piece is easy to bite.",
-      "uses": []
-    },
-    {
-      "title": "Check and serve",
+      "title": "Serve hot",
       "heat": "off",
       "seconds": 40,
-      "timer_start": "The asparagus is tender with a little bite.",
-      "action": "If a thick slice is still hard, stir-fry for 20 seconds and check again. Once tender, turn off the heat and slide the vegetables onto a plate. Serve hot.",
+      "timer_start": "The heat is turned off.",
+      "action": "Slide the asparagus and mushrooms onto a plate and serve hot.",
       "cue": "Tender green asparagus and soft mushrooms on the plate.",
       "uses": []
     }
   ],
-  "seasoning_note": "Sugar 1 g in 15 ml oil at the start. Salt 1 g early on the mushrooms. Light soy sauce 5 ml goes onto the cooked mushrooms just before the raw asparagus. No extra cooking water.",
+  "seasoning_note": "Stir 1 g sugar into 15 ml oil for about 30 seconds before the scallion and garlic. Salt the mushrooms with 1 g after 15 seconds. Fry for 2 minutes from adding salt, then add 5 ml light soy sauce and fry for 15 seconds before the asparagus.",
   "recovery_note": "If the garlic begins to colour, add the mushrooms immediately. If the mushrooms are still firm at the soy checkpoint, stir until soft and juicy. If a thick asparagus slice is hard at the finish, give it 20 seconds more and check again.",
   "image": {
     "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/06-pan-to-plate.png",
@@ -225,15 +255,17 @@
     },
     {
       "source_keys": [
-        "step:1"
+        "step:1",
+        "step:2",
+        "step:3"
       ],
-      "title": "Start with sugar in oil",
-      "timing": "Medium-low heat · about 15 sec",
+      "title": "Heat the wok, then add oil and sugar",
+      "timing": "Empty wok · 60 sec   |   Sugar in oil · 30 sec",
       "lines": [
-        "Warm 15 ml oil. Stir in 1 g sugar, then immediately add the scallion and garlic.",
-        "Stir until fragrant, about 15 seconds from adding the scallion and garlic."
+        "Heat the empty wok on medium-low for 60 seconds. Add 15 ml oil, then stir in 1 g sugar.",
+        "After about 30 seconds, add the scallion and garlic. Stir until fragrant (about 15 seconds)."
       ],
-      "state": "The garlic is still pale.",
+      "state": "The garlic smells fragrant and is still pale.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/02-fry-aromatics.png",
         "width": 1212,
@@ -249,15 +281,16 @@
     },
     {
       "source_keys": [
-        "step:2"
+        "step:4",
+        "step:5"
       ],
-      "title": "Fry and salt the mushrooms",
-      "timing": "Add 1 g salt at about 35 sec",
+      "title": "Fry the mushrooms, then add salt",
+      "timing": "Mushrooms · 15 sec   |   After salting · 2 min",
       "lines": [
-        "Turn to medium-high. Start timing when the mushrooms go in. Stir, then add the salt at 35 seconds.",
-        "Keep frying until soft, about 2 min 20 sec total from when the mushrooms went in."
+        "Turn to medium-high. Add the mushroom slices and stir-fry for 15 seconds.",
+        "Add 1 g salt. Start a fresh 2-minute timer and keep stirring."
       ],
-      "state": "The mushroom slices have shrunk and released some juice.",
+      "state": "The mushrooms are soft and juicy.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/03-mushrooms-and-salt.png",
         "width": 1212,
@@ -273,15 +306,14 @@
     },
     {
       "source_keys": [
-        "step:3"
+        "step:6"
       ],
-      "title": "Add soy, then raw asparagus",
-      "timing": "5 ml light soy sauce · toss 10 sec",
+      "title": "Fry the soy sauce until fragrant",
+      "timing": "5 ml light soy sauce · 15 sec",
       "lines": [
-        "Pour the soy sauce over the soft mushrooms. Toss for about 10 seconds.",
-        "Add all the raw asparagus, including the tips."
+        "Add the soy sauce to the mushrooms. Stir-fry for 15 seconds, then add the raw asparagus tips and slices."
       ],
-      "state": "The seasoned mushrooms stay in the wok with their juices.",
+      "state": "You can smell the soy sauce before the asparagus goes in.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/04-soy-then-asparagus.png",
         "width": 1212,
@@ -298,12 +330,12 @@
     },
     {
       "source_keys": [
-        "step:4"
+        "step:7"
       ],
       "title": "Stir-fry the asparagus",
-      "timing": "Medium-high heat · check at 2½ min",
+      "timing": "Medium-high heat · 3 min",
       "lines": [
-        "Start timing when the asparagus goes in. Toss the tips and slices with the mushrooms. Leave the lid off."
+        "Start the 3 minutes as soon as the asparagus goes in. Toss with the mushrooms and leave the lid off."
       ],
       "state": "The asparagus is bright green and glossy.",
       "photo": {
@@ -322,7 +354,7 @@
     },
     {
       "source_keys": [
-        "step:5"
+        "step:8"
       ],
       "title": "Check a thick slice and serve",
       "timing": "Tender with a little bite",
@@ -346,5 +378,5 @@
       "photo_width_mm": 100
     }
   ],
-  "visual_time_note": "Prep about 10 min  ·  Wok to plate about 6 min"
+  "visual_time_note": "Prep about 10 min · Preheat to plate about 8 min"
 }
