@@ -2,7 +2,7 @@
   "id": "snap-peas-wood-ear-carrot",
   "weekday": "wednesday",
   "meal": "lunch",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "status": "draft",
   "title_zh": "甜豆炒木耳胡萝卜片",
   "short_name_zh": "甜豆炒木耳胡萝卜片",
@@ -288,13 +288,12 @@
       "title": "SOAK WOOD EAR; SLICE CARROT",
       "timing": "ROOM TEMPERATURE · SOAK 1 HOUR",
       "lines": [
-        "Start 1 hour BEFORE BLANCHING: count about 15 DRIED wood ear pieces; rinse. In a clean bowl, cover with clean room-temperature water by 3 cm. Start the timer.",
-        "After 60 min: fully open and soft, no dry hard centre. Still firm? Soak 10 min more; check again. Room-temp soaking: max 2 hours total.",
-        "Drain; rinse; trim hard bases and tear small. Slimy or bad smell? Discard. Cook promptly.",
-        "Use HALF of one whole carrot; wash and peel. Split lengthwise, flat side down; slice diagonally 2 mm thick.",
-        "Mince peeled garlic 10 g. Measure the seasonings and both cooking-water amounts listed above."
+        "Rinse about 15 DRIED wood ear pieces. In a clean bowl, cover with water by 3 cm; start a 1-hour timer.",
+        "Drain and rinse; trim hard bases and tear small. Use promptly. Max 2 hours soaking; discard if slimy or bad-smelling.",
+        "Wash and peel HALF a carrot. Split lengthwise; flat side down, slice diagonally 2 mm thick.",
+        "Mince peeled garlic 10 g. Measure seasonings and cooking water."
       ],
-      "state": "Soft wood ear, thin carrot slices and minced garlic ready.",
+      "state": "Vegetables and garlic prepared.",
       "photo": {
         "path": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/02-prep.png",
         "width": 1086,
