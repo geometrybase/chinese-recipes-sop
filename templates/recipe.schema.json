@@ -665,6 +665,7 @@
           "enum": [
             "off",
             "low",
+            "medium-low",
             "medium",
             "medium-high",
             "high"

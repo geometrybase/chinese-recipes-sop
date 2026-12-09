@@ -2,7 +2,7 @@
   "id": "red-braised-pork-ribs",
   "weekday": "monday",
   "meal": "lunch",
-  "version": "0.1.3",
+  "version": "0.2.0",
   "status": "draft",
   "title_zh": "红烧排骨",
   "short_name_zh": "红烧排骨",
@@ -12,9 +12,9 @@
   "serving_note": "One shared dish with rice and vegetables. User-specified ribs: 750 g, bone-in.",
   "visual_time_note": "STAINLESS WOK: blanch · PINK CAST IRON (BLACK INSIDE): fry + braise",
   "equipment": "Gas stove; wide stainless-steel wok with a long handle (working capacity at least 4 L); slotted ladle; stainless bowl; colander; kitchen paper; pink cast-iron pot with black interior and lid (working size about 22–24 cm, at least 3 L); heatproof spatula; white electric kettle with a side handle for boiling water; food probe; fork; tongs; scale; ml measure; timer. The wok shape and the pink pot's black interior are confirmed by the user's photos. Actual dimensions and capacities, brand/model, coating type and probe availability are unconfirmed; listed sizes remain working assumptions.",
-  "heat_guide": "MEDIUM from cold water for blanching in stainless steel. LOW to melt rock sugar gently in the pink cast-iron pot, MEDIUM to coat ribs, then LOW with the lid on for a gentle braise. MEDIUM, lid off, for the final reduction. Do not heat the cast-iron pot empty on high heat.",
+  "heat_guide": "MEDIUM from cold water for blanching in stainless steel. LOW to melt rock sugar gently in the pink cast-iron pot, MEDIUM to coat ribs, then MEDIUM-LOW with the lid on for a gentle braise. MEDIUM, lid off, for the final reduction. Do not heat the cast-iron pot empty on high heat.",
   "assumptions": [
-    "User moved this recipe to Monday lunch on 2026-12-09, keeping 750 g bone-in pork ribs (一斤半), a stainless-steel wok with cold water and MEDIUM heat for blanching, skimming foam clean before lifting ribs into a stainless bowl, and the pink cast-iron pot for both frying and braising. Braising water must be BOILING. User confirmed cinnamon is available and should stay, and specifically selected rock sugar. The user's cookware photos confirm a wide stainless-steel wok with a long handle for blanching and a black interior in the pink cast-iron pot. These are appearance and cookware clarifications; the recipe method, amounts, heat and times are unchanged.",
+    "User moved this recipe to Monday lunch on 2026-12-09, keeping 750 g bone-in pork ribs (一斤半), a stainless-steel wok with cold water and MEDIUM heat for blanching, skimming foam clean before lifting ribs into a stainless bowl, and the pink cast-iron pot for both frying and braising. Braising water must be BOILING. User confirmed cinnamon is available and should stay, and specifically selected rock sugar. The user's cookware photos confirm a wide stainless-steel wok with a long handle for blanching and a black interior in the pink cast-iron pot. These photos clarify cookware appearance; the later user instruction sets covered braising to MEDIUM-LOW.",
     "The source is 圆猪猪's 红烧排骨, Xiachufang recipe 9730. All 11 ingredient rows and 8 steps were read from the public index of the exact recipe URLs; direct access required a slider verification. Source photos were not obtained or visually checked. Source facts and access limits are retained in sources/manifest.json and sources/source-summary.txt.",
     "The user's 750 g ribs are not mechanically scaled from the source's 400 g. Trial quantities are rock sugar 25 g, oil 15 ml, peeled ginger 15 g, scallion 15 g, cinnamon 2 g, 2 whole star anise, light soy sauce 25 ml, salt 2 g, cold blanching water 2000 ml, BOILING braising water 750 ml, and an optional single BOILING top-up of 200 ml. Source oil/soy/wine quantities in grams are not being converted to ml. These are separately selected, untested household working amounts.",
     "Source cinnamon is 8 g for 400 g ribs. This draft uses a milder 2 g trial quantity and does not scale 8 g by 750/400. Cinnamon availability and use are user-confirmed; its trial mass is not. Rock sugar is the user-selected form of the existing sugar pantry item.",
@@ -23,10 +23,10 @@
     "Cold-water blanching on MEDIUM may take roughly 10–15 min from heat-on. The endpoint is a gentle boil with foam skimmed away and no heavy new foam, not an extra fixed holding time. Blanching does not fully cook the ribs. Transfer into a stainless bowl and drain well, then dry surface moisture before caramel coating.",
     "The source caramel wording conflicts between deep brown and stopping at slight yellow. This draft chooses LOW gradual heating to a light golden/amber colour with no smoke, about 2–4 min from heat-on as a working estimate. Colour and absence of smoke govern; do not wait for dark brown. If caramel burns, stop, cool completely, wash and restart with fresh oil/sugar. A failed discarded batch is not represented as edible ingredient consumption in this recipe.",
     "BOILING braising water 750 ml should just cover compactly arranged ribs in the stated working pot. The optional BOILING 200 ml reserve is a single measured addition usable once at initial filling OR later during the same braise. Actual extra water is 0 or 200 ml; unused reserve is not added. The ingredient ledger includes the optional branch once, not an instruction to always add it. If already used and the pot runs nearly dry again, stop heating and reassess pot size/flame instead of continuing dry or inventing more unmeasured water.",
-    "Cover and maintain a gentle simmer on LOW; start the 60 min timer only after simmering resumes and the lid is closed. Check/stir the bottom and turn ribs at 20 and 40 min. Time is a trial estimate: meat must meet both the 75°C-for-30-sec probe check and the fork-tenderness check. If either fails, continue covered at a gentle simmer in 10 min increments and recheck.",
+    "User specified MEDIUM-LOW heat for covered braising on 2026-12-09. Cover and maintain a gentle simmer on MEDIUM-LOW; start the 60 min timer only after simmering resumes and the lid is closed. Check/stir the bottom and turn ribs at 20 and 40 min. Time is a trial estimate: meat must meet both the 75°C-for-30-sec probe check and the fork-tenderness check. If either fails, continue covered on MEDIUM-LOW at a gentle simmer in 10 min increments and recheck.",
     "Because cast iron retains heat, use MEDIUM rather than the source's final HIGH heat to reduce the sauce. When liquid is about one-third of its starting depth, remove all ginger, scallion, cinnamon and star anise; if already at that depth when uncovering, remove them then. Continue only until a thin glossy coating and a shallow layer of juice remain. Do not reduce dry. Heat off and plate promptly.",
     "All eight process pictures are AI illustrations, with the cookware appearance revised to follow the user's reference photos: a wide long-handled stainless-steel wok and a pink cast-iron pot with black interior. They remain illustrations, not source-recipe photos, photographs of the household cooking process, or evidence of an exact pot brand/model or coating type. No image proves actual weights, heat, doneness or a cooking trial. Status remains draft; no household trial or approval has occurred.",
-    "The user's kettle photo shows a white cylindrical electric kettle with a flat round lid, side handle, short spout, round dark display near the lower front and separate base. Step 6's illustration follows these visible features; exact model and capacity are not inferred. The photo's displayed 94°C is only the captured display reading, not a new boiling-water target. The boiling-water requirement, amounts and all cooking actions remain unchanged."
+    "The user's kettle photo shows a white cylindrical electric kettle with a flat round lid, side handle, short spout, round dark display near the lower front and separate base. Step 6's illustration follows these visible features; exact model and capacity are not inferred. The photo's displayed 94°C is only the captured display reading, not a new boiling-water target. The kettle correction did not change the boiling-water requirement or quantities."
   ],
   "ingredients": [
     {
@@ -196,10 +196,10 @@
     },
     {
       "title": "Add boiling water, season and braise",
-      "heat": "low",
+      "heat": "medium-low",
       "seconds": 3600,
       "timer_start": "The liquid has returned to a gentle simmer and the lid is closed.",
-      "action": "Carefully pour BOILING braising water 750 ml at the pot edge in small portions. Add ginger 15 g, tied scallion 15 g, cinnamon 2 g, 2 whole star anise, light soy sauce 25 ml and salt 2 g. Stir gently. Liquid should just cover compactly arranged ribs. If low, use the optional BOILING 200 ml reserve ONCE, either now OR later during this braise, never both. Bring to a gentle simmer; cover and turn to LOW. Start 60 min when simmering resumes and the lid is closed. At 20 and 40 min, check the liquid, stir the bottom and turn ribs, then replace the lid. Keep a gentle simmer, not a rapid boil. If nearly dry and the reserve is unused, add that measured BOILING 200 ml and lower the heat. If nearly dry again after the reserve has been used, turn OFF and reassess the flame and pot. Do not add cold water.",
+      "action": "Carefully pour BOILING braising water 750 ml at the pot edge in small portions. Add ginger 15 g, tied scallion 15 g, cinnamon 2 g, 2 whole star anise, light soy sauce 25 ml and salt 2 g. Stir gently. Liquid should just cover compactly arranged ribs. If low, use the optional BOILING 200 ml reserve ONCE, either now OR later during this braise, never both. Bring to a gentle simmer; cover and turn to MEDIUM-LOW. Start 60 min when simmering resumes and the lid is closed. At 20 and 40 min, check the liquid, stir the bottom and turn ribs, then replace the lid. Keep a gentle simmer, not a rapid boil. If nearly dry and the reserve is unused, add that measured BOILING 200 ml and lower the heat. If nearly dry again after the reserve has been used, turn OFF and reassess the flame and pot. Do not add cold water.",
       "cue": "Gentle covered simmer with liquid around the ribs; bottom does not dry out.",
       "uses": [
         {
@@ -238,10 +238,10 @@
     },
     {
       "title": "Check temperature and tenderness",
-      "heat": "low",
+      "heat": "medium-low",
       "seconds": 30,
       "timer_start": "The first 60 min covered-braise timer has finished; begin the probe reading once positioned.",
-      "action": "At 60 min, put a clean food probe into the thickest meat, away from bone. It must read at least 75°C for 30 sec. Also check with a fork: it should enter easily and the meat should loosen from the bone. If either test fails, cover and gently simmer on LOW for 10 min more, then recheck both. Keep liquid in the pot.",
+      "action": "At 60 min, put a clean food probe into the thickest meat, away from bone. It must read at least 75°C for 30 sec. Also check with a fork: it should enter easily and the meat should loosen from the bone. If either test fails, cover and gently simmer on MEDIUM-LOW for 10 min more, then recheck both. Keep liquid in the pot.",
       "cue": "At least 75°C for 30 sec AND fork-tender meat.",
       "uses": []
     },
@@ -256,7 +256,7 @@
     }
   ],
   "seasoning_note": "Rock sugar 25 g, oil 15 ml, ginger 15 g, scallion 15 g, cinnamon 2 g, 2 whole star anise, light soy sauce 25 ml and salt 2 g. No wine, dark soy sauce or garnish. Cold blanching water 2000 ml is discarded. Braising uses BOILING water 750 ml plus an optional single BOILING 200 ml reserve; unused reserve is not added.",
-  "recovery_note": "Burnt caramel: heat OFF, cool completely, wash and restart with fresh measured oil/sugar; never pour water into smoking-hot caramel. If liquid is low, use the one BOILING 200 ml reserve only if unused and lower the heat. If nearly dry again after that reserve, turn OFF and reassess pot/flame. If either the 75°C-for-30-sec check or fork-tenderness check fails, cover and gently simmer 10 min more, then recheck. Stop reduction while shallow juice remains.",
+  "recovery_note": "Burnt caramel: heat OFF, cool completely, wash and restart with fresh measured oil/sugar; never pour water into smoking-hot caramel. If liquid is low, use the one BOILING 200 ml reserve only if unused and lower the heat. If nearly dry again after that reserve, turn OFF and reassess pot/flame. If either the 75°C-for-30-sec check or fork-tenderness check fails, cover and gently simmer on MEDIUM-LOW for 10 min more, then recheck. Stop reduction while shallow juice remains.",
   "safety_source": {
     "title": "Hong Kong FEHD Food Hygiene Code — 4.4.2 Cooking (75°C for at least 30 sec)",
     "url": "https://www.fehd.gov.hk/english/publications/code/allc_4.html"
@@ -408,11 +408,11 @@
         "step:5"
       ],
       "title": "ADD BOILING WATER; BRAISE",
-      "timing": "LID ON · LOW · 60 MIN",
+      "timing": "LID ON · MEDIUM-LOW · 60 MIN",
       "lines": [
         "At the pot edge, carefully pour BOILING water 750 ml in small pours. Add ginger 15 g, scallion 15 g, cinnamon 2 g, 2 star anise, light soy 25 ml + salt 2 g.",
         "Liquid should just cover ribs. Only if low, use reserve BOILING water 200 ml ONCE: now OR during braising.",
-        "Bring to a gentle simmer; lid ON, LOW. Start 60 min when simmering resumes and the lid is closed.",
+        "Bring to a gentle simmer; lid ON, MEDIUM-LOW. Start 60 min when simmering resumes and the lid is closed.",
         "At 20 and 40 min: check liquid, stir the bottom and turn ribs; replace lid. Keep a gentle simmer.",
         "Nearly dry? Use the unused reserve; lower heat. Nearly dry again after that? Heat OFF; reassess pot/flame. NO cold water."
       ],
@@ -439,7 +439,7 @@
       "lines": [
         "At 60 min, use a clean probe in the thickest meat, away from bone: at least 75°C for 30 sec.",
         "A fork must also enter easily; meat should loosen from the bone.",
-        "If either check fails, cover and gently simmer on LOW 10 min more. Check again."
+        "If either check fails, cover and gently simmer on MEDIUM-LOW 10 min more. Check again."
       ],
       "state": "Both checks passed. Keep liquid in the pot.",
       "photo": {
