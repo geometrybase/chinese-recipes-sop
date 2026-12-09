@@ -595,7 +595,7 @@
                     "const": "pantry"
                   },
                   "pantry_id": {
-                    "enum": ["star_anise", "garlic"]
+                    "enum": ["star_anise", "garlic", "dried_wood_ear"]
                   }
                 }
               }
