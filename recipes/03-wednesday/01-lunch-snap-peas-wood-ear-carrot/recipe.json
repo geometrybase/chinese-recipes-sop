@@ -2,7 +2,7 @@
   "id": "snap-peas-wood-ear-carrot",
   "weekday": "wednesday",
   "meal": "lunch",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "draft",
   "title_zh": "甜豆炒木耳胡萝卜片",
   "short_name_zh": "甜豆炒木耳胡萝卜片",
@@ -10,14 +10,14 @@
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared vegetable side dish with rice and other dishes.",
-  "visual_time_note": "Start the wood ear soak ahead. FRIDGE: first check after 2 hours.",
-  "equipment": "Gas stove; large pot or deep wok holding at least 4 L; wok or wide frying pan; colander; clean covered bowl; fridge; peeler; knife and cutting board; spatula; scale; ml measure; timer. Required sizes and scale precision are working assumptions, not confirmed household equipment.",
+  "visual_time_note": "Wood ear: start soaking at room temperature 30 min before blanching.",
+  "equipment": "Gas stove; large pot or deep wok holding at least 4 L; wok or wide frying pan; colander; clean covered bowl; peeler; knife and cutting board; spatula; scale; ml measure; timer. Required sizes and scale precision are working assumptions, not confirmed household equipment.",
   "heat_guide": "HIGH for boiling water; keep a steady boil without spilling. MEDIUM to warm oil, LOW for garlic, MEDIUM-HIGH for the stir-fry. Keep turning the vegetables.",
   "assumptions": [
-    "User assigned Wednesday lunch, replaced the source snow peas with thick, plump sugar snap peas, and requested first-step stem/string removal illustrations. On 2026-12-09 the user specified half a carrot, about 15 dried wood ear pieces, oil 15 ml, blanching water 1500 ml, oyster sauce 5 ml and soy sauce 5 ml. The existing light soy sauce is retained. No household cooking trial has been approved.",
+    "User assigned Wednesday lunch, replaced the source snow peas with thick, plump sugar snap peas, and requested first-step stem/string removal illustrations. On 2026-12-09 the user specified half a carrot, about 15 dried wood ear pieces, oil 15 ml, blanching water 1500 ml, oyster sauce 5 ml and soy sauce 5 ml. The existing light soy sauce is retained. No household cooking trial has been approved. The user later specified trimming/destringing snap peas before washing, and starting room-temperature wood-ear soaking 30 min before the wood ear goes into the pot, not 30 min before the meal.",
     "Current amounts follow the user-specified six revisions for this shared dish. Snap peas 350 g before trimming, peeled garlic 10 g, salt 1 g and sauce water 50 ml remain untested working quantities from the earlier draft; they are not scaled again. Garlic 10 g is not a claimed conversion of the source cloves. Carrot is half of one whole carrot; no estimated gram weight is substituted.",
     "Count about 15 dried wood ear pieces BEFORE soaking, not the smaller pieces torn after soaking. The structured quantity 15 is the target for the user's approximate piece count, not a measured weight or a new exact-count requirement. Use all of that prepared batch. Dry-piece size and final wet weight vary; neither is converted to grams. Dried wood ear and cooking oil are not confirmed pantry stock. Oil type, sauce brands/salinity, actual pot size, scale resolution and allergies remain unknown.",
-    "Use a clean bowl and cold water covering the dry wood ear by 3 cm, covered in the fridge. First check 2 h after starting the soak; if not fully expanded and soft with no dry hard centre, continue in 30 min intervals and check again. Follow any longer package preparation requirement. The 2 h first check is an untested planning point, not a guarantee of full hydration. This preliminary soaking water and rinse water are discarded and excluded from cooking-water totals. Prep seconds are active-work estimates and exclude soaking waits. Cook promptly after soaking; discard slimy or abnormal-smelling wood ear.",
+    "Start soaking the dried wood ear 30 min before its planned addition to the boiling pot. Rinse the dried pieces, then cover with clean room-temperature water by 3 cm in a clean bowl. Start the 30 min timer when water is added. It must be fully expanded and soft with no dry hard centre before cooking; 30 min is the user-specified starting plan, not a guarantee for every thickness. If still firm, continue 10 min and check again, keeping total room-temperature soaking within 2 h. Longer soaking requires refrigeration per CFS guidance. Drain, rinse, trim hard bases, tear small and cook promptly. Discard if slimy or abnormal-smelling. This preliminary soaking water and rinse water are discarded and excluded from cooking-water totals. Prep seconds are active-work estimates and exclude the soaking wait.",
     "Source blanching puts snow peas first for 1–2 min, then wood ear/carrot for 1–2 min more. For snap-pea texture this draft changes only that order and timing: soaked wood ear first, 3 min after reboiling; carrot next, 1 min after reboiling; snap peas last, 30 sec after reboiling. All stay in the pot until the final drain. The wood ear therefore receives additional boiling during the later additions. The initial 3 min is a recipe working parameter, not a universal safety guarantee.",
     "The large-pot blanch uses 1500 ml water, kept separate from the 50 ml eaten sauce water. No salt or oil is added to blanching water. Bring back to a full boil after each addition before restarting the next timer; drain immediately after the final 30 sec. Do not extend the sweet peas' boil merely to match the original snow-pea timing.",
     "After blanching, source-style stir-frying is retained: briefly fry garlic, stir-fry drained vegetables about 2 min, then add soy, oyster sauce and water. The added 30 sec oil warm-up, 15 sec garlic, 1 min bubbling sauce, 2 mm carrot slices and 30 sec recovery checks are untested working details. Finish by texture and heat-through checks, not green colour alone.",
@@ -32,7 +32,7 @@
       "quantity": 350,
       "unit": "g",
       "kind": "fresh",
-      "prep": "Keep pods closed. Remove tiny ends and strings from both seams; wash and drain."
+      "prep": "Keep pods closed. FIRST remove tiny ends and strings from both seams, THEN wash under running water and drain."
     },
     {
       "id": "wood_ear",
@@ -41,7 +41,7 @@
       "unit": "pieces",
       "kind": "pantry",
       "pantry_id": "dried_wood_ear",
-      "prep": "Count about 15 dried pieces BEFORE soaking, not the smaller pieces torn after soaking. Rinse, cold-soak in the fridge until fully expanded and soft, then drain/rinse, trim hard bases and tear into bite-size pieces. No gram conversion.",
+      "prep": "Count about 15 dried pieces BEFORE soaking, not pieces torn after soaking. Start 30 min before blanching: rinse, soak in clean room-temperature water until fully expanded and soft, then drain/rinse, trim hard bases and tear into bite-size pieces. No gram conversion.",
       "print_label": "Dried wood ear (approx.)"
     },
     {
@@ -115,11 +115,11 @@
   "prep_steps": [
     {
       "seconds": 300,
-      "action": "Weigh snap peas 350 g before trimming. Rinse. Hold one pod closed; bend off only the tiny stem end, leaving the thin string attached. Pull the stem down along one side seam to remove the string. Turn the pod; bend the other tiny tip and remove any string along the second seam. Discard only tips and strings. Keep the whole pod and every pea inside. Wash again and drain."
+      "action": "Weigh snap peas 350 g before trimming. FIRST hold one pod closed; bend off only the tiny stem end, leaving the thin string attached. Pull the stem down along one side seam to remove the string. Turn the pod; bend the other tiny tip and remove any string along the second seam. Discard only tips and strings. Keep the whole pod and every pea inside. AFTER trimming and destringing all pods, wash them under running water and drain."
     },
     {
       "seconds": 300,
-      "action": "Start ahead: count about 15 DRIED wood ear pieces BEFORE soaking, then rinse under running water. Put in a clean bowl; add cold water to cover by 3 cm. Cover and soak in the FRIDGE. Check after 2 h from starting the soak; it must be fully expanded and soft with no dry hard centre. If not ready, soak 30 min more and check again; follow any longer package preparation requirement. Drain and rinse; cut off hard bases and tear into bite-size pieces. Cook promptly. Discard if slimy or abnormal-smelling. Active preparation is about 5 min; soaking wait is not included."
+      "action": "Start 30 min before the wood ear is due to go into the boiling pot: count about 15 DRIED wood ear pieces, then rinse under running water. Put in a clean bowl; add clean room-temperature water to cover by 3 cm. Cover and start a 30 min timer when the water is added. After 30 min, check that every piece is fully expanded and soft with no dry hard centre. If still firm, soak 10 min more and check again; total room-temperature soaking must not exceed 2 h. Drain and rinse; cut off hard bases and tear into bite-size pieces. Cook promptly. Discard if slimy or abnormal-smelling. Active preparation is about 5 min; the soaking wait is separate."
     },
     {
       "seconds": 300,
@@ -267,9 +267,9 @@
     }
   ],
   "seasoning_note": "Stir-fry oil 15 ml; light soy sauce 5 ml; oyster sauce 5 ml; sauce water 50 ml; final salt 1 g. No salt or oil in blanching water. Soy and oyster sauce also contain salt; total sodium is not calculated. No sugar, starch or chili.",
-  "recovery_note": "Do not cook wood ear that is slimy or abnormal-smelling. After soaking, wait for complete expansion and softness with no dry hard centre. Restart each blanch timer only after reboiling. Drain immediately after the snap peas' 30 sec. At the sauce stage, if a thick pod or carrot slice remains hard, stir-fry 30 sec more and check again. Do not use green colour alone as the completion test.",
+  "recovery_note": "After the 30 min room-temperature soak, wood ear must be fully expanded and soft with no dry hard centre. If still firm, soak 10 min more and check again; keep total room-temperature soaking within 2 h. Use promptly and discard if slimy or abnormal-smelling. Restart each blanch timer only after reboiling. Drain immediately after the snap peas' 30 sec. At the sauce stage, if a thick pod or carrot slice remains hard, stir-fry 30 sec more and check again. Do not use green colour alone as the completion test.",
   "safety_source": {
-    "title": "Hong Kong CFS — Safe consumption of soaked mushrooms (15 March 2023)",
+    "title": "Hong Kong CFS — Soaking Mushrooms and Food Safety (March 2023)",
     "url": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_200_04.html"
   },
   "image": {
@@ -292,12 +292,12 @@
         "prep:1"
       ],
       "title": "REMOVE BOTH STRINGS",
-      "timing": "KEEP THE WHOLE POD + PEAS",
+      "timing": "TRIM FIRST → WASH",
       "lines": [
-        "Weigh 350 g before trimming; rinse. Hold one pod CLOSED. Bend off the tiny stem, keeping the string attached.",
+        "Weigh 350 g before trimming. Hold one pod CLOSED. Bend off the tiny stem, keeping the string attached.",
         "Pull the stem down along the side seam; the thin string comes away.",
         "Turn the pod. Bend the other tiny tip and remove any string on the second seam.",
-        "Discard only tips and strings. Keep the pod and peas inside. Wash again; drain."
+        "Discard only tips and strings. Keep the pod and peas inside. THEN wash under running water; drain."
       ],
       "state": "No tough strings. Do not open the pod or take the peas out.",
       "photo": {
@@ -320,10 +320,10 @@
         "prep:3"
       ],
       "title": "SOAK WOOD EAR; SLICE CARROT",
-      "timing": "FRIDGE · FIRST CHECK AFTER 2 HOURS",
+      "timing": "ROOM TEMPERATURE · SOAK 30 MIN",
       "lines": [
-        "Count about 15 DRIED wood ear pieces before soaking; rinse. In a clean bowl, cover with cold water by 3 cm. Cover; soak in the FRIDGE.",
-        "After 2 hours, check: fully open and soft, no dry hard centre. If not, soak 30 min more; check again. Follow the pack if longer.",
+        "Start 30 min BEFORE BLANCHING: count about 15 DRIED wood ear pieces; rinse. In a clean bowl, cover with clean room-temperature water by 3 cm. Start the timer.",
+        "After 30 min: fully open and soft, no dry hard centre. Still firm? Soak 10 min more; check again. Room-temp soaking: max 2 hours total.",
         "Drain; rinse; trim hard bases and tear small. Slimy or bad smell? Discard. Cook promptly.",
         "Use HALF of one whole carrot; wash and peel. Split lengthwise, flat side down; slice diagonally 2 mm thick.",
         "Mince peeled garlic 10 g. Measure the seasonings and both cooking-water amounts listed above."
