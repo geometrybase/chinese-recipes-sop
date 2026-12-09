@@ -1,0 +1,484 @@
+{
+  "id": "red-braised-pork-ribs",
+  "weekday": "thursday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "红烧排骨",
+  "short_name_zh": "红烧排骨",
+  "title_en": "Red-Braised Pork Ribs",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish with rice and vegetables. User-specified ribs: 750 g, bone-in.",
+  "visual_time_note": "STAINLESS: cold-water blanch · PINK CAST IRON: fry + braise",
+  "equipment": "Gas stove; stainless pot holding at least 4 L; slotted ladle; stainless bowl; colander; kitchen paper; pink cast-iron pot with lid (about 22–24 cm, at least 3 L); heatproof spatula; heatproof jug/kettle for boiling water; food probe; fork; tongs; scale; ml measure; timer. Pot dimensions, coating, probe availability and exact model are unconfirmed working requirements.",
+  "heat_guide": "MEDIUM from cold water for blanching in stainless steel. LOW to melt rock sugar gently in the pink cast-iron pot, MEDIUM to coat ribs, then LOW with the lid on for a gentle braise. MEDIUM, lid off, for the final reduction. Do not heat the cast-iron pot empty on high heat.",
+  "assumptions": [
+    "User specified Thursday lunch, 750 g bone-in pork ribs (一斤半), a stainless pot with cold water and MEDIUM heat for blanching, skimming foam clean before lifting ribs into a stainless bowl, and the pink cast-iron pot for both frying and braising. Braising water must be BOILING. User confirmed cinnamon is available and should stay, and specifically selected rock sugar.",
+    "The source is 圆猪猪's 红烧排骨, Xiachufang recipe 9730. All 11 ingredient rows and 8 steps were read from the public index of the exact recipe URLs; direct access required a slider verification. Source photos were not obtained or visually checked. Source facts and access limits are retained in sources/manifest.json and sources/source-summary.txt.",
+    "The user's 750 g ribs are not mechanically scaled from the source's 400 g. Trial quantities are rock sugar 25 g, oil 15 ml, peeled ginger 15 g, scallion 15 g, cinnamon 2 g, 2 whole star anise, light soy sauce 25 ml, salt 2 g, cold blanching water 2000 ml, BOILING braising water 750 ml, and an optional single BOILING top-up of 200 ml. Source oil/soy/wine quantities in grams are not being converted to ml. These are separately selected, untested household working amounts.",
+    "Source cinnamon is 8 g for 400 g ribs. This draft uses a milder 2 g trial quantity and does not scale 8 g by 750/400. Cinnamon availability and use are user-confirmed; its trial mass is not. Rock sugar is the user-selected form of the existing sugar pantry item.",
+    "The source uses Huadiao cooking wine. Household context says no cooking wine and no dark soy sauce, so this draft omits wine and uses light soy sauce only. No flour washing, pumpkin, garlic, oyster sauce or garnish is inherited from other recipes. The user's skim-and-lift method replaces the source's extra post-blanch rinse; no extra rinse is introduced.",
+    "Use fully thawed, butcher-chopped 3–5 cm bone-in pieces. The 3–5 cm cut size, 22–24 cm cast-iron pot and capacities are working assumptions, not user-confirmed measurements. A food probe is needed for the printed temperature check; availability is not confirmed. Scallions are a fresh ingredient to obtain. Cooking oil stock/type, pot coating, spice strength, sauce salinity and scale resolution remain unconfirmed.",
+    "Cold-water blanching on MEDIUM may take roughly 10–15 min from heat-on. The endpoint is a gentle boil with foam skimmed away and no heavy new foam, not an extra fixed holding time. Blanching does not fully cook the ribs. Transfer into a stainless bowl and drain well, then dry surface moisture before caramel coating.",
+    "The source caramel wording conflicts between deep brown and stopping at slight yellow. This draft chooses LOW gradual heating to a light golden/amber colour with no smoke, about 2–4 min from heat-on as a working estimate. Colour and absence of smoke govern; do not wait for dark brown. If caramel burns, stop, cool completely, wash and restart with fresh oil/sugar. A failed discarded batch is not represented as edible ingredient consumption in this recipe.",
+    "BOILING braising water 750 ml should just cover compactly arranged ribs in the stated working pot. The optional BOILING 200 ml reserve is a single measured addition usable once at initial filling OR later during the same braise. Actual extra water is 0 or 200 ml; unused reserve is not added. The ingredient ledger includes the optional branch once, not an instruction to always add it. If already used and the pot runs nearly dry again, stop heating and reassess pot size/flame instead of continuing dry or inventing more unmeasured water.",
+    "Cover and maintain a gentle simmer on LOW; start the 60 min timer only after simmering resumes and the lid is closed. Check/stir the bottom and turn ribs at 20 and 40 min. Time is a trial estimate: meat must meet both the 75°C-for-30-sec probe check and the fork-tenderness check. If either fails, continue covered at a gentle simmer in 10 min increments and recheck.",
+    "Because cast iron retains heat, use MEDIUM rather than the source's final HIGH heat to reduce the sauce. When liquid is about one-third of its starting depth, remove all ginger, scallion, cinnamon and star anise; if already at that depth when uncovering, remove them then. Continue only until a thin glossy coating and a shallow layer of juice remain. Do not reduce dry. Heat off and plate promptly.",
+    "All eight process illustrations are newly generated AI illustrations. They show the requested stainless cookware and a generic pink cast-iron pot, not verified source photos or an exact household pot model. No image proves actual weights, heat, doneness or a cooking trial. Status remains draft; no household trial or approval has occurred."
+  ],
+  "ingredients": [
+    {
+      "id": "ribs",
+      "name": "Pork ribs (bone-in, thawed)",
+      "quantity": 750,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Butcher-chopped 3–5 cm pieces; check for loose bone chips. Fully thaw before starting."
+    },
+    {
+      "id": "rock_sugar",
+      "name": "Rock sugar (small pieces)",
+      "quantity": 25,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar",
+      "prep": "Use small pieces that melt evenly; no granulated sugar substitution is specified."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "For caramel in the pink cast-iron pot."
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger (peeled)",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger",
+      "prep": "Slice about 2 mm thick; remove all slices before finishing."
+    },
+    {
+      "id": "scallion",
+      "name": "Scallion (trimmed)",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Wash, trim roots, tie into a loose knot; remove before finishing."
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "cinnamon",
+      "prep": "Use bark pieces, not powder; remove before finishing."
+    },
+    {
+      "id": "star_anise",
+      "name": "Star anise (whole)",
+      "quantity": 2,
+      "unit": "pieces",
+      "kind": "pantry",
+      "pantry_id": "star_anise",
+      "prep": "Keep whole so both can be removed."
+    },
+    {
+      "id": "light_soy",
+      "name": "Light soy sauce",
+      "quantity": 25,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "One addition at the start of braising."
+    },
+    {
+      "id": "blanch_water",
+      "name": "COLD water for blanching",
+      "quantity": 2000,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "In the stainless pot; discard after lifting the ribs out."
+    },
+    {
+      "id": "braise_water",
+      "name": "BOILING water for braising",
+      "quantity": 750,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Use boiling hot; pour gradually at the pink pot's edge."
+    },
+    {
+      "id": "topup_water",
+      "name": "BOILING water — one top-up",
+      "quantity": 200,
+      "unit": "ml",
+      "kind": "water",
+      "optional": true,
+      "prep": "Single measured reserve. Use once only if liquid is low, at the start OR during braising. Unused reserve is not added; actual extra water 0 or 200 ml."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 300,
+      "action": "Weigh fully thawed pork ribs 750 g including bones. Use butcher-chopped 3–5 cm pieces; remove loose bone chips. Do not apply another recipe's flour-washing method. Slice peeled ginger 15 g about 2 mm thick. Wash scallion, trim roots, weigh 15 g and tie loosely. Measure cinnamon bark 2 g and 2 whole star anise. Prepare rock sugar 25 g in small pieces, oil 15 ml, light soy sauce 25 ml and salt 2 g. Measure cold blanching water 2000 ml. Prepare braising water 750 ml and optional top-up water 200 ml separately; bring each to a boil just before its use."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cold-water blanch in stainless steel",
+      "heat": "medium",
+      "seconds": 900,
+      "timer_start": "MEDIUM heat is switched on under the stainless pot with ribs and COLD water.",
+      "action": "Put ribs 750 g and COLD water 2000 ml into the stainless pot. Switch on MEDIUM heat from the start. Warm to a gentle boil, roughly 10–15 min from heat-on. Skim foam continually as it rises. Once the surface is clean and no heavy fresh foam is rising, lift the ribs out in the next step. Do not add a separate fixed blanching hold.",
+      "cue": "Foam skimmed clean; ribs are only blanched, not fully cooked.",
+      "uses": [
+        {
+          "ingredient_id": "ribs",
+          "quantity": 750
+        },
+        {
+          "ingredient_id": "blanch_water",
+          "quantity": 2000
+        }
+      ]
+    },
+    {
+      "title": "Lift into a stainless bowl and drain",
+      "heat": "off",
+      "seconds": 60,
+      "timer_start": "The skimmed ribs have been lifted from the pot into the stainless bowl.",
+      "action": "Use a slotted ladle to lift the ribs into a STAINLESS bowl. Drain off liquid well for about 1 min; pat surface moisture dry with kitchen paper. Discard the blanching water. Do not pour it back over the ribs and do not add an extra rinse. The bowl is a holding bowl, not a serving bowl.",
+      "cue": "Ribs held in the stainless bowl with dry surfaces, ready for caramel.",
+      "uses": []
+    },
+    {
+      "title": "Melt rock sugar gently in the pink pot",
+      "heat": "low",
+      "seconds": 240,
+      "timer_start": "LOW heat is switched on under the pink cast-iron pot with oil and rock sugar.",
+      "action": "Put oil 15 ml and rock sugar 25 g into the PINK cast-iron pot before heating. Use LOW and stir gently, about 2–4 min from heat-on, until sugar is melted and light golden/amber. Do not wait for dark brown or smoke. If burnt, turn OFF; cool completely, wash, then restart with fresh measured oil and sugar. Never pour water into burnt, smoking-hot caramel.",
+      "cue": "Melted light golden/amber sugar, no smoke or burnt smell.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "rock_sugar",
+          "quantity": 25
+        }
+      ]
+    },
+    {
+      "title": "Coat ribs in the same pink pot",
+      "heat": "medium",
+      "seconds": 120,
+      "timer_start": "All well-drained ribs have been added to the caramel.",
+      "action": "Carefully add the dry-surfaced ribs from the stainless bowl to the SAME pink cast-iron pot. Use MEDIUM and toss for about 1–2 min from all ribs being in, coating each piece. Lower the heat if the caramel darkens quickly. Keep ribs in this pot for braising.",
+      "cue": "Ribs evenly coated with light caramel; no burnt spots.",
+      "uses": []
+    },
+    {
+      "title": "Add boiling water, season and braise",
+      "heat": "low",
+      "seconds": 3600,
+      "timer_start": "The liquid has returned to a gentle simmer and the lid is closed.",
+      "action": "Carefully pour BOILING braising water 750 ml at the pot edge in small portions. Add ginger 15 g, tied scallion 15 g, cinnamon 2 g, 2 whole star anise, light soy sauce 25 ml and salt 2 g. Stir gently. Liquid should just cover compactly arranged ribs. If low, use the optional BOILING 200 ml reserve ONCE, either now OR later during this braise, never both. Bring to a gentle simmer; cover and turn to LOW. Start 60 min when simmering resumes and the lid is closed. At 20 and 40 min, check the liquid, stir the bottom and turn ribs, then replace the lid. Keep a gentle simmer, not a rapid boil. If nearly dry and the reserve is unused, add that measured BOILING 200 ml and lower the heat. If nearly dry again after the reserve has been used, turn OFF and reassess the flame and pot. Do not add cold water.",
+      "cue": "Gentle covered simmer with liquid around the ribs; bottom does not dry out.",
+      "uses": [
+        {
+          "ingredient_id": "braise_water",
+          "quantity": 750
+        },
+        {
+          "ingredient_id": "ginger",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "scallion",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "cinnamon",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "star_anise",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "light_soy",
+          "quantity": 25
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "topup_water",
+          "quantity": 200
+        }
+      ]
+    },
+    {
+      "title": "Check temperature and tenderness",
+      "heat": "low",
+      "seconds": 30,
+      "timer_start": "The first 60 min covered-braise timer has finished; begin the probe reading once positioned.",
+      "action": "At 60 min, put a clean food probe into the thickest meat, away from bone. It must read at least 75°C for 30 sec. Also check with a fork: it should enter easily and the meat should loosen from the bone. If either test fails, cover and gently simmer on LOW for 10 min more, then recheck both. Keep liquid in the pot.",
+      "cue": "At least 75°C for 30 sec AND fork-tender meat.",
+      "uses": []
+    },
+    {
+      "title": "Remove aromatics, reduce and plate",
+      "heat": "medium",
+      "seconds": 900,
+      "timer_start": "The lid is removed after the temperature and tenderness checks pass.",
+      "action": "Take the lid OFF and use MEDIUM heat to reduce, about 5–15 min from uncovering, with the sauce cues controlling the finish. Stir the bottom and toss ribs often. When liquid is about one-third of its starting depth, lift out ALL ginger, scallion, cinnamon and both star anise; if already at that depth when uncovering, remove them now. Continue only until a thin glossy coating clings to the ribs and a shallow layer of juice remains. Stop before sauce becomes sticky, dry or burnt. Turn OFF and plate promptly.",
+      "cue": "Tender ribs lightly coated in glossy sauce, with shallow juice and all aromatics removed.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "Rock sugar 25 g, oil 15 ml, ginger 15 g, scallion 15 g, cinnamon 2 g, 2 whole star anise, light soy sauce 25 ml and salt 2 g. No wine, dark soy sauce or garnish. Cold blanching water 2000 ml is discarded. Braising uses BOILING water 750 ml plus an optional single BOILING 200 ml reserve; unused reserve is not added.",
+  "recovery_note": "Burnt caramel: heat OFF, cool completely, wash and restart with fresh measured oil/sugar; never pour water into smoking-hot caramel. If liquid is low, use the one BOILING 200 ml reserve only if unused and lower the heat. If nearly dry again after that reserve, turn OFF and reassess pot/flame. If either the 75°C-for-30-sec check or fork-tenderness check fails, cover and gently simmer 10 min more, then recheck. Stop reduction while shallow juice remains.",
+  "safety_source": {
+    "title": "Hong Kong FEHD Food Hygiene Code — 4.4.2 Cooking (75°C for at least 30 sec)",
+    "url": "https://www.fehd.gov.hk/english/publications/code/allc_4.html"
+  },
+  "image": {
+    "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/08-reduce.png",
+    "kind": "ai_illustration",
+    "alt": "AI illustration of removing whole aromatics from pink cast-iron pot and plated glossy red-braised pork ribs. Not source photography or household trial evidence."
+  },
+  "approval": null,
+  "show_prep_note": false,
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 54,
+  "visual_page_sizes": [
+    2,
+    3,
+    3
+  ],
+  "image_note": "All steps: AI illustrations / 示意 · Generic cookware, not source photos",
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "PREPARE THE RIBS",
+      "timing": "750 g BONE-IN · FULLY THAWED",
+      "lines": [
+        "Use fully thawed, chopped 3–5 cm ribs. Check for loose bone chips; remove them.",
+        "Slice peeled ginger 15 g thinly (2 mm). Wash scallion 15 g; trim roots and tie loosely.",
+        "Prepare cinnamon 2 g + 2 whole star anise. Use small pieces of rock sugar, 25 g.",
+        "Measure oil 15 ml, light soy 25 ml and salt 2 g. Keep COLD blanching water separate from BOILING braising water."
+      ],
+      "state": "Ribs and seasonings ready.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/01-prep.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1"
+      ],
+      "title": "COLD WATER · SKIM CLEAN",
+      "timing": "STAINLESS POT · MEDIUM HEAT",
+      "lines": [
+        "Put ribs 750 g + COLD water 2000 ml in the stainless pot. Turn on MEDIUM heat.",
+        "Warm to a gentle boil, about 10–15 min from heat-on. Skim foam as it rises.",
+        "When the surface is clean and no heavy new foam rises, lift the ribs out."
+      ],
+      "state": "Foam removed. Ribs are NOT fully cooked yet.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/02-skim.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:2"
+      ],
+      "title": "LIFT INTO A STAINLESS BOWL",
+      "timing": "DRAIN WELL · ABOUT 1 MIN",
+      "lines": [
+        "Use a slotted ladle to lift ribs into the STAINLESS bowl.",
+        "Drain liquid for about 1 min after lifting. Pat the surfaces dry with kitchen paper.",
+        "Discard the blanching water. No extra rinse; do not serve yet."
+      ],
+      "state": "Dry-surfaced ribs ready to go into caramel.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/03-steel-bowl.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "MELT ROCK SUGAR",
+      "timing": "PINK CAST IRON · LOW · 2–4 MIN",
+      "lines": [
+        "Put oil 15 ml + rock sugar 25 g in the pink pot BEFORE heating. Switch to LOW.",
+        "Stir from heat-on until melted and light golden/amber. No dark brown colour or smoke.",
+        "Burnt? Heat OFF; cool fully, wash, then restart with fresh oil/sugar. Never add water to smoking-hot caramel."
+      ],
+      "state": "Light golden caramel. Add ribs immediately.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/04-caramel.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "COAT THE RIBS",
+      "timing": "SAME PINK POT · MEDIUM · 1–2 MIN",
+      "lines": [
+        "Carefully add the well-drained ribs from the stainless bowl.",
+        "Once all ribs are in, toss for 1–2 min to coat each piece. Lower heat if the sugar darkens quickly.",
+        "Keep the ribs in this pink pot for the braise."
+      ],
+      "state": "Even caramel coating, no burnt spots.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/05-coat-ribs.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:5"
+      ],
+      "title": "ADD BOILING WATER; BRAISE",
+      "timing": "LID ON · LOW · 60 MIN",
+      "lines": [
+        "At the pot edge, carefully pour BOILING water 750 ml in small pours. Add ginger 15 g, scallion 15 g, cinnamon 2 g, 2 star anise, light soy 25 ml + salt 2 g.",
+        "Liquid should just cover ribs. Only if low, use reserve BOILING water 200 ml ONCE: now OR during braising.",
+        "Bring to a gentle simmer; lid ON, LOW. Start 60 min when simmering resumes and the lid is closed.",
+        "At 20 and 40 min: check liquid, stir the bottom and turn ribs; replace lid. Keep a gentle simmer.",
+        "Nearly dry? Use the unused reserve; lower heat. Nearly dry again after that? Heat OFF; reassess pot/flame. NO cold water."
+      ],
+      "state": "Gentle simmer with liquid around the ribs.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/06-boiling-water.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:6"
+      ],
+      "title": "CHECK COOKED + TENDER",
+      "timing": "75°C FOR 30 SEC + FORK-TENDER",
+      "lines": [
+        "At 60 min, use a clean probe in the thickest meat, away from bone: at least 75°C for 30 sec.",
+        "A fork must also enter easily; meat should loosen from the bone.",
+        "If either check fails, cover and gently simmer on LOW 10 min more. Check again."
+      ],
+      "state": "Both checks passed. Keep liquid in the pot.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/07-check-ribs.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:7"
+      ],
+      "title": "REMOVE SPICES; REDUCE",
+      "timing": "LID OFF · MEDIUM · ABOUT 5–15 MIN",
+      "lines": [
+        "From uncovering, reduce gently; stir the bottom and toss ribs often.",
+        "At about 1/3 of the starting liquid depth, remove ALL ginger, scallion, cinnamon and both star anise. Already there? Remove now.",
+        "Continue until a thin glossy coating and shallow juice remain. Stop before sticky, dry or burnt.",
+        "Heat OFF; plate promptly."
+      ],
+      "state": "Tender glossy ribs, shallow sauce, no whole spices.",
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/08-reduce.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ]
+}

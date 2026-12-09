@@ -1,0 +1,24 @@
+{
+  "canonical_source_url": "https://www.xiachufang.com/recipe/9730/",
+  "mobile_source_url": "https://m.xiachufang.com/recipe/9730/",
+  "recipe_source_id": "9730",
+  "title": "红烧排骨",
+  "author": "圆猪猪",
+  "published_at_source": "2011-02-16 18:50:29",
+  "published_timezone": "not stated",
+  "retrieved_on": "2026-12-09",
+  "retrieval_method": "Public web search index of exact desktop and mobile recipe URLs. Direct desktop/mobile open and public mobile request returned human slider verification; no CAPTCHA or login was bypassed.",
+  "text_status": "All 11 ingredient rows and all 8 cooking steps available through public index; concise factual paraphrase retained in source-summary.txt.",
+  "photo_status": "Not retrieved or visually checked. Index describes cover plus images for eight steps; exact image assets could not be obtained.",
+  "images": [],
+  "source_conflicts": [
+    "Step 2 simultaneously says deep-brown caramel and stop at slightly yellow; use an explicitly adapted controlled colour cue rather than silently treating either as unambiguous."
+  ],
+  "source_units_note": "Oil, soy sauce and Huadiao cooking wine are explicitly given in grams in the source, not ml. Source spoon conversions are the author’s stated values, not assistant estimates.",
+  "source_distinct_from_user_changes": [
+    "Source starts ribs in boiling water; user instead requires stainless pot, cold water and MEDIUM heat for blanching, skim clean and transfer to stainless bowl.",
+    "Source changes to a deep small pot for braising; user instead specifies pink cast-iron pot for frying and braising.",
+    "Source calls for clear water; user explicitly requires BOILING braising water.",
+    "Source ribs 400 g; user batch ribs 750 g."
+  ]
+}
