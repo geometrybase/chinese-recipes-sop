@@ -17,7 +17,8 @@
       "weekday": "wednesday",
       "directory": "recipes/03-wednesday",
       "recipes": [
-        "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/recipe.json"
+        "recipes/03-wednesday/01-lunch-clear-braised-beef-shank/recipe.json",
+        "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/recipe.json"
       ]
     },
     {

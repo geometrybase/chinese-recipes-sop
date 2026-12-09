@@ -7,6 +7,7 @@
 
 - [周二早餐：奶酪煎蛋吐司配百香果酸奶](recipes/02-tuesday/00-breakfast-cheesy-egg-toast/周二-早餐-奶酪煎蛋吐司.pdf)
 - [周三午餐：清水卤牛腱子](recipes/03-wednesday/01-lunch-clear-braised-beef-shank/周三-中饭-清水卤牛腱子.pdf)
+- [周三午餐：甜豆炒木耳胡萝卜片](recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/周三-中饭-甜豆炒木耳胡萝卜片.pdf)
 - [周四：豉汁蒸排骨（南瓜垫底）A4 样稿](recipes/04-thursday/01-lunch-black-bean-ribs-pumpkin/周四-中饭-豉汁蒸排骨.pdf)
 - [周四午餐：清炒西洋菜（蒜炒）A4 样稿](recipes/04-thursday/01-lunch-garlic-watercress/周四-中饭-蒜炒西洋菜.pdf)
 - [周四午餐：白灼虾（九节虾／斑节虾）A4 样稿](recipes/04-thursday/01-lunch-poached-tiger-prawns/周四-中饭-白灼虾.pdf)

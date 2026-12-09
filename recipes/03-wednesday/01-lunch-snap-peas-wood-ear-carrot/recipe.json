@@ -1,0 +1,427 @@
+{
+  "id": "snap-peas-wood-ear-carrot",
+  "weekday": "wednesday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "甜豆炒木耳胡萝卜片",
+  "short_name_zh": "甜豆炒木耳胡萝卜片",
+  "title_en": "Snap Peas, Wood Ear & Carrot",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared vegetable side dish with rice and other dishes.",
+  "visual_time_note": "Start the wood ear soak ahead. FRIDGE: first check after 2 hours.",
+  "equipment": "Gas stove; large pot or deep wok holding at least 4 L; wok or wide frying pan; colander; clean covered bowl; fridge; peeler; knife and cutting board; spatula; scale; ml measure; timer. Required sizes and scale precision are working assumptions, not confirmed household equipment.",
+  "heat_guide": "HIGH for boiling water; keep a steady boil without spilling. MEDIUM to warm oil, LOW for garlic, MEDIUM-HIGH for the stir-fry. Keep turning the vegetables.",
+  "assumptions": [
+    "User assigned Wednesday lunch, replaced the source snow peas with thick, plump sugar snap peas, and requested a first step showing how to remove the stem and strings. Other cooking stages follow the supplied image post. The user did not specify ingredient quantities or approve a household trial.",
+    "The supplied source labels its recipe as 2 servings. This draft uses about 1.75 times that batch for the household's 3.5 adult-equivalent portions, served as one shared side. Snap peas 350 g before trimming, dry wood ear 18 g, peeled carrot 105 g, oil 25 ml, light soy sauce 9 ml, oyster sauce 9 ml, salt 1 g and sauce water 50 ml are rounded, untested working quantities. Garlic 10 g peeled is a separate trial mass, not a claimed conversion of the source's 2 cloves.",
+    "Dry wood ear is weighed BEFORE soaking. The final wet weight varies and is not substituted for the dry quantity. Buy dried wood ear and obtain cooking oil if needed; neither is a confirmed pantry stock. The oil type, sauce brands/salinity, actual pot size, scale resolution and allergies remain unknown.",
+    "Use a clean bowl and cold water covering the dry wood ear by 3 cm, covered in the fridge. First check 2 h after starting the soak; if not fully expanded and soft with no dry hard centre, continue in 30 min intervals and check again. Follow any longer package preparation requirement. The 2 h first check is an untested planning point, not a guarantee of full hydration. This preliminary soaking water and rinse water are discarded and excluded from cooking-water totals. Prep seconds are active-work estimates and exclude soaking waits. Cook promptly after soaking; discard slimy or abnormal-smelling wood ear.",
+    "Source blanching puts snow peas first for 1–2 min, then wood ear/carrot for 1–2 min more. For snap-pea texture this draft changes only that order and timing: soaked wood ear first, 3 min after reboiling; carrot next, 1 min after reboiling; snap peas last, 30 sec after reboiling. All stay in the pot until the final drain. The wood ear therefore receives additional boiling during the later additions. The initial 3 min is a recipe working parameter, not a universal safety guarantee.",
+    "The large-pot blanch uses 2000 ml water, kept separate from the 50 ml eaten sauce water. No salt or oil is added to blanching water. Bring back to a full boil after each addition before restarting the next timer; drain immediately after the final 30 sec. Do not extend the sweet peas' boil merely to match the original snow-pea timing.",
+    "After blanching, source-style stir-frying is retained: briefly fry garlic, stir-fry drained vegetables about 2 min, then add soy, oyster sauce and water. The added 30 sec oil warm-up, 15 sec garlic, 1 min bubbling sauce, 2 mm carrot slices and 30 sec recovery checks are untested working details. Finish by texture and heat-through checks, not green colour alone.",
+    "The source's approximate optional final salt is replaced with a fixed 1 g addition for repeatable helper instructions. It is not a tasting instruction and does not mean the dish has only 1 g total salt, because soy and oyster sauce also contain salt. No sugar, starch, chili, blanching salt or blanching oil is introduced.",
+    "Step 1 uses a newly generated AI illustration of snapping the stem and drawing out a seam string. Later images are edits of source photos 03–06, changing flat snow peas to plump snap peas and clearing Chinese overlays. All source photos and source text are retained. Images do not prove weights, doneness or a household cooking trial."
+  ],
+  "ingredients": [
+    {
+      "id": "snap_peas",
+      "name": "Snap peas (before trimming)",
+      "quantity": 350,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Keep pods closed. Remove tiny ends and strings from both seams; wash and drain."
+    },
+    {
+      "id": "wood_ear",
+      "name": "Wood ear (DRY weight)",
+      "quantity": 18,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "dried_wood_ear",
+      "prep": "Rinse, cold-soak in the fridge until fully expanded and soft, then drain/rinse, trim hard bases and tear into bite-size pieces."
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot (peeled)",
+      "quantity": 105,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Wash and peel before weighing. Split lengthwise; place flat side down and cut diagonal slices 2 mm thick."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic (peeled)",
+      "quantity": 10,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Mince finely."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 25,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "All for the stir-fry; none in blanching water."
+    },
+    {
+      "id": "light_soy_sauce",
+      "name": "Light soy sauce",
+      "quantity": 9,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "oyster_sauce",
+      "name": "Oyster sauce",
+      "quantity": 9,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "oyster_sauce"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "One fixed final addition."
+    },
+    {
+      "id": "sauce_water",
+      "name": "Water for sauce",
+      "quantity": 50,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Add with soy and oyster sauce."
+    },
+    {
+      "id": "blanch_water",
+      "name": "Water for blanching (discard)",
+      "quantity": 2000,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Use in a pot/deep wok of at least 4 L; discard after draining."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 300,
+      "action": "Weigh snap peas 350 g before trimming. Rinse. Hold one pod closed; bend off only the tiny stem end, leaving the thin string attached. Pull the stem down along one side seam to remove the string. Turn the pod; bend the other tiny tip and remove any string along the second seam. Discard only tips and strings. Keep the whole pod and every pea inside. Wash again and drain."
+    },
+    {
+      "seconds": 300,
+      "action": "Start ahead: weigh DRY wood ear 18 g and rinse under running water. Put in a clean bowl; add cold water to cover by 3 cm. Cover and soak in the FRIDGE. Check after 2 h from starting the soak; it must be fully expanded and soft with no dry hard centre. If not ready, soak 30 min more and check again; follow any longer package preparation requirement. Drain and rinse; cut off hard bases and tear into bite-size pieces. Cook promptly. Discard if slimy or abnormal-smelling. Active preparation is about 5 min; soaking wait is not included."
+    },
+    {
+      "seconds": 300,
+      "action": "Wash and peel carrot, then weigh 105 g. Split lengthwise for a stable flat side. Place flat side down; cut diagonal slices about 2 mm thick. Mince peeled garlic 10 g. Measure oil 25 ml, light soy sauce 9 ml, oyster sauce 9 ml, salt 1 g, sauce water 50 ml and blanching water 2000 ml."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Bring blanching water to a full boil",
+      "heat": "high",
+      "seconds": 300,
+      "timer_start": "Heat is switched on under the pot with water.",
+      "action": "Put blanching water 2000 ml in a large pot or deep wok holding at least 4 L. Bring to a full boil. Add no salt or oil.",
+      "cue": "Water bubbles across the surface.",
+      "uses": [
+        {
+          "ingredient_id": "blanch_water",
+          "quantity": 2000
+        }
+      ]
+    },
+    {
+      "title": "Boil wood ear first",
+      "heat": "high",
+      "seconds": 180,
+      "timer_start": "Water returns to a full boil after all soaked wood ear has been added.",
+      "action": "Add ALL drained wood ear prepared from the 18 g dry weight. When water boils again, start 3 min. Keep it boiling. Leave wood ear in the pot for the later additions.",
+      "cue": "Wood ear is heating throughout; do not drain yet.",
+      "uses": [
+        {
+          "ingredient_id": "wood_ear",
+          "quantity": 18
+        }
+      ]
+    },
+    {
+      "title": "Add carrot",
+      "heat": "high",
+      "seconds": 60,
+      "timer_start": "Water returns to a full boil after all carrot slices have been added.",
+      "action": "Add carrot 105 g. When water boils again, start 1 min. Keep wood ear in the pot.",
+      "cue": "Thin carrot slices begin to soften.",
+      "uses": [
+        {
+          "ingredient_id": "carrot",
+          "quantity": 105
+        }
+      ]
+    },
+    {
+      "title": "Add snap peas briefly",
+      "heat": "high",
+      "seconds": 30,
+      "timer_start": "Water returns to a full boil after all prepared snap peas have been added.",
+      "action": "Add ALL prepared snap peas from the 350 g before-trimming batch. When water boils again, start 30 sec. Keep the wood ear and carrots in the pot.",
+      "cue": "Snap peas are briefly blanched and still firm; stir-frying will finish them.",
+      "uses": [
+        {
+          "ingredient_id": "snap_peas",
+          "quantity": 350
+        }
+      ]
+    },
+    {
+      "title": "Drain immediately",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "The final 30 sec blanch is complete.",
+      "action": "Turn off the heat and drain all three vegetables in a colander. Shake off water well. Do not leave them sitting in the hot water. Continue straight to stir-frying.",
+      "cue": "Vegetables well drained; no bowl of blanching water remains.",
+      "uses": []
+    },
+    {
+      "title": "Warm oil",
+      "heat": "medium",
+      "seconds": 30,
+      "timer_start": "Heat is switched on under the dry wok with oil.",
+      "action": "Dry the wok. Add oil 25 ml and warm on MEDIUM for about 30 sec; swirl. Do not let it smoke.",
+      "cue": "Oil flows easily without smoking.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 25
+        }
+      ]
+    },
+    {
+      "title": "Fry garlic briefly",
+      "heat": "low",
+      "seconds": 15,
+      "timer_start": "All minced garlic is in the oil.",
+      "action": "Turn to LOW. Add minced garlic 10 g and stir for 15 sec, keeping it pale. Immediately add the vegetables next.",
+      "cue": "Garlic smells fragrant and remains pale.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Stir-fry the vegetables",
+      "heat": "medium-high",
+      "seconds": 120,
+      "timer_start": "All drained vegetables are in the wok.",
+      "action": "Add ALL drained snap peas, wood ear and carrot. Raise heat to MEDIUM-HIGH. Toss and turn for about 2 min, timed from all vegetables being added.",
+      "cue": "Vegetables are hot and evenly mixed; garlic has not burnt.",
+      "uses": []
+    },
+    {
+      "title": "Add sauce and finish cooking",
+      "heat": "medium-high",
+      "seconds": 60,
+      "timer_start": "The added sauce starts bubbling.",
+      "action": "Add light soy sauce 9 ml, oyster sauce 9 ml and sauce water 50 ml. Toss about 1 min from the sauce bubbling. Check a thick snap-pea pod and a carrot slice: both should be hot through and tender, with a little bite. If still hard, cook another 30 sec and check again. Keep stirring; sauce should lightly coat the vegetables.",
+      "cue": "A thick pod and carrot slice are tender and hot through, with a little bite; wood ear is hot throughout.",
+      "uses": [
+        {
+          "ingredient_id": "light_soy_sauce",
+          "quantity": 9
+        },
+        {
+          "ingredient_id": "oyster_sauce",
+          "quantity": 9
+        },
+        {
+          "ingredient_id": "sauce_water",
+          "quantity": 50
+        }
+      ]
+    },
+    {
+      "title": "Add fixed salt and serve",
+      "heat": "medium-high",
+      "seconds": 10,
+      "timer_start": "All 1 g salt has been sprinkled into the cooked vegetables.",
+      "action": "Add salt 1 g. Toss for 10 sec to distribute it evenly. Turn OFF and transfer to a serving plate immediately.",
+      "cue": "Vegetables lightly coated with sauce, plated and ready to eat.",
+      "uses": [
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Stir-fry oil 25 ml; light soy sauce 9 ml; oyster sauce 9 ml; sauce water 50 ml; final salt 1 g. No salt or oil in blanching water. Soy and oyster sauce also contain salt; total sodium is not calculated. No sugar, starch or chili.",
+  "recovery_note": "Do not cook wood ear that is slimy or abnormal-smelling. After soaking, wait for complete expansion and softness with no dry hard centre. Restart each blanch timer only after reboiling. Drain immediately after the snap peas' 30 sec. At the sauce stage, if a thick pod or carrot slice remains hard, stir-fry 30 sec more and check again. Do not use green colour alone as the completion test.",
+  "safety_source": {
+    "title": "Hong Kong CFS — Safe consumption of soaked mushrooms (15 March 2023)",
+    "url": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_200_04.html"
+  },
+  "image": {
+    "path": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/05-plate.png",
+    "kind": "edited_photo",
+    "alt": "Source-based edited plating reference: plump snap-pea pods, wood ear, carrot slices and garlic, not proof of an actual household trial."
+  },
+  "approval": null,
+  "show_prep_note": false,
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 54,
+  "visual_page_sizes": [
+    2,
+    3
+  ],
+  "image_note": "1: AI illustration · 2–5: source-photo edits / 示意",
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "REMOVE BOTH STRINGS",
+      "timing": "KEEP THE WHOLE POD + PEAS",
+      "lines": [
+        "Weigh 350 g before trimming; rinse. Hold one pod CLOSED. Bend off the tiny stem, keeping the string attached.",
+        "Pull the stem down along the side seam; the thin string comes away.",
+        "Turn the pod. Bend the other tiny tip and remove any string on the second seam.",
+        "Discard only tips and strings. Keep the pod and peas inside. Wash again; drain."
+      ],
+      "state": "No tough strings. Do not open the pod or take the peas out.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/01-remove-strings.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 70
+    },
+    {
+      "source_keys": [
+        "prep:2",
+        "prep:3"
+      ],
+      "title": "SOAK WOOD EAR; SLICE CARROT",
+      "timing": "FRIDGE · FIRST CHECK AFTER 2 HOURS",
+      "lines": [
+        "Rinse DRY wood ear 18 g. In a clean bowl, cover with cold water by 3 cm. Cover; soak in the FRIDGE.",
+        "After 2 hours, check: fully open and soft, no dry hard centre. If not, soak 30 min more; check again. Follow the pack if longer.",
+        "Drain; rinse; trim hard bases and tear small. Slimy or bad smell? Discard. Cook promptly.",
+        "Wash and peel carrot; weigh 105 g. Split lengthwise, flat side down; slice diagonally 2 mm thick.",
+        "Mince peeled garlic 10 g. Measure the seasonings and both cooking-water amounts listed above."
+      ],
+      "state": "Soft wood ear, thin carrot slices and minced garlic ready.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/02-prep.png",
+        "width": 1086,
+        "height": 1448,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1086,
+          "height": 1448
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2",
+        "step:3",
+        "step:4",
+        "step:5"
+      ],
+      "title": "BLANCH — SNAP PEAS LAST",
+      "timing": "REBOIL BEFORE EACH TIMER",
+      "lines": [
+        "Boil water 2000 ml in a large pot (at least 4 L). Add all soaked wood ear. REBOIL, then cook 3 min.",
+        "Keep wood ear in. Add carrot slices. REBOIL, then cook 1 min.",
+        "Add snap peas. REBOIL, then cook 30 sec.",
+        "Heat OFF. Drain ALL vegetables immediately; shake off water well. Do not leave them in hot water."
+      ],
+      "state": "Well drained. Snap peas are only pre-cooked; finish in the wok.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/03-blanch.png",
+        "width": 1086,
+        "height": 1448,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1086,
+          "height": 1448
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:6",
+        "step:7",
+        "step:8",
+        "step:9"
+      ],
+      "title": "GARLIC, VEGETABLES, THEN SAUCE",
+      "timing": "LOW FOR GARLIC · MED-HIGH TO FRY",
+      "lines": [
+        "Dry wok. MEDIUM: warm oil 25 ml for 30 sec; no smoke. LOW: garlic 10 g, stir 15 sec; keep pale.",
+        "Add ALL drained vegetables. MED-HIGH: toss 2 min from all vegetables being in.",
+        "Add light soy 9 ml + oyster sauce 9 ml + water 50 ml. Toss 1 min from sauce bubbling.",
+        "Check a thick pod and carrot slice: tender and hot through, with a little bite. Still hard? Cook 30 sec more; check again."
+      ],
+      "state": "Wood ear hot through; vegetables tender, sauce lightly coating.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/04-stir-fry.png",
+        "width": 1086,
+        "height": 1448,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1086,
+          "height": 1448
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:10"
+      ],
+      "title": "ADD SALT; PLATE",
+      "timing": "SALT 1 g · TOSS 10 SEC",
+      "lines": [
+        "When the vegetables are ready, add salt 1 g.",
+        "Toss 10 sec from adding the salt. Heat OFF; plate immediately."
+      ],
+      "state": "Whole snap-pea pods, soft wood ear and tender carrot slices.",
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-snap-peas-wood-ear-carrot/images/print/05-plate.png",
+        "width": 1086,
+        "height": 1448,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1086,
+          "height": 1448
+        }
+      }
+    }
+  ]
+}
