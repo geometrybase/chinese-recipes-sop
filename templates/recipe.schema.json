@@ -382,8 +382,7 @@
       "required": [
         "title",
         "lines",
-        "timing",
-        "state"
+        "timing"
       ],
       "oneOf": [
         {

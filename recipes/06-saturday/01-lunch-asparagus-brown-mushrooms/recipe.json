@@ -2,7 +2,7 @@
   "id": "asparagus-brown-mushrooms",
   "weekday": "saturday",
   "meal": "lunch",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "trial",
   "short_name_zh": "芦笋炒褐蘑菇",
   "title_zh": "芦笋炒褐蘑菇",
@@ -15,7 +15,7 @@
   "assumptions": [
     "The 12 household photos show the ingredients and cooking stages. For this revision the cook specified the intervals for preheating, sugar in oil, mushrooms before and after salt, frying soy sauce and stir-frying asparagus. There is no separate photo of the empty wok or the sugar going in.",
     "The original portions stand: 250 g asparagus before trimming and 10 whole button-size brown mushrooms. Keep every tender tip, peel only tough lower skin and cut the stalks on the diagonal. No blanching. The prep dimensions are working guides.",
-    "Oil 15 ml, sugar 1 g, scallion 5 g, garlic 6 g and salt 1 g carry over from the previous Saturday card. Light soy sauce 5 ml is a starting amount for this batch (also used in the same-size Friday version). The photos do not establish these seasoning quantities. No fixed water addition is indicated in the household method.",
+    "The user specified 2 g sugar. Oil 15 ml, scallion 5 g, garlic 6 g and salt 1 g carry over. Light soy sauce 5 ml is a starting amount. The photos show the cooking stages. No extra water is added.",
     "About 15 seconds for the scallion and garlic is retained as a guide from the photographed cook. Use the aroma as the cue. About 10 minutes of prep, burner settings and plating time are estimates. The earlier camera timestamps remain in the source notes."
   ],
   "ingredients": [
@@ -47,7 +47,7 @@
     {
       "id": "sugar",
       "name": "Sugar",
-      "quantity": 1,
+      "quantity": 2,
       "unit": "g",
       "kind": "pantry",
       "pantry_id": "sugar",
@@ -114,7 +114,7 @@
       "heat": "medium-low",
       "seconds": 30,
       "timer_start": "Sugar goes into the oil.",
-      "action": "Add 15 ml oil, then 1 g sugar. Stir for about 30 seconds.",
+      "action": "Add 15 ml oil, then 2 g sugar. Stir for about 30 seconds.",
       "cue": "Sugar is mixed through the oil.",
       "uses": [
         {
@@ -123,7 +123,7 @@
         },
         {
           "ingredient_id": "sugar",
-          "quantity": 1
+          "quantity": 2
         }
       ]
     },
@@ -211,14 +211,14 @@
       "uses": []
     }
   ],
-  "seasoning_note": "Stir 1 g sugar into 15 ml oil for about 30 seconds before the scallion and garlic. Salt the mushrooms with 1 g after 15 seconds. Fry for 2 minutes from adding salt, then add 5 ml light soy sauce and fry for 15 seconds before the asparagus.",
+  "seasoning_note": "Stir 2 g sugar into 15 ml oil for about 30 seconds before the scallion and garlic. Salt the mushrooms with 1 g after 15 seconds. Fry for 2 minutes from adding salt, then add 5 ml light soy sauce and fry for 15 seconds before the asparagus.",
   "recovery_note": "If the garlic begins to colour, add the mushrooms immediately. If the mushrooms are still firm at the soy checkpoint, stir until soft and juicy. If a thick asparagus slice is hard at the finish, give it 20 seconds more and check again.",
   "image": {
     "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/06-pan-to-plate.png",
     "kind": "photo",
     "alt": "Household photos of the final stir-fry in the wok, then on a white plate."
   },
-  "image_note": "Home cooking photos · Read each pair from left to right.",
+  "image_note": "Household photos",
   "visual_layout": "rows",
   "visual_photo_width_mm": 88,
   "visual_page_sizes": [
@@ -234,12 +234,10 @@
         "prep:2"
       ],
       "title": "Slice the vegetables",
-      "timing": "Keep every asparagus tip",
+      "timing": "Keep the top 4 cm whole\nSlice stalks and mushrooms 5 mm thick",
       "lines": [
-        "Wash the asparagus. Trim the woody bases. Peel the lower third if tough. Keep the top 4 cm whole. Slice the stalks on the diagonal, about 5 mm thick.",
-        "Clean and dry the mushrooms. Slice 5 mm thick. Cut the scallion into short lengths and finely chop the garlic."
+        "Rinse and drain. Trim woody ends, peel tough lower skin and slice the stalks diagonally."
       ],
-      "state": "Keep the raw asparagus separate from the mushrooms.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/01-prepared-vegetables.png",
         "width": 1212,
@@ -259,13 +257,11 @@
         "step:2",
         "step:3"
       ],
-      "title": "Heat the wok, then add oil and sugar",
-      "timing": "Empty wok · 60 sec   |   Sugar in oil · 30 sec",
+      "title": "Heat the wok",
+      "timing": "Empty wok · medium-low · 60 sec\n15 ml oil, then 2 g sugar · stir about 30 sec",
       "lines": [
-        "Heat the empty wok on medium-low for 60 seconds. Add 15 ml oil, then stir in 1 g sugar.",
-        "After about 30 seconds, add the scallion and garlic. Stir until fragrant (about 15 seconds)."
+        "Add 5 g chopped scallion and 6 g minced garlic. Fry until fragrant, about 15 sec."
       ],
-      "state": "The garlic smells fragrant and is still pale.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/02-fry-aromatics.png",
         "width": 1212,
@@ -284,13 +280,11 @@
         "step:4",
         "step:5"
       ],
-      "title": "Fry the mushrooms, then add salt",
-      "timing": "Mushrooms · 15 sec   |   After salting · 2 min",
+      "title": "Fry the mushrooms",
+      "timing": "Medium-high · fry mushrooms 15 sec\nAdd 1 g salt · fry 2 min more",
       "lines": [
-        "Turn to medium-high. Add the mushroom slices and stir-fry for 15 seconds.",
-        "Add 1 g salt. Start a fresh 2-minute timer and keep stirring."
+        "The mushrooms should be soft and juicy."
       ],
-      "state": "The mushrooms are soft and juicy.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/03-mushrooms-and-salt.png",
         "width": 1212,
@@ -308,12 +302,11 @@
       "source_keys": [
         "step:6"
       ],
-      "title": "Fry the soy sauce until fragrant",
+      "title": "Fry the soy sauce",
       "timing": "5 ml light soy sauce · 15 sec",
       "lines": [
-        "Add the soy sauce to the mushrooms. Stir-fry for 15 seconds, then add the raw asparagus tips and slices."
+        "Stir into the mushrooms until fragrant."
       ],
-      "state": "You can smell the soy sauce before the asparagus goes in.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/04-soy-then-asparagus.png",
         "width": 1212,
@@ -333,11 +326,10 @@
         "step:7"
       ],
       "title": "Stir-fry the asparagus",
-      "timing": "Medium-high heat · 3 min",
+      "timing": "Medium-high · 3 min uncovered",
       "lines": [
-        "Start the 3 minutes as soon as the asparagus goes in. Toss with the mushrooms and leave the lid off."
+        "Add all the raw tips and slices. Start timing as they go in."
       ],
-      "state": "The asparagus is bright green and glossy.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/05-stir-fry-asparagus.png",
         "width": 1212,
@@ -356,13 +348,11 @@
       "source_keys": [
         "step:8"
       ],
-      "title": "Check a thick slice and serve",
-      "timing": "Tender with a little bite",
+      "title": "Check a thick slice",
+      "timing": "Still hard? Fry 20 sec more.",
       "lines": [
-        "Taste a thick asparagus slice. If still hard, stir-fry for 20 seconds and check again.",
-        "Once tender, turn off the heat. Slide onto a plate and serve hot."
+        "When tender-crisp, turn off the heat and serve."
       ],
-      "state": "The thickest stalk slice is tender and the tips are intact.",
       "photo": {
         "path": "recipes/06-saturday/01-lunch-asparagus-brown-mushrooms/images/home-cook-2026-12-09/06-pan-to-plate.png",
         "width": 1212,

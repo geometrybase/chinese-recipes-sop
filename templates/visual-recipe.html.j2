@@ -160,7 +160,7 @@ footer { margin-top:auto; padding-top:7px; font-size:9pt; line-height:1.2; displ
 {% endif %}
 <div class="copy"><p class="timing">{{ card.timing }}</p>
 <ul class="instructions">{% for line in card.lines %}<li>{{ line }}</li>{% endfor %}</ul>
-<p class="ready"><strong>READY:</strong> {{ card.state }}</p>
+{% if card.state is defined %}<p class="ready"><strong>READY:</strong> {{ card.state }}</p>{% endif %}
 {% if card.diagram is defined %}<svg class="step-diagram" xmlns="http://www.w3.org/2000/svg" width="{{ card.diagram.width }}" height="{{ card.diagram.height }}" viewBox="0 0 {{ card.diagram.width }} {{ card.diagram.height }}" role="img" aria-label="{{ card.diagram.alt }}"><use href="#{{ card.diagram_id }}"/></svg>{% endif %}
 </div>
 </article>
