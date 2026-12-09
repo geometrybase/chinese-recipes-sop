@@ -1,0 +1,86 @@
+{
+  "created_date": "2026-12-09",
+  "request": "Use the household pink cast-iron pot for Tuesday chicken soup.",
+  "household_confirmed_appearance": "Dusty pink exterior, black interior, two loop handles; matching concentric-ring pink lid with gold knob (lid not needed in these two uncovered steps).",
+  "source_preservation": "Original source assets are retained unchanged.",
+  "edits": [
+    {
+      "step": 4,
+      "method": "Built-in image_gen tool; source-based AI image edit",
+      "taxonomy": "precise-object-edit",
+      "edit_target": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/source-frames/07-add-hot-water.png",
+      "cookware_reference": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/06-boiling-water-v4.png",
+      "cookware_reference_type": "AI-generated cookware illustration proxy; not the user's original photograph",
+      "output": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/04-add-water-pink-pot.png",
+      "generated_file": "/home/cjl/.codex/generated_images/01a25af9-8637-7211-9cd9-34812ed29580/exec-53998fc4-d5f6-4f0c-8af7-e283c40a0701.png",
+      "prompt": "Use case: precise-object-edit. Asset: square photorealistic recipe step illustration. Image 1 is the edit target: chicken pieces and ginger in light golden broth as hot water is poured into a soup pot. Image 2 is ONLY a cookware appearance reference (an AI illustration, not a food reference). Replace the black earthenware vessel in image 1 with a round dusty-pink cast-iron pot with matte BLACK interior and two matching pink loop handles, accurately following the pot's colors and handle style in image 2. Preserve the chicken and ginger and translucent light golden chicken broth in image 1; preserve the ongoing visible stream of hot water from a white electric kettle. Show the entire pot and both handles in a square frame with the same realistic kitchen stovetop context and slightly overhead camera. Broth remains safely below the rim with visible headspace. No lid covering pot. Remove all source captions, platform logos, text and UI from image 1. Do not import any contents from image 2: absolutely no pork ribs, dark braising sauce, star anise, cinnamon, garlic or scallions. At this step there are also NO chestnuts, NO morel mushrooms, NO longan and NO red dates. Only pale chicken pieces, yellow ginger and light golden broth in pot. No labels, numbers, watermark, branding or added garnish. Change only cookware and framing as necessary; preserve the water-pouring action and simple chicken soup.",
+      "visual_review": {
+        "status": "passed",
+        "inspected_with": "view_image",
+        "confirmed": [
+          "square full-pot framing with two pink loop handles",
+          "pink exterior and black interior",
+          "chicken and ginger in light golden broth",
+          "no chestnuts, morels, longan, red dates, ribs or braising spices",
+          "no text, captions, platform UI or logos",
+          "visible hot-water pour from white kettle"
+        ],
+        "limitation": "AI illustration of cookware substitution, not a photograph of a tested cooking result"
+      },
+      "edit_target_sha256": "e173a91e6630a416726605dfb2a98d52ceb9a889ccf1e95675b5401fad800552",
+      "edit_target_dimensions": [
+        720,
+        1280
+      ],
+      "cookware_reference_sha256": "8e09fc8664ae982d8adf72ae1eb1ef137a9d9a7832fab245a3915ba255a97583",
+      "cookware_reference_dimensions": [
+        1254,
+        1254
+      ],
+      "output_sha256": "7b3dc51ae5e9317c5d4229135a254c2682e6ca6cb7b8dcf7f269d38bb3d39663",
+      "output_dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "step": 5,
+      "method": "Built-in image_gen tool; source-based AI image edit",
+      "taxonomy": "precise-object-edit",
+      "edit_target": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/05-boil-no-dates.png",
+      "cookware_reference": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/06-boiling-water-v4.png",
+      "cookware_reference_type": "AI-generated cookware illustration proxy; not the user's original photograph",
+      "output": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/05-boil-pink-pot.png",
+      "generated_file": "/home/cjl/.codex/generated_images/01a25af9-8637-7211-9cd9-34812ed29580/exec-2f339f56-988c-4338-8708-9f2ccf810089.png",
+      "prompt": "Use case: precise-object-edit. Asset: square photorealistic recipe step illustration. Image 1 is the edit target: an uncovered boiling pot of pale chicken pieces, yellow ginger slices and light golden broth. Image 2 is ONLY a cookware appearance reference (an AI illustration, not a food reference). Replace only the black earthenware vessel in image 1 with a round dusty-pink cast-iron pot with matte BLACK interior and two matching pink loop handles, following the pot's colors and handle style in image 2. Preserve the chicken, ginger slices, bubbling translucent light golden chicken broth, stovetop background and slightly overhead view from image 1. Frame the full pot and both handles without cropping in a square image. The pot is UNCOVERED with visibly boiling liquid; no hand, kettle or pouring action. Broth is below the rim with visible headspace. Do not import any food from image 2: absolutely no pork ribs, dark brown braising sauce, star anise, cinnamon, garlic or scallions. At this early step there are also NO chestnuts, NO morel mushrooms, NO longan and NO red dates. Only chicken, ginger and light golden broth. No lid on pot, no text, captions, logos, labels, watermarks, platform UI or added garnish. Change only cookware and framing as needed; retain the visible uncovered boiling action.",
+      "visual_review": {
+        "status": "passed",
+        "inspected_with": "view_image",
+        "confirmed": [
+          "square full-pot framing with two pink loop handles",
+          "pink exterior and black interior",
+          "chicken and ginger in light golden broth",
+          "no chestnuts, morels, longan, red dates, ribs or braising spices",
+          "no text, captions, platform UI or logos",
+          "uncovered broth boiling visibly"
+        ],
+        "limitation": "AI illustration of cookware substitution, not a photograph of a tested cooking result"
+      },
+      "edit_target_sha256": "2f96c12d244cd379ba5af84fbd377346b9db978d48f1782696544292f72ed73e",
+      "edit_target_dimensions": [
+        1254,
+        1254
+      ],
+      "cookware_reference_sha256": "8e09fc8664ae982d8adf72ae1eb1ef137a9d9a7832fab245a3915ba255a97583",
+      "cookware_reference_dimensions": [
+        1254,
+        1254
+      ],
+      "output_sha256": "2b17cf8931397e2f6b250d559fd25280b1789277c60d57528cb53e20e7d5f8aa",
+      "output_dimensions": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}

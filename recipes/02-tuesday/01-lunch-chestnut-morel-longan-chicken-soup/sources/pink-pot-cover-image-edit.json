@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "method": "built-in image_gen source-based edit",
+  "edit_target": "/home/cjl/projects/chinese-recipes-sop/recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/source-frames/10-cover-simmer-ninety-minutes.png",
+  "cookware_style_proxy": "/home/cjl/projects/chinese-recipes-sop/recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/06-boiling-water-v4.png",
+  "reference_limitations": "The style reference is an earlier AI illustration based on the user's confirmed pot appearance, not the user's original photograph. Original household photo is available only in earlier conversation.",
+  "confirmed_appearance": "Pink exterior, black interior, two pink loop handles, matching pink concentric-ring lid, gold knob.",
+  "output": "images/print/06-cover-pink-pot.png",
+  "generated_path": "/home/cjl/.codex/generated_images/01a258a6-a8e6-7c73-b9f3-7e0613947a14/exec-c36a04d9-d2a3-41a0-a432-8962d94a99d6.png",
+  "prompt": "Use case: precise-object-edit. Image1 is the edit target: a hand using a towel to place the lid on a soup pot. Image2 is ONLY a cookware-appearance reference (an earlier AI illustration, ignore all its food, kettle, person and setting). In Image1 replace the black earthenware pot and bright yellow lid with the household round dusty-PINK CAST-IRON pot: pink exterior, two pink loop handles, BLACK interior, matching pink lid with concentric raised rings and a GOLD metal knob. Show the cloth-protected hand finishing placing this matching pink lid onto the pink pot; keep a visible gold rim of knob if naturally visible, while preserving a safe grip through the cloth. The lid is almost or fully closed for the covered simmer stage. Keep the original home-stove setting, camera angle and realistic photo style, do not import ribs or brown sauce fromImage2. Reframe as a clean SQUARE, pot centered, entire pot/lid and key hand action visible; no stretching. Remove all platform logos, author labels and Chinese captions. No text, numbers, arrows, timers, watermark or new ingredients. This is only a cookware replacement for a chicken soup recipe.",
+  "output_dimensions": [
+    1254,
+    1254
+  ],
+  "output_sha256": "36f00934eb8b600091e0347013c93e9ecc3d062be07c1c9bd678d7620bc6d0b3",
+  "visual_review": "Reviewed full generated image and actual A4 PDF page 2: pink exterior and loop handles, matching pink concentric-ring lid and gold knob, preserved cloth-protected lid action, no captions or key-action cropping."
+}

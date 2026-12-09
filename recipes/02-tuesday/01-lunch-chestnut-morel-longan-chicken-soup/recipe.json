@@ -2,7 +2,7 @@
   "id": "chestnut-morel-longan-chicken-soup",
   "weekday": "tuesday",
   "meal": "lunch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
   "title_zh": "板栗羊肚菌桂圆鸡汤",
   "short_name_zh": "板栗羊肚菌桂圆鸡汤",
@@ -11,7 +11,7 @@
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared soup with other dishes. Use all pieces from one shop-cut half chicken.",
   "visual_time_note": "Allow about 2 h 15 min. Start 2½ hours before lunch; soak morels while preparing the chicken.",
-  "equipment": "Gas stove; wok; deep covered soup pot of at least 4 L; clean soaking bowl; strainer; knife and board; scale and ml measure; timer. Pot size and scale precision are working requirements, not confirmed household equipment.",
+  "equipment": "Gas stove; wok for chicken and ginger; household pink cast-iron pot with black interior, two loop handles and matching pink lid with a gold knob for the soup; clean soaking bowl; strainer; knife and board; scale and ml measure; timer. Pot capacity and scale precision are not confirmed.",
   "heat_guide": "MEDIUM for chicken; LOW for ginger. Bring soup to a boil, then keep a steady uncovered boil for 10 min. For covered simmering use LOW with small active bubbles, not an unheated soak.",
   "assumptions": [
     "The user requested a new Tuesday lunch chestnut chicken soup with 8 morels and 8 dried longans, based on the Friday mushroom-bamboo chicken soup v0.2.2. This is a separate recipe; the Friday recipe remains unchanged. The user-specified counts remain pieces and are not converted to invented gram weights.",
@@ -22,8 +22,8 @@
     "The source chicken workflow is retained: gentle rinse and drain, dry-fry without blanching or added oil, fry ginger, add fresh hot water, boil uncovered 10 min, then simmer covered for 90 min. This draft splits the covered stage into 60 min chicken alone plus 30 min after chestnuts, soaked morels and longan are added. Start each covered timer only after small active bubbles resume. Reheating time is additional.",
     "UAF Extension says dried morels in liquid-rich dishes such as soup need at least 20 min cooking. The final 30 min of active simmering is a working schedule for this soup, not a guarantee that every mushroom or preparation is risk-free. Morels must not be eaten raw or merely soaked. Use commercially sold edible morels, not unidentified or false morels. The chestnut 30 min target is informed by OSU chestnut guidance; the published simmer example is for in-shell nuts and does not validate this mixed soup. Check that a fork passes easily through a chestnut centre; if hard, simmer 10 min more and check again.",
     "The source rinses raw chicken. Preserve gentle flow without splashing, then hand washing and cleaning/sanitizing the sink and chicken-contact tools. Official advice generally discourages rinsing raw chicken; these are the source household workflow's retained precautions, not a claim that rinsing is needed. No new probe or child deboning instruction is added.",
-    "Use a suitably deep soup pot in which 1800 ml water covers the chicken and there is room to add the chestnuts, morels and longan later. Actual pot shape, ingredient size and evaporation vary. The 2 h 15 min estimate includes overlapping soaking and preparation; starting 2½ hours before lunch allows a buffer. It is an estimate, not a measured household cooking time.",
-    "Cards 2–4 and 6 retain source-video chicken actions with square crop windows. New ingredient preparation, boiling without the source red dates, ingredient addition and the finished soup need clearly labelled illustrative edits. Source photos/video must remain preserved. Images are not proof of weights, counts or a household trial."
+    "The user specifies the household pink cast-iron pot for soup cooking, with black interior, two loop handles and a matching pink lid with concentric rings and a gold knob. Keep the wok for dry-frying chicken and ginger, then transfer to the pink pot. Its capacity, model and coating are unconfirmed; no litre capacity is inferred. The 1800 ml water must cover the chicken with room left for the later additions. Actual ingredient size and evaporation vary. Retain LOW heat with small active bubbles; the separate rib recipe does not set this soup's heat. The 2 h 15 min estimate includes overlapping soaking and preparation; starting 2½ hours before lunch allows a buffer. It is an estimate, not a measured household cooking time.",
+    "Cards 2–3 retain source-video chicken actions with square crop windows. Card 1 is an AI ingredient-preparation illustration; cards 4–8 are labelled AI edits showing the designated pink cast-iron soup pot. The pot appearance reference is the earlier AI-generated rib illustration 06-boiling-water-v4.png, based on previously confirmed cookware details; it is not the original household photograph. Source photos/video, complete frames and earlier edits remain preserved. Images are not proof of weights, counts or a household trial."
   ],
   "ingredients": [
     {
@@ -134,8 +134,8 @@
       "title": "Transfer and add hot water",
       "heat": "high",
       "seconds": 300,
-      "timer_start": "Heat is on under the soup pot; heating duration is an estimate. Wait for boiling.",
-      "action": "Move chicken, ginger and rendered chicken fat to a deep soup pot of at least 4 L. Add fresh hot water 1800 ml. Water must cover the chicken; use a suitably narrow pot. Leave room for the additions. Bring to a boil.",
+      "timer_start": "Heat is on under the pink cast-iron pot; heating duration is an estimate. Wait for boiling.",
+      "action": "Move chicken, ginger and rendered chicken fat from the wok to the pink cast-iron pot (black inside). Add fresh hot water 1800 ml to cover the chicken. Leave room for the additions. Bring to a boil.",
       "cue": "Chicken covered with water; soup boiling.",
       "uses": [
         {
@@ -202,11 +202,11 @@
   "seasoning_note": "No added oil, cooking wine or red dates. Salt is 4 g total, all at the end. Discard morel soaking water; add fresh hot soup water 1800 ml.",
   "recovery_note": "Fry chicken until pooled water is gone before adding ginger. Keep the covered soup actively simmering with small bubbles. Morels must complete the final 30 min cooking after reheating, never be served raw or merely soaked. If a chestnut centre is still hard, simmer 10 min more and check again.",
   "image": {
-    "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-soup.png",
+    "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-pink-pot.png",
     "kind": "edited_photo",
-    "alt": "Source-based edited reference of chestnut, morel, dried longan and chicken soup; not a photograph of a household cooking trial."
+    "alt": "AI-edited illustration of chestnut, morel, dried longan and chicken soup in the household-style pink cast-iron pot with black interior; not a photograph of a household cooking trial."
   },
-  "image_note": "2–4, 6: video frames · 1: AI illustration · 5, 7–8: AI edits / 示意",
+  "image_note": "2–3: video frames · 1: AI illustration · 4–8: AI edits / 示意",
   "visual_layout": "rows",
   "visual_photo_width_mm": 45,
   "visual_page_sizes": [
@@ -300,20 +300,20 @@
       "title": "TRANSFER & ADD HOT WATER",
       "timing": "FRESH HOT WATER 1800 ml",
       "lines": [
-        "Move chicken, ginger and chicken fat into a deep soup pot (at least 4 L).",
+        "Move chicken, ginger and chicken fat into the pink cast-iron pot (black inside).",
         "Add hot water 1800 ml to cover the chicken. Leave room for the additions. Bring to a boil."
       ],
       "state": "Chicken covered; soup boiling.",
       "photo": {
-        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/source-frames/07-add-hot-water.png",
-        "width": 720,
-        "height": 1280,
-        "kind": "photo",
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/04-add-water-pink-pot.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
         "crop": {
           "x": 0,
-          "y": 250,
-          "width": 720,
-          "height": 720
+          "y": 0,
+          "width": 1254,
+          "height": 1254
         }
       }
     },
@@ -329,7 +329,7 @@
       ],
       "state": "10-minute uncovered boil complete.",
       "photo": {
-        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/05-boil-no-dates.png",
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/05-boil-pink-pot.png",
         "width": 1254,
         "height": 1254,
         "kind": "edited_photo",
@@ -353,15 +353,15 @@
       ],
       "state": "First 60-minute covered simmer complete.",
       "photo": {
-        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/source-frames/10-cover-simmer-ninety-minutes.png",
-        "width": 720,
-        "height": 1280,
-        "kind": "photo",
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/06-cover-pink-pot.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
         "crop": {
           "x": 0,
-          "y": 280,
-          "width": 720,
-          "height": 720
+          "y": 0,
+          "width": 1254,
+          "height": 1254
         }
       }
     },
@@ -378,7 +378,7 @@
       ],
       "state": "Chestnuts tender; morels cooked for the full 30 min.",
       "photo": {
-        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/07-add-chestnuts-morels-longan.png",
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/07-additions-pink-pot.png",
         "width": 1254,
         "height": 1254,
         "kind": "edited_photo",
@@ -402,7 +402,7 @@
       ],
       "state": "Salt dissolved. Serve warm.",
       "photo": {
-        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-soup.png",
+        "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-pink-pot.png",
         "width": 1254,
         "height": 1254,
         "kind": "edited_photo",

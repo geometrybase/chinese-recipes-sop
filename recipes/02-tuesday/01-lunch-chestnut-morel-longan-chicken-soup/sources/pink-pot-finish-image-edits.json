@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-09",
+  "method": "Built-in image_gen image edits, one call per asset; local inputs inspected before editing and both saved outputs visually inspected.",
+  "request": "Use the household pink cast-iron pot for Tuesday chestnut, morel and longan chicken soup.",
+  "source_policy": "Original soup illustration images remain unchanged. New illustrations change cookware appearance only. These are AI-edited instructional illustrations, not household photographs or trial-cooking evidence.",
+  "cookware_reference": {
+    "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/06-boiling-water-v4.png",
+    "sha256": "8e09fc8664ae982d8adf72ae1eb1ef137a9d9a7832fab245a3915ba255a97583",
+    "role": "Cookware-only visual proxy. This is a prior AI-edited ribs illustration, not the user's actual household cookware photograph. The user's confirmed facts specify pink exterior, black interior, two loop side handles and a pink concentric-ring lid with gold knob. No ribs, braising sauce, spices, kettle, person or other scene content should transfer.",
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  "edits": [
+    {
+      "step": 7,
+      "input": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/07-add-chestnuts-morels-longan.png",
+      "input_sha256": "905ada1e6dfec074e8159448ac497690e9c29cd264bf6799b613e5739c208f7a",
+      "output": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/07-additions-pink-pot.png",
+      "output_sha256": "7c02ebafe1f759ef375193237c16e39f0f6ff9274da3ce3eeca9715e690f3b81",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "Use case: precise-object-edit. Create a square photorealistic cooking instruction image, editing ONLY the cookware in image 1. Image 1 is the exact soup scene to preserve; image 2 is a cookware-only style proxy, not a food/scene reference. Replace image 1's black earthenware pot with the pink cast-iron pot shown in image 2: dusty pale pink exterior, BLACK interior, two pink oval loop side handles. If the lid is visible, it must be pink with concentric rings and a gold knob; do not add a lid if it would obstruct the original action. Keep the exact original food: pale cooked chicken chunks, golden peeled chestnut kernels, recognizable true morel mushrooms with brown elongated honeycomb caps, small amber pitted longan flesh, clear golden chicken broth. Preserve the ingredients' arrangement, soup colour and quantity, camera perspective, lighting and kitchen backdrop. Frame the whole centered pot and relevant action clearly in a square image with visibly pink exterior and handles and black inside. Do not import ANY ribs, dark brown braising sauce, star anise, cinnamon, garlic, scallions, kettle, people or background from image 2. No captions, logos, UI or text. Preserve the original hand in the upper right tipping the white bowl full of chestnuts, morels and pitted longan into the soup, including the ingredients midway through falling. Preserve every food type and the original cooking action.",
+      "visual_review": "Passed: pink exterior and two loop handles, black interior, golden chicken broth, chestnut kernels, true honeycomb morels and amber pitted longan preserved; hand tipping white bowl and falling ingredients retained; square frame without text."
+    },
+    {
+      "step": 8,
+      "input": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-soup.png",
+      "input_sha256": "7a95284b5ad25ef66158bbe2dff9d825b9fd10bed09b27f399553aa78a655999",
+      "output": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-pink-pot.png",
+      "output_sha256": "ebbdb720a495c98b515db92bb16700d0eef9509207f7bbad9af5a530de77b176",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "Use case: precise-object-edit. Create a square photorealistic cooking instruction image, editing ONLY the cookware in image 1. Image 1 is the exact soup scene to preserve; image 2 is a cookware-only style proxy, not a food/scene reference. Replace image 1's black earthenware pot with the pink cast-iron pot shown in image 2: dusty pale pink exterior, BLACK interior, two pink oval loop side handles. If the lid is visible, it must be pink with concentric rings and a gold knob; do not add a lid if it would obstruct the original action. Keep the exact original food: pale cooked chicken chunks, golden peeled chestnut kernels, recognizable true morel mushrooms with brown elongated honeycomb caps, small amber pitted longan flesh, clear golden chicken broth. Preserve the ingredients' arrangement, soup colour and quantity, camera perspective, lighting and kitchen backdrop. Frame the whole centered pot and relevant action clearly in a square image with visibly pink exterior and handles and black inside. Do not import ANY ribs, dark brown braising sauce, star anise, cinnamon, garlic, scallions, kettle, people or background from image 2. No captions, logos, UI or text. Preserve the original large stainless steel ladle entering from the right and holding a ladleful of golden soup, with chicken, chestnuts, honeycomb morels and amber pitted longan visible around it. Preserve the serving action and food details.",
+      "visual_review": "Passed: pink exterior and two loop handles, black interior, golden broth, chicken, chestnut kernels, true honeycomb morels and amber pitted longan preserved; stainless ladle serving action retained; square frame without text."
+    }
+  ]
+}
