@@ -1,0 +1,29 @@
+{
+  "created_on": "2026-12-09",
+  "recipe_version": "0.1.2",
+  "method": "Built-in image_gen, precise-object-edit",
+  "reference_input_note": "The user cookware photos were visually examined in the conversation; no accessible local originals were found. Their observed features were described in each prompt. File inputs were the pre-existing AI illustrations only.",
+  "images": [
+    {
+      "input": "../images/print/04-caramel.png",
+      "output": "../images/print/04-caramel-v2.png",
+      "kind": "ai_illustration",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied square cooking-step illustration. Change only the pink cast-iron pot's entire cream/beige interior to a satin BLACK interior, matching the user's stated real cookware. Keep the existing pink outer walls, pink double loop handles, pot size, viewpoint, stove, background, lighting, food, hands and composition. All inner side walls, visible inner base, and rim interior must be black, with realistic subtle reflections, never cream or beige. This is a cookware appearance correction for a printed household recipe. Preserve the shallow golden amber sugar liquid, its bubbles and small translucent sugar pieces, the exact wooden spatula and stirring action. The amber sugar must still be visible by natural highlights over the black inner base; it is not burnt black sugar. Keep full square framing. No text, labels, branding or watermark. Opaque background.",
+      "inspection": "Visually checked: full square composition retained; pink exterior and black interior visible; original cooking action preserved."
+    },
+    {
+      "input": "../images/print/05-coat-ribs.png",
+      "output": "../images/print/05-coat-ribs-v2.png",
+      "kind": "ai_illustration",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied square cooking-step illustration. Change only the pink cast-iron pot's entire cream/beige interior to a satin BLACK interior, matching the user's stated real cookware. Keep the existing pink outer walls, pink double loop handles, pot size, viewpoint, stove, background, lighting, food, hands and composition. All inner side walls, visible inner base, and rim interior must be black, with realistic subtle reflections, never cream or beige. This is a cookware appearance correction for a printed household recipe. Preserve every pork rib and the light caramel coating, wooden spatula, hand, and stirring action. No added water or ingredients. Keep full square framing. No text, labels, branding or watermark. Opaque background.",
+      "inspection": "Visually checked: full square composition retained; pink exterior and black interior visible; original cooking action preserved."
+    },
+    {
+      "input": "../images/print/06-boiling-water.png",
+      "output": "../images/print/06-boiling-water-v2.png",
+      "kind": "ai_illustration",
+      "prompt": "Use case: precise-object-edit. Edit target: supplied square recipe illustration of pouring boiling water from a steel kettle into a pink cast-iron pot of pork ribs. Make only these cookware corrections: replace ALL cream/beige inner walls and visible inner base of the pink pot with a satin BLACK interior; change the small silver knob of the pink lid lying to the left to a GOLD metallic knob. Keep the concentric rings and pink lid, exterior pink walls, both pink loop handles and the same pot geometry. Preserve the exact kettle, water pouring stream, pork ribs, sauce stage, cloth-protected hand, clothing, stove, blue flame, viewpoint and full square composition. Black interior should be clearly visible above the food line, with subtle realistic reflections, no beige strip anywhere. These are appearance corrections following the user's household cookware photo, not a new cooking step. No text, labels, brands or watermark. Opaque background.",
+      "inspection": "Visually checked: full square composition retained; pink exterior and black interior visible; original cooking action preserved. Visible lid knob is gold; kettle, water stream and protected hand retained."
+    }
+  ]
+}

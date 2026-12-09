@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-09",
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "source_photo_availability": "User supplied cookware photographs in conversation only. No accessible local original was found. These two calls use the existing recipe illustrations as file inputs and the described household stainless-steel wok shape as a textual reference; the user's original cookware photo was not attached to these individual generation calls.",
+  "scope": "Replace tall stainless blanching stockpot with a broad, shallow, rounded stainless wok with long tubular front handle, rivets and opposite helper handle. Preserve ingredient stages and actions. No recipe text, timing, quantities, notes or context modified.",
+  "honesty_label": "AI-edited illustration / 局部AI修改示意; not an actual household photograph or proof of measured dimensions.",
+  "edits": [
+    {
+      "input": "images/print/02-skim.png",
+      "output": "images/print/02-skim-v2.png",
+      "prompt": "Use case: precise-object-edit. Asset: square recipe action photograph illustration. Edit the provided source image, making ONLY the following cookware correction: replace its tall, straight-sided stainless steel stockpot with a wide shallow rounded-belly stainless steel wok matching this description of the user's household wok: broad flared round opening, polished silver gently curved inner sidewalls, low curved sides, a long silver tubular metal handle projecting toward the front-left foreground attached by visible rivets, and a short helper handle opposite. No lid. The cookware should read unmistakably as a shallow Chinese stainless-steel wok, not a stockpot, saucepan or bowl. Preserve the original photograph's pork-rib pieces, plain cloudy blanching water covering the ribs, gentle simmer, foam, ladle full of skimmed foam, hand actively skimming, gas burner, kitchen background, lighting and close oblique camera angle. Fit the wok naturally around the same food and liquid without spills; maintain useful headroom above the water. Allow a little extra room within the square to show the distinctive long handle without obscuring the ladle, hand, ribs or skimming action. No new ingredients. No text, numbers, arrows, captions, labels, logos or watermarks. Keep a square 1:1 composition and realistic anatomy/reflections. This is a localized AI cookware edit of an existing AI illustration, not a real household photograph. The user's original cookware photograph has no accessible local file and is NOT an attached image for this call; the household shape is described here.",
+      "transparent_background": false,
+      "output_width": 1254,
+      "output_height": 1254,
+      "checks": {
+        "visually_inspected": true,
+        "square_aspect": true,
+        "no_text_or_labels": true,
+        "wide_shallow_stainless_wok": true,
+        "long_metal_handle_and_opposite_helper_handle": true,
+        "rivets_visible": true,
+        "no_lid": true,
+        "ingredients_and_action_preserved": true,
+        "detail": "Pale ribs remain covered by cloudy gently simmering blanching water; ladle/hand actively skim foam. Long handle is visible at front-left and helper handle at rear."
+      }
+    },
+    {
+      "input": "images/print/03-steel-bowl.png",
+      "output": "images/print/03-steel-bowl-v2.png",
+      "prompt": "Use case: precise-object-edit. Asset: square recipe action photograph illustration. Edit the provided source image ONLY in the BACKGROUND blanching vessel: replace the tall straight-sided stainless steel stockpot on the rear burner with a wide shallow rounded-belly stainless steel Chinese wok. Household cookware description: broad flared round opening, polished silver curved inner sidewalls, low rounded sides, long silver tubular metal handle projecting toward the front-left, rivet attachment, short helper handle opposite. No lid. The background vessel must clearly be a shallow wok, not a soup pot. Preserve the entire foreground unchanged: stainless steel mixing bowl, its shape and size, cooked pale pork ribs already in it, hand supporting the bowl, slotted spoon with three pork rib pieces suspended above the bowl, spoon-holding hand, visible draining water droplets and the transfer action. Preserve pork ribs and blanching water inside the background wok, stove, counter, background, lighting and camera view. Place the new long wok handle visibly where it does not obscure the foreground bowl or hands, preferably diagonally toward the front-left alongside the bowl. Do not change ingredients, food colour, quantities, spoon or transfer direction. No text, numbers, arrows, captions, logos or watermarks. Preserve square 1:1 composition. This is a localized AI cookware edit of an existing AI illustration, not a real household photograph. The user's original cookware photograph has no accessible local file and is NOT an attached image for this call; the household shape is described here.",
+      "transparent_background": false,
+      "output_width": 1254,
+      "output_height": 1254,
+      "checks": {
+        "visually_inspected": true,
+        "square_aspect": true,
+        "no_text_or_labels": true,
+        "wide_shallow_stainless_wok": true,
+        "long_metal_handle_and_opposite_helper_handle": true,
+        "rivets_visible": true,
+        "no_lid": true,
+        "ingredients_and_action_preserved": true,
+        "detail": "Foreground stainless bowl, ribs, supporting hand, slotted spoon and dripping transfer action retained; only background blanching vessel visibly changed to shallow stainless wok."
+      }
+    }
+  ]
+}

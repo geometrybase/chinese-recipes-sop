@@ -1,0 +1,68 @@
+{
+  "recorded_on": "2026-12-09",
+  "method": "Built-in image_gen__imagegen edit tool; two independent calls. No CLI/API fallback and no programmatic image alteration.",
+  "skill": "/home/cjl/.codex/skills/.system/imagegen/SKILL.md",
+  "purpose": "Update the existing Monday red-braised pork ribs illustrations to the user-confirmed cookware appearance, preserving cooking actions and complete compositions.",
+  "source_photo_reference": {
+    "availability": "User's real cookware photos were available only in the conversation; no local source photograph was supplied to these two calls.",
+    "features_from_parent_conversation_observation": "Pink cast-iron pot with black interior and two pink handles; matching pink lid with concentric rings and a gold metallic knob.",
+    "limit": "Only the existing project illustration was sent as each edit target. No claim is made that the generated pot is an exact photographic reproduction or that brand, capacity or coating material is known."
+  },
+  "non_destructive": true,
+  "records": [
+    {
+      "key": "07-check-ribs",
+      "input": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/07-check-ribs.png",
+      "output": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/07-check-ribs-v2.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a258a7-4fde-7602-b60d-c49d2c30c8c2/exec-7328d395-a5ac-43b8-a06e-f7740f7be0eb.png",
+      "built_in_method": "image_gen__imagegen",
+      "arguments": {
+        "referenced_image_paths": [
+          "/home/cjl/projects/chinese-recipes-sop/recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/07-check-ribs.png"
+        ],
+        "transparent_background": false
+      },
+      "full_prompt": "Use case: precise-object-edit. Asset type: an existing photo-style instructional cooking illustration for a printed recipe. Edit only cookware finish in the supplied edit target. The user has separately shown a real pink cast-iron pot with a black interior, two pink handles, a pink lid with concentric rings, and a gold metallic lid knob. That real reference photograph is available only in the conversation and is NOT a locally attached reference for this edit; the explicit textual features above are the reference. Do not guess or add any brand, capacity, coating identity, logo, writing, or other features. Change every visible beige/cream inner wall and exposed pot base of the pink pot to a realistic black interior, retaining realistic highlights and sauce stains. Change the visible silver lid knob on the pink lid to gold metallic, keeping its shape and placement; preserve the pink lid and existing concentric rings. Keep the pot exterior and both handles pink and preserve all pot geometry. Maintain the source's full square canvas and entire original composition; do not crop, zoom, stretch, squeeze, or alter the aspect ratio. No new text or graphic labels. Preserve everything outside those precise finish edits as closely as possible. This input is a single square photograph-style illustration, NOT a two-panel image: preserve that one-image structure. Keep the fork tenderness-check action unchanged: the exact fork, spoon, lifted rib, visible tender meat fibers, hands, hand positions, other ribs, ginger, tied scallion, sauce volume, stove, countertop, lighting, and perspective. Do not add a thermometer or change any food. The cream wall in the pot must become black, and the silver knob on the lid at upper left must become gold; those are the only intended changes.",
+      "output_dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "output_sha256": "ca6859672bc9d7810f83175fdd32ae7be2e10d762b86f0ed1876034e7cc964b3",
+      "inspection": {
+        "method": "Viewed original local input, generated output, and saved workspace output with view_image; checked original and output square PNG dimensions.",
+        "result": "Accepted for intended cookware-finish correction.",
+        "confirmed_changes": "Visible cream inner pot walls now black; visible silver lid knob now gold metallic. Pink exterior, handles and concentric-ring lid retained.",
+        "preserved_content": "Single-image square composition retained. Fork and spoon tenderness check, lifted rib, hand positions, ribs, ginger, tied scallion, sauce and cooking setup remain visually consistent.",
+        "additional_checks": "No added text, logos, cropping, stretching or changed ingredient type or cooking action observed.",
+        "limitation": "Inspection establishes visual/content consistency, not pixel identity. AI output is illustrative, not source photography or household trial evidence."
+      }
+    },
+    {
+      "key": "08-reduce",
+      "input": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/08-reduce.png",
+      "output": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/08-reduce-v2.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a258a7-4fde-7602-b60d-c49d2c30c8c2/exec-c12f6cf3-db54-4c5c-8aea-401eea72be46.png",
+      "built_in_method": "image_gen__imagegen",
+      "arguments": {
+        "referenced_image_paths": [
+          "/home/cjl/projects/chinese-recipes-sop/recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/08-reduce.png"
+        ],
+        "transparent_background": false
+      },
+      "full_prompt": "Use case: precise-object-edit. Asset type: an existing photo-style instructional cooking illustration for a printed recipe. Edit only cookware finish in the supplied edit target. The user has separately shown a real pink cast-iron pot with a black interior, two pink handles, a pink lid with concentric rings, and a gold metallic lid knob. That real reference photograph is available only in the conversation and is NOT a locally attached reference for this edit; the explicit textual features above are the reference. Do not guess or add any brand, capacity, coating identity, logo, writing, or other features. Change every visible beige/cream inner wall and exposed pot base of the pink pot to a realistic black interior, retaining realistic highlights and sauce stains. Change the visible silver lid knob on the pink lid to gold metallic, keeping its shape and placement; preserve the pink lid and existing concentric rings. Keep the pot exterior and both handles pink and preserve all pot geometry. Maintain the source's full square canvas and entire original composition; do not crop, zoom, stretch, squeeze, or alter the aspect ratio. No new text or graphic labels. Preserve everything outside those precise finish edits as closely as possible. This input is a complete square two-column photo collage with a thin white central divider. Preserve BOTH columns, their exact size and the divider; do not crop or rearrange. Only edit the left column's pink pot inner walls/base from cream to black and the visible silver lid knob at upper left from silver to gold. Keep the left-column slotted-ladle action exactly: hand and utensil positions, removed scallion knot, ginger slice, cinnamon bark, star anise, ribs and all sauce unchanged. Keep the ENTIRE RIGHT COLUMN completely unchanged: same finished ribs, arrangement, glazed surfaces, white plate, sauce puddle, background and lighting. Do not modify any food, ingredient count, or action.",
+      "output_dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "output_sha256": "10b7b0a33c40a3595aa988750ac4c3ec13559e06c5ed909c58edcdb4c3a0cdbb",
+      "inspection": {
+        "method": "Viewed original local input, generated output, and saved workspace output with view_image; checked original and output square PNG dimensions.",
+        "result": "Accepted for intended cookware-finish correction.",
+        "confirmed_changes": "Visible cream inner pot walls now black; visible silver lid knob now gold metallic. Pink exterior, handles and concentric-ring lid retained.",
+        "preserved_content": "Complete square two-column collage and central divider retained. Left-column hand, slotted ladle and lifted ginger/scallion/cinnamon/star anise action remain visually consistent; right-column finished plate retains the same dish, arrangement and composition.",
+        "additional_checks": "No added text, logos, cropping, stretching or changed ingredient type or cooking action observed.",
+        "limitation": "Inspection establishes visual/content consistency, not pixel identity. AI output is illustrative, not source photography or household trial evidence."
+      }
+    }
+  ]
+}

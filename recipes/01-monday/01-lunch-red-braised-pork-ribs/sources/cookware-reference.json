@@ -1,0 +1,49 @@
+{
+  "recorded_on": "2026-12-09",
+  "recipe_id": "red-braised-pork-ribs",
+  "recipe_version": "0.1.2",
+  "source": "Two cookware photos attached by the user in this conversation, with explicit clarification of black interior and stainless-steel wok for blanching.",
+  "photos": [
+    {
+      "id": "user-pink-cast-iron",
+      "local_original_path": null,
+      "viewed_in_conversation": true,
+      "user_confirmed": [
+        "Pink cast-iron pot",
+        "Black interior"
+      ],
+      "observed": [
+        "Two pink loop handles",
+        "Matching pink lid with concentric rings",
+        "Gold-coloured lid knob"
+      ],
+      "recipe_use": "Frying caramel, coating ribs and braising."
+    },
+    {
+      "id": "user-stainless-wok",
+      "local_original_path": null,
+      "viewed_in_conversation": true,
+      "user_confirmed": [
+        "Stainless-steel wok for blanching"
+      ],
+      "observed": [
+        "Wide rounded metal body",
+        "Long silver metal handle attached with rivets"
+      ],
+      "recipe_use": "Cold-water blanch on medium heat; skim and lift into stainless bowl."
+    }
+  ],
+  "unavailable_information": [
+    "Brand or exact model",
+    "Measured capacity and dimensions",
+    "Interior coating material"
+  ],
+  "original_photo_status": "The two photos were visible in the conversation, but accessible local originals could not be located. No local original archive is claimed.",
+  "edit_method": "Built-in image_gen edits of existing AI step illustrations, constrained by descriptions of the observed cookware features. The user's photos were not supplied as local file inputs.",
+  "unchanged": "Food ingredients, quantities, heat settings, times, cooking action sequence, Monday lunch assignment and original AI assets retained.",
+  "edit_logs": [
+    "cookware-wok-edits.json",
+    "cookware-braising-edits.json",
+    "cookware-finish-edits.json"
+  ]
+}
