@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "recipe_version": "0.1.3",
+  "method": "Built-in image_gen; precise-object-edit with two recent conversation images",
+  "reference": {
+    "role": "Appearance reference",
+    "source": "User-attached white electric kettle photograph",
+    "local_original_path": null,
+    "provided_directly_to_image_tool": true,
+    "mechanism": "num_last_images_to_include: 2",
+    "observed_features": [
+      "White cylindrical body",
+      "Flat round white lid",
+      "Tall white side handle",
+      "Short pouring lip",
+      "Circular dark display near lower front",
+      "Separate electric base"
+    ],
+    "limitations": "Exact model and capacity are unconfirmed. The pictured 94°C is an incidental display reading, not the recipe's boiling target. Original attachment remains in the conversation and was not separately archived as a local file."
+  },
+  "edit_target": "../images/print/06-boiling-water-v2.png",
+  "output": "../images/print/06-boiling-water-v3.png",
+  "kind": "ai_illustration",
+  "prompt": "Use case: precise-object-edit / compositing. Input roles: the first of the two images is the user's real white electric kettle reference; the second is the existing square cooking illustration and is the EDIT TARGET. Edit only the kettle and the necessary gripping hand placement in the cooking illustration. Replace the stainless stovetop kettle with the exact visually matching white electric jug kettle from the reference: tall clean white cylindrical body, flat round white lid with a fine dark/silver seam, short small triangular pouring lip at the upper rim, tall straight white side handle with a rectangular open grip, and a small circular black display near the lower front. The cook must hold its SIDE handle and tilt the entire kettle naturally, pouring the same stream of hot water into the same place at the pot edge. Keep the kettle off its electrical base: no base, cord or plug attached during pouring. Make the display dark/unlit, without copying 94 degrees or any temperature numerals, branding, Chinese controls or handwriting. Use the white kettle's actual shape, not a bulbous metal whistling kettle. Preserve all other content of the edit target: pink double-handle cast-iron pot with BLACK interior, pink lid and GOLD knob to left, every pork rib and sauce, water stream, cloth-protected other hand, apron, kitchen background, burner and blue flame, natural lighting, and full square framing. Do not add any text or labels. This remains an AI recipe illustration, not a claim of a real cooking photograph. Opaque background.",
+  "inspection": "Visually checked: white cylindrical kettle, side handle and dark round display match visible reference features; pouring action retained, no attached power base or cord, no numeric temperature, pink pot with black interior and gold lid knob retained; full square image retained.",
+  "preserved": "Previous illustration retained; ingredients, amounts, heat, timing, action sequence, other images and Monday lunch unchanged."
+}

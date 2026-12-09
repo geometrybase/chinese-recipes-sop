@@ -2,7 +2,7 @@
   "id": "red-braised-pork-ribs",
   "weekday": "monday",
   "meal": "lunch",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "status": "draft",
   "title_zh": "红烧排骨",
   "short_name_zh": "红烧排骨",
@@ -11,7 +11,7 @@
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared dish with rice and vegetables. User-specified ribs: 750 g, bone-in.",
   "visual_time_note": "STAINLESS WOK: blanch · PINK CAST IRON (BLACK INSIDE): fry + braise",
-  "equipment": "Gas stove; wide stainless-steel wok with a long handle (working capacity at least 4 L); slotted ladle; stainless bowl; colander; kitchen paper; pink cast-iron pot with black interior and lid (working size about 22–24 cm, at least 3 L); heatproof spatula; heatproof jug/kettle for boiling water; food probe; fork; tongs; scale; ml measure; timer. The wok shape and the pink pot's black interior are confirmed by the user's photos. Actual dimensions and capacities, brand/model, coating type and probe availability are unconfirmed; listed sizes remain working assumptions.",
+  "equipment": "Gas stove; wide stainless-steel wok with a long handle (working capacity at least 4 L); slotted ladle; stainless bowl; colander; kitchen paper; pink cast-iron pot with black interior and lid (working size about 22–24 cm, at least 3 L); heatproof spatula; white electric kettle with a side handle for boiling water; food probe; fork; tongs; scale; ml measure; timer. The wok shape and the pink pot's black interior are confirmed by the user's photos. Actual dimensions and capacities, brand/model, coating type and probe availability are unconfirmed; listed sizes remain working assumptions.",
   "heat_guide": "MEDIUM from cold water for blanching in stainless steel. LOW to melt rock sugar gently in the pink cast-iron pot, MEDIUM to coat ribs, then LOW with the lid on for a gentle braise. MEDIUM, lid off, for the final reduction. Do not heat the cast-iron pot empty on high heat.",
   "assumptions": [
     "User moved this recipe to Monday lunch on 2026-12-09, keeping 750 g bone-in pork ribs (一斤半), a stainless-steel wok with cold water and MEDIUM heat for blanching, skimming foam clean before lifting ribs into a stainless bowl, and the pink cast-iron pot for both frying and braising. Braising water must be BOILING. User confirmed cinnamon is available and should stay, and specifically selected rock sugar. The user's cookware photos confirm a wide stainless-steel wok with a long handle for blanching and a black interior in the pink cast-iron pot. These are appearance and cookware clarifications; the recipe method, amounts, heat and times are unchanged.",
@@ -25,7 +25,8 @@
     "BOILING braising water 750 ml should just cover compactly arranged ribs in the stated working pot. The optional BOILING 200 ml reserve is a single measured addition usable once at initial filling OR later during the same braise. Actual extra water is 0 or 200 ml; unused reserve is not added. The ingredient ledger includes the optional branch once, not an instruction to always add it. If already used and the pot runs nearly dry again, stop heating and reassess pot size/flame instead of continuing dry or inventing more unmeasured water.",
     "Cover and maintain a gentle simmer on LOW; start the 60 min timer only after simmering resumes and the lid is closed. Check/stir the bottom and turn ribs at 20 and 40 min. Time is a trial estimate: meat must meet both the 75°C-for-30-sec probe check and the fork-tenderness check. If either fails, continue covered at a gentle simmer in 10 min increments and recheck.",
     "Because cast iron retains heat, use MEDIUM rather than the source's final HIGH heat to reduce the sauce. When liquid is about one-third of its starting depth, remove all ginger, scallion, cinnamon and star anise; if already at that depth when uncovering, remove them then. Continue only until a thin glossy coating and a shallow layer of juice remain. Do not reduce dry. Heat off and plate promptly.",
-    "All eight process pictures are AI illustrations, with the cookware appearance revised to follow the user's reference photos: a wide long-handled stainless-steel wok and a pink cast-iron pot with black interior. They remain illustrations, not source-recipe photos, photographs of the household cooking process, or evidence of an exact pot brand/model or coating type. No image proves actual weights, heat, doneness or a cooking trial. Status remains draft; no household trial or approval has occurred."
+    "All eight process pictures are AI illustrations, with the cookware appearance revised to follow the user's reference photos: a wide long-handled stainless-steel wok and a pink cast-iron pot with black interior. They remain illustrations, not source-recipe photos, photographs of the household cooking process, or evidence of an exact pot brand/model or coating type. No image proves actual weights, heat, doneness or a cooking trial. Status remains draft; no household trial or approval has occurred.",
+    "The user's kettle photo shows a white cylindrical electric kettle with a flat round lid, side handle, short spout, round dark display near the lower front and separate base. Step 6's illustration follows these visible features; exact model and capacity are not inferred. The photo's displayed 94°C is only the captured display reading, not a new boiling-water target. The boiling-water requirement, amounts and all cooking actions remain unchanged."
   ],
   "ingredients": [
     {
@@ -417,7 +418,7 @@
       ],
       "state": "Gentle simmer with liquid around the ribs.",
       "photo": {
-        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/06-boiling-water-v2.png",
+        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/06-boiling-water-v3.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
