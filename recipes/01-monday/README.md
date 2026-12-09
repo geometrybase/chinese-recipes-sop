@@ -1,5 +1,11 @@
 # 周一 / Monday
 
-尚未指定菜名。由用户指定后，在本目录新增 `<recipe-id>/recipe.json`，并登记到 `context/weekly-menu.json` 当天的 `recipes`。
+文件夹按 `01-lunch-`（中饭）、`02-dinner-`（晚饭）分组，PDF 文件名使用中文。
 
-Dish names are pending the user’s choice. Each dish keeps its recipe, images and print files in one folder.
+## 午餐 / Lunch
+
+3 位成人＋1 位儿童共享，当前已指定：
+
+1. [红烧排骨 PDF](01-lunch-red-braised-pork-ribs/周一-中饭-红烧排骨.pdf)：排骨750 g；不锈钢锅冷水中火焯水、撇净浮沫后转不锈钢盆；粉色铸铁锅炒制和焖烧，加开水，保留桂皮、使用冰糖。
+
+每菜目录保留配方、说明、HTML 中间文件和参考图片，最终交付 PDF。当前为待试做草稿；不自动安排其他菜。

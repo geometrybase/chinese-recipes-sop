@@ -1,8 +1,8 @@
 {
   "id": "red-braised-pork-ribs",
-  "weekday": "thursday",
+  "weekday": "monday",
   "meal": "lunch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "draft",
   "title_zh": "红烧排骨",
   "short_name_zh": "红烧排骨",
@@ -14,7 +14,7 @@
   "equipment": "Gas stove; stainless pot holding at least 4 L; slotted ladle; stainless bowl; colander; kitchen paper; pink cast-iron pot with lid (about 22–24 cm, at least 3 L); heatproof spatula; heatproof jug/kettle for boiling water; food probe; fork; tongs; scale; ml measure; timer. Pot dimensions, coating, probe availability and exact model are unconfirmed working requirements.",
   "heat_guide": "MEDIUM from cold water for blanching in stainless steel. LOW to melt rock sugar gently in the pink cast-iron pot, MEDIUM to coat ribs, then LOW with the lid on for a gentle braise. MEDIUM, lid off, for the final reduction. Do not heat the cast-iron pot empty on high heat.",
   "assumptions": [
-    "User specified Thursday lunch, 750 g bone-in pork ribs (一斤半), a stainless pot with cold water and MEDIUM heat for blanching, skimming foam clean before lifting ribs into a stainless bowl, and the pink cast-iron pot for both frying and braising. Braising water must be BOILING. User confirmed cinnamon is available and should stay, and specifically selected rock sugar.",
+    "User moved this recipe to Monday lunch on 2026-12-09, keeping 750 g bone-in pork ribs (一斤半), a stainless pot with cold water and MEDIUM heat for blanching, skimming foam clean before lifting ribs into a stainless bowl, and the pink cast-iron pot for both frying and braising. Braising water must be BOILING. User confirmed cinnamon is available and should stay, and specifically selected rock sugar.",
     "The source is 圆猪猪's 红烧排骨, Xiachufang recipe 9730. All 11 ingredient rows and 8 steps were read from the public index of the exact recipe URLs; direct access required a slider verification. Source photos were not obtained or visually checked. Source facts and access limits are retained in sources/manifest.json and sources/source-summary.txt.",
     "The user's 750 g ribs are not mechanically scaled from the source's 400 g. Trial quantities are rock sugar 25 g, oil 15 ml, peeled ginger 15 g, scallion 15 g, cinnamon 2 g, 2 whole star anise, light soy sauce 25 ml, salt 2 g, cold blanching water 2000 ml, BOILING braising water 750 ml, and an optional single BOILING top-up of 200 ml. Source oil/soy/wine quantities in grams are not being converted to ml. These are separately selected, untested household working amounts.",
     "Source cinnamon is 8 g for 400 g ribs. This draft uses a milder 2 g trial quantity and does not scale 8 g by 750/400. Cinnamon availability and use are user-confirmed; its trial mass is not. Rock sugar is the user-selected form of the existing sugar pantry item.",
@@ -261,7 +261,7 @@
     "url": "https://www.fehd.gov.hk/english/publications/code/allc_4.html"
   },
   "image": {
-    "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/08-reduce.png",
+    "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/08-reduce.png",
     "kind": "ai_illustration",
     "alt": "AI illustration of removing whole aromatics from pink cast-iron pot and plated glossy red-braised pork ribs. Not source photography or household trial evidence."
   },
@@ -290,7 +290,7 @@
       ],
       "state": "Ribs and seasonings ready.",
       "photo": {
-        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/01-prep.png",
+        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/01-prep.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
@@ -315,7 +315,7 @@
       ],
       "state": "Foam removed. Ribs are NOT fully cooked yet.",
       "photo": {
-        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/02-skim.png",
+        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/02-skim.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
@@ -340,7 +340,7 @@
       ],
       "state": "Dry-surfaced ribs ready to go into caramel.",
       "photo": {
-        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/03-steel-bowl.png",
+        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/03-steel-bowl.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
@@ -365,7 +365,7 @@
       ],
       "state": "Light golden caramel. Add ribs immediately.",
       "photo": {
-        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/04-caramel.png",
+        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/04-caramel.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
@@ -390,7 +390,7 @@
       ],
       "state": "Even caramel coating, no burnt spots.",
       "photo": {
-        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/05-coat-ribs.png",
+        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/05-coat-ribs.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
@@ -417,7 +417,7 @@
       ],
       "state": "Gentle simmer with liquid around the ribs.",
       "photo": {
-        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/06-boiling-water.png",
+        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/06-boiling-water.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
@@ -442,7 +442,7 @@
       ],
       "state": "Both checks passed. Keep liquid in the pot.",
       "photo": {
-        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/07-check-ribs.png",
+        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/07-check-ribs.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
@@ -468,7 +468,7 @@
       ],
       "state": "Tender glossy ribs, shallow sauce, no whole spices.",
       "photo": {
-        "path": "recipes/04-thursday/01-lunch-red-braised-pork-ribs/images/print/08-reduce.png",
+        "path": "recipes/01-monday/01-lunch-red-braised-pork-ribs/images/print/08-reduce.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
