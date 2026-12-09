@@ -9,8 +9,9 @@
   "changes": {
     "ingredient": "Flat snow peas replace plump sugar snap peas.",
     "schedule": "Monday dinner, new recipe; Wednesday unchanged.",
-    "retained": "All amounts; no soy or oyster sauce; 1-hour soaking; trim before washing; simplified printed step 2; carrot/wood-ear then peas blanching.",
-    "untested_timing_adaptation": "Retain 3 min carrot/wood-ear blanch + 1 min snow-pea blanch (both after reboil). Shorten subsequent stir-fry from 2 min to 1 min, and 50 ml water finish from 1 min to 30 sec after boiling. Retain texture/hot-through endpoint and 30 sec recovery."
+    "retained": "All amounts; no soy or oyster sauce; 1-hour soaking; trim before washing; simplified printed step 2; subsequent frying and water-finishing times; all images.",
+    "untested_timing_adaptation": "Subsequent stir-fry remains 1 min and 50 ml water finish remains 30 sec after boiling, with texture/hot-through endpoint and 30 sec recovery. The combined 3-min blanch and these finishing times have not been trialled at home.",
+    "user_confirmed_blanch": "For v0.2.0, add ALL prepared snow peas, soaked wood ear and carrot slices together to boiling water. Time 3 min from the water returning to a boil, then drain all immediately."
   },
   "web_fallback_reason": "Practical cooking guidance is outside the previously inspected data-hub catalogue. Existing source article and official extension guidance were used; no claims of data-hub data.",
   "sources": [
@@ -27,14 +28,32 @@
       "limitations": "Freezing guidance is used only as supporting comparison; its water ratio and timing convention are not copied into this household recipe."
     }
   ],
-  "status": "draft; structural checks and actual two-page A4 PDF visual inspection complete; no household cooking trial",
+  "status": "draft; v0.2.0 structural checks and actual two-page A4 PDF visual review complete; no household cooking trial",
+  "version": "0.2.0",
+  "history": [
+    {
+      "version": "0.1.0",
+      "blanch": "Carrot and soaked wood ear 3 min after reboil, then add snow peas 1 min after reboil; superseded by v0.2.0 user instruction.",
+      "verification": {
+        "all_eight_amounts_match_base": true,
+        "simplified_printed_step_2_preserved": true,
+        "source_photos_byte_identical": 6,
+        "image_count": 5,
+        "pdf_pages": 2,
+        "pdf_page_size": "A4 portrait",
+        "visual_review": "Each PDF page reviewed: correct Monday dinner header, v0.1.0 and continuous page numbers; no overflow; flat snow peas in every step image."
+      }
+    }
+  ],
   "verification": {
-    "all_eight_amounts_match_base": true,
-    "simplified_printed_step_2_preserved": true,
-    "source_photos_byte_identical": 6,
-    "image_count": 5,
+    "version": "0.2.0",
+    "all_ingredient_quantities_unchanged": true,
+    "all_three_vegetables_added_once_together": true,
+    "blanch_seconds_from_reboil": 180,
+    "later_frying_unchanged": true,
+    "images_unchanged": true,
     "pdf_pages": 2,
     "pdf_page_size": "A4 portrait",
-    "visual_review": "Each PDF page reviewed: correct Monday dinner header, v0.1.0 and continuous page numbers; no overflow; flat snow peas in every step image."
+    "visual_review": "Both pages checked: v0.2.0, correct continuous page numbers, combined blanch instructions, no stale split sequence, no overflow or image cropping."
   }
 }
