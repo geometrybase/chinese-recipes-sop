@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "recipe_version": "0.3.0",
+  "method": "Built-in image_gen image edit; original full-square illustration used as reference. Output copied without cropping or rescaling.",
+  "input": "images/print/01-prep.png",
+  "output": "images/print/01-prep-v2.png",
+  "generated_source": "/home/cjl/.codex/generated_images/01a258a6-a8e6-7c73-b9f3-7e0613947a14/exec-69977163-6df1-4028-87ca-17965c9695c0.png",
+  "prompt": "Edit this square photorealistic home cooking preparation image for a precise illustrated recipe. Preserve the full 1:1 framing, stainless steel bowl of raw pork rib pieces, kitchen background and wooden cutting board, and the four small seasoning bowls (rock sugar, soy sauce, salt, cooking oil). Replace ALL the aromatic ingredients along the front of the board with this exact neat set, arranged separately and countably without overlap: THREE thick large Chinese green onion sections (da cong, pale white/light green cylindrical stalks, each approximately one finger long, NOT thin scallions and NOT tied into a knot); THREE thin ginger slices; SIX peeled individual garlic cloves lightly smashed so each remains a cohesive identifiable clove with a small crack, NOT minced; ONE whole star anise; ONE small cinnamon bark sliver the size of a little finger; ONE dried bay leaf. Make enough clear space in the lower board area to show all these distinct groups. No other aromatics. No scallion knot. Preserve realistic textures, warm natural light and original photographic style. These are cooking ingredients, no labels, no text, no watermarks. Keep the whole square image, no cropping. Save edited image as a new file.",
+  "visual_checks": [
+    "Exactly 3 thick pale large-green-onion cut sections; no scallion knot.",
+    "Exactly 3 ginger slices and 6 individual lightly smashed peeled garlic cloves.",
+    "1 whole star anise, 1 small cinnamon bark sliver and 1 bay leaf.",
+    "Raw ribs and all four seasoning bowls retained, square frame and photographic style preserved.",
+    "Illustration is not measurement evidence; exact amounts are stated in the PDF text."
+  ],
+  "original_retained": true
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "scope": "Replace thin scallion knots with two thick finger-length cooked Chinese large green onion segments. Align ginger/garlic/spices with the revised braise, preserving cooking and removal actions.",
+  "honesty_label": "AI-edited illustration / 局部AI修改示意; not an actual household photograph or proof of measured dimensions or exact obscured ingredient counts.",
+  "edits": [
+    {
+      "input": "images/print/07-check-ribs-v2.png",
+      "output": "images/print/07-check-ribs-v3.png",
+      "prompt": "Use case: precise-object-edit. Minimal local recipe-ingredient edit of the supplied square cooking illustration. Preserve the pink cast-iron Dutch oven with BLACK inner surface, pink lid with gold knob, braised pork ribs, brown simmering sauce, both hands, spoon supporting one rib and the fork penetrating/pulling its tender meat to check doneness. Replace the existing bundle/knot of THIN scallion greens with exactly TWO separate cooked Chinese LARGE GREEN ONION stalk segments (da cong), each straight and finger-length, about 7 cm long and 2 cm thick, stout cylindrical white/light-green stalks softened and stained tan/olive by braising. They are not thin scallions, not chopped rings, not tied together, and not a knot. In the surrounding braising liquid represent exactly TWO ginger slices (counting the existing slice), SIX lightly smashed peeled garlic cloves, ONE whole star anise, ONE short little-finger-sized cinnamon bark piece, and ONE bay leaf. Place these naturally among ribs at the periphery without obscuring the fork, supported rib or doneness-checking action. Some garlic may be partly submerged/occluded; do not overcrowd the image or turn ingredients into an arranged display. Do not add additional spices, scallion knots or excess ginger. Preserve camera, pot geometry, food amount, black interior, stove, lighting and square 1:1 framing. No text, numbers, arrows, captions, labels, logos or watermarks. This remains an AI-edited recipe illustration, not a real household photograph.",
+      "transparent_background": false,
+      "output_width": 1254,
+      "output_height": 1254,
+      "correction": {
+        "reason": "First generation visibly included seven garlic cloves instead of the recipe's six. One focused removal correction was requested.",
+        "input_generated_image": "/home/cjl/.codex/generated_images/01a258b7-fd03-7890-8343-fb2d23d9f3d6/exec-7fe75066-c292-4e05-a36e-f02250d7ad1e.png",
+        "prompt": "Precise single-object removal edit. This square illustration currently shows SEVEN peeled garlic cloves; the recipe needs SIX. Remove ONLY the uppermost garlic clove, which is directly ABOVE the large upper-left yellow ginger slice and immediately LEFT of the top long thick onion stalk segment (near x=540, y=340 in this 1254-square image). Replace that one small garlic clove with the surrounding brown braising sauce. Preserve every other pixel/composition as closely as possible: keep the other six garlic cloves, exactly two thick cooked onion segments at the back, both ginger slices, one star anise, one small cinnamon bark piece, one bay leaf, all pork ribs, fork-and-spoon doneness check, hands, pink pot with black interior, pink lid/gold knob, stove and lighting. Do not add or move any ingredient. No text or labels. Keep 1:1 square. This is a localized AI illustration correction.",
+        "result": "The excessive uppermost garlic was removed. Some cloves are partly hidden/submerged in the final image; the illustration is not a counting or measured-quantity proof, and exact quantities are carried by the recipe and prep image."
+      },
+      "checks": {
+        "visually_inspected": true,
+        "square_aspect": true,
+        "no_text_or_labels": true,
+        "two_thick_separate_cooked_onion_segments": true,
+        "no_thin_scallion_knot": true,
+        "pink_cast_iron_with_black_interior_preserved": true,
+        "main_action_preserved": true,
+        "detail": "Fork-and-spoon tenderness check retained. Two thick cooked onion segments, two ginger slices, one star anise, one short cinnamon piece and one bay leaf are visible; garlic remains among ribs/sauce with natural occlusion."
+      }
+    },
+    {
+      "input": "images/print/08-reduce-v2.png",
+      "output": "images/print/08-reduce-v3.png",
+      "prompt": "Use case: precise-object-edit. Keep this entire SQUARE 1:1 side-by-side TWO-PANEL recipe illustration intact, including the central white divider and unchanged right-hand plated glossy braised pork ribs on a white plate. Edit only the aromatics in the LEFT panel's removal action: replace the thin scallion knot on the raised slotted spoon with exactly TWO separate cooked thick Chinese LARGE GREEN ONION stalk segments (da cong), straight finger-length cylinders about 7 cm long and 2 cm thick, softened white/light-green layers now tan/olive from braising. NOT thin scallions, NOT tied, NOT a knot. The slotted spoon is removing those TWO onion segments together with TWO ginger slices, ONE whole star anise, ONE little-finger-sized short cinnamon bark piece, and ONE bay leaf. The contents can overlap naturally but must remain credible as these ingredients. Add a few visible pale/tan braised garlic cloves between the ribs IN THE POT to communicate that the six lightly smashed garlic cloves remain in the braising dish; no garlic on the removal spoon. Preserve the spoon-holding hand, pink cast-iron pot with BLACK interior, simmering sauce, all pork ribs, pink lid and gold knob, wooden spatula, stove, countertop and lighting. Preserve the right plated-dish panel as closely to the original as possible. No additional herbs or spices, and absolutely no scallion knot. No text, numbers, captions, arrows, labels, logos or watermarks. Do not crop, distort, change the two-panel layout or stretch either image. This is a local AI recipe-illustration edit, not a real household photograph.",
+      "transparent_background": false,
+      "output_width": 1254,
+      "output_height": 1254,
+      "checks": {
+        "visually_inspected": true,
+        "square_aspect": true,
+        "no_text_or_labels": true,
+        "two_thick_separate_cooked_onion_segments": true,
+        "no_thin_scallion_knot": true,
+        "pink_cast_iron_with_black_interior_preserved": true,
+        "main_action_preserved": true,
+        "detail": "Full square two-panel composition preserved. Left slotted spoon holds two thick onion segments, two ginger slices, one star anise, one short cinnamon piece and one bay leaf; garlic is left in the pot, not on the spoon. Right plated-ribs panel remains substantially unchanged."
+      }
+    }
+  ]
+}

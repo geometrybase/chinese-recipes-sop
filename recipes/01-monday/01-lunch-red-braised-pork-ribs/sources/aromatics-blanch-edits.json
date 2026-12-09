@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-09",
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "scope": "Add only the new blanching aromatics: one finger-length thick Chinese large green onion segment and one ginger slice. Preserve the stainless wok, skimming and transfer actions, ribs and square composition.",
+  "honesty_label": "AI-edited illustration / 局部AI修改示意; not an actual household photograph or proof of measured dimensions.",
+  "edits": [
+    {
+      "input": "images/print/02-skim-v2.png",
+      "output": "images/print/02-skim-v3.png",
+      "prompt": "Use case: precise-object-edit. Make a minimal local ingredient addition to the provided square recipe illustration. Add exactly ONE finger-length thick Chinese large green onion stalk segment (da cong: a short stout white to very pale green cylinder, about 7 cm long and 2 cm diameter, straight cut ends, NOT a thin scallion and NOT tied into a knot) and exactly ONE broad thin pale-yellow ginger slice to the blanching water in the stainless steel wok. Place these two clearly visible aromatics floating separately near the left/rear area of the water without obscuring pork ribs or the skimming ladle. Preserve absolutely everything else: the broad shallow silver stainless wok, its curved sides, long tubular front-left handle, rivets, opposite helper handle, plain pale pork ribs, cloudy blanching water level, gentle simmer, foam, the ladle collecting foam, hand position, stove, countertop, lighting and square 1:1 composition. No garlic, star anise, cinnamon, bay leaves, other spices, extra onion pieces or extra ginger pieces. No green onion knot. Do not put aromatics in the skimming ladle. No text, numbers, labels, arrows, logos or watermarks. The result is an AI-edited recipe illustration, not a real household photo.",
+      "transparent_background": false,
+      "output_width": 1254,
+      "output_height": 1254,
+      "checks": {
+        "visually_inspected": true,
+        "square_aspect": true,
+        "no_text_or_labels": true,
+        "exactly_one_thick_white_pale_green_onion_segment_in_blanch_water": true,
+        "exactly_one_ginger_slice_in_blanch_water": true,
+        "no_garlic_star_anise_cinnamon_bay_leaf_or_other_aromatics": true,
+        "stainless_wok_long_handle_and_helper_handle_retained": true,
+        "existing_cooking_action_preserved": true,
+        "detail": "One straight thick onion segment and one ginger slice are visible separately in the rear-left water. Foam-filled ladle and hand still skim; no aromatics are in the ladle."
+      }
+    },
+    {
+      "input": "images/print/03-steel-bowl-v2.png",
+      "output": "images/print/03-steel-bowl-v3.png",
+      "prompt": "Use case: precise-object-edit. Make a minimal local ingredient addition ONLY INSIDE THE BACKGROUND STAINLESS STEEL WOK'S BLANCHING WATER in the provided square recipe illustration. Add exactly ONE finger-length thick Chinese large green onion stalk segment (da cong: a straight stout white to very pale green cylinder about 7 cm long and 2 cm diameter, straight cut ends; NOT a thin scallion or tied knot) and exactly ONE broad thin pale-yellow ginger slice, both remaining visibly afloat in the background wok water. They are the blanching aromatics left behind when ribs are lifted out. Preserve the foreground completely: the stainless mixing bowl contains ONLY pale pork ribs with no onion or ginger; the slotted spoon contains ONLY the existing pork rib pieces, with no aromatics; retain the draining water droplets, supporting hand, spoon-holding hand and transfer action. Preserve the background wok shape, shallow curved silver sides, long metal tubular left-front handle, rivets, opposite helper handle, pork ribs/water, stove, kitchen setting, lighting and square 1:1 composition. No additional onion or ginger pieces. No garlic, star anise, cinnamon, bay leaves, other spices or green-onion knots anywhere. No text, numbers, labels, arrows, logos or watermarks. This is a localized AI recipe-illustration edit, not a real household photograph.",
+      "transparent_background": false,
+      "output_width": 1254,
+      "output_height": 1254,
+      "checks": {
+        "visually_inspected": true,
+        "square_aspect": true,
+        "no_text_or_labels": true,
+        "exactly_one_thick_white_pale_green_onion_segment_in_blanch_water": true,
+        "exactly_one_ginger_slice_in_blanch_water": true,
+        "no_garlic_star_anise_cinnamon_bay_leaf_or_other_aromatics": true,
+        "stainless_wok_long_handle_and_helper_handle_retained": true,
+        "existing_cooking_action_preserved": true,
+        "detail": "One onion segment and one ginger slice remain in the background blanching wok. Foreground steel bowl and slotted spoon contain pork ribs only; droplets and transfer preserved."
+      }
+    }
+  ]
+}
