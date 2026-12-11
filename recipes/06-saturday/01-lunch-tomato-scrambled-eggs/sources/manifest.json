@@ -130,28 +130,29 @@
         "step:3"
       ],
       "photo": {
-        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/source-frames/04-fry-eggs.png",
-        "width": 720,
-        "height": 1280,
-        "kind": "photo",
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/02-eggs-back-to-bowl-v030.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "ai_illustration",
         "crop": {
           "x": 0,
-          "y": 430,
-          "width": 720,
-          "height": 720
+          "y": 0,
+          "width": 1254,
+          "height": 1254
         }
       }
     },
     {
       "step": 3,
       "source_keys": [
-        "step:4"
+        "step:4",
+        "step:5"
       ],
       "photo": {
-        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/03-fry-tomatoes.png",
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/03-fry-scallions-v030.png",
         "width": 1254,
         "height": 1254,
-        "kind": "edited_photo",
+        "kind": "ai_illustration",
         "crop": {
           "x": 0,
           "y": 0,
@@ -163,11 +164,11 @@
     {
       "step": 4,
       "source_keys": [
-        "step:5",
-        "step:6"
+        "step:6",
+        "step:7"
       ],
       "photo": {
-        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/04-return-eggs.png",
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/04-return-eggs-v030.png",
         "width": 1254,
         "height": 1254,
         "kind": "edited_photo",
@@ -181,19 +182,19 @@
     }
   ],
   "final_reference": {
-    "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/source-frames/13-finished-dish.png",
-    "width": 720,
-    "height": 1280,
-    "kind": "photo",
+    "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/05-finished-scallions-v030.png",
+    "width": 1254,
+    "height": 1254,
+    "kind": "edited_photo",
     "crop": {
       "x": 0,
-      "y": 300,
-      "width": 720,
-      "height": 720
+      "y": 0,
+      "width": 1254,
+      "height": 1254
     }
   },
   "image_edit_record": "images/print/generation.json",
   "source_cooking_review": "sources/source-review.json",
   "household_adaptation_record": "notes.md",
-  "review_date": "2026-12-04"
+  "review_date": "2026-12-11"
 }

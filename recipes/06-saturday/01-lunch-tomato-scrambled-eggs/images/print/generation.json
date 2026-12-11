@@ -34,5 +34,66 @@
     "width": 1254,
     "height": 1254,
     "sha256": "745095785341b0e6218921c8cca332f36ca795f17117fbc24aaaacca39bfe9f2"
+  },
+  {
+    "key": "eggs-back-to-bowl",
+    "refs": [
+      "images/source-frames/05-lift-eggs.png",
+      "images/source-frames/02-raw-eggs.png"
+    ],
+    "prompt": "Use case: compositing. Asset type: ONE square photorealistic cooking instruction reference, honestly labeled AI illustration outside the image. Image 1 is the cooking stage and black wok/red silicone spatula reference; Image 2 is the exact stainless steel handled egg-mixing bowl reference. Show the cooked scrambled eggs being lifted with the same red spatula from the black wok into the SAME stainless steel handled bowl from Image 2, which has now been washed and is clean and dry. Some fully set soft yellow egg curds already sit in the bowl; one last cooked portion is on the spatula just above the bowl. This is after frying, before any tomatoes or scallions enter the wok. Preserve the source kitchen, grey worktop/wall, source angle, natural light and ordinary home cooking appearance. Keep the bowl, the food and the transfer action entirely visible, centered in a square; do not stretch. Do not show liquid raw eggs, tomatoes, scallions, a serving plate, soap or water. No captions, numbers, text, logo or watermark.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a26504-7d77-7610-aed8-07072a56e385/exec-c55bd22a-1458-4b9f-ac0a-e73a9954e187.png",
+    "output_path": "images/print/02-eggs-back-to-bowl-v030.png",
+    "target_version": "0.3.0",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "9b557a732194dc1bb0edacda5ac971d4b7f6198f7dcb0b3df6d8d3255641f8c2",
+    "date": "2026-12-11",
+    "kind": "ai_illustration"
+  },
+  {
+    "key": "scallions-before-tomatoes",
+    "refs": [
+      "images/print/03-fry-tomatoes.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Asset type: ONE square photorealistic recipe instruction illustration based on this source-derived black wok photo. Preserve the exact black wok, red silicone spatula, angle, stove and grey wall, framing and natural light. Change ONLY the pan contents and corresponding spatula residue to the EARLIER aromatic-frying stage: a small measured pile of finely chopped scallion white and green rings gently sizzling in a thin film of clear cooking oil near the center, being stirred by the red spatula. Freshly fragrant, lightly softened, not browned or burnt. NO tomatoes or eggs yet in the wok: this is the step immediately before adding tomatoes. Keep all scallions and the full working spatula head in view. Food centered, square 1:1, no stretching. No new utensils, ingredients, hands, labels, text, logo or watermark. This added user-requested action is an illustration, not an original video frame.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a26504-7d77-7610-aed8-07072a56e385/exec-d1fc8039-5653-4d21-b0d7-e88b0078048b.png",
+    "output_path": "images/print/03-fry-scallions-v030.png",
+    "target_version": "0.3.0",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "35f054862ebf04e07ab132d2ef60bd3e5833dcbbbe9649fc9218acdf0bfc7032",
+    "date": "2026-12-11",
+    "kind": "ai_illustration"
+  },
+  {
+    "key": "tomato-return-scallions-v030",
+    "ref": "images/print/04-return-eggs.png",
+    "output_path": "images/print/04-return-eggs-v030.png",
+    "prompt": "Use case: precise-object-edit. Asset type: square photorealistic recipe step reference. Edit only the supplied image. Preserve the exact black wok, camera angle, lighting, yellow fully cooked eggs piled on top of soft skin-on tomato chunks BEFORE mixing, and the existing generous orange-red juices. Make a minimal local ingredient edit: add a small amount of finely chopped spring onion that has already been sauteed and softened, embedded in the tomato sauce around the egg pile. The onion pieces should be subdued pale green and light green, naturally partly submerged; NOT fresh garnish on top of the eggs. Keep the food quantities, recognizable egg pile and tomato arrangement as close as possible to the original. Retain square 1:1 composition and ALL food with a narrow pan border; no stretching, no clipping, no plate, no new utensils, no hands, no coriander, no text, labels, watermark or numbers. This is an honestly labeled AI-edited illustration of the revised recipe, not cooking evidence.",
+    "generated_path": "/home/cjl/.codex/generated_images/01a26505-a905-7af0-a463-4fa0808ae65b/exec-3454ed56-5c6b-4b10-b7b9-fb2a98b14c54.png",
+    "tool": "image_gen.imagegen (built-in)",
+    "target_version": "0.3.0",
+    "date": "2026-12-11",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "3f98f394170f991805a06e75efb83b51d30fc23cc360d929a9d0d4cdd5bd41e3",
+    "edit_note": "Added cooked scallion fragments in tomato sauce; preserved eggs just returned and not mixed."
+  },
+  {
+    "key": "tomato-final-scallions-v030",
+    "ref": "images/source-frames/13-finished-dish.png",
+    "output_path": "images/print/05-finished-scallions-v030.png",
+    "prompt": "Use case: precise-object-edit. Asset type: square photorealistic finished-dish recipe reference. Edit the supplied cooking video frame into ONE square 1:1 photograph. Preserve the same black wok, original camera angle, natural kitchen light, soft yellow scrambled eggs mixed with tender red skin-on tomato chunks, and plenty of glossy orange-red tomato sauce to spoon over rice. Keep the dish juicy, not dry; preserve the original food color and cooked stage. Change only the garnish: add a sparse scattering of fresh finely chopped green spring-onion rings over the cooked dish, visually a light optional garnish rather than a dense layer; include a few subdued cooked scallion pieces in the sauce. No coriander. Reframe the same scene so ALL food is centered and fits fully inside the square with a narrow visible wok border; do not clip any food and do not stretch. Preserve the wok rather than replacing it with a plate. Remove any incidental text or logos; no numbers, labels, lettering, watermarks, extra ingredients or new objects. The result will be labeled AI-edited / illustration; it must not imply household cooking evidence.",
+    "generated_path": "/home/cjl/.codex/generated_images/01a26505-a905-7af0-a463-4fa0808ae65b/exec-2710579c-8273-4503-8cd3-add49d839883.png",
+    "tool": "image_gen.imagegen (built-in)",
+    "target_version": "0.3.0",
+    "date": "2026-12-11",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "5381a07b1eea324983ee87f1e9c6cca538fd165c68f53f45ef71b722d214ca59",
+    "edit_note": "Reframed source into a complete square dish view and added sparse fresh spring-onion garnish; sauce remains juicy."
   }
 ]
