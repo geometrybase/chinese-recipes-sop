@@ -2,7 +2,7 @@
   "id": "tomato-scrambled-eggs",
   "weekday": "saturday",
   "meal": "lunch",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "draft",
   "short_name_zh": "西红柿炒鸡蛋",
   "title_zh": "西红柿炒鸡蛋",
@@ -11,18 +11,18 @@
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared side dish with rice and other dishes. Use 2 whole tomatoes and 3 eggs as requested; do not scale these counts to 3.5 adult-equivalent portions.",
   "equipment": "Gas stove; 26–28 cm nonstick frying pan or seasoned wok; spatula; knife and board; egg bowl (wash before reusing for cooked eggs); serving plate; scale; ml measure; timer. Pan size and oil type are working requirements, not confirmed inventory.",
-  "heat_guide": "MEDIUM for warming oil, eggs, scallions and tomatoes. OFF while washing the egg bowl. LOW to return eggs; HIGH briefly for the final toss. Keep flame under the pan and stop while the sauce is still juicy.",
+  "heat_guide": "MEDIUM for warming oil, eggs, large green onion and tomatoes. OFF while washing the egg bowl. LOW to return eggs; HIGH briefly for the final toss. Keep flame under the pan and stop while the sauce is still juicy.",
   "assumptions": [
     "Keep the previously requested 2 whole tomatoes and 3 eggs, skin-on irregular roll-cut tomato chunks, no coriander, Saturday lunch. Counts are not scaled to 3.5 adult-equivalent portions; gram weights and sizes remain unknown.",
-    "On 2026-12-11 the user specified sugar 1 g, salt 1 g, light soy sauce 5 ml and chopped scallions 10 g, and explicitly confirmed that light soy replaces the previous oyster sauce. All salt, sugar and light soy go in while frying the tomatoes. No salt in the eggs and no further seasoning when returning eggs.",
-    "The user specified heating the egg oil for 1 min before pouring eggs, returning cooked eggs to the original beating bowl, frying scallions until fragrant BEFORE tomatoes, adding some water if needed for juice, and optional scallions just before serving.",
-    "The 10 g trimmed, washed and drained scallions are allocated as 8 g for frying plus 2 g optional green topping. This split and optional cooking water 30 ml are assistant working quantities, not user-confirmed exact allocations. With topping omitted, 8 g is used and the reserved 2 g is left unused; with moist tomatoes the optional 30 ml water is omitted.",
-    "Oil remains 25 ml: 15 ml for eggs and 10 ml for scallions/tomatoes. No oyster sauce, coriander, ketchup, chicken seasoning powder or cooking wine. The source video did not use scallions, light soy or added water; these are user-requested adaptations.",
-    "Working times: beat eggs 30 sec; warm egg oil 1 min as requested; cook eggs about 1 min until set; fry scallions about 20 sec until fragrant, without browning; fry tomatoes about 5 min until soft and juicy; return eggs on LOW about 20 sec; final HIGH toss about 1 min, stopping before sauce dries. Except the requested oil minute, times are untested working targets, not video timings.",
+    "On 2026-12-11 the user specified sugar 1 g, salt 1 g and light soy sauce 5 ml, explicitly replacing oyster sauce. The user later clarified that the chopped onion for aromatic frying is large green onion (大葱), so the originally requested 10 g is assigned entirely to that ingredient. Salt, sugar and soy all go in while frying tomatoes; no seasoning in the eggs or final toss.",
+    "The user specified heating egg oil for 1 min before adding eggs, returning cooked eggs to the original beating bowl, frying chopped large green onion (大葱; user wording: green onion) until fragrant BEFORE tomatoes, optional water for juice, and a separate optional small scallion (小葱) garnish before serving.",
+    "The previous 8 g frying plus 2 g topping allocation incorrectly treated large green onion and small scallion as one ingredient. v0.4.0 corrects this: wash, trim and drain large green onion, weigh 10 g and use all for frying; small scallion topping is a separate optional 2 g. The 2 g garnish and optional cooking water 30 ml remain assistant working quantities, not exact amounts confirmed by the user. No topping is taken from the 10 g large green onion.",
+    "Oil remains 25 ml: 15 ml for eggs and 10 ml for large green onion/tomatoes. No oyster sauce, coriander, ketchup, chicken seasoning powder or cooking wine. The source video did not use green onion, scallion, light soy or added water; these are user-requested adaptations.",
+    "Working times: beat eggs 30 sec; warm egg oil 1 min as requested; cook eggs about 1 min until set; fry chopped large green onion about 20 sec until fragrant, without browning; fry tomatoes about 5 min until soft and juicy; return eggs on LOW about 20 sec; final HIGH toss about 1 min, stopping before sauce dries. Except the requested oil minute, times are untested working targets, not video timings.",
     "After eggs are fully set, switch heat OFF, wash the original raw-egg bowl with hot soapy water, rinse and dry, then transfer the cooked eggs back to it. This implements the requested same bowl with a cleaning step. FDA guidance rechecked 2026-12-11; details in notes.md. Photos and elapsed time do not prove doneness.",
     "If oil smokes, turn heat OFF and let it cool until smoking stops before proceeding. Use ripe tomatoes; retain all skin, seeds and cutting juice and press only some flesh. If dry or sticking, lower heat and add the measured optional water 30 ml once; stir until soft and juicy.",
     "Oil type, scale resolution, light-soy sodium label and allergies are not confirmed. Light soy contributes salt in addition to measured salt 1 g. Draft only; no household taste or cooking trial claimed.",
-    "Original video, all full source frames and previous edits are retained. Step 1 remains a source-based tomato-prep edit; new steps 2 and 3 are source-guided AI illustrations of the added bowl transfer and aromatic frying. Step 4 and FINAL are source-based edits adding cooked/fresh scallions. Images are explicitly labeled and do not establish quantities or cooking success."
+    "Original video, full source frames and all prior edits are retained. Step 1 remains the tomato-prep edit; step 2 is an AI illustration of transfer to the cleaned bowl. Step 3 is corrected to chopped large green onion with white/pale-green layered stalk pieces. The existing step 4 image contains softened pale onion fragments and remains compatible; FINAL still shows the optional small-scallion topping. Images are labeled references, not evidence of exact quantities or cooking success."
   ],
   "ingredients": [
     {
@@ -48,7 +48,7 @@
       "unit": "ml",
       "kind": "pantry",
       "pantry_id": "cooking_oil",
-      "prep": "Measure 15 ml for eggs and 10 ml for scallions/tomatoes; oil type not confirmed."
+      "prep": "Measure 15 ml for eggs and 10 ml for large green onion/tomatoes; oil type not confirmed."
     },
     {
       "id": "salt",
@@ -78,21 +78,21 @@
       "prep": "Add all 5 ml while frying tomatoes. Replaces oyster sauce as confirmed by the user."
     },
     {
-      "id": "scallions",
-      "name": "Scallions for frying",
-      "quantity": 8,
+      "id": "green_onion",
+      "name": "Green onion (大葱), for frying",
+      "quantity": 10,
       "unit": "g",
       "kind": "fresh",
-      "prep": "Part of 10 g total scallions, weighed after washing, trimming and draining. Finely chop; use whites and greens for frying."
+      "prep": "Large Chinese green onion, separate from the small scallion topping. Wash, trim and drain; weigh 10 g, then chop the white and pale-green stalk into small pieces. Use all for aromatic frying."
     },
     {
       "id": "scallion_topping",
-      "name": "Scallion topping",
+      "name": "Scallion (小葱) topping",
       "quantity": 2,
       "unit": "g",
       "kind": "fresh",
       "optional": true,
-      "prep": "Remaining 2 g of the 10 g total, washed, trimmed and drained; finely chop green tops. Optional before serving; leave unused if omitting."
+      "prep": "Separate optional small scallion, not part of the 10 g large green onion. Wash, trim and drain; weigh 2 g of green tops, then finely chop. Add just before serving or omit. The 2 g amount is an assistant working quantity."
     },
     {
       "id": "water",
@@ -107,7 +107,7 @@
   "prep_steps": [
     {
       "seconds": 300,
-      "action": "Wash 2 whole tomatoes, remove stem cores; keep skin and seeds. Cut into irregular 3 cm roll-cut chunks and save juices. Wash, trim, drain and finely chop scallions: 10 g total, split 8 g for frying and 2 g green tops for optional finishing. Measure oil 15 + 10 ml, salt 1 g, sugar 1 g, light soy 5 ml and optional cooking water 30 ml. No coriander or oyster sauce."
+      "action": "Wash 2 whole tomatoes, remove stem cores; keep skin and seeds. Cut into irregular 3 cm roll-cut chunks and save juices. Wash, trim and drain large green onion (大葱); weigh 10 g, then chop the white and pale-green stalk for frying. Separately prepare optional finely chopped small scallion (小葱) green tops 2 g, washed, trimmed and drained. Measure oil 15 + 10 ml, salt 1 g, sugar 1 g, light soy 5 ml and optional cooking water 30 ml. No coriander or oyster sauce."
     }
   ],
   "steps": [
@@ -149,20 +149,20 @@
       "uses": []
     },
     {
-      "title": "Fry scallions before tomatoes",
+      "title": "Fry large green onion before tomatoes",
       "heat": "medium",
       "seconds": 20,
-      "timer_start": "Scallions 8 g are added to oil in the hot pan.",
-      "action": "Switch to MEDIUM. In the same pan add oil 10 ml, then chopped scallions 8 g. Stir for about 20 sec until fragrant, without browning; lower heat if browning quickly. Then immediately add tomatoes as in the next step.",
-      "cue": "Scallions smell fragrant; no burnt pieces.",
+      "timer_start": "Chopped large green onion 10 g is added to oil in the hot pan.",
+      "action": "Switch to MEDIUM. In the same pan add oil 10 ml, then chopped large green onion (大葱) 10 g. Stir for about 20 sec until fragrant, without browning; lower heat if browning quickly. Then immediately add tomatoes as in the next step.",
+      "cue": "Large green onion smells fragrant; no burnt pieces.",
       "uses": [
         {
           "ingredient_id": "oil",
           "quantity": 10
         },
         {
-          "ingredient_id": "scallions",
-          "quantity": 8
+          "ingredient_id": "green_onion",
+          "quantity": 10
         }
       ]
     },
@@ -210,7 +210,7 @@
       "heat": "high",
       "seconds": 60,
       "timer_start": "Heat is raised to HIGH after eggs are mixed into tomatoes.",
-      "action": "Raise to HIGH and toss about 1 min; break large egg pieces. Stop when sauce lightly thickens and coats the eggs, while still juicy. If very watery, toss 30 sec more and check; do not cook dry. Turn OFF; optionally scatter the reserved green scallion topping 2 g over the dish before transferring to a serving plate.",
+      "action": "Raise to HIGH and toss about 1 min; break large egg pieces. Stop when sauce lightly thickens and coats the eggs, while still juicy. If very watery, toss 30 sec more and check; do not cook dry. Turn OFF; optionally scatter the separately prepared small scallion (小葱) topping 2 g over the dish before transferring to a serving plate.",
       "cue": "Fully set eggs, tender tomatoes and enough sauce to spoon over rice.",
       "uses": [
         {
@@ -220,8 +220,8 @@
       ]
     }
   ],
-  "seasoning_note": "Salt 1 g + sugar 1 g + light soy 5 ml: all during tomato frying. No oyster sauce or salt in eggs. Scallions 10 g prepared = 8 g for frying + 2 g optional topping. Optional water 30 ml only if tomatoes are dry.",
-  "recovery_note": "Oil smoking: heat OFF, cool until smoke stops. Eggs still liquid: cook until set. Scallions browning: lower heat. Tomatoes dry/sticking: lower heat and add the optional 30 ml water once; still firm at 5 min: cook 1 min more. Final sauce watery: toss 30 sec more, stopping while juicy.",
+  "seasoning_note": "Salt 1 g + sugar 1 g + light soy 5 ml: all during tomato frying. No oyster sauce or salt in eggs. Large green onion (大葱) 10 g: all for frying. Small scallion (小葱) topping 2 g: separate, optional. Optional water 30 ml only if tomatoes are dry.",
+  "recovery_note": "Oil smoking: heat OFF, cool until smoke stops. Eggs still liquid: cook until set. Large green onion browning: lower heat. Tomatoes dry/sticking: lower heat and add the optional 30 ml water once; still firm at 5 min: cook 1 min more. Final sauce watery: toss 30 sec more, stopping while juicy.",
   "image": {
     "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/05-finished-scallions-v030.png",
     "kind": "edited_photo",
@@ -246,7 +246,7 @@
       "timing": "2 TOMATOES · 3 EGGS",
       "lines": [
         "Wash tomatoes; remove cores. KEEP SKIN ON. Roll-cut into 3 cm chunks; keep seeds and juices.",
-        "Wash, trim and drain scallions; weigh 10 g, then chop. Set aside 2 g green tops; 8 g for frying.",
+        "Wash, trim and drain GREEN ONION (大葱); weigh 10 g, then chop for frying. Prepare SCALLION (小葱) topping 2 g separately (optional).",
         "Beat 3 eggs for 30 sec until evenly yellow. NO SALT. Wash hands."
       ],
       "state": "Measure all ingredients before heating the pan.",
@@ -295,17 +295,17 @@
         "step:4",
         "step:5"
       ],
-      "title": "SCALLIONS → TOMATOES",
-      "timing": "OIL 10 ml + SCALLIONS 8 g\nMEDIUM · ABOUT 20 SEC → TOMATOES",
+      "title": "GREEN ONION → TOMATOES",
+      "timing": "OIL 10 ml + GREEN ONION 10 g\nMEDIUM · ABOUT 20 SEC → TOMATOES",
       "lines": [
-        "Heat oil; add scallions and start 20 sec. Stir until fragrant; lower heat if browning.",
+        "Heat oil; add chopped large green onion and start 20 sec. Stir until fragrant; lower heat if browning.",
         "Add ALL tomatoes + juices, SALT 1 g, SUGAR 1 g and LIGHT SOY 5 ml.",
         "Start 5 min when all are in. Stir; press some flesh, keeping some chunks.",
         "Dry or sticking? Lower heat; add WATER 30 ml once (optional). Still firm at 5 min? Cook 1 min more."
       ],
       "state": "Soft tomato chunks in plenty of juice.",
       "photo": {
-        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/03-fry-scallions-v030.png",
+        "path": "recipes/06-saturday/01-lunch-tomato-scrambled-eggs/images/print/03-fry-green-onion-v040.png",
         "width": 1254,
         "height": 1254,
         "kind": "ai_illustration",
@@ -328,7 +328,7 @@
         "LOW: return eggs and bowl juices; start 20 sec. Mix gently. No more seasoning.",
         "Raise to HIGH; start 1 min. Toss; break large egg pieces.",
         "Stop when sauce lightly thickens; keep it juicy. Very watery? Toss 30 sec more.",
-        "Heat OFF. Add SCALLION TOPPING 2 g (optional), then transfer to a serving plate."
+        "Heat OFF. Add SCALLION (小葱) TOPPING 2 g (optional), then transfer to a serving plate."
       ],
       "state": "Eggs fully set; tomatoes tender; sauce coats the eggs.",
       "photo": {

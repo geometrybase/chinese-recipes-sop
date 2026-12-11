@@ -95,5 +95,20 @@
     "height": 1254,
     "sha256": "5381a07b1eea324983ee87f1e9c6cca538fd165c68f53f45ef71b722d214ca59",
     "edit_note": "Reframed source into a complete square dish view and added sparse fresh spring-onion garnish; sauce remains juicy."
+  },
+  {
+    "key": "large-green-onion-frying-v040",
+    "ref": "images/print/03-fry-scallions-v030.png",
+    "prompt": "Use case: precise-object-edit. Asset type: one square photorealistic recipe instruction illustration. Edit only the onion ingredient in this image. Preserve the exact black wok, red silicone spatula, stove, grey wall, angle, lighting, oil and composition. Replace ALL the thin little hollow dark-green scallion rings with a small amount of CHOPPED LARGE CHINESE GREEN ONION (大葱, mature thick-stalk green onion). Show short chopped pieces and broken curved layers from its thick WHITE and very PALE GREEN lower stalk: broad ivory layered fragments and a few pale green pieces, not a heap of tiny bright-green hollow scallion rings, not a round bulb onion, not garlic, not a leek leaf. Pieces are finely chopped for aromatic frying and gently sizzling, just fragrant, unbrowned. Keep the amount modest (a recipe portion around 10 g, not a filled wok). Replace small green rings stuck to the spatula too. No tomato or egg yet. Keep ALL food centered fully visible, square 1:1, no stretching. No additional objects, text, labels, numbers or watermark. This is a labeled AI illustration of the user's corrected ingredient.",
+    "tool": "image_gen.imagegen (built-in)",
+    "generated_path": "/home/cjl/.codex/generated_images/01a26504-7d77-7610-aed8-07072a56e385/exec-5d372b03-a00b-4a27-b93a-77ec247c090c.png",
+    "output_path": "images/print/03-fry-green-onion-v040.png",
+    "target_version": "0.4.0",
+    "date": "2026-12-11",
+    "kind": "ai_illustration",
+    "edit_note": "Corrected the frying ingredient to chopped large Chinese green onion (大葱): white and pale-green layered stalk pieces, distinct from optional fine scallion (小葱) garnish.",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "9cd95be8925bc9c224cd28e11d2dc301503badfb83478b047eadcde0562910bc"
   }
 ]
