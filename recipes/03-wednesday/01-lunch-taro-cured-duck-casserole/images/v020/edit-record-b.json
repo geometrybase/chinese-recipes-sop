@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-14",
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "source": "../source-steps.png",
+  "status": "AI-edited illustration; not an original process photograph or household trial",
+  "request": "Keep cured duck legs whole with shallow diagonal scoring; separate the collage into step-specific images.",
+  "inspection": "Each selected image was visually inspected: two whole legs with diagonal scores, no chopped duck; cooking stages correctly differ. Leg count and appearance are illustrative, not user-confirmed quantities. Full selected output images are used without further cropping.",
+  "outputs": [
+    {
+      "filename": "step-05-simmer-duck.png",
+      "width": 1536,
+      "height": 1024,
+      "source_panel": "upper right",
+      "prompt": "Use case: precise-object-edit. Asset: one landscape photo for a household cooking step, not a collage. Edit target is the specified panel of the supplied recipe collage. Preserve its tan claypot, natural kitchen lighting, ingredients other than duck, and cooking phase. Replace all chopped duck pieces with exactly TWO anatomically realistic whole Chinese salt-cured duck legs (each intact thigh attached to drumstick, no feet), reddish cured meat with pale skin, each showing three clearly visible shallow diagonal slashes into the thick meat. Whole legs remain intact; never chopped through bone. Keep the food and pot completely in view, no tight clipping. Remove all captions, lettering, logos and watermarks. Do not add ingredients. Output an independent landscape photo; no panels, montage or text. Use ONLY the UPPER-RIGHT source panel as the composition and cooking-stage target: cured duck and sliced ginger gently simmering in pale broth in the tan claypot. NO taro, NO scallions yet. Replace the chunks with two whole scored cured duck legs. Light bubbles and steam, visible broth, natural close view.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-4d548618-a7e2-4f11-a0d4-3db0809b88f7.png",
+      "sha256": "fbeb11af5ae70ea5293e3ea2da4158dc2b154356aee17069199d5bde2156c50d"
+    },
+    {
+      "filename": "step-06-simmer-taro.png",
+      "width": 1536,
+      "height": 1024,
+      "source_panel": "middle right",
+      "prompt": "Use case: precise-object-edit. Asset: one landscape photo for a household cooking step, not a collage. Edit target is the specified panel of the supplied recipe collage. Preserve its tan claypot, natural kitchen lighting, ingredients other than duck, and cooking phase. Replace all chopped duck pieces with exactly TWO anatomically realistic whole Chinese salt-cured duck legs (each intact thigh attached to drumstick, no feet), reddish cured meat with pale skin, each showing three clearly visible shallow diagonal slashes into the thick meat. Whole legs remain intact; never chopped through bone. Keep the food and pot completely in view, no tight clipping. Remove all captions, lettering, logos and watermarks. Do not add ingredients. Output an independent landscape photo; no panels, montage or text. Use ONLY the MIDDLE-RIGHT source panel as target: large lightly fried taro chunks with light golden edges simmering with duck and ginger in pale broth in the tan claypot. NO scallion garnish yet. Replace the duck chunks with two whole scored cured duck legs. Show taro and pale broth clearly around intact legs, light simmer bubbles.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-343c9ebb-0cfc-4b8b-85ef-78340226509f.png",
+      "sha256": "7064decbde8a89fd366c03acb5857b4d32e95d78d912c7722178790e3c6388e9"
+    },
+    {
+      "filename": "step-07-finish.png",
+      "width": 1536,
+      "height": 1024,
+      "source_panel": "lower right",
+      "prompt": "Use case: precise-object-edit. Asset: one landscape photo for a household cooking step, not a collage. Edit target is the specified panel of the supplied recipe collage. Preserve its tan claypot, natural kitchen lighting, ingredients other than duck, and cooking phase. Replace all chopped duck pieces with exactly TWO anatomically realistic whole Chinese salt-cured duck legs (each intact thigh attached to drumstick, no feet), reddish cured meat with pale skin, each showing three clearly visible shallow diagonal slashes into the thick meat. Whole legs remain intact; never chopped through bone. Keep the food and pot completely in view, no tight clipping. Remove all captions, lettering, logos and watermarks. Do not add ingredients. Output an independent landscape photo; no panels, montage or text. Use ONLY the LOWER-RIGHT source panel as target: the finished dish in the same tan claypot: soft large taro chunks, pale lightly thickened broth, chopped green scallions sprinkled on top. Replace all duck chunks with two whole scored cooked cured duck legs. Quiet finished broth, no dramatic boil. Keep whole pot rim and all duck legs visible, appetizing natural home cooking photo.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-c53f3b78-d0aa-4053-b4eb-48f2e58ff51d.png",
+      "sha256": "91fc6310134bf10487c68c83b970c0032a1053512f50949ea3a33fa152027745"
+    }
+  ]
+}

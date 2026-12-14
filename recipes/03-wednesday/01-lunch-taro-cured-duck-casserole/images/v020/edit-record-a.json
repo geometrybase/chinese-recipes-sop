@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-14",
+  "method": "Built-in image_gen image editing",
+  "source": "../source-steps.png",
+  "description": "Individual panel adaptations for whole scored cured duck legs. Original collage retained. Images are AI-edited illustrative adaptations, not unchanged source photographs or cooking evidence.",
+  "images": [
+    {
+      "file": "step-01-prep.png",
+      "source_panel": "top-left preparation",
+      "prompt": "Use case: precise-object-edit. Create ONE standalone landscape cooking-preparation photograph by isolating ONLY the TOP LEFT panel of the attached collage. Keep the source wooden cutting board, white purple-speckled peeled taro chunks, pale sliced ginger, chopped green scallions and natural kitchen lighting. Replace all chopped cured duck pieces with TWO anatomically plausible intact Chinese cured duck legs (thigh and drumstick together, no feet), dark reddish cured meat and tan skin. Each whole leg has THREE clearly visible shallow diagonal score slashes across its thick meaty portion, about 5 mm deep, through skin into meat but never through bone; leg remains fully connected. Show the prepared scored legs in full beside the other ingredients. No hands or knife required. Preserve the identity, colours and realistic texture of source ingredients. Single landscape photo only, not collage; remove all original subtitles. No text, numbers, labels, logos or watermark. This is an instructional AI-edited illustration of the user's whole-scored-leg change, not proof of cooking.",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "cc56dc2b64b19796822b28956472d198c5f3ebcb008b7392b914d68b421f626a",
+      "inspection": "Accepted: single separated cooking phase; whole connected legs with visible score cuts; no chopped duck pieces or text; relevant original setting retained."
+    },
+    {
+      "file": "step-03-blanch.png",
+      "source_panel": "third left panel blanching",
+      "prompt": "Use case: precise-object-edit. Create ONE standalone landscape cooking-step photograph by isolating ONLY the THIRD panel down in the LEFT column of the attached collage, the dark speckled pot blanching cured duck in water. Keep that dark pot, close kitchen viewpoint, vigorously bubbling blanching water and pale foam. Replace ALL chopped cured duck pieces with TWO anatomically plausible WHOLE Chinese cured duck legs (intact thigh+drumstick, no feet), dark reddish cured meat and tan skin. Each leg has three shallow diagonal score slashes on the thick meaty portion; bones are uncut and legs stay connected. Both whole legs fit fully inside the pot and are mostly submerged, enough visible to clearly show their intact leg shape and scoring. No taro, ginger or scallions in this blanching step. Keep natural food photography and original cooking phase. Single landscape photo only, no collage. Remove source subtitles; no text, labels, logos or watermark. AI-edited illustrative adaptation.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "81ee950270b050405048ed1697c70da5b211c23fe97e9d6416079fd2ce07f7a9",
+      "inspection": "Accepted: single separated cooking phase; whole connected legs with visible score cuts; no chopped duck pieces or text; relevant original setting retained."
+    },
+    {
+      "file": "step-04-fry-duck.png",
+      "source_panel": "bottom-left frying with ginger",
+      "prompt": "Use case: precise-object-edit. Create ONE standalone landscape cooking-step photograph by isolating ONLY the BOTTOM LEFT panel of the attached collage: beige speckled frying pan with ginger and cured duck frying in oil. Keep original beige pan, sliced ginger, light sheen of oil, camera viewpoint, warm natural kitchen lighting. Replace ALL chopped cured duck pieces with TWO anatomically plausible intact Chinese cured duck legs (whole thigh+drumstick attached, no feet), reddish cured meat and tan skin, each with THREE shallow diagonal score slashes in its thick meaty area. Legs remain fully connected, bones uncut. Show both whole legs and ginger gently frying in a shallow film of oil, no broth and no steaming soup. No taro or scallions yet. Single landscape cooking photograph, not collage. Remove subtitles; no text, labels, logos or watermark. AI-edited illustrative adaptation.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "2b058290ed1b7132f97b4a5fb7e7cf1ba0b2eb1f100c345e75e77adfaccf0363",
+      "inspection": "Accepted: single separated cooking phase; whole connected legs with visible score cuts; no chopped duck pieces or text; relevant original setting retained."
+    }
+  ]
+}
