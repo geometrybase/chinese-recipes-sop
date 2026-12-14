@@ -1,0 +1,358 @@
+{
+  "id": "taro-cured-duck-casserole",
+  "weekday": "wednesday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "芋头腊鸭煲",
+  "short_name_zh": "芋头腊鸭煲",
+  "title_en": "Taro & Cured Duck Casserole",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish with rice and other dishes; about 3.5 adult portions.",
+  "visual_time_note": "Allow about 65–80 min · Trial quantities",
+  "equipment": "Gas stove; wide frying pan; pot for blanching; stovetop-safe clay pot with lid, about 3 L; scale able to measure 0.5 g; ml measure; food thermometer; fork.",
+  "heat_guide": "MEDIUM: oil and food sizzle without smoke. MEDIUM-LOW: gentle bubbling in the clay pot; reduce the flame if the broth boils hard. Warm a clay pot gradually according to its instructions.",
+  "assumptions": [
+    "The user specified Wednesday lunch and supplied two photographs. The collage gives seven ordered actions and only one approximate time: cook the duck in water in a clay pot for about 10 minutes before adding taro. The second image is a finished-dish reference.",
+    "All ingredient weights and liquid amounts, cut sizes, blanching method and timing, frying times, taro simmer time, covered simmer, equipment sizes and 65–80 minute estimate are assistant trial settings, not user-confirmed or tested quantities.",
+    "Use edible taro purchased as food and bone-in Chinese cured duck. Duck weight is before blanching and includes skin and bones. Treat cured duck as requiring full cooking; brand, salt content, package preparation requirements and raw/ready-to-eat status are unknown. Follow any longer package cooking requirement.",
+    "Cooking oil, unsweetened coconut milk, the clay pot capacity, measuring precision and food thermometer are use conditions, not confirmed household inventory. Buy fresh scallions for this dish. Coconut milk is optional as in the source.",
+    "Additional salt is conditional: use none if already seasoned; add 0.5 g once only if the fully cooked broth is bland. No soy sauce or other seasoning is introduced. This does not mean the cured duck contains no salt.",
+    "Extra hot water is optional: 100 ml for thick broth during the taro simmer and 200 ml once at final tasting if too salty. Unused reserve water and unused salt are omitted, not automatically added. Blanching water is discarded; rinsing water is not edible recipe input.",
+    "The full collage is printed intact twice, once per page, to keep the complete source and its proportions available beside the ordered English actions. The separate final photo is a reference, not proof of cooking success."
+  ],
+  "ingredients": [
+    {
+      "id": "taro",
+      "name": "Taro (peeled weight)",
+      "quantity": 600,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Peel, rinse, cut into 3 cm chunks and dry well."
+    },
+    {
+      "id": "duck",
+      "name": "Cured duck (bone-in)",
+      "quantity": 350,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh before blanching; cut into 3–4 cm pieces. Check the package preparation instructions."
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger (peeled)",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger",
+      "prep": "Slice thinly."
+    },
+    {
+      "id": "scallions",
+      "name": "Scallions (trimmed)",
+      "quantity": 10,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Wash, drain and chop."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 25,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "20 ml for taro, divided between two batches; 5 ml for ginger and duck."
+    },
+    {
+      "id": "water",
+      "name": "Water for the casserole",
+      "quantity": 800,
+      "unit": "ml",
+      "kind": "water"
+    },
+    {
+      "id": "blanch_water",
+      "name": "Blanching water (discard)",
+      "quantity": 1500,
+      "unit": "ml",
+      "kind": "water"
+    },
+    {
+      "id": "dry_water",
+      "name": "Hot water if broth thick",
+      "quantity": 100,
+      "unit": "ml",
+      "kind": "water",
+      "optional": true
+    },
+    {
+      "id": "salt_water",
+      "name": "Hot water if too salty",
+      "quantity": 200,
+      "unit": "ml",
+      "kind": "water",
+      "optional": true
+    },
+    {
+      "id": "coconut",
+      "name": "Unsweetened coconut milk",
+      "quantity": 100,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "coconut_milk",
+      "optional": true
+    },
+    {
+      "id": "salt",
+      "name": "Salt — only if bland",
+      "quantity": 0.5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "optional": true
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 600,
+      "action": "Check the cured duck package for any required preparation or longer cooking. Peel and rinse taro; weigh 600 g peeled, cut into 3 cm chunks and dry well. Cut bone-in cured duck 350 g into 3–4 cm pieces. Slice peeled ginger 15 g. Wash, drain and chop scallions 10 g. Measure the oil, water and optional ingredients."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pan-fry the taro",
+      "heat": "medium",
+      "seconds": 720,
+      "timer_start": "Each batch of taro is in the hot oil.",
+      "action": "Heat a wide pan on MEDIUM. Fry the taro in two batches: 300 g taro and 10 ml oil per batch. Turn the pieces for about 5–7 minutes per batch until lightly golden in places. Lift all taro out and set aside; the centres are not cooked yet.",
+      "cue": "Lightly golden surfaces, not dark brown.",
+      "uses": [
+        {
+          "ingredient_id": "taro",
+          "quantity": 600
+        },
+        {
+          "ingredient_id": "oil",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "title": "Blanch and rinse the duck",
+      "heat": "medium",
+      "seconds": 180,
+      "timer_start": "The water reaches a steady boil with the duck in it.",
+      "action": "Put duck 350 g and cold blanching water 1500 ml in a pot; water must cover the pieces. Bring to a boil on MEDIUM, skim foam and boil for 3 minutes. Drain and discard the water. Rinse the duck gently with warm water, remove any loose bone chips and drain well.",
+      "cue": "Foam rinsed off; duck drained. Blanching is not the final cooking step.",
+      "uses": [
+        {
+          "ingredient_id": "duck",
+          "quantity": 350
+        },
+        {
+          "ingredient_id": "blanch_water",
+          "quantity": 1500
+        }
+      ]
+    },
+    {
+      "title": "Fry ginger and duck",
+      "heat": "medium",
+      "seconds": 180,
+      "timer_start": "Ginger and drained duck are in the hot pan.",
+      "action": "Heat the frying pan on MEDIUM, add oil 5 ml, ginger 15 g and all drained duck. Stir-fry about 3 minutes until fragrant.",
+      "cue": "Ginger smells fragrant and duck fat begins to render.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "ginger",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Add water and transfer to clay pot",
+      "heat": "medium-low",
+      "seconds": 600,
+      "timer_start": "The broth gently bubbles again in the clay pot.",
+      "action": "Add water 800 ml to the frying pan and loosen the browned juices. Transfer all duck, ginger and liquid to a stovetop-safe clay pot. Warm gradually until gently bubbling. Cover; keep a gentle simmer on MEDIUM-LOW for about 10 minutes.",
+      "cue": "Duck gently simmering in broth; do not boil dry.",
+      "uses": [
+        {
+          "ingredient_id": "water",
+          "quantity": 800
+        }
+      ]
+    },
+    {
+      "title": "Add taro and cook until soft",
+      "heat": "medium-low",
+      "seconds": 1500,
+      "timer_start": "The broth gently bubbles again after adding the fried taro.",
+      "action": "Add all fried taro. Cover and gently simmer on MEDIUM-LOW for 20–25 minutes, gently moving the bottom pieces occasionally to prevent sticking. If broth becomes too thick, add the separate hot water 100 ml once. A fork must pass easily through the centre of the largest taro piece, with no hard centre. Check duck reaches 74°C in the thickest meat, avoiding bone; follow any longer package cooking time. If either check fails, simmer 5 minutes more and recheck.",
+      "cue": "Taro soft through the centre; duck at least 74°C. Do not judge cured duck by its colour.",
+      "uses": [
+        {
+          "ingredient_id": "dry_water",
+          "quantity": 100
+        }
+      ]
+    },
+    {
+      "title": "Taste, season and finish",
+      "heat": "medium-low",
+      "seconds": 120,
+      "timer_start": "The broth returns to a gentle simmer after optional coconut milk or dilution water is added.",
+      "action": "If using coconut milk, add 100 ml, return to a gentle simmer and cook 2 minutes. Once duck and taro are fully cooked, taste a cooled spoonful of broth. If bland, add salt 0.5 g once; otherwise add none. If too salty, add the separate hot water 200 ml once and simmer 2 minutes from gentle bubbling; recheck. Turn off, sprinkle scallions 10 g and serve. Remove bones from the child’s portion and cool it before serving.",
+      "cue": "Soft taro in gently thickened broth, with scallions on top.",
+      "uses": [
+        {
+          "ingredient_id": "coconut",
+          "quantity": 100
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 0.5
+        },
+        {
+          "ingredient_id": "salt_water",
+          "quantity": 200
+        },
+        {
+          "ingredient_id": "scallions",
+          "quantity": 10
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Cured duck already contains salt. Add no extra salt unless the fully cooked broth is bland; then use the measured 0.5 g once. Optional unsweetened coconut milk 100 ml goes in near the end, before tasting. No soy sauce, cooking wine, sugar or pepper is added.",
+  "recovery_note": "Thick broth during the taro simmer: add hot water 100 ml once and keep the heat gentle. Taro still firm or duck below 74°C: simmer 5 minutes more and recheck. Broth too salty at the end: add hot water 200 ml once, simmer 2 minutes from gentle bubbling and recheck before serving. Do not use taro colour or cured duck colour as a doneness guarantee.",
+  "safety_source": {
+    "title": "FoodSafety.gov — Safe Minimum Internal Temperatures",
+    "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  },
+  "image": {
+    "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/source-finished.png",
+    "alt": "User-supplied finished taro and cured duck casserole with scallions; source photograph, not a household trial.",
+    "kind": "photo"
+  },
+  "image_note": "Original source photos · English instructions at right · Quantities not yet trialled",
+  "show_prep_note": false,
+  "visual_layout": "overview",
+  "visual_page_sizes": [
+    3,
+    4
+  ],
+  "approval": null,
+  "visual_cards": [
+    {
+      "source_key": "prep:1",
+      "title": "PREPARE",
+      "timing": "TARO 3 cm · DUCK 3–4 cm",
+      "lines": [
+        "Peel and rinse taro; weigh 600 g, cut and dry well. Cut bone-in duck 350 g into pieces.",
+        "Slice ginger 15 g. Wash and chop scallions 10 g. Check the duck package instructions."
+      ],
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/source-steps.png",
+        "width": 1280,
+        "height": 1707,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 1707
+        }
+      }
+    },
+    {
+      "source_key": "step:1",
+      "title": "FRY THE TARO",
+      "timing": "MEDIUM · 5–7 MIN PER BATCH",
+      "lines": [
+        "Use 2 batches: 300 g taro + oil 10 ml each. Start timing when each batch is in the hot oil.",
+        "Turn until lightly golden; lift out and set aside. Centres will still be firm."
+      ]
+    },
+    {
+      "source_key": "step:2",
+      "title": "BLANCH & RINSE",
+      "timing": "3 MIN FROM BOILING",
+      "lines": [
+        "Put duck + cold water 1500 ml in a pot, covering the pieces. Bring to a boil on MEDIUM; skim foam.",
+        "Boil 3 min. Discard water; rinse duck with warm water, remove loose bone chips and drain well."
+      ]
+    },
+    {
+      "source_key": "step:3",
+      "title": "FRY GINGER & DUCK",
+      "timing": "MEDIUM · ABOUT 3 MIN",
+      "lines": [
+        "Heat the pan; add oil 5 ml, ginger 15 g and all drained duck.",
+        "Stir-fry 3 min from adding them, until fragrant."
+      ],
+      "photo": {
+        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/source-steps.png",
+        "width": 1280,
+        "height": 1707,
+        "kind": "photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 1707
+        }
+      }
+    },
+    {
+      "source_key": "step:4",
+      "title": "WATER → CLAY POT",
+      "timing": "GENTLE SIMMER · 10 MIN",
+      "lines": [
+        "Add water 800 ml to the pan; loosen browned juices. Transfer everything to a stovetop clay pot.",
+        "Warm gradually. Cover; simmer on MEDIUM-LOW for 10 min from gentle bubbling."
+      ]
+    },
+    {
+      "source_key": "step:5",
+      "title": "ADD TARO & SIMMER",
+      "timing": "MED-LOW · 20–25 MIN",
+      "lines": [
+        "Add all fried taro; cover. Start timing when gentle bubbling returns. Move bottom pieces gently to stop sticking.",
+        "Too thick? Add hot water 100 ml once.",
+        "Fork-check the largest taro: soft through the centre. Duck: 74°C in thickest meat, away from bone.",
+        "Not ready? Simmer 5 min more; recheck. Follow any longer duck-package cooking time."
+      ]
+    },
+    {
+      "source_key": "step:6",
+      "title": "TASTE & FINISH",
+      "timing": "SALT ONLY IF BLAND",
+      "lines": [
+        "Optional: add coconut milk 100 ml; simmer 2 min from gentle bubbling.",
+        "Once fully cooked, taste cooled broth. Bland? Add salt 0.5 g once. Otherwise, no salt.",
+        "Too salty? Add hot water 200 ml once; simmer 2 min from bubbling and recheck.",
+        "Heat OFF. Sprinkle scallions 10 g. Remove bones and cool the child’s portion."
+      ]
+    }
+  ],
+  "final_photo": {
+    "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/source-finished.png",
+    "width": 1440,
+    "height": 1080,
+    "kind": "photo",
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 1080
+    }
+  },
+  "final_state": "Soft taro, tender duck and lightly thickened broth. Scallions on top."
+}

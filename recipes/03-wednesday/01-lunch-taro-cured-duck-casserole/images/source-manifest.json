@@ -1,0 +1,53 @@
+{
+  "source": "Current user uploads",
+  "received_on": "2026-12-14",
+  "visible_source_attribution": {
+    "platform": "Xiaohongshu",
+    "account_id": "26996100539"
+  },
+  "preservation_note": "Both full original JPEG attachments are retained. PNG files are lossless conversions for the recipe renderer; source images were not otherwise edited.",
+  "images": [
+    {
+      "role": "Complete seven-panel source steps collage",
+      "files": [
+        {
+          "filename": "source-steps.jpg",
+          "width_px": 1280,
+          "height_px": 1707,
+          "sha256": "620a0adb6a27e51fc345c021ec32f06c21719cccbe6219697446cd884b986279",
+          "format": "JPEG",
+          "provenance": "Original uploaded attachment bytes, retained in full."
+        },
+        {
+          "filename": "source-steps.png",
+          "width_px": 1280,
+          "height_px": 1707,
+          "sha256": "bfa1f2fa55194bf660c1469b979c07045474e078b1a97dce9de8bbc2e572a476",
+          "format": "PNG",
+          "provenance": "Lossless PNG conversion of the corresponding JPEG; full frame retained, with no crop, retouching, generation, or other image edits."
+        }
+      ]
+    },
+    {
+      "role": "Finished dish reference photograph",
+      "files": [
+        {
+          "filename": "source-finished.jpg",
+          "width_px": 1440,
+          "height_px": 1080,
+          "sha256": "0a534a6f858362ae2830d6e38a340aa310151874a9c33e2c9ee01bb7f0cb8621",
+          "format": "JPEG",
+          "provenance": "Original uploaded attachment bytes, retained in full."
+        },
+        {
+          "filename": "source-finished.png",
+          "width_px": 1440,
+          "height_px": 1080,
+          "sha256": "3e9bef44b5a4da4063bafb055524fd63fab2a4ee8fd2f9a23b3379eda9ff00ab",
+          "format": "PNG",
+          "provenance": "Lossless PNG conversion of the corresponding JPEG; full frame retained, with no crop, retouching, generation, or other image edits."
+        }
+      ]
+    }
+  ]
+}
