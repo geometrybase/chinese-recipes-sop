@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "method": "Built-in image_gen precise image editing",
+  "description": "Taro changed to broad 1 cm-thick half-moon/irregular slices per user instruction, rather than small cubes or thick chunks. Source images and prior versions retained. AI-edited instructional illustrations; image dimensions and food appearance do not independently prove a measured thickness or quantity.",
+  "images": [
+    {
+      "file": "step-01-prep.png",
+      "edit_target": "../v030/step-01-prep.png",
+      "source_panel": "Preparation photo; replace taro only",
+      "prompt": "Use case: precise-object-edit. Make a minimal ingredient-cutting change to this EXACT preparation photograph. The taro must be cut into broad slices exactly about 1 cm THICK, not 1 cm cubes and not thick chunks. Replace ALL thick white purple-speckled taro chunks on upper left with broad half-moon and irregular flat slabs from half a large peeled taro; each slice should have broad faces about 5–8 cm across and clearly visible uniformly thin edges about 1 cm deep. Arrange naturally as a loose low overlapping stack so thin cut edges and broad faces are unmistakable. Keep a plausible total amount from half of a large taro without a precise weight claim. Preserve EXACTLY ONE whole scored cured duck leg on right unchanged, with connected thigh+drumstick and its three diagonal score slashes. Preserve wooden board, ginger slices, chopped scallions, framing, lighting, colours and camera viewpoint. No second duck leg, no additional ingredients, no tiny diced taro, no text/labels/ruler/watermarks. Photorealistic instructional AI edit.",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "bdf3811645b6d5501721d2c909d182f725c1ccd587fada93080a42c196d24f6a",
+      "inspection": "Accepted: broad flat taro faces and visibly much thinner edges, not dice or thick blocks; no text. Exactly one whole connected scored duck leg, ginger and scallions retained."
+    },
+    {
+      "file": "step-02-fry-taro.png",
+      "edit_target": "../source-steps.png",
+      "source_panel": "Original collage left second panel, approximately x0 y428 w640 h426",
+      "prompt": "Use case: precise-object-edit. From the supplied collage isolate and adapt ONLY the LEFT COLUMN SECOND PANEL (the pan-fried taro panel directly under the chopping board; approximately x0 y428 width640 height426 in the1280x1707 source). Output ONE standalone landscape3:2 photograph of that same beige frying pan and taro, never the full collage. Change all taro from thick chunks into broad white purple-speckled half-moon/irregular flat slices ABOUT1cm THICK. IMPORTANT:1cm is only thickness; each broad face remains about5–8cm across, clearly NOT1cm dice. Show several thin edges and flat faces naturally spread in a shallow single layer, a few slight overlaps okay. Surfaces are lightly golden in patches from pan-frying, not deep fried or dark brown. Only a very thin oil sheen, no oil pool, no broth/water, no duck, no ginger, no scallions. Preserve the beige pan material, natural kitchen lighting, edible taro identity and cooking phase. Keep the whole key taro group visible without stretching; remove original subtitles. No text, arrows, labels, watermarks or platform marks. This is a photo-based illustrative adaptation of the user's1cm-thick slicing instruction.",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "841f3588785b3109cae1925d11e7b2cb7bb9e5dbb9ee46ef30a5f68b145cbe4e",
+      "inspection": "Accepted: broad flat taro faces and visibly much thinner edges, not dice or thick blocks; no text. Isolated pan-frying phase with lightly golden taro and thin oil sheen; no broth, duck, ginger or scallions."
+    }
+  ]
+}

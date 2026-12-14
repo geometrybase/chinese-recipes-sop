@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-14",
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "status": "AI-edited illustration; not an original process photograph or household trial",
+  "request": "Broad taro slices about 1 cm thick, with final contents visually about 30% of the pink pot capacity and below halfway. Keep exactly one intact scored cured duck leg; no coconut milk.",
+  "inspection": "Both outputs visually inspected: broad thin taro slices with visible edges replace chunks; one whole scored duck leg remains. Food and broth sit low with a large exposed black interior wall band above them and clearly below the halfway height. Stage 6 has gentle simmering and no scallions; stage 7 includes scallions. The approximate low-fill appearance is illustrative, not a calibrated volume measurement or proof of ingredient quantities. Original output images are used in full without additional crop or stretch.",
+  "outputs": [
+    {
+      "filename": "step-06-simmer-taro.png",
+      "input_path": "../v040/step-06-simmer-taro.png",
+      "prompt": "Use case: precise-object-edit. Edit this cooking photo for TWO exact changes while preserving its landscape3:2 style, realistic oblique camera view and SAME LARGE DEEP round pink cast-iron pot with BLACK interior and two short pink loop handles. (1) Replace thick chunky taro cubes with BROAD TARO SLICES/SLABS, each visibly ONLY 1cm THICK, several cm across, pale with purple fibres. Show thin side edges, not wedges, not little cubes. (2) Food and broth sit LOW in the BOTTOM THIRD of the pot, about30% of internal depth. This is CRITICAL: show a very LARGE EXPOSED EMPTY BLACK INNER WALL BAND above the food, roughly70% of pot depth unfilled, much more empty space than food. The liquid surface is clearly BELOW HALFWAY down the inside wall; the entire food including the leg should remain below the halfway height. Keep the pot's large exterior dimensions and depth; do not turn it into a shallow frying pan or miniaturize the leg. Exactly ONE intact full-size cured duck leg with THREE diagonal shallow cuts rests low at the bottom, surrounded by a modest loose layer of the broad1cm-thick taro slices in shallow naturally lightly starchy broth. NO heap of taro near the rim, NO liquid filling most of pot. Camera still sees the food at the bottom and the large black empty wall band above it, especially at back and sides. Preserve the pink pot exterior, black interior, twin handles, natural light, ginger and original cooking stage. No coconut milk or cream; broth should not be opaque white. Include whole pot with small margin, no clipped handles, no added ingredients, no text/labels/percent marks/watermarks/collage. This is the simmering stage: few small gentle bubbles around the low-lying duck leg and thin taro slices, NO scallions. Most of black inner wall must be exposed and empty.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-9c7a6fc6-3a61-497a-897b-6fe2c4967efa.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "d18e413a304f7ebc807872f513fb282ae942737fe3767e2b88124955f072c3f7"
+    },
+    {
+      "filename": "step-07-finish.png",
+      "input_path": "../v040/step-07-finish.png",
+      "prompt": "Use case: precise-object-edit. Edit this cooking photo for TWO exact changes while preserving its landscape3:2 style, realistic oblique camera view and SAME LARGE DEEP round pink cast-iron pot with BLACK interior and two short pink loop handles. (1) Replace thick chunky taro cubes with BROAD TARO SLICES/SLABS, each visibly ONLY 1cm THICK, several cm across, pale with purple fibres. Show thin side edges, not wedges, not little cubes. (2) Food and broth sit LOW in the BOTTOM THIRD of the pot, about30% of internal depth. This is CRITICAL: show a very LARGE EXPOSED EMPTY BLACK INNER WALL BAND above the food, roughly70% of pot depth unfilled, much more empty space than food. The liquid surface is clearly BELOW HALFWAY down the inside wall; the entire food including the leg should remain below the halfway height. Keep the pot's large exterior dimensions and depth; do not turn it into a shallow frying pan or miniaturize the leg. Exactly ONE intact full-size cured duck leg with THREE diagonal shallow cuts rests low at the bottom, surrounded by a modest loose layer of the broad1cm-thick taro slices in shallow naturally lightly starchy broth. NO heap of taro near the rim, NO liquid filling most of pot. Camera still sees the food at the bottom and the large black empty wall band above it, especially at back and sides. Preserve the pink pot exterior, black interior, twin handles, natural light, ginger and original cooking stage. No coconut milk or cream; broth should not be opaque white. Include whole pot with small margin, no clipped handles, no added ingredients, no text/labels/percent marks/watermarks/collage. This is the FINISHED dish: taro slices cooked soft but recognizable as broad1cm-thick slices, chopped green scallions on the one duck leg and taro, quiet small amount of lightly thickened broth at bottom. Most of black inner wall must be exposed and empty.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-ef1f048e-3390-4b2e-8df3-7da6f8b5c725.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "23226a5ba76673c04840311ee0030db261492878060eb03ba2639b694195947f"
+    }
+  ]
+}

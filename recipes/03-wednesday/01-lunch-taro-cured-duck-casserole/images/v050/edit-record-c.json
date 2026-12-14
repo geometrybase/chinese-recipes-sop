@@ -1,0 +1,21 @@
+{
+  "version": "0.5.0",
+  "created_on": "2026-12-14",
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "input": "images/v040/step-05-simmer-duck.png",
+  "output": "images/v050/step-05-simmer-duck.png",
+  "prompt": "Use case: precise-object-edit. Edit this single cooking photograph as an AI-edited recipe illustration. Preserve the same pink cast-iron pot with black interior, both handles, outer pot dimensions, gas stove, camera angle, lighting and stainless kettle actively pouring a visible stream of steaming boiling water. Preserve exactly ONE intact naturally sized cured duck leg with the same shallow diagonal scoring and ginger slices; no taro, no scallions, no new ingredients. Change only the apparent fill level: lower the existing broth and the resting duck leg to the bottom of the pot so the broth surface is roughly 25–30% of the interior pot depth above its bottom. The upper 70% of the black inner sidewall must be clearly empty and visible above the broth; the pot must look mostly empty, not half-full or nearly full. Keep the duck leg anatomically plausible and natural-sized, resting low in the shallow broth, not floating high. Keep the kettle actively pouring boiling water with steam at this lower fill stage. Do not change the pot's outer size or handles. No text, captions, numbers, labels, watermark or collage. Landscape photo. This fill level is visual only, not a measurement diagram.",
+  "provenance": "AI edit of the prior source-based cooking illustration. One whole scored duck leg, ginger, pink cast-iron pot with black interior and actively pouring kettle retained. Apparent broth level lowered to roughly 25–30% of the internal pot depth. This is illustrative framing only; it does not establish pot capacity, measured water volume, a cooking reduction target, or actual cooking results.",
+  "visual_review": "Accepted: exactly one whole scored leg; pink pot with black interior; broad empty black inner wall above shallow broth; ginger only; visible kettle stream and steam; no taro, scallions, text or watermark.",
+  "input_sha256": "9317da33bc1417ed08453422dd0b67fe33bd8339f3440abe0d45d114eba1eb8a",
+  "input_dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "output_sha256": "d9bfdf3169e62f7eefe7dc4ec211b570105ea78ee94b2386a8fa068783fb7986",
+  "output_dimensions": {
+    "width": 1536,
+    "height": 1024
+  }
+}
