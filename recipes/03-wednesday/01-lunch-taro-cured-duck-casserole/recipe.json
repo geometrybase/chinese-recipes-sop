@@ -2,7 +2,7 @@
   "id": "taro-cured-duck-casserole",
   "weekday": "wednesday",
   "meal": "lunch",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "draft",
   "title_zh": "芋头腊鸭煲",
   "short_name_zh": "芋头腊鸭煲",
@@ -10,17 +10,17 @@
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared dish for 3 adults and 1 child, with rice and other dishes. Use the user-specified half of a large taro and one cured duck leg; no ingredient weights were supplied.",
-  "visual_time_note": "Allow about 95–115 min · A tough leg needs longer\nSeasoning amounts and cooking times are trial settings",
-  "equipment": "Gas stove; wide frying pan; pot for blanching; stovetop-safe clay pot with lid, about 3 L and wide enough for the whole leg and taro; tongs; scale able to measure 0.5 g; ml measure; food thermometer; fork.",
-  "heat_guide": "MEDIUM: oil and food sizzle without smoke. MEDIUM-LOW: gentle bubbling in the clay pot; reduce the flame if the broth boils hard. Warm a clay pot gradually according to its instructions.",
+  "visual_time_note": "Allow about 95–115 min · A tough leg needs longer\nCooking times and unconfirmed seasoning amounts are trial settings",
+  "equipment": "Gas stove; wide frying pan for taro; pot for blanching; household pink cast-iron pot with black interior and its lid for steps 4–7; kettle; tongs; fork; scale able to measure 0.5 g; ml measure.",
+  "heat_guide": "MEDIUM: lightly fry taro without smoking. MEDIUM-LOW: gently render duck fat and keep a gentle simmer in the pink cast-iron pot. Warm the pot gradually with the duck leg in it.",
   "assumptions": [
-    "The user specified Wednesday lunch and supplied the original seven-panel collage and finished-dish photo. Later instructions require a whole scored duck leg rather than chopped duck, and a separate picture beside each step. The latest confirmed quantities are half of a large taro and exactly one cured duck leg.",
-    "Taro is recorded as 1 half and duck as 1 piece, preserving the user’s counts. Their weights are unknown; no gram conversions are made. Use all the edible taro remaining after peeling this half and the whole bone-in leg. The existing quantities of oil, ginger, scallions, cooking water, blanching water and optional ingredients remain trial amounts because half a large taro does not establish a weight ratio to the previous draft.",
-    "The 3 diagonal scores, approximate 5 mm depth, blanching parameters, frying time per batch, 40-minute initial whole-leg simmer plus tenderness extensions, taro simmer time, cookware and 95–115 minute estimate remain assistant trial settings. Cooking time is not halved for one leg; its thickness and tenderness still determine readiness. Additional frying batches or a very tough leg may extend the estimate.",
-    "Use edible taro and a bone-in Chinese cured duck leg. Treat the duck as requiring full cooking; brand, salt content, package requirements and raw/ready-to-eat status remain unknown. Follow longer package cooking requirements. The leg should be nearly tender before adding taro.",
-    "Cooking oil, unsweetened coconut milk, clay pot capacity, measuring precision and a food thermometer are use conditions, not confirmed household inventory. Buy fresh scallions for the dish. Coconut milk is optional as in the source.",
-    "Add no extra salt unless the fully cooked broth is bland; then add 0.5 g once. The cured duck already contains salt. Optional hot water is 100 ml for thick broth during the taro simmer and 200 ml once at final tasting if too salty. Unused optional ingredients are omitted. Blanching water is discarded; rinsing water is not edible recipe input.",
-    "Original photographs and prior edits remain archived. The taro-frying panel is displayed separately with a template viewport. Other step illustrations are edited from the prior whole-leg images to show exactly one intact scored leg while preserving each cooking phase. The pictured taro chunks illustrate the cut shape and do not establish a weighed quantity. AI-edited images do not prove temperature, doneness or a successful household trial."
+    "The user specified Wednesday lunch, half a large taro and exactly one whole cured duck leg with diagonal scoring, not chopped duck, with a separate picture beside each step. Main ingredient weights are unknown; counts are preserved without gram conversion.",
+    "Latest user instructions: omit coconut milk entirely; use cooking oil 5 ml total only for frying taro; add no oil when frying the fatty duck leg. Use the household pink cast-iron pot from printed step 4 through the finish. Printed step 5 must add boiling water. Remove probe-temperature instructions. Printed step 6 must retain only its previous first paragraph; its deleted material is not moved to another printed step.",
+    "Ginger 15 g, scallions 10 g, boiling cooking water 800 ml, blanching water 1500 ml, optional salt 0.5 g and optional boiling dilution water 200 ml remain trial amounts. The former 100 ml thick-broth reserve is removed together with the deleted step-6 branch. Oil 5 ml is user-confirmed, not a proportional estimate.",
+    "Three diagonal scores about 5 mm deep, taro cut size, blanching parameters, frying times, the initial 40-minute whole-leg simmer with existing tenderness extensions, taro simmer time and 95–115 minute total estimate remain trial settings. The lower-oil taro stage uses a thin coating across all batches. Duck frying now starts skin-side down in the pink pot on gentle heat to release its own fat before adding ginger.",
+    "The user confirmed the pink cast-iron pot for this dish; its pink exterior, black interior, two short side handles, pink concentric-ring lid and gold knob are already recorded in household context. Brand, capacity and coating material remain unknown. Oil type, scale precision and liquid measure are not newly confirmed. No separate clay-pot transfer remains.",
+    "Cured duck contains salt. Taste after cooking; use the measured salt 0.5 g once only if bland. Optional boiling water 200 ml is for an overly salty finished broth, not automatically added. Blanching water is discarded. No other recipes or household-wide preferences are changed.",
+    "All original photographs and earlier edited images are retained. Steps 4–7 are AI-edited illustrations of exactly one whole scored leg in the pink cast-iron pot, matched to frying, boiling-water addition, taro simmering and finishing. The broth contains no coconut milk; any cloudiness in later pictures represents taro starch. Images do not prove quantities or a household trial."
   ],
   "ingredients": [
     {
@@ -58,19 +58,20 @@
     },
     {
       "id": "oil",
-      "name": "Cooking oil",
-      "quantity": 25,
+      "name": "Oil — taro only",
+      "quantity": 5,
       "unit": "ml",
       "kind": "pantry",
       "pantry_id": "cooking_oil",
-      "prep": "20 ml total for frying all the taro, divided between batches; 5 ml for ginger and the duck leg."
+      "prep": "Use 5 ml total for all taro batches. Spread thinly and divide between batches. Add no oil to the duck leg."
     },
     {
       "id": "water",
-      "name": "Water for the casserole",
+      "name": "Boiling water for the casserole",
       "quantity": 800,
       "unit": "ml",
-      "kind": "water"
+      "kind": "water",
+      "prep": "Bring all 800 ml to a full boil in a kettle before adding it in printed step 5. Use boiling water, not merely warm water."
     },
     {
       "id": "blanch_water",
@@ -80,29 +81,13 @@
       "kind": "water"
     },
     {
-      "id": "dry_water",
-      "name": "Hot water if broth thick",
-      "quantity": 100,
-      "unit": "ml",
-      "kind": "water",
-      "optional": true
-    },
-    {
       "id": "salt_water",
-      "name": "Hot water if too salty",
+      "name": "Boiling water if too salty",
       "quantity": 200,
       "unit": "ml",
       "kind": "water",
-      "optional": true
-    },
-    {
-      "id": "coconut",
-      "name": "Unsweetened coconut milk",
-      "quantity": 100,
-      "unit": "ml",
-      "kind": "pantry",
-      "pantry_id": "coconut_milk",
-      "optional": true
+      "optional": true,
+      "prep": "Optional 200 ml once, only if the finished broth is too salty. Bring to a full boil before adding."
     },
     {
       "id": "salt",
@@ -125,8 +110,8 @@
       "title": "Pan-fry the taro",
       "heat": "medium",
       "seconds": 720,
-      "timer_start": "Each batch of taro is in the hot oil.",
-      "action": "Heat a wide pan on MEDIUM. Fry all the prepared taro in batches in one layer, dividing the measured oil 20 ml between the batches. Turn the pieces for about 5–7 minutes per batch, timed from adding that batch to hot oil, until lightly golden in places. Lift out and set aside; the centres are not cooked yet.",
+      "timer_start": "Each batch of taro is added to the lightly oiled pan.",
+      "action": "Heat a wide frying pan on MEDIUM. Fry all prepared taro in single-layer batches using cooking oil 5 ml TOTAL. Spread the oil thinly and divide it between the batches. Turn the pieces for about 5–7 minutes per batch, timed from adding that batch to the pan, until lightly golden in places. Lift out and set aside; the centres are not cooked yet.",
       "cue": "Lightly golden surfaces, not dark brown.",
       "uses": [
         {
@@ -135,7 +120,7 @@
         },
         {
           "ingredient_id": "oil",
-          "quantity": 20
+          "quantity": 5
         }
       ]
     },
@@ -158,17 +143,13 @@
       ]
     },
     {
-      "title": "Fry ginger and the whole duck leg",
-      "heat": "medium",
-      "seconds": 180,
-      "timer_start": "Ginger and the drained whole leg are in the hot pan.",
-      "action": "Heat the frying pan on MEDIUM, add oil 5 ml, ginger 15 g and the drained whole leg. Fry about 3 minutes, gently turning the leg with tongs, until fragrant.",
-      "cue": "Ginger smells fragrant and duck fat begins to render.",
+      "title": "Render duck fat and fry ginger in the pink pot",
+      "heat": "medium-low",
+      "seconds": 300,
+      "timer_start": "The heat is turned on with the drained leg skin-side down in the pink cast-iron pot; the final 1 minute starts when ginger is added.",
+      "action": "Put the well-drained whole duck leg skin-side down in the pink cast-iron pot. Add no oil. Turn on MEDIUM-LOW and warm gently for about 3–5 minutes until fat comes out. Add ginger 15 g; turn the leg gently with tongs and fry for 1 minute until fragrant. Keep the leg and ginger in this pot for all following steps.",
+      "cue": "Duck fat has collected on the base and ginger smells fragrant.",
       "uses": [
-        {
-          "ingredient_id": "oil",
-          "quantity": 5
-        },
         {
           "ingredient_id": "ginger",
           "quantity": 15
@@ -176,11 +157,11 @@
       ]
     },
     {
-      "title": "Transfer and simmer the whole leg",
+      "title": "Add boiling water and simmer in the same pot",
       "heat": "medium-low",
       "seconds": 2400,
-      "timer_start": "The broth gently bubbles again in the clay pot.",
-      "action": "Add water 800 ml to the frying pan and loosen the browned juices. Transfer the whole leg, ginger and all liquid to a stovetop-safe clay pot wide enough for the leg to lie flat. Warm gradually until gently bubbling. Cover and simmer on MEDIUM-LOW for about 40 minutes from gentle bubbling, turning the leg halfway. Pierce the thick meat with a fork: the fork should enter with only slight resistance before adding taro. If still tough, continue covered in 10-minute intervals and recheck. Keep the broth gently bubbling, not boiling hard.",
+      "timer_start": "Gentle bubbling returns after boiling water is added to the pink cast-iron pot.",
+      "action": "Bring water 800 ml to a full boil in a kettle. Add this BOILING WATER directly to the duck leg and ginger in the same pink cast-iron pot; loosen the browned juices. Cover and keep a gentle simmer on MEDIUM-LOW for about 40 minutes from gentle bubbling returning, turning the leg halfway. Before adding taro, a fork should enter the thick meat with only slight resistance. If still tough, simmer in 10-minute intervals and recheck. Keep using the same pink pot.",
       "cue": "Thick leg meat nearly tender; enough broth remains to cook the taro.",
       "uses": [
         {
@@ -194,27 +175,18 @@
       "heat": "medium-low",
       "seconds": 1500,
       "timer_start": "The broth gently bubbles again after adding the fried taro.",
-      "action": "Add all fried taro around the whole leg. Cover and gently simmer on MEDIUM-LOW for 20–25 minutes from gentle bubbling returning, moving the bottom taro pieces gently to prevent sticking. If broth becomes too thick, add the separate hot water 100 ml once. A fork must pass easily through the largest taro piece, with no hard centre. Check the duck leg: its thickest meat must reach at least 74°C away from bone, and be tender. Follow any longer package cooking time. If either food is not ready, simmer 5 minutes more and recheck; lift any already-soft taro into a clean covered bowl if the leg needs longer, then return it and heat through before finishing.",
-      "cue": "Taro soft through the centre; the whole leg tender and at least 74°C in its thickest meat.",
-      "uses": [
-        {
-          "ingredient_id": "dry_water",
-          "quantity": 100
-        }
-      ]
+      "action": "Add all fried taro around the leg; cover. Count 20–25 min from gentle bubbling. Move bottom taro gently.",
+      "cue": "Taro and the duck leg simmer together in the pink cast-iron pot.",
+      "uses": []
     },
     {
       "title": "Taste, season and finish",
       "heat": "medium-low",
       "seconds": 120,
-      "timer_start": "The broth returns to a gentle simmer after optional coconut milk or dilution water is added.",
-      "action": "If using coconut milk, add 100 ml, return to a gentle simmer and cook 2 minutes. Once duck and taro are fully cooked, taste a cooled spoonful of broth. If bland, add salt 0.5 g once; otherwise add none. If too salty, add the separate hot water 200 ml once and simmer 2 minutes from gentle bubbling; recheck. Turn off, sprinkle scallions 10 g and serve. Remove bones from the child’s portion and cool it before serving.",
+      "timer_start": "Gentle bubbling returns after optional boiling dilution water is added; no extra simmer is needed when that water is omitted.",
+      "action": "After cooking, taste a cooled spoonful of broth. If bland, add salt 0.5 g once; otherwise add none. If too salty, add boiling water 200 ml once and simmer 2 minutes from gentle bubbling returning; recheck. Turn off, sprinkle scallions 10 g and serve. Remove bones from the child’s portion and cool it before serving.",
       "cue": "Soft taro in gently thickened broth, with scallions on top.",
       "uses": [
-        {
-          "ingredient_id": "coconut",
-          "quantity": 100
-        },
         {
           "ingredient_id": "salt",
           "quantity": 0.5
@@ -230,18 +202,14 @@
       ]
     }
   ],
-  "seasoning_note": "Cured duck already contains salt. Add no extra salt unless the fully cooked broth is bland; then use the measured 0.5 g once. Optional unsweetened coconut milk 100 ml goes in near the end, before tasting. No soy sauce, cooking wine, sugar or pepper is added.",
-  "recovery_note": "Do not add taro while the whole leg is still tough: after the initial 40-minute simmer, extend in 10-minute intervals until nearly tender. During the taro simmer, add hot water 100 ml once if the broth becomes thick. If taro or duck is not ready, simmer 5 minutes more and recheck. If taro is already soft but duck needs longer, lift taro into a clean covered bowl, finish cooking the leg, then return taro and heat through. Broth too salty: add the separate hot water 200 ml once, simmer 2 minutes from gentle bubbling and recheck. Do not judge doneness by cured duck colour.",
-  "safety_source": {
-    "title": "FoodSafety.gov — Safe Minimum Internal Temperatures",
-    "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
-  },
+  "seasoning_note": "No coconut milk. All added cooking oil is 5 ml for taro only; the duck leg cooks in its own fat. Cured duck already contains salt: add salt 0.5 g once only if the finished broth is bland. No soy sauce, cooking wine, sugar or pepper is added.",
+  "recovery_note": "Printed step 5 retains its existing tenderness check before taro: if the leg is still tough after 40 minutes, simmer 10 minutes more and recheck. If the finished broth is too salty in step 7, add the separate boiling water 200 ml once, simmer 2 minutes from gentle bubbling returning and recheck.",
   "image": {
-    "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v030/step-07-finish.png",
-    "alt": "AI-edited source reference showing exactly one whole scored cured duck leg with soft taro and scallions; not a household trial.",
+    "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v040/step-07-finish.png",
+    "alt": "AI-edited illustration of one whole scored cured duck leg, taro and scallions in the household-style pink cast-iron pot with a black interior; no coconut milk, not a household trial.",
     "kind": "edited_photo"
   },
-  "image_note": "Step 2: source photo · Other pictures: one-leg AI edits / 示意 · Not yet trialled",
+  "image_note": "Step 2: source photo · Other pictures: AI edits / 示意 · Not yet trialled",
   "show_prep_note": false,
   "visual_layout": "rows",
   "visual_page_sizes": [
@@ -278,8 +246,8 @@
       "title": "FRY THE TARO",
       "timing": "MEDIUM · 5–7 MIN PER BATCH",
       "lines": [
-        "Fry all the taro in batches in one layer. Divide oil 20 ml TOTAL between the batches.",
-        "Start 5–7 min when each batch is in the hot oil. Turn until lightly golden; lift out and set aside. Centres will still be firm."
+        "Fry all the taro in single-layer batches. Use oil 5 ml TOTAL; spread thinly and divide between batches.",
+        "Start 5–7 min when each batch goes into the pan. Turn until lightly golden; lift out and set aside. Centres will still be firm."
       ],
       "photo": {
         "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/source-steps.png",
@@ -317,36 +285,36 @@
     },
     {
       "source_key": "step:3",
-      "title": "FRY GINGER & THE LEG",
-      "timing": "MEDIUM · ABOUT 3 MIN",
+      "title": "FRY IN THE PINK POT",
+      "timing": "MED-LOW · NO ADDED OIL",
       "lines": [
-        "Heat the pan; add oil 5 ml, ginger 15 g and the drained whole leg.",
-        "Fry 3 min from adding them, turning the leg gently with tongs, until fragrant."
+        "Put the drained leg skin-side down in the pink cast-iron pot. Turn on MED-LOW; warm gently for 3–5 min until fat comes out.",
+        "Add ginger 15 g. Turn the leg gently; fry 1 min until fragrant. Keep using this pot."
       ],
       "photo": {
-        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v030/step-04-fry-duck.png",
-        "width": 1672,
-        "height": 941,
+        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v040/step-04-fry-duck.png",
+        "width": 1536,
+        "height": 1024,
         "kind": "edited_photo",
         "crop": {
           "x": 0,
           "y": 0,
-          "width": 1672,
-          "height": 941
+          "width": 1536,
+          "height": 1024
         }
       }
     },
     {
       "source_key": "step:4",
-      "title": "SIMMER THE LEG",
-      "timing": "MED-LOW · START WITH 40 MIN",
+      "title": "ADD BOILING WATER",
+      "timing": "BOILING WATER 800 ml · 40 MIN",
       "lines": [
-        "Add water 800 ml to the pan; loosen browned juices. Transfer everything to a stovetop clay pot.",
-        "Warm gradually. Cover; count 40 min from gentle bubbling. Turn the leg halfway.",
+        "Bring water 800 ml to a full boil in a kettle. Pour the BOILING WATER into the same pink pot; loosen browned juices.",
+        "Cover; simmer on MED-LOW for 40 min from gentle bubbling returning. Turn the leg halfway.",
         "Before adding taro, a fork should enter the thick meat with only slight resistance. Still tough? Simmer 10 min more; recheck."
       ],
       "photo": {
-        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v030/step-05-simmer-duck.png",
+        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v040/step-05-simmer-duck.png",
         "width": 1536,
         "height": 1024,
         "kind": "edited_photo",
@@ -363,14 +331,10 @@
       "title": "ADD TARO & SIMMER",
       "timing": "MED-LOW · 20–25 MIN",
       "lines": [
-        "Add all fried taro around the leg; cover. Count 20–25 min from gentle bubbling. Move bottom taro gently.",
-        "Too thick? Add hot water 100 ml once.",
-        "Taro: fork slides through the centre. Duck leg: tender and 74°C in thickest meat, away from bone.",
-        "Not ready? Simmer 5 min more; recheck. If taro is soft first, lift it into a clean covered bowl; finish the leg, then return taro and heat through.",
-        "Follow any longer duck-package cooking time."
+        "Add all fried taro around the leg; cover. Count 20–25 min from gentle bubbling. Move bottom taro gently."
       ],
       "photo": {
-        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v030/step-06-simmer-taro.png",
+        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v040/step-06-simmer-taro.png",
         "width": 1536,
         "height": 1024,
         "kind": "edited_photo",
@@ -387,13 +351,12 @@
       "title": "TASTE & FINISH",
       "timing": "SALT ONLY IF BLAND",
       "lines": [
-        "Optional: add coconut milk 100 ml; simmer 2 min from gentle bubbling.",
-        "Once fully cooked, taste cooled broth. Bland? Add salt 0.5 g once. Otherwise, no salt.",
-        "Too salty? Add hot water 200 ml once; simmer 2 min from bubbling and recheck.",
+        "After cooking, taste cooled broth. Bland? Add salt 0.5 g once. Otherwise, no salt.",
+        "Too salty? Add boiling water 200 ml once; simmer 2 min from gentle bubbling and recheck.",
         "Heat OFF. Sprinkle scallions 10 g. Remove bones and cool the child’s portion."
       ],
       "photo": {
-        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v030/step-07-finish.png",
+        "path": "recipes/03-wednesday/01-lunch-taro-cured-duck-casserole/images/v040/step-07-finish.png",
         "width": 1536,
         "height": 1024,
         "kind": "edited_photo",

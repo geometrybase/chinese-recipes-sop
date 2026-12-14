@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "method": "Built-in image_gen precise image editing",
+  "description": "Cookware adapted to the specified pink exterior/black interior two-short-handle cast-iron pot. Step 4 depicts rendered duck fat only, no added oil; step 5 shows boiling water poured from an unbranded kettle. Exactly one whole scored cured duck leg. Prior versions and source images retained. AI-edited illustrations, not original user photographs or proof of recipe outcome.",
+  "cookware_reference": {
+    "path": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-pink-pot.png",
+    "provenance": "Prior AI-edited cookware reference, not original user photo. Used for pot shape and colours only; food from reference excluded."
+  },
+  "images": [
+    {
+      "file": "step-04-fry-duck.png",
+      "edit_target": "../v030/step-04-fry-duck.png",
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target: one whole scored cured duck leg frying with sliced ginger. Image 2 is COOKWARE SHAPE AND COLOUR REFERENCE ONLY; ignore all of its food, liquid and ladle. Make a realistic single cooking-step photograph. Replace only image1 beige pan with a pink cast-iron pot exactly like image2: pink exterior, BLACK interior, two SHORT pink side loop handles on opposite sides, no long handle. Show the complete pot including both side handles in a landscape3:2 view on a plain home stovetop. Preserve EXACTLY ONE anatomically intact connected cured duck thigh-and-drumstick and its THREE diagonal shallow score cuts, keep sliced ginger from image1. Only a thin natural sheen of rendered duck fat under food; NO added oil pool, no oil bottle, no pouring oil, no broth, no taro, no scallions, no coconut milk, no other foods. Pot black floor should be visible, the leg is still frying with ginger. Adjust framing only enough to show complete pot and pink exterior, keep food at usable clear size. Natural food photography, no text, labels, arrows, logos or watermark.",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "2543cf0827e23ed84b6dff1e75e7bcbdbdd61a23c39b308a309dedcc1c65f420",
+      "inspection": "Accepted: exactly one whole scored leg and ginger; pink exterior, black interior and both short side handles visible; no taro, scallions or dairy. No broth or added oil pool; thin rendered fat sheen."
+    },
+    {
+      "file": "step-05-simmer-duck.png",
+      "edit_target": "../v030/step-05-simmer-duck.png",
+      "prompt": "Use case: precise-object-edit. Image1 is edit target: EXACTLY ONE intact cured duck leg with THREE shallow diagonal score cuts plus sliced ginger in liquid. Image2 is only cookware shape and colour reference; IGNORE its chicken pieces, mushrooms, chestnuts, other foods and ladle. Replace clay pot with the same pink cast-iron pot shown by reference: pink exterior, BLACK interior, TWO SHORT pink loop side handles, no long handle. Show entire pot and both handles in landscape3:2 framing on a plain home stove, food clearly visible. Show the action of freshly BOILING clear water being poured from the short spout of a plain unbranded kettle into the pot, with visible realistic steam above water stream and pot. Kettle can be partly visible above right edge, no person/hand necessary. Liquid in pot must be translucent clear-to-light-golden broth, never milky/creamy white. Keep EXACTLY ONE whole connected scored cured duck thigh-and-drumstick and existing ginger visible; no second leg, no loose duck pieces, NO taro, NO scallions yet, no coconut milk or dairy, no other ingredients. Preserve whole-leg identity. No text, arrows, labels, logos or watermark.",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9317da33bc1417ed08453422dd0b67fe33bd8339f3440abe0d45d114eba1eb8a",
+      "inspection": "Accepted: exactly one whole scored leg and ginger; pink exterior, black interior and both short side handles visible; no taro, scallions or dairy. Visible boiling-water stream from kettle and steam; translucent light-golden broth."
+    }
+  ]
+}

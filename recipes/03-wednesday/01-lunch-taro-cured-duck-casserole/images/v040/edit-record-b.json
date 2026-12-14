@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-14",
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "status": "AI-edited illustration; not an original process photograph or household trial",
+  "request": "Replace claypot with household-style pink cast-iron pot, black interior and two short side handles. Exactly one intact scored cured duck leg; no coconut milk.",
+  "reference_provenance": "The cookware reference is an earlier AI-edited recipe image reflecting the recorded household pot appearance, not the original user photograph.",
+  "inspection": "Both outputs visually inspected: one intact scored cured duck leg with taro, pink exterior and black interior, two short pink handles. Stage 6 has no scallions; stage 7 has scallions. Broth is lightly cloudy and naturally starchy with visible submerged food rather than opaque white cream. Outputs used in full without crop or stretch. Images do not prove ingredients, weights or cooking success.",
+  "outputs": [
+    {
+      "filename": "step-06-simmer-taro.png",
+      "input_path": "../v030/step-06-simmer-taro.png",
+      "cookware_reference": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-pink-pot.png",
+      "prompt": "Use case: precise-object-edit. First image is the recipe photo to edit. Second image is ONLY a cookware appearance reference, itself a prior illustration. Replace the first image's brown claypot with the household-style round cast-iron pot shown by reference: pastel pink exterior, matte BLACK interior, and TWO short pink loop side handles. Show both short handles and the entire pot, keeping all food inside the frame. Do NOT add a long handle. Preserve the first image's EXACTLY ONE intact cured duck leg with three diagonal scores, the existing taro chunks, ginger and cooking stage, with realistic anatomy, matching food placement and natural kitchen light. Do NOT introduce any food from the cookware reference: no chicken chunks, mushrooms, chestnuts, longan, or ladle. Revise the broth to natural lightly cloudy taro starch broth, translucent enough to show some submerged food, with modest natural oil droplets; NO coconut milk, NO dairy, NO opaque white cream. Landscape3:2 single cooking photo, no collage, captions, markings, watermarks, added ingredients, stretching or clipped food. Stage6: taro and ONE whole scored cured duck leg gently simmering. NO scallions yet. A few gentle simmer bubbles; lightly cloudy broth, not creamy.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-225bd2ad-e724-4937-b035-5fffe6fed495.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "57b58773e5d188a29ee769ad0ab381c2c0194292f7fd8b7dc8e9743b239e3348"
+    },
+    {
+      "filename": "step-07-finish.png",
+      "input_path": "../v030/step-07-finish.png",
+      "cookware_reference": "recipes/02-tuesday/01-lunch-chestnut-morel-longan-chicken-soup/images/print/08-finished-pink-pot.png",
+      "prompt": "Use case: precise-object-edit. First image is the recipe photo to edit. Second image is ONLY a cookware appearance reference, itself a prior illustration. Replace the first image's brown claypot with the household-style round cast-iron pot shown by reference: pastel pink exterior, matte BLACK interior, and TWO short pink loop side handles. Show both short handles and the entire pot, keeping all food inside the frame. Do NOT add a long handle. Preserve the first image's EXACTLY ONE intact cured duck leg with three diagonal scores, the existing taro chunks, ginger and cooking stage, with realistic anatomy, matching food placement and natural kitchen light. Do NOT introduce any food from the cookware reference: no chicken chunks, mushrooms, chestnuts, longan, or ladle. Revise the broth to natural lightly cloudy taro starch broth, translucent enough to show some submerged food, with modest natural oil droplets; NO coconut milk, NO dairy, NO opaque white cream. Landscape3:2 single cooking photo, no collage, captions, markings, watermarks, added ingredients, stretching or clipped food. Stage7 finished dish: soft taro and ONE whole scored cured duck leg, with the existing chopped green scallions sprinkled on top. Quiet naturally lightly thickened starchy broth without coconut milk. Keep the finished cooking stage.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-7b45edec-a40b-414b-b4c7-6bff00a85e0b.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "59435bccfc460f90c3eaf775498274fa0c9a716c72d4af9f7471c79a3568cfe4"
+    }
+  ]
+}
