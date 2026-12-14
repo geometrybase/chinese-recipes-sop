@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-14",
+  "tool": "built-in image_gen.imagegen",
+  "mode": "edit",
+  "status": "AI-edited source-based illustrations; not household trial evidence",
+  "edits": [
+    {
+      "step": 1,
+      "source_video": "sources/original-video.mp4",
+      "source_timestamp_seconds": 13.4,
+      "input": "images/source-frames/01-soak.png",
+      "output": "images/step-01-soak.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a274cb-cce3-7c12-b702-f010e09f2fdf/exec-f0fe3446-8532-42fa-9712-aaef00259508.png",
+      "kind": "edited_photo",
+      "prompt": "Use case: precise-object-edit. Edit the provided actual cooking-video frame into a clean square 1:1 recipe step photograph. Preserve the original brown glazed ceramic bowl, clear water, and two bundles of very fine translucent white Longkou glass noodles soaking in warm water. Reframe so the bowl and noodles are centered and the complete bowl is visible; extend the existing neutral kitchen counter naturally if needed, keeping photographic perspective and realistic scale. Remove all Chinese captions, author lettering, platform marks and logos. Do not add labels or text. Do not add any food or ingredients: no cabbage, egg, aromatics, sauce, or utensils in the water. Preserve the visible fine noodle texture and clear water; this is soaking, not cooked noodles or a served dish. Keep the original natural photographic lighting and brown bowl, with no exaggerated steam. Output exactly one square photograph.",
+      "inspection": "Visually checked: square; source subject/action retained; captions, author lettering and platform marks removed; no added food in the bowl or cabbage preparation. Step 3 uses pale light-soy color rather than dark soy. Illustrations do not prove actual amounts or a household trial.",
+      "input_sha256": "a217fca77f395bcf221081e0551ddf93b4f059ac0823cfb43865e397a6a52f55",
+      "input_dimensions": [
+        640,
+        360
+      ],
+      "output_sha256": "ba25b723c5c4f477de3beca5fa01529a26a1ec178fb18791a112f28ac09e897a",
+      "output_dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "step": 2,
+      "source_video": "sources/original-video.mp4",
+      "source_timestamp_seconds": 24,
+      "input": "images/source-frames/02-shred.png",
+      "output": "images/step-02-shred.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a274cb-cce3-7c12-b702-f010e09f2fdf/exec-3c8d04f8-199a-4e68-bd4d-08a8565bd032.png",
+      "kind": "edited_photo",
+      "prompt": "Use case: precise-object-edit. Edit the provided cooking-video frame into a clean square 1:1 recipe step photograph of thinly shredding ordinary round green cabbage. Preserve the original wooden cutting board, green cabbage, large normal household Chinese cleaver, angle and cutting action. Reframe the cabbage and cleaver centrally with enough natural extension of the original view to show the complete relevant cleaver blade and the cabbage pile, without cropping off key action or stretching objects. The cut cabbage should remain narrow thin shreds like the source, not chunks or napa cabbage. Remove every Chinese caption, author watermark and platform logo, leaving no text. Do not invent additional ingredients or extra hands. Keep the realistic original light and green cabbage texture. Output exactly one square photograph.",
+      "inspection": "Visually checked: square; source subject/action retained; captions, author lettering and platform marks removed; no added food in the bowl or cabbage preparation. Step 3 uses pale light-soy color rather than dark soy. Illustrations do not prove actual amounts or a household trial.",
+      "input_sha256": "8268ae075e67c0a99580a082c8ab11a0f0255928a9a348d4fd3ac693669f8869",
+      "input_dimensions": [
+        640,
+        360
+      ],
+      "output_sha256": "f70fca5fa03f70a3bf9b2148c68e45abe01f4e2197d074b99bbcb1642f13892b",
+      "output_dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "step": 3,
+      "source_video": "sources/original-video.mp4",
+      "source_timestamp_seconds": 66.5,
+      "input": "images/source-frames/03-coat.png",
+      "output": "images/step-03-coat.png",
+      "generated_original": "/home/cjl/.codex/generated_images/01a274cb-cce3-7c12-b702-f010e09f2fdf/exec-07c48d89-8914-4885-949b-90441b08a0dd.png",
+      "kind": "edited_photo",
+      "prompt": "Use case: precise-object-edit. Edit the supplied cooking-video frame into one clean square 1:1 recipe step photograph. Preserve the brown glazed ceramic bowl and original black chopsticks tossing very fine softened Longkou glass noodles in the bowl. Make the drained noodles lightly and evenly coated with a little light soy sauce and oil: pale golden tan, still translucent, not dark brown; no pool of soaking water. This is the household light-soy adaptation of this exact source step. Retain the realistic strands and chopstick lifting/tossing action. Reframe bowl and action centrally and extend original counter background naturally as needed; do not stretch or crop the important action. Remove all subtitles, Chinese text, author watermarks and logos completely. Add no text or new ingredients, and specifically no cabbage, eggs or aromatics. Keep the original photographic look. Output exactly one square photograph.",
+      "inspection": "Visually checked: square; source subject/action retained; captions, author lettering and platform marks removed; no added food in the bowl or cabbage preparation. Step 3 uses pale light-soy color rather than dark soy. Illustrations do not prove actual amounts or a household trial.",
+      "input_sha256": "bc7d3b0f07e96a2d395c75ce681acdf57714d61ce9c57594b7171d3e69c10893",
+      "input_dimensions": [
+        640,
+        360
+      ],
+      "output_sha256": "6dc4feaf4c1079cc3dcd4a9df3a323367dc08e4546a2c0917923aa0cbe19dbc6",
+      "output_dimensions": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}

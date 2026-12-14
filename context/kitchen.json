@@ -1,5 +1,5 @@
 {
-  "context_version": "0.5.72",
+  "context_version": "0.5.73",
   "updated_on": "2026-12-14",
   "confirmed": {
     "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
@@ -311,11 +311,13 @@
         "black-bean-ribs-pumpkin",
         "garlic-watercress",
         "poached-tiger-prawns",
-        "vinegar-bean-sprouts"
+        "vinegar-bean-sprouts",
+        "cabbage-glass-noodles"
       ],
       "watercress_instruction": "半斤西洋菜，用蒜炒，不放姜、不放味极鲜；不自动用生抽补替。",
       "prawn_instruction": "白灼虾用半斤（250 g）中等九节虾／斑节虾；有小孩，不放料酒；第一步清洗；第三步蘸料按源图醋∶酱油约 3∶1，配一小碗并补示意图。具体定量、称重状态及试做时间见该菜说明，不作为用户确认事实。",
-      "bean_sprout_instruction": "醋溜绿豆芽半斤（250 g），周四午餐；用户提供配料、文字步骤及成品参考图。家中有花椒，醋为白醋；具体调味及时间是待试做参数。"
+      "bean_sprout_instruction": "醋溜绿豆芽半斤（250 g），周四午餐；用户提供配料、文字步骤及成品参考图。家中有花椒，醋为白醋；具体调味及时间是待试做参数。",
+      "cabbage_glass_noodles_instruction": "2026-12-14 用户指定周四中饭包菜炒粉丝，按哔哩哔哩视频BV14j411K7Bs制作英文图文菜谱。未指定主料用量；数量、家庭库存适配及试做参数记在单菜，不作为用户确认事实。"
     },
     "salt_spoon": {
       "reported_grams_per_spoon": 1,
@@ -831,6 +833,11 @@
       "date": "2026-12-14",
       "source": "用户修改芋头厚度与成品图装量",
       "facts": "芋头切1厘米厚；预计成品不到半锅、约占粉色铸铁锅30%，要求据此调整图片，未提供锅容量或实测出品量。"
+    },
+    {
+      "date": "2026-12-14",
+      "source": "用户提供包菜炒粉丝视频并指定餐次",
+      "facts": "按https://www.bilibili.com/video/BV14j411K7Bs/生成英文菜谱，归档周四中饭。"
     }
   ],
   "workflow_rules": "docs/recipe-standard.md"

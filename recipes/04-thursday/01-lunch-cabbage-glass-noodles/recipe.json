@@ -1,0 +1,436 @@
+{
+  "id": "cabbage-glass-noodles",
+  "weekday": "thursday",
+  "meal": "lunch",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "包菜炒粉丝",
+  "short_name_zh": "包菜炒粉丝",
+  "title_en": "Cabbage & Glass Noodle Stir-Fry",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish with rice and other dishes. Ingredient amounts are a household trial, not a measured transcription of the video.",
+  "visual_time_note": "Allow about 25–35 min · Prepare everything before frying\nAmounts and cooking times are trial settings",
+  "equipment": "Gas stove; wide wok and spatula; bowls, colander, scissors, knife and board; scale and ml measure. A roughly 30–32 cm wok is a working assumption, not confirmed household inventory.",
+  "heat_guide": "MEDIUM-HIGH for eggs; MEDIUM for the garlic and green onion; HIGH for cabbage, noodles and the final toss. Keep food moving. Briefly lower heat if noodles catch, then return to HIGH after loosening.",
+  "assumptions": [
+    "User specified Thursday lunch and the Bilibili video BV14j411K7Bs as the source. No main-ingredient quantities were specified by the user. Household serving context is three adults and one child sharing one dish with other food.",
+    "The video was downloaded through public Bilibili pagelist/playurl endpoints and inspected through frames and its Chinese subtitles. It is about 139 seconds, with visible attribution 大叔小厨房. The downloaded source is 640×360. Audio was not listened to; uploader account metadata could not be verified.",
+    "Source specifies two bundles of Longkou glass noodles, one cabbage, two eggs and two garlic cloves, without weights. This draft uses cabbage 400 g after trimming and coring, dry Longkou noodles 80 g, two whole eggs, peeled garlic 6 g and trimmed large green onion 15 g. These are assistant quantities, not conversions of bundles or cloves and not confirmed user amounts. Two eggs follow the source count.",
+    "Source noodle treatment is warm soaking until soft, snipping, draining, then mixing with dark soy and oil. The household has no dark soy, so the draft uses light soy 5 ml on noodles and 10 ml at final seasoning; color will be lighter. Source dried chilies are explicitly optional and are omitted in this draft. No cooking wine, pepper, oyster sauce, chicken powder or MSG is added.",
+    "Oil 25 ml total is split into 5 ml for noodle coating and 20 ml for eggs; the remaining wok oil is reused for aromatics, with no extra pour. Salt 1 g and sugar 2 g are trial seasonings. Warm soaking water 800 ml is discarded; hot water 15 ml is optional once only if noodles catch. The optional water is an assistant recovery step, not part of the source dry-frying method.",
+    "Soak 10–15 min, cabbage shred width 3–5 mm, noodle length 6–8 cm, egg frying 1–2 min, aromatics 20–30 sec, cabbage 2–3 min, noodle frying 1–2 min and seasoning 30–60 sec are untested working settings, not stated video timings or linear scaling. The source gives five to eight final tosses. Follow the noodle package if its preparation differs; endpoints govern completion.",
+    "Longkou noodles, eggs and green onion must be obtained for this dish; cooking oil type, scale precision, wok size and seasoning brands remain unconfirmed. Do not treat these ingredient requirements as pantry inventory confirmations.",
+    "Original video and full source frames are retained. Display pictures are square AI edits of matching video frames, with platform text removed, optional chilies omitted and noodle color lightened for the light-soy adaptation. They are not household photographs, exact quantity evidence or proof of cooking doneness."
+  ],
+  "ingredients": [
+    {
+      "id": "cabbage",
+      "name": "Green cabbage (trimmed; no core)",
+      "quantity": 400,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Wash, remove damaged outer leaves and hard core, drain well, then weigh 400 g. Shred 3–5 mm wide."
+    },
+    {
+      "id": "noodles",
+      "name": "Longkou glass noodles (dry)",
+      "quantity": 80,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "longkou_glass_noodles",
+      "prep": "Thin Longkou glass noodles, not rice vermicelli. Weigh dry before soaking. Purchase requirement; brand and packet preparation are unknown."
+    },
+    {
+      "id": "eggs",
+      "name": "Eggs (whole, before cracking)",
+      "quantity": 2,
+      "unit": "pieces",
+      "kind": "fresh",
+      "prep": "Two eggs as in the source. Crack and beat until yolks and whites combine; add no seasoning to the egg bowl."
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic (peeled)",
+      "quantity": 6,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Smash and mince. The 6 g working amount is not a claimed conversion of the source two cloves."
+    },
+    {
+      "id": "green_onion",
+      "name": "Large green onion (trimmed)",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Large Chinese green onion, using its white and pale-green stalk. Wash and dry, split lengthwise, then chop."
+    },
+    {
+      "id": "oil",
+      "name": "Oil (5 ml + 20 ml)",
+      "quantity": 25,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "5 ml to coat drained noodles; 20 ml to scramble eggs. Reuse the residual oil for aromatics; no extra oil later."
+    },
+    {
+      "id": "light_soy",
+      "name": "Light soy sauce (5 ml + 10 ml)",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce",
+      "prep": "5 ml on drained noodles instead of unavailable dark soy; 10 ml during final seasoning."
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "Add all 1 g during noodle seasoning. No salt in the egg bowl or cabbage stage."
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar",
+      "prep": "Add all 2 g during noodle seasoning."
+    },
+    {
+      "id": "soaking_water",
+      "name": "Warm soaking water (discard)",
+      "quantity": 800,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Use a bowl that lets 800 ml cover the 80 g noodles. Discard after soaking; do not pour soaking water into the wok."
+    },
+    {
+      "id": "recovery_water",
+      "name": "Hot water if sticking",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "water",
+      "optional": true,
+      "prep": "Add once only if noodles catch during frying. Omit when strands move freely."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 60,
+      "action": "Measure all ingredients. Keep noodle-coating oil 5 ml and light soy 5 ml separate from frying oil 20 ml and final light soy 10 ml. Prepare the cabbage, eggs and aromatics while the noodles soak."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soak the noodles",
+      "heat": "off",
+      "seconds": 900,
+      "timer_start": "The noodles are covered with warm water.",
+      "action": "Cover dry Longkou glass noodles 80 g with warm water 800 ml. Soak about 10–15 min from submerging, until flexible and softened. Prepare the other ingredients meanwhile. If still stiff, check every 2 min; follow the packet if its method differs.",
+      "cue": "Noodles bend easily but still hold their strands.",
+      "uses": [
+        {
+          "ingredient_id": "noodles",
+          "quantity": 80
+        },
+        {
+          "ingredient_id": "soaking_water",
+          "quantity": 800
+        }
+      ]
+    },
+    {
+      "title": "Prepare cabbage, eggs and aromatics",
+      "heat": "off",
+      "seconds": 600,
+      "timer_start": "Preparation begins while noodles soak.",
+      "action": "Wash cabbage, remove damaged outer leaves and hard core, then drain well. Weigh 400 g and shred 3–5 mm wide. Beat 2 eggs. Wash and dry large green onion 15 g; split lengthwise and chop. Smash and mince peeled garlic 6 g. Keep all ingredients beside the stove.",
+      "cue": "Thin dry cabbage shreds; beaten eggs and chopped aromatics in separate bowls.",
+      "uses": []
+    },
+    {
+      "title": "Snip, drain and coat noodles",
+      "heat": "off",
+      "seconds": 120,
+      "timer_start": "The softened noodles are ready to drain.",
+      "action": "Snip softened noodles to about 6–8 cm. Drain very well and put in a dry bowl. Toss with light soy sauce 5 ml and oil 5 ml to coat and separate the strands. Discard soaking water.",
+      "cue": "Separate, lightly coated strands with no pool of water.",
+      "uses": [
+        {
+          "ingredient_id": "light_soy",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "oil",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "title": "Scramble and lift out the eggs",
+      "heat": "medium-high",
+      "seconds": 120,
+      "timer_start": "The beaten eggs enter the hot oil.",
+      "action": "Heat oil 20 ml in the wok on MEDIUM-HIGH until it flows easily, without smoking. Add all 2 beaten eggs; stir and break into small curds for about 1–2 min from adding, until fully set with no liquid egg. Lift eggs into a clean bowl; leave residual oil in the wok.",
+      "cue": "Small fully set egg curds, not runny.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "eggs",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "title": "Fry aromatics, then cabbage",
+      "heat": "high",
+      "seconds": 210,
+      "timer_start": "Aromatics enter the residual oil; start a separate cabbage timer when cabbage is added.",
+      "action": "Use the remaining wok oil. On MEDIUM, fry garlic 6 g and large green onion 15 g for 20–30 sec from adding, until fragrant. Turn HIGH, add all cabbage 400 g and stir-fry 2–3 min from adding, until wilted but still crisp.",
+      "cue": "Cabbage is wilted with some bite; garlic is fragrant, not burnt.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 6
+        },
+        {
+          "ingredient_id": "green_onion",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "cabbage",
+          "quantity": 400
+        }
+      ]
+    },
+    {
+      "title": "Add noodles and season",
+      "heat": "high",
+      "seconds": 180,
+      "timer_start": "Prepared noodles are added to the cabbage.",
+      "action": "Add all coated noodles. Toss on HIGH for 1–2 min from adding, separating the strands. Add salt 1 g, sugar 2 g and remaining light soy 10 ml; toss 30–60 sec until evenly mixed and noodles are soft. If sticking, lower heat briefly, add hot water 15 ml once and loosen; return to HIGH until absorbed.",
+      "cue": "Soft, separate noodles; no standing water.",
+      "uses": [
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "light_soy",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "recovery_water",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Return eggs and finish",
+      "heat": "high",
+      "seconds": 30,
+      "timer_start": "Cooked eggs return to the wok.",
+      "action": "Return all cooked eggs. Fold and toss 5–8 times, about 20–30 sec, until mixed and hot throughout. Turn off and serve. Noodles should be soft and separate, cabbage tender-crisp, and eggs fully set.",
+      "cue": "Dry, glossy noodles evenly mixed with cabbage and egg.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "Use light soy, not dark soy: 5 ml on noodles plus 10 ml in the wok. Add salt 1 g and sugar 2 g only with noodles. Omit source optional dried chili. No seasoning is added to the egg bowl.",
+  "recovery_note": "If noodles remain stiff after the suggested soak, check every 2 min until flexible, following the packet if its method differs. If noodles catch during frying, lower heat briefly, add hot water 15 ml once and loosen; return to HIGH until absorbed. Finish only when noodles are soft with separate strands and egg is fully set.",
+  "safety_source": {
+    "title": "FDA — What You Need to Know About Egg Safety",
+    "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety"
+  },
+  "image": {
+    "path": "recipes/04-thursday/01-lunch-cabbage-glass-noodles/images/step-07-finish.png",
+    "alt": "AI-edited source video frame of cabbage, light-golden glass noodles and scrambled eggs on a white plate, with optional dried chili omitted.",
+    "kind": "edited_photo"
+  },
+  "image_note": "Video: 大叔小厨房 · AI-edited frames / 示意 · Not yet trialled",
+  "show_prep_note": false,
+  "visual_layout": "rows",
+  "visual_photo_width_mm": 46,
+  "visual_page_sizes": [
+    3,
+    4
+  ],
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1",
+        "step:1"
+      ],
+      "title": "SOAK THE NOODLES",
+      "timing": "WARM WATER · ABOUT 10–15 MIN",
+      "lines": [
+        "Cover dry noodles 80 g with warm water 800 ml. Start timing when submerged; soak until flexible.",
+        "Prepare step 2 meanwhile. Still stiff? Check every 2 min; follow the packet if its method differs."
+      ],
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-cabbage-glass-noodles/images/step-01-soak.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:2"
+      ],
+      "title": "PREPARE THE REST",
+      "timing": "CABBAGE · EGGS · AROMATICS",
+      "lines": [
+        "Wash cabbage, remove the hard core and drain well. Weigh 400 g; shred 3–5 mm wide.",
+        "Beat 2 eggs. Split and chop large green onion 15 g; smash and mince garlic 6 g."
+      ],
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-cabbage-glass-noodles/images/step-02-shred.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:3"
+      ],
+      "title": "SNIP, DRAIN & COAT",
+      "timing": "LIGHT SOY 5 ml + OIL 5 ml",
+      "lines": [
+        "Snip softened noodles to about 6–8 cm. Drain very well; put in a dry bowl. Discard soaking water.",
+        "Toss with light soy 5 ml and oil 5 ml. Separate the strands; leave no pool of water."
+      ],
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-cabbage-glass-noodles/images/step-03-coat.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4"
+      ],
+      "title": "SCRAMBLE & LIFT OUT",
+      "timing": "MED-HIGH · OIL 20 ml · 1–2 MIN",
+      "lines": [
+        "Heat oil 20 ml until it flows easily, without smoking. Add both beaten eggs.",
+        "Stir 1–2 min from adding, breaking into small curds, until fully set with no liquid egg. Lift out; leave oil in the wok."
+      ],
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-cabbage-glass-noodles/images/step-04-eggs.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:5"
+      ],
+      "title": "FRY AROMATICS & CABBAGE",
+      "timing": "MEDIUM → HIGH",
+      "lines": [
+        "In the remaining oil, fry garlic 6 g and green onion 15 g on MEDIUM for 20–30 sec until fragrant.",
+        "Turn HIGH. Add cabbage 400 g; stir-fry 2–3 min from adding, until wilted but still crisp."
+      ],
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-cabbage-glass-noodles/images/step-05-cabbage.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:6"
+      ],
+      "title": "ADD NOODLES & SEASON",
+      "timing": "HIGH · KEEP THE STRANDS MOVING",
+      "lines": [
+        "Add coated noodles. Toss 1–2 min from adding, separating the strands.",
+        "Add salt 1 g, sugar 2 g and light soy 10 ml. Toss 30–60 sec until evenly mixed and noodles are soft.",
+        "If sticking: lower heat briefly; add hot water 15 ml once and loosen. Return HIGH until absorbed."
+      ],
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-cabbage-glass-noodles/images/step-06-noodles.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:7"
+      ],
+      "title": "RETURN EGGS & FINISH",
+      "timing": "HIGH · 5–8 TOSSES",
+      "lines": [
+        "Return all cooked eggs. Fold and toss 5–8 times, about 20–30 sec, until mixed and hot throughout.",
+        "Turn off and serve. Noodles should be soft and separate; cabbage tender-crisp; eggs fully set."
+      ],
+      "photo": {
+        "path": "recipes/04-thursday/01-lunch-cabbage-glass-noodles/images/step-07-finish.png",
+        "width": 1254,
+        "height": 1254,
+        "kind": "edited_photo",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      }
+    }
+  ],
+  "approval": null
+}

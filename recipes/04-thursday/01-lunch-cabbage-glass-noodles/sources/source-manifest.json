@@ -1,0 +1,99 @@
+{
+  "source_url": "https://www.bilibili.com/video/BV14j411K7Bs/",
+  "bvid": "BV14j411K7Bs",
+  "cid": 1000316284,
+  "title": "包菜炒粉丝怎样做干香不粘锅，大厨教你一招，不粘不坨又筋道",
+  "attribution_visible_in_video": "大叔小厨房",
+  "retrieved_on": "2026-12-14",
+  "access": "Public Bilibili pagelist and playurl; no authentication. Standard webpage and view API returned HTTP 412.",
+  "source_file": "sources/original-video.mp4",
+  "bytes": 6777649,
+  "sha256": "8460c2709c3c4ecfc1c79bb9e64e9d8ac4e9fb3be7502843f4cd7cec11555223",
+  "duration_seconds": 138.48338775510203,
+  "width": 640,
+  "height": 360,
+  "fps": 30,
+  "has_audio": true,
+  "inspection": "Frames and Chinese on-screen subtitles; audio track not listened to.",
+  "frames": [
+    {
+      "path": "images/source-frames/01-soak.png",
+      "timestamp_seconds": 13.4
+    },
+    {
+      "path": "images/source-frames/02-shred.png",
+      "timestamp_seconds": 24
+    },
+    {
+      "path": "images/source-frames/03-coat.png",
+      "timestamp_seconds": 66.5
+    },
+    {
+      "path": "images/source-frames/04-eggs.png",
+      "timestamp_seconds": 78
+    },
+    {
+      "path": "images/source-frames/05-cabbage.png",
+      "timestamp_seconds": 92
+    },
+    {
+      "path": "images/source-frames/06-noodles.png",
+      "timestamp_seconds": 112
+    },
+    {
+      "path": "images/source-frames/07-finish.png",
+      "timestamp_seconds": 132
+    }
+  ],
+  "extracted_frame_details": [
+    {
+      "timestamp_seconds": 13.4,
+      "path": "images/source-frames/01-soak.png",
+      "width": 640,
+      "height": 360,
+      "sha256": "a217fca77f395bcf221081e0551ddf93b4f059ac0823cfb43865e397a6a52f55"
+    },
+    {
+      "timestamp_seconds": 24,
+      "path": "images/source-frames/02-shred.png",
+      "width": 640,
+      "height": 360,
+      "sha256": "8268ae075e67c0a99580a082c8ab11a0f0255928a9a348d4fd3ac693669f8869"
+    },
+    {
+      "timestamp_seconds": 66.5,
+      "path": "images/source-frames/03-coat.png",
+      "width": 640,
+      "height": 360,
+      "sha256": "bc7d3b0f07e96a2d395c75ce681acdf57714d61ce9c57594b7171d3e69c10893"
+    },
+    {
+      "timestamp_seconds": 78,
+      "path": "images/source-frames/04-eggs.png",
+      "width": 640,
+      "height": 360,
+      "sha256": "1917bc91bc2504e1e3744876367aff759693bc097f2381d366bded9f454f7999"
+    },
+    {
+      "timestamp_seconds": 92,
+      "path": "images/source-frames/05-cabbage.png",
+      "width": 640,
+      "height": 360,
+      "sha256": "1499f0d4d3599a20040f2d237f41a1d2eb541ad05c4754a86ddaca41f403a098"
+    },
+    {
+      "timestamp_seconds": 112,
+      "path": "images/source-frames/06-noodles.png",
+      "width": 640,
+      "height": 360,
+      "sha256": "17ddf1f4cf51f0dacfb707bd40b2aa7dfc9211c62e67f55bdca9dc50127d882b"
+    },
+    {
+      "timestamp_seconds": 132,
+      "path": "images/source-frames/07-finish.png",
+      "width": 640,
+      "height": 360,
+      "sha256": "56084f3c74460d911d1626c55f1530ab7f0defbf9efaea016b507baa8a87fc62"
+    }
+  ]
+}

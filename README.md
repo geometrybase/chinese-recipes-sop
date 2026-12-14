@@ -17,6 +17,7 @@
 - [周四午餐：清炒西洋菜（蒜炒）A4 样稿](recipes/04-thursday/01-lunch-garlic-watercress/周四-中饭-蒜炒西洋菜.pdf)
 - [周四午餐：白灼虾（九节虾／斑节虾）A4 样稿](recipes/04-thursday/01-lunch-poached-tiger-prawns/周四-中饭-白灼虾.pdf)
 - [周四午餐：醋溜绿豆芽 A4 样稿](recipes/04-thursday/01-lunch-vinegar-bean-sprouts/周四-中饭-醋溜豆芽.pdf)
+- [周四午餐：包菜炒粉丝](recipes/04-thursday/01-lunch-cabbage-glass-noodles/周四-中饭-包菜炒粉丝.pdf)
 - [周四晚饭：水浸银鲳 A4 样稿](recipes/04-thursday/02-dinner-poached-silver-pomfret/周四-晚饭-水浸银鲳.pdf)
 - [周四晚餐：西蓝苔炒褐蘑菇 A4 样稿](recipes/04-thursday/02-dinner-broccolini-brown-mushrooms/周四-晚饭-西蓝苔炒蘑菇.pdf)
 - [周四晚饭：醋溜白菜（无辣椒）A4 样稿](recipes/04-thursday/02-dinner-vinegar-napa-cabbage/周四-晚饭-醋溜白菜.pdf)
@@ -72,6 +73,7 @@ recipes/
     01-lunch-garlic-watercress/       中饭：蒜炒西洋菜
     01-lunch-poached-tiger-prawns/    中饭：白灼虾
     01-lunch-vinegar-bean-sprouts/    中饭：醋溜豆芽
+    01-lunch-cabbage-glass-noodles/   中饭：包菜炒粉丝
     02-dinner-broccolini-brown-mushrooms/  晚饭：西蓝苔炒蘑菇
     02-dinner-poached-silver-pomfret/      晚饭：水浸银鲳
     02-dinner-vinegar-napa-cabbage/        晚饭：醋溜白菜

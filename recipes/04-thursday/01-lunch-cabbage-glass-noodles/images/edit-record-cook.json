@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "mode": "built-in image_gen",
+  "asset_status": "AI-edited source frames; illustrative, not a household trial or measured quantity record.",
+  "source_video": "../sources/original-video.mp4",
+  "edits": [
+    {
+      "source_frame": "source-frames/04-eggs.png",
+      "timestamp_seconds": 78,
+      "output": "step-04-eggs.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied cooking video frame into a clean square 1:1 photo for a household recipe step. Preserve the real source black honeycomb-textured wok with its silver rim, source camera angle, spatula, and the same cooking stage: small yellow cooked scrambled egg curds ONLY, being stirred together before lifting them out. Centre the egg curds and the essential spatula action in the square composition, revealing enough of the wok for context, without stretching objects. Keep the egg texture and modest quantity natural; no noodles, cabbage, green onion, garlic, chili, or new ingredients. Remove all Chinese captions, author text, Bilibili logo, watermarks and interface marks, reconstructing only the background beneath them. No new text, symbols, borders, labels, or decorative props. Match source lighting and food appearance. This is a source-based edited illustration, not an invented different dish. Output a single square image.",
+      "modifications": [
+        "Square centred composition",
+        "Removed all text and platform marks",
+        "Preserved egg-only cooking stage, source wok and spatula"
+      ],
+      "visual_check": "Passed: egg curds only; no cabbage, noodles or chili; wok and spatula retained; no text or watermark.",
+      "source_frame_metadata": {
+        "width": 640,
+        "height": 360,
+        "sha256": "1917bc91bc2504e1e3744876367aff759693bc097f2381d366bded9f454f7999"
+      },
+      "output_metadata": {
+        "width": 1254,
+        "height": 1254,
+        "sha256": "9a5e95abc850abddc4d21df71710ab3e10876857b4dba051c70b937dd6120a12"
+      }
+    },
+    {
+      "source_frame": "source-frames/05-cabbage.png",
+      "timestamp_seconds": 92,
+      "output": "step-05-cabbage.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied cooking video frame into a clean square 1:1 photograph for a household recipe step. Preserve the source black honeycomb-textured wok, silver rim, source oblique camera angle and broad metal wok spatula. This is the cabbage-frying stage BEFORE any glass noodles or eggs return: keep thin shreds of green round cabbage, with small chopped garlic and pale-green large spring-onion pieces. Remove every red dried-chili piece because this household adaptation omits the optional chili; do not replace chilies with another ingredient. Keep cabbage freshly wilted and bright green, with a light oil sheen. Centre the cabbage and recognizable spatula action, preserving food proportions and wok geometry without stretching. Remove all Chinese captions, author text, Bilibili logo, watermarks and interface marks. No new text, symbols, labels or props. Do not add noodles, egg curds, meat, mushrooms or sauce pools. Match source lighting and retain a natural home-cooking look. Output one square image.",
+      "modifications": [
+        "Square centred composition",
+        "Removed all text and platform marks",
+        "Removed optional dried chili for household adaptation",
+        "Preserved cabbage and aromatic frying stage before noodles or eggs"
+      ],
+      "visual_check": "Passed: green cabbage shreds with garlic/green onion; no noodles, egg or red chili; source-style wok and spatula retained; no text or watermark.",
+      "source_frame_metadata": {
+        "width": 640,
+        "height": 360,
+        "sha256": "1499f0d4d3599a20040f2d237f41a1d2eb541ad05c4754a86ddaca41f403a098"
+      },
+      "output_metadata": {
+        "width": 1254,
+        "height": 1254,
+        "sha256": "ec40905a3116cc8b02130cba3b4f5c64628be37f7ad499da770e3f7bd8059dea"
+      }
+    }
+  ]
+}

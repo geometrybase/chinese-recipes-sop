@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "tool": "built-in image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "source_video": "sources/original-video.mp4",
+  "source_url": "https://www.bilibili.com/video/BV14j411K7Bs/",
+  "disclosure": "AI-edited illustrations based on preserved original video frames, adapted to the household version without optional dried chili and with light soy sauce replacing dark soy sauce. Images do not establish measured quantities, cooking safety or household trial success.",
+  "records": [
+    {
+      "step": 6,
+      "source_path": "images/source-frames/06-noodles.png",
+      "source_timestamp_seconds": 112,
+      "prompt": "Use case: precise-object-edit. Asset type: square photo illustration for a household cooking recipe. Edit target: the attached original video frame at 112 seconds, showing glass noodles and green cabbage being stir-fried in a black honeycomb-pattern wok. Create one 1:1 square image. Keep the food and wok centered and clearly visible, preserve the original oblique overhead camera angle, natural kitchen lighting, black honeycomb wok texture and dark spatula actively mixing the food. Extend or reframe naturally without stretching food or cropping away the action. Keep the same cooking stage: cooked cabbage, glass noodles, minced garlic and chopped large green onion are mixing before the cooked eggs are returned. Remove every red dried chili piece; do not add peppers. Adapt the noodles to light soy sauce instead of dark soy sauce: make the noodles translucent pale golden tan, appreciably lighter than the source dark-brown noodles, while still looking cooked and lightly seasoned. There must be NO scrambled egg or yellow egg curds in this stage. Remove all Chinese subtitles, logos, platform marks, author watermarks and all other text, including the top-right and bottom-center watermarks. Do not introduce meat, shrimp, mushrooms, red peppers or other ingredients. Retain realistic food texture; no labels, no graphic overlays, no borders. Opaque image background.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a274c8-f986-7442-a591-291a96e79a40/exec-effd9472-3d09-4437-b1d9-229ae8ca6999.png",
+      "output_path": "images/step-06-noodles.png",
+      "inspection": "Square image with centered honeycomb wok, translucent golden-tan noodles, green cabbage and spatula. No red chili, printed text or visible scrambled egg; ingredient shapes remaining pale yellow are cabbage/garlic. Source cooking stage before egg return retained.",
+      "output_dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "output_sha256": "fb9915d1cb53c14946b135918e3279ebececcff3a34f53ad5fee2177164e19e9",
+      "source_sha256": "17ddf1f4cf51f0dacfb707bd40b2aa7dfc9211c62e67f55bdca9dc50127d882b"
+    },
+    {
+      "step": 7,
+      "source_path": "images/source-frames/07-finish.png",
+      "source_timestamp_seconds": 132,
+      "prompt": "Use case: precise-object-edit. Asset type: square finished-dish photo illustration for a household cooking recipe. Edit target: the attached original video frame at 132 seconds, showing the finished cabbage, glass noodle and scrambled egg dish on a white plate. Create one 1:1 square image with the complete serving mound centered and clear. Preserve the source white ceramic plate, low oblique camera angle, natural kitchen lighting, texture of the thin glass noodles, green cabbage shreds and visibly plentiful golden-yellow scrambled egg pieces. Preserve the original finished-dish stage and appetizing home-cooked appearance. Reframe or extend naturally to a square without stretching or flattening the food; leave a visible white plate rim around the serving mound. Remove ALL red dried chili pieces and do not add peppers. Adapt the noodles from dark soy sauce to light soy sauce: translucent pale golden-tan noodles, distinctly lighter than the original dark-brown noodles, still cooked and lightly seasoned. The final dish MUST include clearly recognizable golden-yellow scrambled egg curds throughout, together with green cabbage, thin glass noodles and small garlic/green onion pieces. Remove all Chinese subtitles, logos, platform marks, author watermarks and every text element, including upper-right and lower-center markings. No meat, shrimp, mushrooms, red peppers, sauce garnish, labels, borders or graphics. Opaque background.",
+      "generated_path": "/home/cjl/.codex/generated_images/01a274c8-f986-7442-a591-291a96e79a40/exec-73564ee0-7e5e-4a78-90d4-e5e47484c6bb.png",
+      "output_path": "images/step-07-finish.png",
+      "inspection": "Square finished dish on white plate with visible rim. Golden-yellow scrambled egg curds clearly visible throughout pale golden-tan glass noodles and green cabbage. No red chili, logos, watermarks or captions.",
+      "output_dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "output_sha256": "300847720958e9f77f253005018815cd12ca4bc479fcf05abd1d46903d21ba55",
+      "source_sha256": "56084f3c74460d911d1626c55f1530ab7f0defbf9efaea016b507baa8a87fc62"
+    }
+  ]
+}
