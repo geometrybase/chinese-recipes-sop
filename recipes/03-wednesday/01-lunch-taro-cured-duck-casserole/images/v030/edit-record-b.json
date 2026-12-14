@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-14",
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "precise-object-edit",
+  "status": "AI-edited illustration; not an original process photograph or household trial",
+  "request": "Exactly one whole scored cured duck leg; half a large taro is the recipe quantity. Remove the second leg while preserving the existing scene and cooking stage.",
+  "inspection": "Each output visually inspected: exactly one anatomically intact leg with three diagonal scores. Stage 5 has ginger and broth only, stage 6 includes taro without scallions, stage 7 includes taro and scallions. No further crop or stretch. Pictures illustrate ingredients and actions, not measured taro mass or proven cooking results.",
+  "outputs": [
+    {
+      "filename": "step-05-simmer-duck.png",
+      "input_path": "../v020/step-05-simmer-duck.png",
+      "prompt": "Use case: precise-object-edit. Edit this existing landscape cooking photograph with ONE precise change: there must be EXACTLY ONE whole cured duck leg in the pot, not two. Remove the foreground/lower duck leg completely and preserve the upper/background whole leg in its position and original realistic anatomy, with its THREE shallow diagonal scores visible. Do not add, duplicate or fragment duck meat. Fill only the removed leg's area naturally with the matching surrounding ingredients and broth. Preserve the tan claypot, visible pot rim, image framing, lighting, food stage, whole remaining leg and all other ingredients. No cropping, stretching, text, symbols, watermarks, collage or extra ingredients. One full landscape photo. This is the duck-only simmer stage: keep ginger and pale gently bubbling broth, and NO TARO or scallions. Fill the removed duck area with natural gently bubbling broth only.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-4d9c52d8-3c3f-4129-943f-059c03209984.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6fdd9aae9cf91b2adffea3cdfc2c73aa4ac85cb7192e04fee9717eb9f36caa2e"
+    },
+    {
+      "filename": "step-06-simmer-taro.png",
+      "input_path": "../v020/step-06-simmer-taro.png",
+      "prompt": "Use case: precise-object-edit. Edit this existing landscape cooking photograph with ONE precise change: there must be EXACTLY ONE whole cured duck leg in the pot, not two. Remove the foreground/lower duck leg completely and preserve the upper/background whole leg in its position and original realistic anatomy, with its THREE shallow diagonal scores visible. Do not add, duplicate or fragment duck meat. Fill only the removed leg's area naturally with the matching surrounding ingredients and broth. Preserve the tan claypot, visible pot rim, image framing, lighting, food stage, whole remaining leg and all other ingredients. No cropping, stretching, text, symbols, watermarks, collage or extra ingredients. One full landscape photo. This is the taro simmer stage: keep large lightly golden fried taro chunks and ginger simmering in pale broth. There must be NO scallion garnish. Fill the removed duck area with natural surrounding broth and existing-style taro chunks.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-4fef6221-d688-491d-9d3a-149a2bb0cf65.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "f3390fc65443b34222a79a2d80806187cde3b34f3642b8b9b982f9b276fd0713"
+    },
+    {
+      "filename": "step-07-finish.png",
+      "input_path": "../v020/step-07-finish.png",
+      "prompt": "Use case: precise-object-edit. Edit this existing landscape cooking photograph with ONE precise change: there must be EXACTLY ONE whole cured duck leg in the pot, not two. Remove the foreground/lower duck leg completely and preserve the upper/background whole leg in its position and original realistic anatomy, with its THREE shallow diagonal scores visible. Do not add, duplicate or fragment duck meat. Fill only the removed leg's area naturally with the matching surrounding ingredients and broth. Preserve the tan claypot, visible pot rim, image framing, lighting, food stage, whole remaining leg and all other ingredients. No cropping, stretching, text, symbols, watermarks, collage or extra ingredients. One full landscape photo. This is the finished-dish stage: keep soft taro chunks, pale lightly thickened broth and chopped green scallions, with no strong boiling. Fill the removed duck area with natural surrounding broth, taro chunks and scallion garnish. Exactly one whole scored cured duck leg remains.",
+      "generated_original": "/home/cjl/.codex/generated_images/01a273f9-6203-7172-a916-5d3853b850be/exec-e2c50ae5-b5df-406c-a5fb-452cbea43e35.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "d87e41dc9028fe837a7941e8335b1c1fe82610362d9534404abcde83f6091b53"
+    }
+  ]
+}
