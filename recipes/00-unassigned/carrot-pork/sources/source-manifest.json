@@ -1,0 +1,207 @@
+{
+  "title": "没想到 胡萝卜炒肉 也能做这么好吃！",
+  "provided_file": "recipes/00-unassigned/carrot-pork/sources/original-video.mp4",
+  "original_filename": "没想到_胡萝卜炒肉_也能做这么好吃！.mp4",
+  "attribution_visible_in_video": "美食强 · bilibili",
+  "reviewed_on": "2026-12-16",
+  "inspection": "Reviewed the full Mandarin narration, captions, market weights, cooking sequence and plated result.",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 163.236,
+  "has_audio": true,
+  "bytes": 47133895,
+  "sha256": "94875620d36e2236289d6c8575712bbb5233175962e03aaf8827b5edcf31143e",
+  "extraction": "FFmpeg video captures at the indicated seek times. Retain the full 1920 x 1080 frame and display its square window in source pixels, measured from top left. No retouching or AI generation.",
+  "frames": [
+    {
+      "card": "header",
+      "timestamp_seconds": 129.4,
+      "shown": "Plated carrot and pork stir-fry.",
+      "full": {
+        "path": "images/source-frames/dish.png",
+        "bytes": 1591494,
+        "sha256": "8d9dffbfc83a030ba7494c12e5b6a1bf78f0e92a4140b4954c2013e88d28fb67"
+      },
+      "square": {
+        "path": "images/dish.png",
+        "bytes": 1124996,
+        "sha256": "88509470640d3fca73714bbe2d62880b20312c901b4a81cc8daf3ec09891280e"
+      },
+      "window": {
+        "x": 366,
+        "y": 0,
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "card": 1,
+      "timestamp_seconds": 25.85,
+      "shown": "Skin removed. Fat and lean are separated and cut into thin slices.",
+      "full": {
+        "path": "images/source-frames/01-slice.png",
+        "bytes": 1457002,
+        "sha256": "10a3c2055d516736934d843591f154730d2e98f52fb825762f29e779528bb97b"
+      },
+      "square": {
+        "path": "images/step-01-slice.png",
+        "bytes": 732673,
+        "sha256": "502e1d2645b8078c49ce716508f014615e3da7a15ac4adcae19b6a007c08e34d"
+      },
+      "window": {
+        "x": 350,
+        "y": 0,
+        "width": 940,
+        "height": 940
+      }
+    },
+    {
+      "card": 2,
+      "timestamp_seconds": 37.5,
+      "shown": "Adding cornstarch to the sticky pork slices. The original uses dark soy.",
+      "full": {
+        "path": "images/source-frames/02-starch.png",
+        "bytes": 1457653,
+        "sha256": "aaf4bd412fb61085afa7c62c73af6d799531a142cbd62d71513dfa48b798f0ce"
+      },
+      "square": {
+        "path": "images/step-02-starch.png",
+        "bytes": 719627,
+        "sha256": "b942997f83f84f3504ce70da94acf6bbdcd0809e39564f21710ce41bb778ee20"
+      },
+      "window": {
+        "x": 438,
+        "y": 0,
+        "width": 944,
+        "height": 944
+      }
+    },
+    {
+      "card": 3,
+      "timestamp_seconds": 51.6,
+      "shown": "Thin carrot diamonds.",
+      "full": {
+        "path": "images/source-frames/03-carrots.png",
+        "bytes": 1402762,
+        "sha256": "156ac99f97d45be4188b587877b636d78e613fb76d85a2b8a2e6e195eb000db3"
+      },
+      "square": {
+        "path": "images/step-03-carrots.png",
+        "bytes": 689642,
+        "sha256": "394a9b457196b1e3bb966c7db7683190032bdf22918d74dab4df3dcf95fbf815"
+      },
+      "window": {
+        "x": 418,
+        "y": 16,
+        "width": 930,
+        "height": 930
+      }
+    },
+    {
+      "card": 4,
+      "timestamp_seconds": 68.4,
+      "shown": "Ginger and sliced pork fat in the wok. Spoon out extra fat.",
+      "full": {
+        "path": "images/source-frames/04-ginger.png",
+        "bytes": 1273811,
+        "sha256": "7754efdfcb9ed6176bc6617beb06d20e20816f8beafc0d1ed9dd7926c6a9d22e"
+      },
+      "square": {
+        "path": "images/step-04-ginger.png",
+        "bytes": 650436,
+        "sha256": "051a3e9be296b96f09fc0b56d495dafb46877db92ab5028e660bd9ba80afd356"
+      },
+      "window": {
+        "x": 407,
+        "y": 0,
+        "width": 946,
+        "height": 946
+      }
+    },
+    {
+      "card": 5,
+      "timestamp_seconds": 81.5,
+      "shown": "Lifting the fried pork and ginger into a bowl.",
+      "full": {
+        "path": "images/source-frames/05-pork.png",
+        "bytes": 1460091,
+        "sha256": "d92e62c2f3cf89bdd7b1f7ba3ccf0614713087b97ff4a2d93d95d9b68ff7d014"
+      },
+      "square": {
+        "path": "images/step-05-pork.png",
+        "bytes": 815388,
+        "sha256": "056af2e17b451b07e9a74f032b19e3fbe3b4f90fae736ba018e59ef8f93f82d2"
+      },
+      "window": {
+        "x": 568,
+        "y": 0,
+        "width": 942,
+        "height": 942
+      }
+    },
+    {
+      "card": 6,
+      "timestamp_seconds": 87.83,
+      "shown": "Crushed garlic added just after the carrots.",
+      "full": {
+        "path": "images/source-frames/06-garlic.png",
+        "bytes": 1328341,
+        "sha256": "e3f75671ec8c56c181c6ffa7aada6ce3da6a0b8656f1f227eb28c32c9f7897c1"
+      },
+      "square": {
+        "path": "images/step-06-garlic.png",
+        "bytes": 707148,
+        "sha256": "6fd8a3f86c708395953d8b155ae584a96713a925e629872e9931a0460b0e6ff8"
+      },
+      "window": {
+        "x": 440,
+        "y": 0,
+        "width": 946,
+        "height": 946
+      }
+    },
+    {
+      "card": 7,
+      "timestamp_seconds": 109.8,
+      "shown": "The pork is back in the wok. The cook adds sliced fresh red chili.",
+      "full": {
+        "path": "images/source-frames/07-return.png",
+        "bytes": 1424376,
+        "sha256": "e9511ac78c58899fdf403b8406a35785976037a6bb9fe15eaf00d8e9cea8999f"
+      },
+      "square": {
+        "path": "images/step-07-return.png",
+        "bytes": 765686,
+        "sha256": "f19ee725aec5e8c013d539617f493c94c2e54ddd35a4c942dce4d9de7d59a1c8"
+      },
+      "window": {
+        "x": 419,
+        "y": 0,
+        "width": 946,
+        "height": 946
+      }
+    },
+    {
+      "card": 8,
+      "timestamp_seconds": 117.1,
+      "shown": "Aged vinegar in a spatula by the hot side of the wok after adding green garlic.",
+      "full": {
+        "path": "images/source-frames/08-vinegar.png",
+        "bytes": 1379606,
+        "sha256": "19c6e84787ca47c4582a97fcdb49034d48aa32f4547ec4ed5b3f6ac757ac6cc8"
+      },
+      "square": {
+        "path": "images/step-08-vinegar.png",
+        "bytes": 769073,
+        "sha256": "3cc95f76342fa61af167a59d931b1d5ae06612dae27d19aa04ee080a48b86ffc"
+      },
+      "window": {
+        "x": 350,
+        "y": 0,
+        "width": 944,
+        "height": 944
+      }
+    }
+  ]
+}

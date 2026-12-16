@@ -1,0 +1,576 @@
+{
+  "id": "carrot-pork",
+  "weekday": "unassigned",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "胡萝卜炒肉",
+  "short_name_zh": "胡萝卜炒肉",
+  "title_en": "Carrot & Pork Stir-Fry",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One dish shared with rice and other dishes. Weigh the raw pork without skin or bone and the carrots after peeling.",
+  "visual_time_note": "About 20 min · 11 min prep + 9 min cooking\n\nDivide the salt and light soy before cooking.\nPork       1 g salt + 5 ml light soy\nCarrots   1 g salt + 10 ml light soy",
+  "equipment": "Gas stove, wok, spatula, bowls, knife, boards, scale and ml measure.",
+  "heat_guide": "Heat the wok over medium. Fry the fatty slices and ginger over medium. Stir-fry the pork, carrots and finishing ingredients over high.",
+  "assumptions": [
+    "Unassigned. Draft for one family dish. The source shows market weights, not trimmed cooking weights. Try 300 g skinless pork shoulder including 40 g fat, and 250 g peeled carrots.",
+    "Use mild red bell pepper in place of red chili. Replace the unavailable dark soy with part of the light soy. Skip MSG. The video shows red chili and darker pork.",
+    "Use household starch. The video specifies cornstarch. Confirm the cooking oil, fresh produce, scale resolution and measuring tools before trying.",
+    "The author specifies about a minute of frying carrots before seasoning. Other times, dimensions and measured quantities are trial settings. Use the cues, not the video running time.",
+    "Original video stills are square views. The timings and quantities have not been tested in this kitchen."
+  ],
+  "ingredients": [
+    {
+      "id": "pork",
+      "name": "Skinless pork shoulder",
+      "quantity": 300,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Raw, boneless and skinless. Separate 40 g of fat from 260 g of lean. Slice both 2 mm thick.",
+      "portions": [
+        "lean",
+        "fat"
+      ]
+    },
+    {
+      "id": "carrots",
+      "name": "Peeled carrots",
+      "quantity": 250,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh after peeling and trimming. Slice into 2 mm diamonds."
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt",
+      "prep": "1 g for the lean pork and 1 g for the carrots."
+    },
+    {
+      "id": "soy",
+      "name": "Light soy sauce",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce",
+      "prep": "5 ml for the lean pork and 10 ml for the carrots."
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "quantity": 15,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "For the lean pork."
+    },
+    {
+      "id": "starch",
+      "name": "Starch",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "starch",
+      "prep": "Use the household cooking starch once the pork feels sticky."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "For the hot wok. Reuse the fat from frying the pork for the carrots."
+    },
+    {
+      "id": "ginger",
+      "name": "Peeled ginger",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger",
+      "prep": "Slice thinly."
+    },
+    {
+      "id": "garlic",
+      "name": "Peeled garlic",
+      "quantity": 12,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Crush and roughly chop the cloves."
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar",
+      "prep": "Add to the carrots."
+    },
+    {
+      "id": "pepper",
+      "name": "Red bell pepper, seeded",
+      "quantity": 20,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh without seeds or stem. Cut into thin strips."
+    },
+    {
+      "id": "green_garlic",
+      "name": "Green garlic leaves",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Use trimmed, drained young garlic greens, lightly crushed and sliced on the diagonal."
+    },
+    {
+      "id": "vinegar",
+      "name": "Chinese aged vinegar",
+      "quantity": 5,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "aged_vinegar",
+      "prep": "Pour on the hot inner wall of the wok at the end."
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 180,
+      "action": "Remove skin and bones. Weigh 300 g raw pork and pat dry. Separate 260 g lean and 40 g fat. Slice both 2 mm thick. Keep apart."
+    },
+    {
+      "seconds": 60,
+      "action": "Measure the marinade and the carrot seasonings separately. Keep the starch separate until the pork feels sticky."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Season the lean pork",
+      "heat": "off",
+      "seconds": 60,
+      "timer_start": "When you start mixing the lean slices",
+      "action": "Mix 260 g lean pork with 1 g salt, 5 ml light soy and 15 ml water. Rub the slices together until they feel sticky.",
+      "cue": "No water pools in the bowl. The slices feel tacky.",
+      "uses": [
+        {
+          "ingredient_id": "pork",
+          "portion": "lean"
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "soy",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "water",
+          "quantity": 15
+        }
+      ],
+      "phase": "marinate"
+    },
+    {
+      "title": "Mix in the starch",
+      "heat": "off",
+      "seconds": 15,
+      "timer_start": "When the pork feels sticky",
+      "action": "Mix in 5 g starch. Wash hands, knife and board before handling vegetables.",
+      "cue": "The coating is even, with no dry patches.",
+      "uses": [
+        {
+          "ingredient_id": "starch",
+          "quantity": 5
+        }
+      ],
+      "phase": "marinate"
+    },
+    {
+      "title": "Cut the carrots",
+      "heat": "off",
+      "seconds": 180,
+      "timer_start": "When you start preparing the vegetables",
+      "action": "Wash, drain and peel the carrots. Weigh 250 g. Cut into short diagonal sections. Lay each on a cut face and slice into thin diamonds.",
+      "cue": "The slices are about 2 mm thick.",
+      "uses": []
+    },
+    {
+      "title": "Prepare the aromatics",
+      "heat": "off",
+      "seconds": 150,
+      "timer_start": "When you start preparing the aromatics",
+      "action": "Wash and drain the vegetables. Slice 5 g ginger, crush and roughly chop 12 g garlic. Cut 20 g seeded red bell pepper into thin strips. Lightly crush 15 g green garlic leaves and slice diagonally into 3 cm lengths.",
+      "cue": "Keep each separate. The garlic cloves go in with the carrots. The leaves go in last.",
+      "uses": []
+    },
+    {
+      "title": "Heat the wok",
+      "heat": "medium",
+      "seconds": 45,
+      "timer_start": "When you turn on the burner",
+      "action": "Heat the wok for about 45 seconds over medium heat and swirl in 5 ml cooking oil.",
+      "cue": "The oil coats the wok.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "title": "Fry the fat",
+      "heat": "medium",
+      "seconds": 60,
+      "timer_start": "When the pork fat goes in",
+      "action": "Add the 40 g sliced pork fat. Stir over medium heat.",
+      "cue": "Clear fat starts to pool around the pieces.",
+      "uses": [
+        {
+          "ingredient_id": "pork",
+          "portion": "fat"
+        }
+      ]
+    },
+    {
+      "title": "Add ginger",
+      "heat": "medium",
+      "seconds": 90,
+      "timer_start": "When the ginger goes in",
+      "action": "Add 5 g ginger and stir-fry for about 90 seconds. Spoon out excess fat if necessary, leaving about 15 ml of oil in the wok.",
+      "cue": "The pieces have shrunk and the ginger smells fragrant.",
+      "uses": [
+        {
+          "ingredient_id": "ginger",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "title": "Fry the lean pork",
+      "heat": "high",
+      "seconds": 120,
+      "timer_start": "When the coated slices go in",
+      "action": "Spread the pork out. Keep the slices moving and separate. Cut the thickest slice open with a clean knife. If necessary, cook and check again every 20 seconds.",
+      "cue": "The center is steaming hot with no pink meat and the juices are clear.",
+      "uses": []
+    },
+    {
+      "title": "Lift out the meat",
+      "heat": "off",
+      "seconds": 15,
+      "timer_start": "Once the pork is cooked through",
+      "action": "Transfer the pork and ginger to a clean bowl. Tip the oil from the bowl back into the wok.",
+      "cue": "Leave the meat in the bowl and the cooking oil in the wok.",
+      "uses": []
+    },
+    {
+      "title": "Stir-fry the carrots",
+      "heat": "high",
+      "seconds": 60,
+      "timer_start": "When the carrots go into the hot pork oil",
+      "action": "Return to high heat. Add 250 g carrots, then immediately add 12 g crushed garlic. Stir-fry for about 1 minute.",
+      "cue": "The carrots look glossy and start to bend.",
+      "uses": [
+        {
+          "ingredient_id": "carrots",
+          "quantity": 250
+        },
+        {
+          "ingredient_id": "garlic",
+          "quantity": 12
+        }
+      ]
+    },
+    {
+      "title": "Season the carrots",
+      "heat": "high",
+      "seconds": 30,
+      "timer_start": "After the first minute of stir-frying the carrots",
+      "action": "Add 1 g salt, 2 g sugar and 10 ml light soy, in order. Toss until evenly coated, about 30 seconds. If still hard, stir-fry for another 20 seconds and check again.",
+      "cue": "Carrots bend but keep a little bite.",
+      "uses": [
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "soy",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Return the pork",
+      "heat": "high",
+      "seconds": 30,
+      "timer_start": "When the pork goes back in",
+      "action": "Return the pork and ginger. Add the 20 g red bell pepper strips and toss briefly.",
+      "cue": "The pork is hot and the red pepper still has a little crunch.",
+      "uses": [
+        {
+          "ingredient_id": "pepper",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "title": "Finish with aged vinegar",
+      "heat": "high",
+      "seconds": 10,
+      "timer_start": "When the green garlic goes in",
+      "action": "Add 15 g green garlic leaves. Drizzle 5 ml Chinese aged vinegar around the hot inner wall of the wok. Toss twice, turn off the heat and serve.",
+      "cue": "The leaves are bright green and the vinegar smells fragrant.",
+      "uses": [
+        {
+          "ingredient_id": "green_garlic",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "vinegar",
+          "quantity": 5
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Salt 2 g total, split 1 g and 1 g. Light soy 15 ml total, split 5 ml and 10 ml. Sugar goes on the carrots. Aged vinegar goes around the hot inner edge at the end.",
+  "recovery_note": "If pork is not done, stir-fry in 20-second intervals and recheck before removing it. If carrots are hard, fry and recheck in 20 seconds before returning the pork.",
+  "safety_source": {
+    "title": "Food Standards Agency — Cooking your food, sections 2 to 4",
+    "url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+  },
+  "image": {
+    "kind": "photo",
+    "path": "recipes/00-unassigned/carrot-pork/images/dish.png",
+    "alt": "Thin carrot diamonds with pork slices, red pepper and green garlic on a plate."
+  },
+  "reference_photo": {
+    "path": "recipes/00-unassigned/carrot-pork/images/dish.png",
+    "kind": "photo",
+    "width": 1080,
+    "height": 1080,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080
+    }
+  },
+  "reference_photo_position": "header",
+  "visual_layout": "rows",
+  "visual_page_sizes": [
+    3,
+    5
+  ],
+  "visual_photo_width_mm": 46,
+  "show_prep_note": false,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1",
+        "prep:2"
+      ],
+      "title": "SLICE THE PORK",
+      "timing": "300 g total · 260 g lean + 40 g fat",
+      "lines": [
+        "Weigh without skin or bone. Pat dry. Separate the fat.",
+        "Slice the lean meat and fat 2 mm thick. Keep apart."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/carrot-pork/images/step-01-slice.png",
+        "kind": "photo",
+        "width": 940,
+        "height": 940,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 940,
+          "height": 940
+        }
+      },
+      "photo_width_mm": 38
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2"
+      ],
+      "title": "COAT THE LEAN PORK",
+      "timing": "1 g salt + 5 ml light soy + 15 ml water",
+      "lines": [
+        "Rub into the lean slices until sticky, about 1 min.",
+        "Mix in 5 g starch. Wash hands, knife and board."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/carrot-pork/images/step-02-starch.png",
+        "kind": "photo",
+        "width": 944,
+        "height": 944,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 944,
+          "height": 944
+        }
+      },
+      "photo_width_mm": 38
+    },
+    {
+      "source_keys": [
+        "step:3",
+        "step:4"
+      ],
+      "title": "CUT THE VEGETABLES",
+      "timing": "250 g carrots · 2 mm slices",
+      "lines": [
+        "Wash and drain. Peel the carrots. Cut on a slant, then lay each piece flat and slice into thin diamonds.",
+        "Slice the ginger. Crush the garlic. Cut the pepper into strips.",
+        "Lightly crush the garlic leaves. Cut diagonally into 3 cm pieces."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/carrot-pork/images/step-03-carrots.png",
+        "kind": "photo",
+        "width": 930,
+        "height": 930,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 930,
+          "height": 930
+        }
+      },
+      "photo_width_mm": 38
+    },
+    {
+      "source_keys": [
+        "step:5",
+        "step:6",
+        "step:7"
+      ],
+      "title": "FRY THE FAT WITH GINGER",
+      "timing": "MEDIUM · 1 min, then 90 sec with ginger",
+      "lines": [
+        "Heat the wok for 45 sec. Swirl in 5 ml oil. Fry the 40 g of fat.",
+        "When it releases oil, add 5 g ginger. Fry until fragrant.",
+        "Spoon out excess oil. Leave about 15 ml in the wok."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/carrot-pork/images/step-04-ginger.png",
+        "kind": "photo",
+        "width": 946,
+        "height": 946,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 946,
+          "height": 946
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:8",
+        "step:9"
+      ],
+      "title": "FRY THE PORK & LIFT IT OUT",
+      "timing": "HIGH · Stir-fry the lean pork for about 2 min",
+      "lines": [
+        "Separate the slices. Cut the thickest one open with a clean knife. Check for a steaming hot center, no pink meat and clear juices. If needed, fry and recheck every 20 sec.",
+        "Move the pork and ginger to a clean bowl. Pour the oil back into the wok."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/carrot-pork/images/step-05-pork.png",
+        "kind": "photo",
+        "width": 942,
+        "height": 942,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 942,
+          "height": 942
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:10",
+        "step:11"
+      ],
+      "title": "FRY THE CARROTS",
+      "timing": "HIGH · 1 min before seasoning + 30 sec after",
+      "lines": [
+        "Add the carrots to the hot pork oil, then 12 g crushed garlic.",
+        "After 1 min, add 1 g salt, 2 g sugar and 10 ml light soy.",
+        "Toss until the slices bend but still have some bite. If hard, fry 20 sec more and check again."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/carrot-pork/images/step-06-garlic.png",
+        "kind": "photo",
+        "width": 946,
+        "height": 946,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 946,
+          "height": 946
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:12"
+      ],
+      "title": "RETURN THE PORK",
+      "timing": "HIGH · 20 g red bell pepper · 30 sec",
+      "lines": [
+        "Put the pork and ginger back in. Add the sweet pepper strips.",
+        "Toss until the pork is hot and the pepper is still crisp."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/carrot-pork/images/step-07-return.png",
+        "kind": "photo",
+        "width": 946,
+        "height": 946,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 946,
+          "height": 946
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:13"
+      ],
+      "title": "ADD GREENS & VINEGAR",
+      "timing": "HIGH · 15 g green garlic + 5 ml aged vinegar",
+      "lines": [
+        "Add the garlic leaves. Drizzle the vinegar around the hot sides of the wok.",
+        "Toss twice, about 10 sec. Turn off the heat and serve while the leaves are bright green."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/carrot-pork/images/step-08-vinegar.png",
+        "kind": "photo",
+        "width": 944,
+        "height": 944,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 944,
+          "height": 944
+        }
+      }
+    }
+  ],
+  "image_note": "Video · 美食强 (bilibili)   |   Use sweet red pepper in place of the chili shown.   |   Cooking times are estimates.",
+  "approval": null
+}
