@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -9,16 +9,17 @@
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
   "serving_note": "For three adults and one child, shared with rice and other dishes.",
-  "visual_time_note": "Allow about 40–45 min, including 20 min to simmer.",
-  "equipment": "Gas stove, wok with a fitted lid, spatula, chopsticks, knife, boards, bowls, strainer, ml measure and a scale that reads 0.1 g for white pepper.",
-  "heat_guide": "Heat the wok over medium. Swirl in room-temperature oil and immediately stir-fry the pork. Add aromatics, spices, light soy and cabbage in that order. Turn to high when the water goes in. Add seasonings and rinsed noodles, cover and bring to a boil. Simmer on low with the lid on.",
+  "visual_time_note": "Allow about 45–50 min, including a 10 min soak.",
+  "equipment": "Gas stove, wok with a fitted lid, spatula, chopsticks, knife, boards, heatproof bowl, strainer, kitchen scissors, ml measure and a scale that reads 0.1 g for white pepper.",
+  "heat_guide": "Soak the noodles off the heat in freshly boiled water. Use medium heat for the pork, aromatics, spices, soy and cabbage. Add fresh water and seasonings. Cover and bring to a boil on high. Simmer the pork and cabbage on low for 15 min, then add the softened, cut noodles and simmer on low for 5 min once bubbling resumes.",
   "assumptions": [
     "The user requested this video recipe without a weekday or meal and chose both 2 g dried chilies and 0.5 g ground white pepper for this dish. The choice does not establish pantry stocks.",
-    "Use the household pork collar (梅花肉) and the napa cabbage already purchased. The source amounts of 200 g each are portion guides only. Neither needs weighing. Use 75 g dry starch noodles suitable for simmering without soaking. Thin noodles may cook faster.",
+    "Use the household pork collar (梅花肉) and the napa cabbage already purchased. The source amounts of 200 g each are portion guides only. Neither needs weighing. The user asked to soak the noodles in boiling water for about 10 min and cut the softened strands to about 15 cm before adding them to the wok. The user allows cold water if the drained noodles are too hot to cut. Drain again after cooling.",
     "The video uses cooking wine and dark soy sauce. Both are unavailable at home. Omit them and keep the original 15 g light soy sauce. Color and flavor will differ from the source.",
-    "Use 10 ml cooking oil once. No separate fat or rendering stage. With pork collar, move on when the surface changes color and the aromatics start to turn golden. Water 500 ml plus an optional 100 ml once, and 5 g each of cilantro and scallion greens are trial amounts. The source explicitly states about 20 minutes of simmering after boiling. All frying times are trial estimates for 200 g of pork collar cut 6 mm thick on a home gas stove. Edited footage provides no elapsed frying times. Use aroma and color to decide when to move on.",
+    "Use 10 ml cooking oil once. No separate fat or rendering stage. Add aromatics as soon as the pork surface turns pale. Fry until the pork and aromatics are fragrant and lightly golden before adding soy. Frying times are trial estimates for 200 g of pork collar sliced 6 mm thick on a home gas stove. Edited footage provides no elapsed frying times.",
+    "Use 75 g of dry starch noodles suitable for a hot soak and a short simmer. The source simmers unsoaked noodles for about 20 min and advises less time for soaked noodles. For this household version, try 800 ml boiling water for soaking, then discard it. The optional 200 ml cold water is a trial amount to cool drained noodles. Drain it away as well. Simmer pork and cabbage for 15 min before the noodles go in, then cook the noodles for 5 min from the return to a simmer. These times depend on noodle thickness and have not been tested. Keep 500 ml fresh stew water, 100 ml optional top-up and 5 g each of cilantro and scallion greens as trial amounts.",
     "Obtain fresh items and check oil, dry noodles, chilies and white pepper. Scale precision, wok size, lid, ingredient brands and actual timing have yet to be verified.",
-    "Steps 2, 3 and 7 show square views of the supplied video. Steps 1, 4, 5, 6 and 8 use AI edits of the corresponding frames to illustrate pork collar. The source recipe and the household adaptations are compared in notes.md. No household cooking trial yet."
+    "Steps 2 and 7 show video frames of tearing cabbage and loosening softened noodles. Step 3 is an AI edit illustrating the requested cut. Steps 1, 4, 5, 6 and 8 use AI edits for pork collar. The video and household adaptations are compared in notes.md. No household cooking trial yet."
   ],
   "ingredients": [
     {
@@ -46,7 +47,24 @@
       "unit": "g",
       "kind": "pantry",
       "pantry_id": "starch_noodles",
-      "prep": "Use starch noodles that can cook from dry. Rinse briefly and drain. Do not soak."
+      "prep": "Dry weight. Soak in freshly boiled water until soft, about 10 min. Drain, cool with cold water only if too hot, then snip to about 15 cm."
+    },
+    {
+      "id": "soaking_water",
+      "name": "Boiling water for soaking",
+      "quantity": 800,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Use only in Step 3. Discard after soaking. Use fresh water for the stew."
+    },
+    {
+      "id": "cooling_water",
+      "name": "Cold water for Step 3",
+      "quantity": 200,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Only if the drained noodles are too hot to cut. Pour over them, then drain again.",
+      "optional": true
     },
     {
       "id": "oil",
@@ -125,7 +143,7 @@
       "quantity": 500,
       "unit": "ml",
       "kind": "water",
-      "prep": "Initial water for the broth."
+      "prep": "Fresh water for the broth in Step 6."
     },
     {
       "id": "salt",
@@ -187,21 +205,41 @@
     {
       "seconds": 120,
       "action": "Wash and drain the napa cabbage. Tear it into pieces about 6 cm wide. Keep the leaves and white ribs together."
-    },
-    {
-      "seconds": 45,
-      "action": "Rinse 75 g dry glass noodles briefly. Drain right away and set aside for Step 7. Do not soak."
-    },
-    {
-      "seconds": 150,
-      "action": "Wash and trim the onions and cilantro. Cut 20 g large green onion into 1 cm rounds. Slice 15 g peeled ginger and 15 g peeled garlic. Chop 5 g cilantro and 5 g scallion greens for the finish."
-    },
-    {
-      "seconds": 105,
-      "action": "Measure the seasonings separately. Weigh the light soy sauce in grams. Have a lid ready."
     }
   ],
   "steps": [
+    {
+      "title": "Soak the noodles and prepare the aromatics",
+      "heat": "off",
+      "seconds": 600,
+      "timer_start": "When the noodles are fully submerged in the freshly boiled water",
+      "action": "Pour 800 ml boiling water over 75 g dry glass noodles in a heatproof bowl. Soak off the heat until soft, about 10 min. Meanwhile, wash the onions and cilantro. Cut 20 g large green onion into 1 cm rounds. Slice 15 g peeled ginger and 15 g peeled garlic. Chop 5 g cilantro and 5 g scallion greens for serving. Set out the seasonings.",
+      "cue": "The noodles are flexible enough to cut.",
+      "uses": [
+        {
+          "ingredient_id": "noodles",
+          "quantity": 75
+        },
+        {
+          "ingredient_id": "soaking_water",
+          "quantity": 800
+        }
+      ]
+    },
+    {
+      "title": "Drain and snip the noodles",
+      "heat": "off",
+      "seconds": 60,
+      "timer_start": "When the noodles have softened, about 10 min after submerging",
+      "action": "Drain and discard the soaking water. If the noodles are too hot to cut, pour 200 ml cold water over them and drain again. Snip the softened noodles into lengths of about 15 cm with kitchen scissors. Set aside for Step 7.",
+      "cue": "The drained strands are still long, about 15 cm each.",
+      "uses": [
+        {
+          "ingredient_id": "cooling_water",
+          "quantity": 200
+        }
+      ]
+    },
     {
       "title": "Coat the wok",
       "heat": "medium",
@@ -307,7 +345,7 @@
       "heat": "high",
       "seconds": 60,
       "timer_start": "When the water goes in",
-      "action": "Pour 500 ml water into the wok and turn to high. Stir in 3 g salt, 3 g sugar and 0.5 g ground white pepper as the broth heats up.",
+      "action": "Pour 500 ml fresh water into the wok and turn to high. Stir in 3 g salt, 3 g sugar and 0.5 g ground white pepper.",
       "cue": "Salt and sugar have dissolved and the pepper is mixed in.",
       "uses": [
         {
@@ -329,32 +367,36 @@
       ]
     },
     {
-      "title": "Add the noodles",
+      "title": "Bring the broth to a boil",
       "heat": "high",
       "seconds": 180,
-      "timer_start": "When the rinsed noodles go in",
-      "action": "Lay the rinsed, unsoaked noodles (75 g dry weight) in the seasoned broth. Cover and bring to a full boil over high heat.",
-      "cue": "The broth bubbles all over. Turn heat to low.",
-      "uses": [
-        {
-          "ingredient_id": "noodles",
-          "quantity": 75
-        }
-      ]
+      "timer_start": "When the seasonings are mixed in",
+      "action": "Cover and bring the pork, cabbage and seasoned broth to a boil on high. Keep the noodles aside.",
+      "cue": "The broth is bubbling all over.",
+      "uses": []
     },
     {
-      "title": "Simmer covered",
+      "title": "Simmer the pork and cabbage first",
       "heat": "low",
-      "seconds": 1200,
-      "timer_start": "When the broth boils with the noodles in and the heat goes to low",
-      "action": "Simmer gently, covered, for about 20 min total. At 10 min, separate the strands with chopsticks, spread them through the broth and cover again. If the liquid runs low, add 100 ml boiling water once. Check earlier for faster-cooking noodles.",
-      "cue": "Noodles bend easily with no hard center. The white ribs are tender and there is still broth.",
+      "seconds": 900,
+      "timer_start": "When the broth boils and the heat is turned to low",
+      "action": "Simmer the pork and cabbage, covered, for 15 min without the noodles. If the broth runs low during either simmer, add 100 ml boiling water once.",
+      "cue": "The cabbage ribs soften and there is broth left for the noodles.",
       "uses": [
         {
           "ingredient_id": "reserve",
           "quantity": 100
         }
       ]
+    },
+    {
+      "title": "Simmer the softened noodles",
+      "heat": "low",
+      "seconds": 300,
+      "timer_start": "When the broth bubbles gently again after the cut noodles go in",
+      "action": "Add all the drained noodles cut to about 15 cm. Separate with chopsticks and spread them through the broth. Cover and simmer on low for 5 min once the broth bubbles again.",
+      "cue": "The noodles have no hard center. The cabbage ribs are tender and there is some broth left.",
+      "uses": []
     },
     {
       "title": "Check before serving",
@@ -385,7 +427,7 @@
     }
   ],
   "seasoning_note": "Weigh 15 g light soy sauce and add it once before the cabbage. Add salt, sugar and ground white pepper only after adding water. Dried chilies and Sichuan peppercorns go in earlier, with the star anise.",
-  "recovery_note": "If the broth runs low, add the reserved 100 ml boiling water once. Loosen the noodles and keep the heat low. If the pork or noodles need longer, cover and check every 2 min. Keep the stew moist.",
+  "recovery_note": "If broth runs low, add the reserved 100 ml boiling water once. If the pork, noodles or cabbage need longer, simmer covered on low and check every 2 min. Leave some broth when serving.",
   "safety_source": {
     "title": "UK Food Standards Agency — Cooking your food, sections 2 to 4",
     "url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
@@ -425,7 +467,7 @@
           "height": 1254
         }
       },
-      "photo_width_mm": 45
+      "photo_width_mm": 42
     },
     {
       "source_keys": [
@@ -448,40 +490,39 @@
           "height": 1080
         }
       },
-      "photo_width_mm": 45
-    },
-    {
-      "source_keys": [
-        "prep:3",
-        "prep:4",
-        "prep:5"
-      ],
-      "title": "RINSE NOODLES & PREP HERBS",
-      "timing": "75 g dry · Rinse briefly. Drain. Do not soak.",
-      "lines": [
-        "Use noodles that can cook from dry. Set them aside for Step 7.",
-        "Cut the large green onion into 1 cm rounds. Slice the ginger and garlic.",
-        "Chop the cilantro and scallion greens for serving. Set out the seasonings for Steps 5 and 6."
-      ],
-      "photo": {
-        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-03-noodles.png",
-        "kind": "photo",
-        "width": 1080,
-        "height": 1080,
-        "crop": {
-          "x": 0,
-          "y": 0,
-          "width": 1080,
-          "height": 1080
-        }
-      },
-      "photo_width_mm": 45
+      "photo_width_mm": 42
     },
     {
       "source_keys": [
         "step:1",
-        "step:2",
-        "step:3"
+        "step:2"
+      ],
+      "title": "SOAK & SNIP THE NOODLES",
+      "timing": "Boiling water · 10 min · Cut to about 15 cm",
+      "lines": [
+        "In a heatproof bowl, cover 75 g dry noodles with 800 ml boiling water. Soak until soft, about 10 min.",
+        "Meanwhile, cut the large green onion into 1 cm rounds. Slice the ginger and garlic. Chop the cilantro and scallion greens. Set out the seasonings.",
+        "Drain the noodles. If too hot, add 200 ml cold water and drain again. Use kitchen scissors to cut them into 15 cm lengths."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-03-snip-noodles.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 42
+    },
+    {
+      "source_keys": [
+        "step:3",
+        "step:4",
+        "step:5"
       ],
       "title": "STIR-FRY THE PORK",
       "timing": "MEDIUM · Pork about 2 min, then 30–45 sec",
@@ -505,8 +546,8 @@
     },
     {
       "source_keys": [
-        "step:4",
-        "step:5"
+        "step:6",
+        "step:7"
       ],
       "title": "FRY THE SPICES & ADD SOY",
       "timing": "MEDIUM · About 1–2 min more",
@@ -530,15 +571,16 @@
     },
     {
       "source_keys": [
-        "step:6",
-        "step:7"
+        "step:8",
+        "step:9",
+        "step:10"
       ],
       "title": "ADD CABBAGE & WATER",
-      "timing": "MEDIUM · 1 min, then 500 ml water",
+      "timing": "MEDIUM · 1 min, then 500 ml fresh water",
       "lines": [
-        "Add all the cabbage, leaves and white ribs together. Stir-fry until glossy and fragrant.",
-        "Pour the water into the wok and turn to HIGH.",
-        "Stir in 3 g salt, 3 g sugar and 0.5 g white pepper. Mix until the salt and sugar dissolve."
+        "Stir-fry the cabbage leaves and white ribs together until glossy and fragrant.",
+        "Add the fresh water. Turn to HIGH. Stir in 3 g salt, 3 g sugar and 0.5 g white pepper until mixed.",
+        "Cover and bring to a boil. Keep the noodles aside."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/collar-06-cabbage.png",
@@ -555,19 +597,19 @@
     },
     {
       "source_keys": [
-        "step:8",
-        "step:9"
+        "step:11",
+        "step:12"
       ],
-      "title": "SIMMER THE NOODLES",
-      "timing": "HIGH to boil · LOW for about 20 min total",
+      "title": "SIMMER, THEN ADD NOODLES",
+      "timing": "LOW · Pork & cabbage 15 min · Noodles 5 min",
       "lines": [
-        "Put the rinsed noodles straight into the broth. Cover. When it boils, turn to LOW and start timing.",
-        "At 10 min, gently separate the noodles with chopsticks. Spread them in the broth and cover again.",
+        "Once boiling, turn to LOW. Simmer the pork and cabbage covered for 15 min.",
+        "Add the cut noodles. Separate with chopsticks. Cover and simmer for 5 min once the broth bubbles again.",
         "If broth runs low, add 100 ml boiling water once.",
-        "Check thin noodles early. Look for soft cabbage ribs and noodles with no hard center. Leave some broth."
+        "Leave some broth. The cabbage ribs should be soft and the noodles should have no hard center."
       ],
       "photo": {
-        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-07-simmer.png",
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-07-loosen-noodles.png",
         "kind": "photo",
         "width": 1080,
         "height": 1080,
@@ -581,8 +623,8 @@
     },
     {
       "source_keys": [
-        "step:10",
-        "step:11"
+        "step:13",
+        "step:14"
       ],
       "title": "CHECK & SERVE",
       "timing": "Check the thickest pork slice",
@@ -605,6 +647,6 @@
       }
     }
   ],
-  "image_note": "Video · 简简厨房   |   Steps 1, 4–6 & 8 · AI-edited / 示意   |   Frying times are estimates. Follow color and smell.",
+  "image_note": "Video · 简简厨房   |   Steps 1, 3–6 & 8 · AI-edited / 示意   |   Frying and simmering times are estimates.",
   "approval": null
 }

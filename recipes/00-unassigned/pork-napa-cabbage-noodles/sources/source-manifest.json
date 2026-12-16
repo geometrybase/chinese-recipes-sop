@@ -160,21 +160,21 @@
     },
     {
       "card": 7,
-      "timestamp_seconds": 213,
-      "shown": "Lay the unsoaked noodles in the seasoned broth.",
+      "timestamp_seconds": 225.3,
+      "shown": "Use chopsticks to separate softened noodles in the broth. This source frame illustrates the action only. The household soak, cut length and timings differ from the video.",
       "full": {
-        "path": "images/source-frames/07-simmer.png",
-        "bytes": 1538781,
-        "sha256": "42f39a3c8b93fd2a3366ae9c02355c66e9781249e153bda22b3dece44146bbd7"
+        "path": "images/source-frames/07-loosen-noodles.png",
+        "bytes": 1160155,
+        "sha256": "cf8a5b11c58f49cf1dfbc0e49bf705a6b84553276e15ef6080f85a505751fa0f"
       },
       "square": {
-        "path": "images/step-07-simmer.png",
-        "bytes": 1046839,
-        "sha256": "7e17f06ad843c8f4ab2a39b1fab920e6c36fa1345a1999093bc7bf4cf786422b"
+        "path": "images/step-07-loosen-noodles.png",
+        "bytes": 746053,
+        "sha256": "f56a659cdc3b79b8e276772c5a344c7724bc3dc09b8fc24b2f27689f94102343"
       },
       "window": {
         "x": 0,
-        "y": 482,
+        "y": 344,
         "width": 1080,
         "height": 1080
       }
@@ -208,5 +208,28 @@
       "bytes": 663846,
       "sha256": "25eb73dabfe7abdee9493b1d903cd68de2d1ccc4389f229480beb1de2792f533"
     }
-  }
+  },
+  "previous_frames": [
+    {
+      "card": 7,
+      "timestamp_seconds": 213,
+      "shown": "Lay the unsoaked noodles in the seasoned broth.",
+      "full": {
+        "path": "images/source-frames/07-simmer.png",
+        "bytes": 1538781,
+        "sha256": "42f39a3c8b93fd2a3366ae9c02355c66e9781249e153bda22b3dece44146bbd7"
+      },
+      "square": {
+        "path": "images/step-07-simmer.png",
+        "bytes": 1046839,
+        "sha256": "7e17f06ad843c8f4ab2a39b1fab920e6c36fa1345a1999093bc7bf4cf786422b"
+      },
+      "window": {
+        "x": 0,
+        "y": 482,
+        "width": 1080,
+        "height": 1080
+      }
+    }
+  ]
 }

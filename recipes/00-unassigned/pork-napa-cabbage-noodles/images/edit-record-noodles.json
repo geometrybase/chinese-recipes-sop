@@ -1,0 +1,18 @@
+{
+  "version": "0.4.0",
+  "date": "2026-12-16",
+  "tool": "image_gen",
+  "method": "Edit of the original square video frame. Paths relative to images/. The user requested softened noodles cut to about 15 cm. The picture illustrates the cutting action. Use the length printed on the card.",
+  "edits": [
+    {
+      "id": 3,
+      "src": "step-03-noodles.png",
+      "file": "step-03-snip-noodles.png",
+      "prompt": "Use case: precise-object-edit. Asset type: square realistic cooking step photo in a Chinese family cookbook. Image 1 is the edit target. Keep the original white rectangular dish and viewpoint, warm side sunlight, hand on left edge, and light counter. Show the same glass noodles after soaking and draining. They are now SOFT and flexible, glossy translucent pale beige, round sweet potato starch noodles about 2 mm thick, in a loose long bundle running vertically along the length of the dish. No pooled water. Have the right hand bring black handled stainless kitchen scissors into the dish from the right to snip the whole long bundle ONCE ACROSS ITS MIDDLE. The two open silver blades straddle a portion of the long strands, one below the strands and the other above. Freeze the instant BEFORE the cut. The result should be two LONG portions of 15 cm per strand, half the length of a 30 cm long tray. Show the strands extending continuously from the top of the dish, between the blades in the middle, all the way to the bottom of the dish, with soft irregular curves. EVERY strand must be long, with no snippets, no little cut-off bits or short ends on the tray or scissors. Keep the left fingers well away from the cutting area on the rim. Make scissors and the long wavy flexible noodles the focus of this honest sunlit kitchen photograph, 1:1 aspect ratio. No labels, text, numbers, logos, collage, graphic elements or other objects.",
+      "source_sha256": "c9918819925f2362afb912184460986b6296fedfaa4351c5676c1e0c5e03e197",
+      "output_sha256": "89fa474883c844beb82b1085f84d3d53a1e795997c0ed534dd37d7a68d410836",
+      "width": 1254,
+      "height": 1254
+    }
+  ]
+}
