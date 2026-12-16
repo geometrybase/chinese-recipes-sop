@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.7.3",
+  "version": "0.8.0",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -17,7 +17,7 @@
     "Use the household pork collar (梅花肉) and the napa cabbage already purchased. The source amounts of 200 g each are portion guides only. Neither needs weighing. The user specified the large IKEA metal bowl. Soak the noodles in boiling water for 10 min. Pour off the hot water and add cold water. Once cool, lift the noodles by hand over the same bowl and snip them to 10 cm. The bowl's model and capacity are unknown.",
     "The video uses cooking wine and dark soy sauce. Both are unavailable at home. Omit them and keep the original 15 g light soy sauce. Color and flavor will differ from the source.",
     "Use 10 ml cooking oil once. No separate fat or rendering stage. Add aromatics as soon as the pork surface turns pale. Fry until the pork and aromatics are fragrant and lightly golden before adding soy. Frying times are trial estimates for 200 g of pork collar sliced 6 mm thick on a home gas stove. Edited footage provides no elapsed frying times.",
-    "Use 75 g of dry starch noodles suitable for a hot soak and a short simmer. The source simmers unsoaked noodles for about 20 min and advises less time for soaked noodles. For this household version, try 800 ml boiling water for soaking, then discard it. Allow 800 ml cold water to cool the noodles in the same bowl and drain after cutting. Both water volumes are trial amounts. Simmer pork and cabbage for 15 min before the noodles go in, then cook the noodles for 5 min from the return to a simmer. These times depend on noodle thickness and have not been tested. Keep 500 ml fresh stew water, 100 ml optional top-up and 5 g each of cilantro and scallion greens as trial amounts.",
+    "Use 75 g of dry starch noodles suitable for a hot soak and a short simmer. The source simmers unsoaked noodles for about 20 min and advises less time for soaked noodles. For this household version, try 800 ml boiling water for soaking, then discard it. Allow 800 ml cold water to cool the noodles in the same bowl and drain after cutting. Both water volumes are trial amounts. Simmer pork and cabbage for 15 min before the noodles go in, then cook the noodles for 5 min from the return to a simmer. These times depend on noodle thickness and have not been tested. Keep 500 ml fresh stew water and a 100 ml optional top-up as trial amounts. Use cilantro and scallion greens only if available, 5 g per herb. Either or both may be omitted.",
     "Obtain fresh items and check oil, dry noodles, chilies and white pepper. Scale precision, wok size, lid, ingredient brands and actual timing have yet to be verified.",
     "Steps 2 and 8 are source video frames. Step 3 is an AI edit illustrating how to lift the cooled noodles and snip them over a metal bowl. Step 4 is an AI edit showing the prepared ingredients, including the missing garlic slices and the garnish. Steps 1, 5, 6, 7 and 9 use AI edits for pork collar. The source and adaptations are compared in notes.md. No household cooking trial yet."
   ],
@@ -175,7 +175,8 @@
       "quantity": 5,
       "unit": "g",
       "kind": "fresh",
-      "prep": "Washed and drained. Chop and keep for the finish."
+      "prep": "Washed and drained. Chop and keep for the finish.",
+      "optional": true
     },
     {
       "id": "greens",
@@ -183,7 +184,8 @@
       "quantity": 5,
       "unit": "g",
       "kind": "fresh",
-      "prep": "Washed and trimmed small scallion tops for the finish. Chop finely."
+      "prep": "Washed and trimmed small scallion tops for the finish. Chop finely.",
+      "optional": true
     },
     {
       "id": "reserve",
@@ -244,8 +246,8 @@
       "heat": "off",
       "seconds": 180,
       "timer_start": "While the noodles soak in Step 3",
-      "action": "Wash the onions and cilantro. Cut 20 g large green onion into 1 cm rounds. Slice 15 g peeled ginger and 15 g peeled garlic. Set out 1 star anise, 2 g Sichuan peppercorns and 2 g dried chilies. Chop 5 g cilantro and 5 g scallion greens for serving.",
-      "cue": "Aromatics, spices and garnish are ready for Steps 5, 6 and 9.",
+      "action": "Wash the large green onion. Cut 20 g large green onion into 1 cm rounds. Slice 15 g peeled ginger and 15 g peeled garlic. Set out 1 star anise, 2 g Sichuan peppercorns and 2 g dried chilies. If available, wash and chop cilantro, scallion greens or both (5 g each) for serving.",
+      "cue": "Aromatics, spices and any available garnish are ready.",
       "uses": []
     },
     {
@@ -416,12 +418,12 @@
       "uses": []
     },
     {
-      "title": "Garnish and serve",
+      "title": "Finish and serve",
       "heat": "off",
       "seconds": 45,
       "timer_start": "After all checks pass",
-      "action": "Turn off the heat. Pick out the star anise, chilies and peppercorns. Sprinkle on 5 g cilantro and 5 g scallion greens. Toss once and serve with the broth.",
-      "cue": "Whole spices removed, herbs scattered over the stew.",
+      "action": "Turn off the heat. Pick out the star anise, chilies and peppercorns. Stir in the chopped cilantro or scallion greens if available, using 5 g of each herb you have. Serve with the broth.",
+      "cue": "Whole spices removed, stew served with broth.",
       "uses": [
         {
           "ingredient_id": "cilantro",
@@ -533,7 +535,7 @@
       "timing": "While the noodles soak",
       "lines": [
         "Cut the large green onion into 1 cm rounds. Slice ginger and garlic.",
-        "Chop cilantro and scallion greens for serving."
+        "Chop cilantro, scallion greens or both if available (5 g each)."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-04-three-dishes.png",
@@ -655,11 +657,11 @@
       "source_keys": [
         "step:15"
       ],
-      "title": "GARNISH & SERVE",
+      "title": "FINISH & SERVE",
       "timing": "Turn off the heat",
       "lines": [
         "Remove the star anise, chilies and peppercorns.",
-        "Toss with 5 g cilantro and 5 g scallion greens. Serve with the broth."
+        "Stir in the herbs if available. Serve with the broth."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/collar-08-serve.png",
