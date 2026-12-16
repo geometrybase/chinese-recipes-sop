@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -630,13 +630,12 @@
         "step:12",
         "step:13"
       ],
-      "title": "SIMMER, THEN ADD NOODLES",
-      "timing": "LOW · Pork & cabbage 15 min · Noodles 5 min",
+      "title": "SIMMER COVERED",
+      "timing": "Once boiling → LOW for 15 min",
       "lines": [
-        "Once boiling, turn to LOW. Simmer the pork and cabbage covered for 15 min.",
-        "Add the cut noodles. Separate with chopsticks. Cover and simmer for 5 min once the broth bubbles again.",
+        "Add noodles. Stir to separate. Cover and cook 5 min once bubbling again.",
         "If broth runs low, add 100 ml boiling water once.",
-        "Leave some broth. The cabbage ribs should be soft and the noodles should have no hard center."
+        "Soft cabbage · Tender noodles · Some broth left"
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-07-loosen-noodles.png",
