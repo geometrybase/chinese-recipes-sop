@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.5.2",
+  "version": "0.6.0",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -11,7 +11,7 @@
   "serving_note": "For three adults and one child, shared with rice and other dishes.",
   "visual_time_note": "Allow about 45–50 min, including a 10 min soak.",
   "equipment": "Gas stove, wok with a fitted lid, spatula, chopsticks, knife, boards, large IKEA metal bowl, strainer, kitchen scissors, ml measure and a scale that reads 0.1 g for white pepper.",
-  "heat_guide": "Soak the noodles off the heat in the large IKEA metal bowl. Pour off the hot water. Cool the noodles in cold water before lifting by hand and cutting over the bowl. Use medium heat for the pork, aromatics, spices, soy and cabbage. Add fresh water and seasonings. Cover and bring to a boil on high. Simmer the pork and cabbage on low for 15 min, then add the softened, cut noodles and simmer on low for 5 min once bubbling resumes.",
+  "heat_guide": "Soak the noodles off the heat in the large IKEA metal bowl. Pour off the hot water. Cool the noodles in cold water before lifting by hand and cutting over the bowl. Preheat the wok on high for 60 sec, add 10 ml oil and turn to medium. Stir-fry the pork, aromatics, spices, soy and cabbage in that order. Add fresh water and seasonings. Cover and bring to a boil on high. Simmer the pork and cabbage on low for 15 min, then add the softened, cut noodles and simmer on low for 5 min once bubbling resumes.",
   "assumptions": [
     "The user requested this video recipe without a weekday or meal and chose both 2 g dried chilies and 0.5 g ground white pepper for this dish. The choice does not establish pantry stocks.",
     "Use the household pork collar (梅花肉) and the napa cabbage already purchased. The source amounts of 200 g each are portion guides only. Neither needs weighing. The user specified the large IKEA metal bowl. Soak the noodles in boiling water for 10 min. Pour off the hot water and add cold water. Once cool, lift the noodles by hand over the same bowl and snip them to 10 cm. The bowl's model and capacity are unknown.",
@@ -249,12 +249,12 @@
       "uses": []
     },
     {
-      "title": "Coat the wok",
-      "heat": "medium",
-      "seconds": 45,
-      "timer_start": "When the heat goes on",
-      "action": "Heat the empty wok over medium. Add 10 ml room-temperature oil. Swirl quickly to coat and add the pork immediately.",
-      "cue": "A thin film of oil covers the cooking surface.",
+      "title": "Heat the wok and add oil",
+      "heat": "high",
+      "seconds": 60,
+      "timer_start": "When the burner is turned to high under the empty wok",
+      "action": "Heat the wok on high for 60 sec. Add 10 ml oil and turn to medium.",
+      "cue": "The wok is coated with oil and the heat is set to medium.",
       "uses": [
         {
           "ingredient_id": "oil",
@@ -267,7 +267,7 @@
       "heat": "medium",
       "seconds": 120,
       "timer_start": "When the pork slices go in",
-      "action": "Immediately add all the sliced pork collar. Stir-fry briskly over medium for about 2 min, separating the slices.",
+      "action": "Add the sliced pork and stir-fry over medium until the surfaces just turn pale, about 2 min.",
       "cue": "The surfaces have just turned opaque on all sides. Add the aromatics now. The centers finish cooking in the broth.",
       "uses": [
         {
@@ -281,7 +281,7 @@
       "heat": "medium",
       "seconds": 45,
       "timer_start": "When the green onion, ginger and garlic hit the wok",
-      "action": "As soon as all sides of the pork turn pale, add 20 g large green onion, 15 g ginger and 15 g garlic. Stir-fry over medium for 30–45 sec.",
+      "action": "As soon as the pork turns pale, add the prepared green onion, ginger and garlic. Stir-fry until fragrant, about 30–45 sec.",
       "cue": "The onion, ginger and garlic smell fragrant. Now add the spices.",
       "uses": [
         {
@@ -556,10 +556,10 @@
         "step:6"
       ],
       "title": "STIR-FRY THE PORK",
-      "timing": "MEDIUM · Pork about 2 min, then 30–45 sec",
+      "timing": "Heat wok on HIGH for 60 sec → 10 ml oil → MEDIUM",
       "lines": [
-        "Heat the wok. Swirl in 10 ml room-temperature oil. Add the pork at once.",
-        "Stir-fry just until all sides turn pale. Immediately add 20 g large green onion, 15 g ginger and 15 g garlic.",
+        "Add pork. Stir-fry until just pale, about 2 min.",
+        "Immediately add green onion, ginger and garlic.",
         "Stir-fry until fragrant, about 30–45 sec."
       ],
       "photo": {
