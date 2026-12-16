@@ -1,7 +1,7 @@
 {
   "id": "mushroom-pepper-carrot-chicken",
   "weekday": "unassigned",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "status": "draft",
   "title_zh": "蘑菇彩椒胡萝卜炒鸡腿肉",
   "short_name_zh": "蘑菇彩椒胡萝卜炒鸡腿肉",
@@ -9,7 +9,7 @@
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared dish for 3 adults and 1 child, served with rice and other dishes.",
-  "visual_time_note": "About 40–45 min. Prep the vegetables while the chicken chills.",
+  "visual_time_note": "Allow 40–45 min, including 15 min to marinate.",
   "equipment": "Gas stove, wide frying pan or wok large enough for one layer of chicken, spatula, separate boards for raw meat and vegetables, knife, covered bowl, refrigerator, clean plate, small sauce bowl, scale, ml measure and a clean food thermometer if available.",
   "heat_guide": "Cook the chicken and garlic on medium. Stir-fry the mushrooms on high for 2 min, then on medium for 3 min. Stay on medium for the carrot, peppers and final toss.",
   "assumptions": [
@@ -29,7 +29,8 @@
       "quantity": 300,
       "unit": "g",
       "kind": "fresh",
-      "prep": "Weigh raw, boneless, skinless and trimmed. Cut into even 2 cm pieces."
+      "prep": "Weigh raw, boneless, skinless and trimmed. Cut into even 2 cm pieces.",
+      "print_label": "Boneless, skinless chicken thighs"
     },
     {
       "id": "mushrooms",
@@ -334,16 +335,16 @@
   ],
   "visual_photo_width_mm": 44,
   "show_prep_note": false,
+  "show_measure_first": false,
   "visual_cards": [
     {
       "source_keys": [
         "prep:1"
       ],
       "title": "DICE THE CHICKEN",
-      "timing": "300 g boneless, skinless thigh · 2 cm pieces",
+      "timing": "2 cm pieces",
       "lines": [
-        "Do not rinse the chicken. On a separate board, pat dry, trim and weigh the raw meat.",
-        "Cut thick parts open and lay flat. Cut into 2 cm strips, then across into 2 cm pieces. Put in a bowl."
+        "Pat dry without rinsing. Trim and slice thick parts open."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-01-dice.png",
@@ -365,11 +366,11 @@
         "step:2",
         "step:3"
       ],
-      "title": "MARINATE · OIL LAST",
-      "timing": "Mix for 2 min · Chill for 15 min",
+      "title": "MARINATE THE CHICKEN",
+      "timing": "Mix 2 min · Chill 15 min",
       "lines": [
-        "Mix with 10 ml light soy and 1 g salt for about 2 min until sticky. Mix in 6 g starch until fully coated, then 5 ml oil.",
-        "Cover and refrigerate at 4°C or below. Time 15 min from now. Wash hands, tools and work surface."
+        "Rub in 10 ml light soy sauce and 1 g salt until sticky.",
+        "Mix in 6 g starch, then 5 ml oil. Cover and refrigerate."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-02-starch.png",
@@ -391,10 +392,11 @@
         "step:5"
       ],
       "title": "PREP MUSHROOMS, GARLIC & SAUCE",
-      "timing": "While the chicken chills · Use a clean board",
+      "timing": "While the chicken chills",
       "lines": [
-        "Wash and dry the vegetables. Trim the mushrooms. Cut 200 g into quarters through the stems. Halve 20 g garlic cloves.",
-        "For the sauce, mix 10 ml light soy and 3 g sugar in a clean bowl. Set aside for Step 9."
+        "Wash and dry the vegetables.",
+        "Cut each mushroom into 4 through the stem. Halve the garlic cloves.",
+        "Mix 10 ml light soy sauce and 3 g sugar in a separate bowl."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/frame-03-mushrooms.png",
@@ -415,10 +417,10 @@
         "step:6"
       ],
       "title": "CUT CARROT & PEPPERS",
-      "timing": "Carrot · 2 mm slices    /    Peppers · 2 cm squares",
+      "timing": "2 mm carrot slices · 2 cm pepper squares",
       "lines": [
-        "Halve 80 g peeled carrot lengthwise. Slice across into thin half-moons.",
-        "Remove stems, white ribs and seeds from red and yellow bell peppers. Cut 150 g total into squares. Keep apart from the carrot."
+        "Halve the carrot lengthwise. Slice into half-moons.",
+        "Core and seed the red and yellow peppers. Keep apart from the carrot."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-04-peppers.png",
@@ -440,12 +442,14 @@
         "step:8",
         "step:9"
       ],
-      "title": "SEAR & CHECK THE CHICKEN",
-      "timing": "MEDIUM · 10 ml oil · 1–2 min + 3–5 min · 74°C",
+      "title": "PAN-FRY THE CHICKEN",
+      "timing": "MEDIUM · 10 ml oil · Sear 1–2 min → Stir 3–5 min",
       "lines": [
-        "After chilling, heat oil in a wide pan until it shimmers. Spread chicken in one layer. Leave for 1–2 min until it lifts easily. Turn and stir for 3–5 min until golden.",
-        "Check the thickest pieces for 74°C inside. No thermometer? Cut them open. Look for steaming hot centers, clear juices and no pink. If underdone, cook and recheck every minute.",
-        "Lift onto a clean plate. Leave the oil in the pan."
+        "Heat oil until it shimmers. Sear in one layer. Turn and stir until golden.",
+        "Check the thickest piece for 74°C at the center.",
+        "No thermometer? Cut it open. Steaming hot, clear juices, no pink.",
+        "If underdone, cook 1 min more and recheck.",
+        "Transfer to a clean plate. Leave the oil in the pan."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-05-sear.png",
@@ -466,9 +470,9 @@
         "step:10"
       ],
       "title": "FRY THE GARLIC",
-      "timing": "MEDIUM · 20 g garlic · 30–45 sec",
+      "timing": "MEDIUM · 30–45 sec",
       "lines": [
-        "Stir the garlic halves in the same oil. As soon as they smell fragrant and turn light gold at the edges, add the mushrooms."
+        "Stir-fry in the same oil until fragrant and lightly golden."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/frame-06-garlic.png",
@@ -490,10 +494,9 @@
         "step:12"
       ],
       "title": "BROWN THE MUSHROOMS",
-      "timing": "HIGH for 2 min · MEDIUM for 3 min",
+      "timing": "HIGH 2 min → MEDIUM 3 min",
       "lines": [
-        "Add 200 g mushrooms. Stir-fry uncovered on HIGH for 2 min. Keep stirring as the mushrooms release water.",
-        "Turn to MEDIUM. Stir-fry for 3 more min to cook off the juices and brown the cut sides."
+        "Stir-fry uncovered until the juices evaporate and the cut sides brown."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/frame-07-golden.png",
@@ -514,11 +517,10 @@
         "step:13",
         "step:14"
       ],
-      "title": "CARROT FIRST, THEN PEPPERS",
-      "timing": "MEDIUM · Carrot 4 min · Add peppers for 1 min",
+      "title": "STIR-FRY CARROT & PEPPERS",
+      "timing": "MEDIUM · Carrot 4 min → Add peppers for 1 min",
       "lines": [
-        "Drizzle 5 ml oil around the pan. Add 80 g carrot slices (2 mm). Spread them out and stir-fry for 4 min.",
-        "Add 150 g bell peppers. Stir-fry everything for 1 more min."
+        "Drizzle 5 ml oil around the pan. Spread out the carrot slices."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-08-vegetables.png",
@@ -538,11 +540,11 @@
       "source_keys": [
         "step:15"
       ],
-      "title": "ADD CHICKEN BACK & TOSS",
-      "timing": "MEDIUM · 1 min after adding the sauce",
+      "title": "ADD THE CHICKEN BACK",
+      "timing": "MEDIUM · Add sauce → Toss for 1 min",
       "lines": [
-        "Return the cooked chicken. Stir the soy and sugar sauce from Step 3 and pour it in.",
-        "Start the timer as the sauce goes in. Toss for 1 min, then turn off the heat and serve."
+        "Stir the sauce from Step 3 and pour it over the chicken.",
+        "Turn off the heat and serve."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-09-finish.png",
