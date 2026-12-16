@@ -41,4 +41,3 @@
 
 - 按 [CDC 鸡肉处理指南](https://www.cdc.gov/food-safety/foods/chicken.html)（2024-04-29）调整原片的洗鸡动作。生鸡肉不冲洗，生熟分板分盘，处理后清洗手、工具和台面。按 [FDA 安全处理食物指南](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling) 在冰箱中腌制。蘸过生鸡的碗和剩下的生腌液不用来调收尾汁。
 - 按 [FoodSafety.gov 最低中心温度表](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures)（2024-11-21 复核），优先以干净探针检查最厚鸡丁中心达到 74°C。若无温度计，参照 [英国食品标准局烹饪指南第 2 节和第 4.1 节](https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food)（2017-12-18）用干净刀切开最厚块，同时检查中心冒热气、没有粉红生肉、汁清。目测有局限，表面金黄或到时都不能单独证明熟透。
-
