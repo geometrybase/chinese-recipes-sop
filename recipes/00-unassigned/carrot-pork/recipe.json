@@ -1,7 +1,7 @@
 {
   "id": "carrot-pork",
   "weekday": "unassigned",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "status": "draft",
   "title_zh": "胡萝卜炒肉",
   "short_name_zh": "胡萝卜炒肉",
@@ -44,11 +44,11 @@
     {
       "id": "salt",
       "name": "Salt",
-      "quantity": 2,
+      "quantity": 1,
       "unit": "g",
       "kind": "pantry",
       "pantry_id": "salt",
-      "prep": "1 g for the lean pork and 1 g for the carrots."
+      "prep": "For the carrots only."
     },
     {
       "id": "soy",
@@ -154,16 +154,12 @@
       "heat": "off",
       "seconds": 60,
       "timer_start": "When you start mixing the lean slices",
-      "action": "Mix 260 g lean pork with 1 g salt, 5 ml light soy and 15 ml water. Rub the slices together until they feel sticky.",
+      "action": "Mix 260 g lean pork with 5 ml light soy and 15 ml water. Rub the slices together until they feel sticky.",
       "cue": "No water pools in the bowl. The slices feel tacky.",
       "uses": [
         {
           "ingredient_id": "pork",
           "portion": "lean"
-        },
-        {
-          "ingredient_id": "salt",
-          "quantity": 1
         },
         {
           "ingredient_id": "soy",
@@ -342,7 +338,7 @@
       ]
     }
   ],
-  "seasoning_note": "Salt 2 g total, split 1 g and 1 g. Light soy 15 ml total, split 5 ml and 10 ml. Sugar goes on the carrots. Aged vinegar goes around the hot inner edge at the end.",
+  "seasoning_note": "Use 5 ml light soy for the pork and 10 ml for the carrots. Add 1 g salt and 2 g sugar to the carrots only. Aged vinegar goes around the hot inner edge at the end.",
   "recovery_note": "If needed, continue stir-frying the pork until cooked through. If the carrots are still hard, stir-fry for 20 sec more before returning the pork.",
   "safety_source": {
     "title": "Food Standards Agency — Cooking your food, sections 2 to 4",
@@ -405,7 +401,7 @@
         "step:2"
       ],
       "title": "COAT THE LEAN PORK",
-      "timing": "1 g salt + 5 ml light soy sauce + 15 ml water",
+      "timing": "5 ml light soy sauce + 15 ml water",
       "lines": [
         "Mix for about 1 min until sticky, then mix in 5 g starch."
       ],
