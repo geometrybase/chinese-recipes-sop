@@ -1,7 +1,7 @@
 {
   "id": "mushroom-pepper-carrot-chicken",
   "weekday": "unassigned",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "draft",
   "title_zh": "蘑菇彩椒胡萝卜炒鸡腿肉",
   "short_name_zh": "蘑菇彩椒胡萝卜炒鸡腿肉",
@@ -11,12 +11,13 @@
   "serving_note": "One shared dish for 3 adults and 1 child, served with rice and other dishes.",
   "visual_time_note": "About 40–45 min. Prep the vegetables while the chicken chills.",
   "equipment": "Gas stove, wide frying pan or wok large enough for one layer of chicken, spatula, separate boards for raw meat and vegetables, knife, covered bowl, refrigerator, clean plate, small sauce bowl, scale, ml measure and a clean food thermometer if available.",
-  "heat_guide": "Use medium heat for the chicken and garlic. Use medium-high for the mushrooms and vegetables. Lower the heat if the garlic browns too fast. Toss the chicken with the sauce over medium-high heat at the end.",
+  "heat_guide": "Cook the chicken and garlic on medium. Stir-fry the mushrooms on high for 2 min, then on medium for 3 min. Stay on medium for the carrot, peppers and final toss.",
   "assumptions": [
     "The household requested mushrooms, sweet bell peppers, carrot and chicken thigh in one dish using the two supplied videos. There is no assigned day or meal.",
     "Use 300 g of trimmed boneless, skinless thigh meat. This recipe requires small boneless pieces, even if chicken for other dishes comes pre-chopped with bones. Choose white button mushrooms as in both videos, and red and yellow bell peppers as in video A.",
     "This draft keeps the garlic and mushroom technique from video B and the pepper sequence and light soy-sugar finish adapted from A. Carrot goes in before the peppers. Omit the other vegetables, hot chili, garnishes, pepper, dark soy and the full sweet-and-sour sauce. See notes.md for the comparison.",
     "All amounts and cut sizes are trial settings. The two minutes of mixing and fifteen minutes of marinating are spoken instructions in B. All frying times here are estimates for this batch and cut, independent of the edited playback times. Check doneness before setting the chicken aside.",
+    "The household requested a conservative fixed timing for the carrot. With 80 g cut into even 2 mm slices, allow 4 min before the peppers, 1 min with the peppers and 1 min with the chicken and sauce. These 6 min on medium are a trial schedule.",
     "Obtain fresh ingredients and verify neutral oil, scale precision, ml measure, pan capacity, thermometer access and dietary suitability before cooking. Pantry brands and salt levels are unknown.",
     "The vegetables and sauce are prepared during the 15-minute marinade. Their prep periods overlap the chill and do not add to the total.",
     "Steps 3, 6 and 7 show original square video views. Steps 1, 2, 4, 5, 8 and 9 use AI edits of the matching frames to show the ingredient changes. No household cooking trial yet."
@@ -251,12 +252,12 @@
       ]
     },
     {
-      "title": "Brown the mushrooms",
-      "heat": "medium-high",
-      "seconds": 300,
+      "title": "Stir-fry the mushrooms",
+      "heat": "high",
+      "seconds": 120,
       "timer_start": "When the mushrooms go into the pan",
-      "action": "Add 200 g mushroom quarters. Turn to medium-high and stir-fry uncovered for about 4–6 min. Let the juices cook away, then brown the cut faces. Lower the heat if the garlic darkens too fast.",
-      "cue": "There is no puddle in the pan. The mushrooms are golden at the edges.",
+      "action": "Add 200 g mushroom quarters. Stir-fry uncovered on high for 2 min, stirring constantly.",
+      "cue": "The mushrooms release their juices.",
       "uses": [
         {
           "ingredient_id": "mushrooms",
@@ -265,12 +266,21 @@
       ]
     },
     {
-      "title": "Start with the carrot",
-      "heat": "medium-high",
-      "seconds": 120,
+      "title": "Brown the mushroom quarters",
+      "heat": "medium",
+      "seconds": 180,
+      "timer_start": "When you turn the heat down to medium",
+      "action": "Stir-fry uncovered for 3 more min to cook off the juices and brown the mushrooms.",
+      "cue": "The pan has no puddle and the cut sides are golden.",
+      "uses": []
+    },
+    {
+      "title": "Stir-fry the carrot first",
+      "heat": "medium",
+      "seconds": 240,
       "timer_start": "When the carrot goes in",
-      "action": "Drizzle 5 ml oil around the pan. Add 80 g thin carrot slices to the mushrooms. Stir-fry for about 2 min. If stiff, cook another 30 sec and check again before adding peppers.",
-      "cue": "The carrot bends slightly but still has some bite.",
+      "action": "Drizzle 5 ml oil around the pan. Add 80 g of 2 mm carrot slices to the mushrooms. Spread them out and stir-fry on medium for 4 min.",
+      "cue": "At 4 min, add the peppers. Leave the carrot in the pan.",
       "uses": [
         {
           "ingredient_id": "oil",
@@ -284,11 +294,11 @@
     },
     {
       "title": "Add the peppers",
-      "heat": "medium-high",
-      "seconds": 75,
+      "heat": "medium",
+      "seconds": 60,
       "timer_start": "When the peppers go in",
-      "action": "Add 150 g bell pepper squares. Stir-fry for about 1–1½ min.",
-      "cue": "The peppers are bright, warm and still crisp.",
+      "action": "Add 150 g bell pepper squares and stir-fry everything on medium for 1 min.",
+      "cue": "After 1 min, return the cooked chicken.",
       "uses": [
         {
           "ingredient_id": "peppers",
@@ -298,16 +308,16 @@
     },
     {
       "title": "Return the chicken and glaze",
-      "heat": "medium-high",
+      "heat": "medium",
       "seconds": 60,
       "timer_start": "When the finishing sauce goes in with the cooked chicken",
-      "action": "Return the cooked chicken to the vegetables. Stir the separate soy and sugar sauce and pour it in. Toss for about 1 min until steaming hot throughout and lightly glazed. Turn off the heat and serve immediately.",
-      "cue": "The sauce coats the chicken and vegetables with no pool of liquid.",
+      "action": "Return the cooked chicken to the vegetables. Stir the soy and sugar sauce from Step 3 and pour it in. Toss on medium for 1 min from the moment the sauce goes in. Turn off the heat and serve immediately.",
+      "cue": "The carrot has cooked for 6 min in total. The sauce lightly coats the chicken and vegetables.",
       "uses": []
     }
   ],
   "seasoning_note": "Salt 1 g goes only into the chicken. Divide the 20 ml of light soy equally between the chicken and a separate finishing sauce with 3 g of sugar. Divide the oil into 5 ml for the marinade, 10 ml for the pan and 5 ml for the carrot. Do not add more salt to the mushrooms.",
-  "recovery_note": "If the chicken needs more time, continue over medium heat and check again every minute. If the mushrooms release a lot of liquid, cook uncovered until no puddle remains. Keep the peppers out until the carrot bends slightly. If the garlic darkens too fast, lower the heat.",
+  "recovery_note": "If the chicken needs more time before it goes onto the clean plate, continue over medium heat and check again every minute.",
   "safety_source": {
     "title": "FoodSafety.gov — Safe Minimum Internal Temperatures, poultry including thighs",
     "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
@@ -476,13 +486,14 @@
     },
     {
       "source_keys": [
-        "step:11"
+        "step:11",
+        "step:12"
       ],
       "title": "BROWN THE MUSHROOMS",
-      "timing": "MEDIUM-HIGH · 200 g mushrooms · 4–6 min",
+      "timing": "HIGH for 2 min · MEDIUM for 3 min",
       "lines": [
-        "Stir-fry uncovered. The mushrooms will release water. Let it cook away, then brown the cut sides.",
-        "Lower the heat if the garlic browns too fast. Add the carrot only when the pan has no puddle and the mushrooms are golden."
+        "Add 200 g mushrooms. Stir-fry uncovered on HIGH for 2 min. Keep stirring as the mushrooms release water.",
+        "Turn to MEDIUM. Stir-fry for 3 more min to cook off the juices and brown the cut sides."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/frame-07-golden.png",
@@ -500,14 +511,14 @@
     },
     {
       "source_keys": [
-        "step:12",
-        "step:13"
+        "step:13",
+        "step:14"
       ],
       "title": "CARROT FIRST, THEN PEPPERS",
-      "timing": "MEDIUM-HIGH · Carrot 2 min · Peppers 1–1½ min",
+      "timing": "MEDIUM · Carrot 4 min · Add peppers for 1 min",
       "lines": [
-        "Drizzle 5 ml oil around the pan. Add 80 g carrot and stir-fry for about 2 min until it bends slightly. Still stiff? Give it another 30 sec and check again.",
-        "Add 150 g peppers. Toss for 1–1½ min until bright and still crisp."
+        "Drizzle 5 ml oil around the pan. Add 80 g carrot slices (2 mm). Spread them out and stir-fry for 4 min.",
+        "Add 150 g bell peppers. Stir-fry everything for 1 more min."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-08-vegetables.png",
@@ -525,13 +536,13 @@
     },
     {
       "source_keys": [
-        "step:14"
+        "step:15"
       ],
       "title": "ADD CHICKEN BACK & TOSS",
-      "timing": "MEDIUM-HIGH · About 1 min after adding sauce",
+      "timing": "MEDIUM · 1 min after adding the sauce",
       "lines": [
-        "Return the cooked chicken. Stir the soy and sugar sauce from Step 3 and pour it in. Toss until steaming hot and lightly coated, with no sauce pooling in the pan.",
-        "Turn off the heat and serve right away."
+        "Return the cooked chicken. Stir the soy and sugar sauce from Step 3 and pour it in.",
+        "Start the timer as the sauce goes in. Toss for 1 min, then turn off the heat and serve."
       ],
       "photo": {
         "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-09-finish.png",

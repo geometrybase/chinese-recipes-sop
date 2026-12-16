@@ -1,6 +1,6 @@
 {
-  "context_version": "0.5.73",
-  "updated_on": "2026-12-14",
+  "context_version": "0.5.74",
+  "updated_on": "2026-12-16",
   "confirmed": {
     "purpose": "把家庭中餐做法写成帮手可以学习和复做的图文操作卡。",
     "reader": "家中的菲律宾籍烹饪帮手",
@@ -17,6 +17,12 @@
       "chicken_preparation": "家里买已经斩好块的鸡，备餐直接使用现成鸡块。"
     },
     "stove": "gas",
+    "stove_heat_labels": {
+      "high": "大火 / HIGH",
+      "medium": "中火 / MEDIUM",
+      "low": "小火 / LOW",
+      "scope": "后续新增或修订菜谱的燃气灶火力只分这三档。关火单独写 Turn off。按菜选择需要的档位，用锅内状态说明何时调火。"
+    },
     "electric_pressure_cooker": {
       "brand": "Panasonic",
       "model": "SR-PE502-S",
@@ -838,6 +844,11 @@
       "date": "2026-12-14",
       "source": "用户提供包菜炒粉丝视频并指定餐次",
       "facts": "按https://www.bilibili.com/video/BV14j411K7Bs/生成英文菜谱，归档周四中饭。"
+    },
+    {
+      "date": "2026-12-16",
+      "source": "用户在核对蘑菇彩椒胡萝卜炒鸡腿肉时说明火力标注偏好",
+      "facts": "家中难以区分更细的火力档位，菜谱只用大火、中火、小火。"
     }
   ],
   "workflow_rules": "docs/recipe-standard.md"
