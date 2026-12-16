@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -628,14 +628,15 @@
     {
       "source_keys": [
         "step:12",
-        "step:13"
+        "step:13",
+        "step:14"
       ],
       "title": "SIMMER COVERED",
       "timing": "Once boiling → LOW for 15 min",
       "lines": [
         "Add noodles. Stir to separate. Cover and cook 5 min once bubbling again.",
         "If broth runs low, add 100 ml boiling water once.",
-        "Soft cabbage · Tender noodles · Some broth left"
+        "Pork cooked through · Tender cabbage and noodles · Some broth left"
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-07-loosen-noodles.png",
@@ -652,15 +653,13 @@
     },
     {
       "source_keys": [
-        "step:14",
         "step:15"
       ],
-      "title": "CHECK & SERVE",
-      "timing": "Check the thickest pork slice",
+      "title": "GARNISH & SERVE",
+      "timing": "Turn off the heat",
       "lines": [
-        "Cut it open with a clean knife. Look for a steaming hot center, clear juices and no pink meat.",
-        "If needed, cover and simmer on LOW. Check every 2 min.",
-        "Turn off the heat. Pick out the star anise, chilies and peppercorns. Sprinkle on 5 g cilantro and 5 g scallion greens. Toss and serve with the broth."
+        "Remove the star anise, chilies and peppercorns.",
+        "Toss with 5 g cilantro and 5 g scallion greens. Serve with the broth."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/collar-08-serve.png",
