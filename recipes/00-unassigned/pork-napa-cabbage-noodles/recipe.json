@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -11,7 +11,7 @@
   "serving_note": "For three adults and one child, shared with rice and other dishes.",
   "visual_time_note": "Allow about 45–50 min, including a 10 min soak.",
   "equipment": "Gas stove, wok with a fitted lid, spatula, chopsticks, knife, boards, large IKEA metal bowl, strainer, kitchen scissors, ml measure and a scale that reads 0.1 g for white pepper.",
-  "heat_guide": "Soak the noodles off the heat in the large IKEA metal bowl. Pour off the hot water. Cool the noodles in cold water before lifting by hand and cutting over the bowl. Preheat the wok on high for 60 sec, add 10 ml oil and turn to medium. Stir-fry the pork, aromatics, spices, soy and cabbage in that order. Add fresh water and seasonings. Cover and bring to a boil on high. Simmer the pork and cabbage on low for 15 min, then add the softened, cut noodles and simmer on low for 5 min once bubbling resumes.",
+  "heat_guide": "Soak the noodles off the heat in the large IKEA metal bowl. Pour off the hot water. Cool the noodles in cold water before lifting by hand and cutting over the bowl. Preheat the wok on high for 60 sec, add 10 ml oil and turn to medium. Stir-fry the pork, aromatics, spices and soy in that order. Turn to high and stir-fry the cabbage for 1 min. Add water and seasonings. Cover and bring to a boil. Simmer the pork and cabbage on low for 15 min, then add the softened, cut noodles and simmer on low for 5 min once bubbling resumes.",
   "assumptions": [
     "The user requested this video recipe without a weekday or meal and chose both 2 g dried chilies and 0.5 g ground white pepper for this dish. The choice does not establish pantry stocks.",
     "Use the household pork collar (梅花肉) and the napa cabbage already purchased. The source amounts of 200 g each are portion guides only. Neither needs weighing. The user specified the large IKEA metal bowl. Soak the noodles in boiling water for 10 min. Pour off the hot water and add cold water. Once cool, lift the noodles by hand over the same bowl and snip them to 10 cm. The bowl's model and capacity are unknown.",
@@ -336,10 +336,10 @@
     },
     {
       "title": "Toss in the cabbage",
-      "heat": "medium",
+      "heat": "high",
       "seconds": 60,
       "timer_start": "When the cabbage goes in",
-      "action": "Add all the cabbage, white ribs and leaves together. Toss over medium for about 1 min so the seasoned oil coats the cabbage.",
+      "action": "Turn to high. Stir-fry the cabbage leaves and white ribs together for 1 min until fragrant.",
       "cue": "The leaves start to soften and smell fragrant. Both leaves and ribs look glossy.",
       "uses": [
         {
@@ -353,7 +353,7 @@
       "heat": "high",
       "seconds": 60,
       "timer_start": "When the water goes in",
-      "action": "Pour 500 ml fresh water into the wok and turn to high. Stir in 3 g salt, 3 g sugar and 0.5 g ground white pepper.",
+      "action": "Add 500 ml fresh water. Stir in 3 g salt, 3 g sugar and 0.5 g ground white pepper.",
       "cue": "Salt and sugar have dissolved and the pepper is mixed in.",
       "uses": [
         {
@@ -379,7 +379,7 @@
       "heat": "high",
       "seconds": 180,
       "timer_start": "When the seasonings are mixed in",
-      "action": "Cover and bring the pork, cabbage and seasoned broth to a boil on high. Keep the noodles aside.",
+      "action": "Cover and bring to a boil on high.",
       "cue": "The broth is bubbling all over.",
       "uses": []
     },
@@ -606,12 +606,11 @@
         "step:10",
         "step:11"
       ],
-      "title": "ADD CABBAGE & WATER",
-      "timing": "MEDIUM · 1 min, then 500 ml fresh water",
+      "title": "STIR-FRY THE CABBAGE",
+      "timing": "HIGH · 1 min until fragrant → Add 500 ml water",
       "lines": [
-        "Stir-fry the cabbage leaves and white ribs together until glossy and fragrant.",
-        "Add the fresh water. Turn to HIGH. Stir in 3 g salt, 3 g sugar and 0.5 g white pepper until mixed.",
-        "Cover and bring to a boil. Keep the noodles aside."
+        "Stir in 3 g salt, 3 g sugar and 0.5 g white pepper.",
+        "Cover and bring to a boil."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/collar-06-cabbage.png",
