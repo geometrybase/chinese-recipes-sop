@@ -1,20 +1,20 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
   "title_en": "Pork Collar, Napa Cabbage & Noodle Stew",
   "servings": 3.5,
   "serving_label": "3 adults + 1 child",
-  "serving_note": "For three adults and one child, shared with rice and other dishes. Use 200 g of boneless pork collar in this household version.",
+  "serving_note": "For three adults and one child, shared with rice and other dishes.",
   "visual_time_note": "Allow about 40–45 min, including 20 min to simmer.",
   "equipment": "Gas stove, wok with a fitted lid, spatula, chopsticks, knife, boards, bowls, strainer, ml measure and a scale that reads 0.1 g for white pepper.",
-  "heat_guide": "Heat the empty wok over medium-high. Swirl in room-temperature oil, immediately add the pork and stir-fry over medium. Add aromatics, spices and light soy in that order. Toss the cabbage over medium-high. Cover and bring the seasoned broth and noodles to a boil over high, then simmer on low with the lid on.",
+  "heat_guide": "Heat the wok over medium. Swirl in room-temperature oil and immediately stir-fry the pork. Add aromatics, spices, light soy and cabbage in that order. Turn to high when the water goes in. Add seasonings and rinsed noodles, cover and bring to a boil. Simmer on low with the lid on.",
   "assumptions": [
     "The user requested this video recipe without a weekday or meal and chose both 2 g dried chilies and 0.5 g ground white pepper for this dish. The choice does not establish pantry stocks.",
-    "The user specified pork collar (梅花肉) for this dish. Keep the original 200 g meat portion, 200 g trimmed napa and 75 g dry glass noodles. Use starch noodles suitable for simmering from dry. Check the packet, especially for thin noodles.",
+    "Use the household pork collar (梅花肉) and the napa cabbage already purchased. The source amounts of 200 g each are portion guides only. Neither needs weighing. Use 75 g dry starch noodles suitable for simmering without soaking. Thin noodles may cook faster.",
     "The video uses cooking wine and dark soy sauce. Both are unavailable at home. Omit them and keep the original 15 g light soy sauce. Color and flavor will differ from the source.",
     "Use 10 ml cooking oil once. No separate fat or rendering stage. With pork collar, move on when the surface changes color and the aromatics start to turn golden. Water 500 ml plus an optional 100 ml once, and 5 g each of cilantro and scallion greens are trial amounts. The source explicitly states about 20 minutes of simmering after boiling. All frying times are trial estimates for 200 g of pork collar cut 6 mm thick on a home gas stove. Edited footage provides no elapsed frying times. Use aroma and color to decide when to move on.",
     "Obtain fresh items and check oil, dry noodles, chilies and white pepper. Scale precision, wok size, lid, ingredient brands and actual timing have yet to be verified.",
@@ -23,19 +23,21 @@
   "ingredients": [
     {
       "id": "pork",
-      "name": "Boneless pork collar",
+      "name": "Raw boneless pork collar",
+      "print_label": "Raw boneless pork collar (approx.)",
       "quantity": 200,
       "unit": "g",
       "kind": "fresh",
-      "prep": "Weigh 200 g raw, without skin or bones. Keep the fine marbling. Slice across the grain about 6 mm thick."
+      "prep": "Slice across the grain about 6 mm thick. Keep the fine streaks of fat."
     },
     {
       "id": "napa",
       "name": "Napa cabbage, trimmed",
+      "print_label": "Trimmed napa cabbage (approx.)",
       "quantity": 200,
       "unit": "g",
       "kind": "fresh",
-      "prep": "Use a firm, tight head. Weigh after trimming, washing and draining. Tear the white ribs and leaves into large pieces."
+      "prep": "Wash and drain. Tear the leaves and white ribs into pieces about 6 cm wide."
     },
     {
       "id": "noodles",
@@ -44,7 +46,7 @@
       "unit": "g",
       "kind": "pantry",
       "pantry_id": "starch_noodles",
-      "prep": "Use sturdy starch noodles suitable for simmering from dry. Weigh before rinsing. Do not soak."
+      "prep": "Use starch noodles that can cook from dry. Rinse briefly and drain. Do not soak."
     },
     {
       "id": "oil",
@@ -169,6 +171,7 @@
     {
       "id": "reserve",
       "name": "Boiling water",
+      "print_label": "Boiling water for Step 7",
       "quantity": 100,
       "unit": "ml",
       "kind": "water",
@@ -179,15 +182,15 @@
   "prep_steps": [
     {
       "seconds": 150,
-      "action": "Weigh 200 g raw boneless, skinless pork collar. Keep the marbling. Slice across the grain about 6 mm thick. Wash hands, knife and board."
+      "action": "Slice the pork collar across the grain about 6 mm thick. Keep the fine streaks of fat."
     },
     {
       "seconds": 120,
-      "action": "Wash and drain firm napa cabbage. Trim and weigh 200 g. Tear the leaves and white ribs into pieces about 6 cm across. Keep them together."
+      "action": "Wash and drain the napa cabbage. Tear it into pieces about 6 cm wide. Keep the leaves and white ribs together."
     },
     {
       "seconds": 45,
-      "action": "Weigh 75 g dry glass noodles. Use a type that can simmer from dry. Rinse briefly and drain immediately. Do not soak."
+      "action": "Rinse 75 g dry glass noodles briefly. Drain right away and set aside for Step 7. Do not soak."
     },
     {
       "seconds": 150,
@@ -201,10 +204,10 @@
   "steps": [
     {
       "title": "Coat the wok",
-      "heat": "medium-high",
+      "heat": "medium",
       "seconds": 45,
       "timer_start": "When the heat goes on",
-      "action": "Heat the empty wok over medium-high. Add 10 ml room-temperature oil. Swirl quickly to coat and add the pork immediately.",
+      "action": "Heat the empty wok over medium. Add 10 ml room-temperature oil. Swirl quickly to coat and add the pork immediately.",
       "cue": "A thin film of oil covers the cooking surface.",
       "uses": [
         {
@@ -218,7 +221,7 @@
       "heat": "medium",
       "seconds": 120,
       "timer_start": "When the pork slices go in",
-      "action": "Immediately add 200 g sliced pork collar. Turn to medium and stir-fry briskly for about 2 min, separating the slices.",
+      "action": "Immediately add all the sliced pork collar. Stir-fry briskly over medium for about 2 min, separating the slices.",
       "cue": "The surfaces have just turned opaque on all sides. Add the aromatics now. The centers finish cooking in the broth.",
       "uses": [
         {
@@ -287,10 +290,10 @@
     },
     {
       "title": "Toss in the cabbage",
-      "heat": "medium-high",
+      "heat": "medium",
       "seconds": 60,
       "timer_start": "When the cabbage goes in",
-      "action": "Add all 200 g napa cabbage, white ribs and leaves together. Toss in the same wok for about 1 min so the seasoned oil coats the cabbage.",
+      "action": "Add all the cabbage, white ribs and leaves together. Toss over medium for about 1 min so the seasoned oil coats the cabbage.",
       "cue": "The leaves start to soften and smell fragrant. Both leaves and ribs look glossy.",
       "uses": [
         {
@@ -304,7 +307,7 @@
       "heat": "high",
       "seconds": 60,
       "timer_start": "When the water goes in",
-      "action": "Pour in 500 ml water. Stir in 3 g salt, 3 g sugar and 0.5 g ground white pepper as the broth heats up.",
+      "action": "Pour 500 ml water into the wok and turn to high. Stir in 3 g salt, 3 g sugar and 0.5 g ground white pepper as the broth heats up.",
       "cue": "Salt and sugar have dissolved and the pepper is mixed in.",
       "uses": [
         {
@@ -398,6 +401,7 @@
     5
   ],
   "visual_photo_width_mm": 44,
+  "show_measure_first": false,
   "show_prep_note": false,
   "visual_cards": [
     {
@@ -405,10 +409,9 @@
         "prep:1"
       ],
       "title": "SLICE THE PORK COLLAR",
-      "timing": "200 g raw · Cut across the grain · 6 mm",
+      "timing": "Cut across the grain · 6 mm thick",
       "lines": [
-        "Weigh the meat without skin or bones. Keep the fine streaks of fat. Cut into slices about 6 mm thick.",
-        "Wash your hands, knife and board."
+        "Keep the thin streaks of fat in the slices."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/collar-01-pork.png",
@@ -429,10 +432,9 @@
         "prep:2"
       ],
       "title": "TEAR THE CABBAGE",
-      "timing": "200 g trimmed · Pieces about 6 cm wide",
+      "timing": "Tear into pieces about 6 cm wide",
       "lines": [
-        "Choose a firm, tightly packed head. Trim, wash and drain before weighing.",
-        "Tear the leaves and white ribs into large pieces. Cook them together."
+        "Wash and drain first. Keep the leaves and white ribs together."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-02-napa.png",
@@ -455,11 +457,11 @@
         "prep:5"
       ],
       "title": "RINSE NOODLES & PREP HERBS",
-      "timing": "75 g dry · Rinse and drain. Do not soak.",
+      "timing": "75 g dry · Rinse briefly. Drain. Do not soak.",
       "lines": [
-        "Choose starch noodles that can cook from dry. They will soak up the broth. Check thin noodles early.",
-        "Wash the onions and cilantro. Cut the large green onion into 1 cm rounds. Slice the ginger and garlic.",
-        "Chop the cilantro and scallion greens for later. Weigh the seasonings."
+        "Use noodles that can cook from dry. Set them aside for Step 7.",
+        "Cut the large green onion into 1 cm rounds. Slice the ginger and garlic.",
+        "Chop the cilantro and scallion greens for serving. Set out the seasonings for Steps 5 and 6."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-03-noodles.png",
@@ -482,10 +484,10 @@
         "step:3"
       ],
       "title": "STIR-FRY THE PORK",
-      "timing": "Guide · Pork 2 min, aromatics 30–45 sec",
+      "timing": "MEDIUM · Pork about 2 min, then 30–45 sec",
       "lines": [
-        "Heat the wok on MEDIUM-HIGH. Swirl in 10 ml room-temperature oil. Add 200 g pork collar right away.",
-        "Turn to MEDIUM. Stir-fry just until all sides turn pale. Immediately add 20 g large green onion, 15 g ginger and 15 g garlic.",
+        "Heat the wok. Swirl in 10 ml room-temperature oil. Add the pork at once.",
+        "Stir-fry just until all sides turn pale. Immediately add 20 g large green onion, 15 g ginger and 15 g garlic.",
         "Stir-fry until fragrant, about 30–45 sec."
       ],
       "photo": {
@@ -532,10 +534,10 @@
         "step:7"
       ],
       "title": "ADD CABBAGE & WATER",
-      "timing": "MEDIUM-HIGH · 1 min, then 500 ml water",
+      "timing": "MEDIUM · 1 min, then 500 ml water",
       "lines": [
-        "Toss all 200 g cabbage, ribs and leaves together, in the same wok until glossy and fragrant.",
-        "Pour in the water and turn the heat to HIGH.",
+        "Add all the cabbage, leaves and white ribs together. Stir-fry until glossy and fragrant.",
+        "Pour the water into the wok and turn to HIGH.",
         "Stir in 3 g salt, 3 g sugar and 0.5 g white pepper. Mix until the salt and sugar dissolve."
       ],
       "photo": {
@@ -559,10 +561,10 @@
       "title": "SIMMER THE NOODLES",
       "timing": "HIGH to boil · LOW for about 20 min total",
       "lines": [
-        "Lay the rinsed noodles (75 g dry) in the broth. Cover. When it boils, turn to LOW and start timing.",
+        "Put the rinsed noodles straight into the broth. Cover. When it boils, turn to LOW and start timing.",
         "At 10 min, gently separate the noodles with chopsticks. Spread them in the broth and cover again.",
         "If broth runs low, add 100 ml boiling water once.",
-        "Keep some broth. Check for soft cabbage ribs and noodles with no hard center."
+        "Check thin noodles early. Look for soft cabbage ribs and noodles with no hard center. Leave some broth."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-07-simmer.png",

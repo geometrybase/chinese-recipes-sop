@@ -129,7 +129,7 @@ footer { margin-top:auto; padding-top:7px; font-size:9pt; line-height:1.2; displ
 </header>
 {% if loop.first %}
 <section class="ingredients">
-<h2>INGREDIENTS · Measure first</h2>
+<h2>INGREDIENTS{% if recipe.show_measure_first|default(true) %} · Measure first{% endif %}</h2>
 <div class="ingredient-grid">
 {% for ingredient in recipe.ingredients %}
 <div class="ingredient"><span>{{ ingredient.print_label|default(ingredient.name) }}{% if ingredient.optional|default(false) %} <small>(optional)</small>{% endif %}</span><span class="quantity">{{ ingredient|ingredient_amount }}</span></div>

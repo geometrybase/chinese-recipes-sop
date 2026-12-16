@@ -296,6 +296,10 @@
         }
       ]
     },
+    "show_measure_first": {
+      "type": "boolean",
+      "description": "Show the Measure first reminder in the visual ingredient heading. Defaults to true."
+    },
     "show_prep_note": {
       "type": "boolean",
       "description": "Show the repeated preparation note above visual cards. Set false only when the cards already show all preparation actions."
