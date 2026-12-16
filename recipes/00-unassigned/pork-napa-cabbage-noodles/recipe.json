@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -580,12 +580,12 @@
         "step:7",
         "step:8"
       ],
-      "title": "FRY THE SPICES & ADD SOY",
-      "timing": "MEDIUM · About 1–2 min more",
+      "title": "FRY SPICES & ADD SOY",
+      "timing": "MEDIUM · 1–2 min until fragrant",
       "lines": [
         "Add 1 star anise, 2 g Sichuan peppercorns and 2 g dried chilies.",
-        "Stir until the pork, onion, ginger and garlic smell fragrant and all turn lightly golden. Lower the heat if they brown too fast.",
-        "Only then pour 15 g light soy sauce around the hot edge of the wok. Toss for 15 sec until fragrant."
+        "Fry until pork, onion, ginger and garlic turn lightly golden.",
+        "Then pour 15 g light soy sauce around the wok’s edge. Toss for 15 sec."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/collar-05-aromatics.png",
