@@ -1,0 +1,91 @@
+{
+  "tool": "Built-in image_gen",
+  "date": "2026-12-16",
+  "purpose": "AI-edited / 示意. Adapt the ingredients to the recipe. Steps 3, 6 and 7 use unedited square video frames. No photos of a household trial.",
+  "edits": [
+    {
+      "step": 1,
+      "input": {
+        "path": "images/frame-01-dice.png",
+        "bytes": 479087,
+        "sha256": "06f2f51896b0e2a47a0f4f4b0e39552542e300f31ed2a8c42ca66fbd0927c1f0"
+      },
+      "output": {
+        "path": "images/step-01-dice.png",
+        "bytes": 2432027,
+        "sha256": "a5b499920ffa1ba563200a0f797d8247d3110f7d33f98349f9b9a2272582922f"
+      },
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target for a small printed home cooking step. Replace only the raw pale chicken breast with diced RAW boneless skinless chicken THIGH meat, naturally deeper pink, with fine white seams of fat and authentic uneven muscle texture. Neatly trimmed bite-size pieces about 2 cm across. Retain the cleaver blade behind the diced chicken on the dark wooden cutting board. Keep the cutting action, framing and light. Output a single sharp, realistic square 1:1 instructional food photograph. Follow the original camera angle and cooking stage. No lettering, logos, labels, watermark, border or collage."
+    },
+    {
+      "step": 2,
+      "input": {
+        "path": "images/frame-02-starch.png",
+        "bytes": 699827,
+        "sha256": "bca02b594cf8c5eaaadece70fed77065428636ca7597d8b51ad19b4f84e04367"
+      },
+      "output": {
+        "path": "images/step-02-starch.png",
+        "bytes": 2224009,
+        "sha256": "21741cf6c5261432bb9f093bb327464c5b21a69dfbf6feea3e430e9e559c6609"
+      },
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target for a small printed home cooking step. Change the meat in the bowl to raw, small 2 cm boneless skinless chicken THIGH pieces. They look slightly pink and only lightly tinted by a little light soy sauce, much paler than the heavily soy-stained source. Retain the small mound of white starch resting on the chicken before it is mixed in. Keep the same beige ribbed bowl, perspective and texture. No other ingredients. Output a single sharp, realistic square 1:1 instructional food photograph. Follow the original camera angle and cooking stage. No lettering, logos, labels, watermark, border or collage."
+    },
+    {
+      "step": 4,
+      "input": {
+        "path": "images/frame-04-peppers.png",
+        "bytes": 729748,
+        "sha256": "111f5255b1bbe84cee67f28d107e652383cf18978d06d2dfc927dcdfca091480"
+      },
+      "output": {
+        "path": "images/step-04-peppers.png",
+        "bytes": 2088378,
+        "sha256": "1ef0ae3573acb722cd3c3d3ef580a4b4ca15640077d8a9ebc1813836a4db35b8"
+      },
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target for a small printed home cooking step. Keep the red and yellow bell pepper squares being cut, knife, fingers and light wooden board as in the photo. In the foreground add a small separate group of peeled raw carrot, cut into very thin, 2 mm thick, orange HALF-MOON slices. Make the half circles and the contrast to the chunky 2 cm pepper squares very easy to see. Allow a little extra space on the cutting board for the carrot. No other vegetables. Output a single sharp, realistic square 1:1 instructional food photograph. Follow the original camera angle and cooking stage. No lettering, logos, labels, watermark, border or collage."
+    },
+    {
+      "step": 5,
+      "input": {
+        "path": "images/frame-05-sear.png",
+        "bytes": 892502,
+        "sha256": "cdb4800933bb49d535355249fc29f2f9ce99b22c935b29a869bccc8b3d8000be"
+      },
+      "output": {
+        "path": "images/step-05-sear.png",
+        "bytes": 2960993,
+        "sha256": "281ad69981b5320865d77c6b89b5f07b7d8af2281327dfa10529083eedac6a12"
+      },
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target for a small printed home cooking step. Only change the seared pieces of chicken on and around the spatula to small diced boneless skinless chicken THIGH meat, naturally irregular 2 cm pieces with light golden-brown searing on several faces and a thin sheen of oil. Paler and less saucy than the source. Retain the lifting action, taupe spatula, black speckled pan and camera perspective. No vegetables or garnishes. Output a single sharp, realistic square 1:1 instructional food photograph. Follow the original camera angle and cooking stage. No lettering, logos, labels, watermark, border or collage."
+    },
+    {
+      "step": 8,
+      "input": {
+        "path": "images/frame-08-vegetables.png",
+        "bytes": 798448,
+        "sha256": "f6a78872a7208f83dd9e5d92d97dfb9ceab5cb1ba6706a9d96f4ce6d56c9d5cd"
+      },
+      "output": {
+        "path": "images/step-08-vegetables.png",
+        "bytes": 2115537,
+        "sha256": "2d36a908595ac0a955231a03517b56aa20057309fb0f57f89cf877d15a22ce86"
+      },
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target for a small printed home cooking step. Keep the same close up of quartered golden button mushrooms and chunky 2 cm red and yellow bell pepper squares being stir-fried in a dark pan with the spatula. Replace ALL the chunky white onion and green chilies with thin bright orange carrot half-moon slices (2 mm thin) and a few pale golden halved garlic cloves. Have several thin carrot half-circles clearly visible in the center foreground among the bright peppers. Sharp focus, just a light sheen of oil. No chicken yet, no sauce, no green, no garnish. Output a single sharp, realistic square 1:1 instructional food photograph. Follow the original camera angle and cooking stage. No lettering, logos, labels, watermark, border or collage."
+    },
+    {
+      "step": 9,
+      "input": {
+        "path": "images/frame-09-finish.png",
+        "bytes": 925056,
+        "sha256": "7976db0ff350068618aa683391414938a087dbcf2fd8592b3fcdee0d2f7a9e92"
+      },
+      "output": {
+        "path": "images/step-09-finish.png",
+        "bytes": 2821781,
+        "sha256": "0ebf5cac80e7590754a323634267e4cf46f434262672f4db0f96c62f902ae715"
+      },
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target for a small printed home cooking step. Keep the close-up of food being tossed in this same speckled dark wok. Change the browned chicken into slightly irregular small pieces of boneless skinless chicken THIGH about 2 cm wide. Keep golden button mushroom quarters and halved garlic. Mix through bright tender-crisp red and yellow bell pepper squares about 2 cm wide, and distinct thin 2 mm orange carrot half-moon slices. All four main ingredients should be easily recognizable near center. Chicken is about 40%, mushrooms about 30%, peppers 20%, thin carrots 10%. Lightly glossy soy glaze, dry pan with no pool of sauce. No onion, green, black pepper, seeds or herbs. Output a single sharp, realistic square 1:1 instructional food photograph. Follow the original camera angle and cooking stage. No lettering, logos, labels, watermark, border or collage."
+    }
+  ]
+}

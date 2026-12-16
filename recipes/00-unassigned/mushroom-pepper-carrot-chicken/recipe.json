@@ -1,0 +1,553 @@
+{
+  "id": "mushroom-pepper-carrot-chicken",
+  "weekday": "unassigned",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "蘑菇彩椒胡萝卜炒鸡腿肉",
+  "short_name_zh": "蘑菇彩椒胡萝卜炒鸡腿肉",
+  "title_en": "Chicken, Mushroom, Pepper & Carrot Stir-Fry",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "One shared dish for 3 adults and 1 child, served with rice and other dishes.",
+  "visual_time_note": "About 40–45 min. Prep the vegetables while the chicken chills.",
+  "equipment": "Gas stove, wide frying pan or wok large enough for one layer of chicken, spatula, separate boards for raw meat and vegetables, knife, covered bowl, refrigerator, clean plate, small sauce bowl, scale, ml measure and a clean food thermometer if available.",
+  "heat_guide": "Use medium heat for the chicken and garlic. Use medium-high for the mushrooms and vegetables. Lower the heat if the garlic browns too fast. Toss the chicken with the sauce over medium-high heat at the end.",
+  "assumptions": [
+    "The household requested mushrooms, sweet bell peppers, carrot and chicken thigh in one dish using the two supplied videos. There is no assigned day or meal.",
+    "Use 300 g of trimmed boneless, skinless thigh meat. This recipe requires small boneless pieces, even if chicken for other dishes comes pre-chopped with bones. Choose white button mushrooms as in both videos, and red and yellow bell peppers as in video A.",
+    "This draft keeps the garlic and mushroom technique from video B and the pepper sequence and light soy-sugar finish adapted from A. Carrot goes in before the peppers. Omit the other vegetables, hot chili, garnishes, pepper, dark soy and the full sweet-and-sour sauce. See notes.md for the comparison.",
+    "All amounts and cut sizes are trial settings. The two minutes of mixing and fifteen minutes of marinating are spoken instructions in B. All frying times here are estimates for this batch and cut, independent of the edited playback times. Check doneness before setting the chicken aside.",
+    "Obtain fresh ingredients and verify neutral oil, scale precision, ml measure, pan capacity, thermometer access and dietary suitability before cooking. Pantry brands and salt levels are unknown.",
+    "The vegetables and sauce are prepared during the 15-minute marinade. Their prep periods overlap the chill and do not add to the total.",
+    "Steps 3, 6 and 7 show original square video views. Steps 1, 2, 4, 5, 8 and 9 use AI edits of the matching frames to show the ingredient changes. No household cooking trial yet."
+  ],
+  "ingredients": [
+    {
+      "id": "chicken",
+      "name": "Skinless, boneless thighs",
+      "quantity": 300,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh raw, boneless, skinless and trimmed. Cut into even 2 cm pieces."
+    },
+    {
+      "id": "mushrooms",
+      "name": "Button mushrooms, trimmed",
+      "quantity": 200,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "White button mushrooms, trimmed, washed and dried. Cut through the stem into quarters."
+    },
+    {
+      "id": "peppers",
+      "name": "Bell peppers, seeded",
+      "quantity": 150,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Sweet bell peppers. Weigh together after removing stems, ribs and seeds. Cut into 2 cm squares."
+    },
+    {
+      "id": "carrot",
+      "name": "Peeled carrot",
+      "quantity": 80,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Weigh trimmed and peeled. Halve lengthwise and slice across into 2 mm half-moons."
+    },
+    {
+      "id": "garlic",
+      "name": "Peeled garlic",
+      "quantity": 20,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "Halve each clove.",
+      "pantry_id": "garlic"
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "pantry",
+      "prep": "Neutral oil, divided into 5 ml, 10 ml and 5 ml.",
+      "pantry_id": "cooking_oil"
+    },
+    {
+      "id": "soy",
+      "name": "Light soy sauce",
+      "quantity": 20,
+      "unit": "ml",
+      "kind": "pantry",
+      "prep": "Divide into two separate 10 ml portions.",
+      "pantry_id": "light_soy_sauce"
+    },
+    {
+      "id": "starch",
+      "name": "Starch",
+      "quantity": 6,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "Weigh dry for the chicken.",
+      "pantry_id": "starch"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "For the chicken only.",
+      "pantry_id": "salt"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 3,
+      "unit": "g",
+      "kind": "pantry",
+      "prep": "For the finishing sauce.",
+      "pantry_id": "sugar"
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 240,
+      "action": "Use a separate board for raw chicken. Do not rinse. Pat dry and trim. Weigh 300 g of boneless, skinless thigh meat. Open any thick parts flat, cut into 2 cm strips, then cut across into 2 cm pieces. Put in a bowl."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Season the chicken",
+      "heat": "off",
+      "seconds": 120,
+      "timer_start": "When you start mixing the chicken, soy and salt",
+      "action": "Mix the 300 g of chicken with 10 ml light soy sauce and 1 g salt for about 2 min.",
+      "cue": "The pieces feel sticky and the soy is absorbed.",
+      "uses": [
+        {
+          "ingredient_id": "chicken",
+          "quantity": 300
+        },
+        {
+          "ingredient_id": "soy",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 1
+        }
+      ],
+      "phase": "marinate"
+    },
+    {
+      "title": "Coat with starch and oil",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "When the starch goes in",
+      "action": "Mix in 6 g dry starch until no dry patches remain. Mix in 5 ml oil last.",
+      "cue": "Each piece has a thin even coating.",
+      "uses": [
+        {
+          "ingredient_id": "starch",
+          "quantity": 6
+        },
+        {
+          "ingredient_id": "oil",
+          "quantity": 5
+        }
+      ],
+      "phase": "marinate"
+    },
+    {
+      "title": "Cover and chill",
+      "heat": "off",
+      "seconds": 900,
+      "timer_start": "When the covered bowl goes into the fridge",
+      "action": "Chill at 4°C or colder for 15 min. Wash hands, knife, board and work surface. Prepare the vegetables and sauce during the wait.",
+      "cue": "The chicken has chilled for the full 15 min and stays cold until cooking.",
+      "uses": [],
+      "phase": "marinate"
+    },
+    {
+      "title": "Prepare the mushrooms and garlic",
+      "heat": "off",
+      "seconds": 180,
+      "timer_start": "While the chicken chills, once the raw chicken area is clean",
+      "action": "Wash and drain the vegetables. Use a clean board. Trim and pat dry 200 g of mushrooms. Cut each through the stem into quarters. Halve 20 g peeled garlic cloves. Keep separate.",
+      "cue": "Mushrooms are dry. Garlic is in large pieces.",
+      "uses": []
+    },
+    {
+      "title": "Mix the finishing sauce",
+      "heat": "off",
+      "seconds": 30,
+      "timer_start": "During the chill, when the sugar goes into a clean bowl with soy",
+      "action": "Mix 10 ml light soy sauce with 3 g sugar in a clean bowl. Keep apart from the raw chicken.",
+      "cue": "Sugar dissolves. Reserve this sauce for the last toss.",
+      "uses": [
+        {
+          "ingredient_id": "soy",
+          "quantity": 10
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "title": "Prepare the carrot and peppers",
+      "heat": "off",
+      "seconds": 180,
+      "timer_start": "While the chicken chills, after the mushrooms",
+      "action": "Halve 80 g peeled carrot lengthwise and slice across into 2 mm half-moons. Remove the stems, seeds and white ribs of the red and yellow bell peppers. Weigh 150 g combined and cut into 2 cm squares. Keep carrot and peppers separate.",
+      "cue": "The carrot slices are thin and even. The peppers are dry.",
+      "uses": []
+    },
+    {
+      "title": "Heat the pan",
+      "heat": "medium",
+      "seconds": 60,
+      "timer_start": "After at least 15 min of chilling, when the heat goes on",
+      "action": "Heat 10 ml oil in a wide pan over medium heat.",
+      "cue": "The oil shimmers without smoking.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Set the underside",
+      "heat": "medium",
+      "seconds": 90,
+      "timer_start": "When the chicken is spread in one layer in the hot oil",
+      "action": "Spread the chicken in a single layer. Leave undisturbed for about 1–2 min. Discard any marinade left in the raw bowl.",
+      "cue": "The underside is golden and releases easily.",
+      "uses": []
+    },
+    {
+      "title": "Turn and check the chicken",
+      "heat": "medium",
+      "seconds": 240,
+      "timer_start": "From the first turn",
+      "action": "Separate and turn the pieces for another 3–5 min until golden. Check the centers of the thickest pieces. If underdone, cook 1 min more and recheck. Repeat until done. Lift the chicken onto a clean plate and leave the oil in the pan.",
+      "cue": "Reach 74°C in the center. Without a thermometer, cut through the thickest pieces with a clean knife and check for steaming hot centers, clear juices and no pink meat.",
+      "uses": []
+    },
+    {
+      "title": "Fry the halved garlic",
+      "heat": "medium",
+      "seconds": 40,
+      "timer_start": "When the garlic goes into the remaining oil",
+      "action": "Stir the 20 g of garlic in the same oil for about 30–45 sec. Add the mushrooms as soon as the garlic smells fragrant and starts to color.",
+      "cue": "The garlic smells sweet and has pale golden spots.",
+      "uses": [
+        {
+          "ingredient_id": "garlic",
+          "quantity": 20
+        }
+      ]
+    },
+    {
+      "title": "Brown the mushrooms",
+      "heat": "medium-high",
+      "seconds": 300,
+      "timer_start": "When the mushrooms go into the pan",
+      "action": "Add 200 g mushroom quarters. Turn to medium-high and stir-fry uncovered for about 4–6 min. Let the juices cook away, then brown the cut faces. Lower the heat if the garlic darkens too fast.",
+      "cue": "There is no puddle in the pan. The mushrooms are golden at the edges.",
+      "uses": [
+        {
+          "ingredient_id": "mushrooms",
+          "quantity": 200
+        }
+      ]
+    },
+    {
+      "title": "Start with the carrot",
+      "heat": "medium-high",
+      "seconds": 120,
+      "timer_start": "When the carrot goes in",
+      "action": "Drizzle 5 ml oil around the pan. Add 80 g thin carrot slices to the mushrooms. Stir-fry for about 2 min. If stiff, cook another 30 sec and check again before adding peppers.",
+      "cue": "The carrot bends slightly but still has some bite.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "carrot",
+          "quantity": 80
+        }
+      ]
+    },
+    {
+      "title": "Add the peppers",
+      "heat": "medium-high",
+      "seconds": 75,
+      "timer_start": "When the peppers go in",
+      "action": "Add 150 g bell pepper squares. Stir-fry for about 1–1½ min.",
+      "cue": "The peppers are bright, warm and still crisp.",
+      "uses": [
+        {
+          "ingredient_id": "peppers",
+          "quantity": 150
+        }
+      ]
+    },
+    {
+      "title": "Return the chicken and glaze",
+      "heat": "medium-high",
+      "seconds": 60,
+      "timer_start": "When the finishing sauce goes in with the cooked chicken",
+      "action": "Return the cooked chicken to the vegetables. Stir the separate soy and sugar sauce and pour it in. Toss for about 1 min until steaming hot throughout and lightly glazed. Turn off the heat and serve immediately.",
+      "cue": "The sauce coats the chicken and vegetables with no pool of liquid.",
+      "uses": []
+    }
+  ],
+  "seasoning_note": "Salt 1 g goes only into the chicken. Divide the 20 ml of light soy equally between the chicken and a separate finishing sauce with 3 g of sugar. Divide the oil into 5 ml for the marinade, 10 ml for the pan and 5 ml for the carrot. Do not add more salt to the mushrooms.",
+  "recovery_note": "If the chicken needs more time, continue over medium heat and check again every minute. If the mushrooms release a lot of liquid, cook uncovered until no puddle remains. Keep the peppers out until the carrot bends slightly. If the garlic darkens too fast, lower the heat.",
+  "safety_source": {
+    "title": "FoodSafety.gov — Safe Minimum Internal Temperatures, poultry including thighs",
+    "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  },
+  "image": {
+    "kind": "edited_photo",
+    "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-09-finish.png",
+    "alt": "Illustration of seared chicken thigh, golden mushrooms, red and yellow bell pepper squares, thin carrot half-moons and garlic in a light soy glaze."
+  },
+  "visual_layout": "rows",
+  "visual_page_sizes": [
+    4,
+    5
+  ],
+  "visual_photo_width_mm": 44,
+  "show_prep_note": false,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "DICE THE CHICKEN",
+      "timing": "300 g boneless, skinless thigh · 2 cm pieces",
+      "lines": [
+        "Do not rinse the chicken. On a separate board, pat dry, trim and weigh the raw meat.",
+        "Cut thick parts open and lay flat. Cut into 2 cm strips, then across into 2 cm pieces. Put in a bowl."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-01-dice.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 41
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2",
+        "step:3"
+      ],
+      "title": "MARINATE · OIL LAST",
+      "timing": "Mix for 2 min · Chill for 15 min",
+      "lines": [
+        "Mix with 10 ml light soy and 1 g salt for about 2 min until sticky. Mix in 6 g starch until fully coated, then 5 ml oil.",
+        "Cover and refrigerate at 4°C or below. Time 15 min from now. Wash hands, tools and work surface."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-02-starch.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 41
+    },
+    {
+      "source_keys": [
+        "step:4",
+        "step:5"
+      ],
+      "title": "PREP MUSHROOMS, GARLIC & SAUCE",
+      "timing": "While the chicken chills · Use a clean board",
+      "lines": [
+        "Wash and dry the vegetables. Trim the mushrooms. Cut 200 g into quarters through the stems. Halve 20 g garlic cloves.",
+        "For the sauce, mix 10 ml light soy and 3 g sugar in a clean bowl. Set aside for Step 9."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/frame-03-mushrooms.png",
+        "kind": "photo",
+        "width": 900,
+        "height": 900,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 900,
+          "height": 900
+        }
+      },
+      "photo_width_mm": 41
+    },
+    {
+      "source_keys": [
+        "step:6"
+      ],
+      "title": "CUT CARROT & PEPPERS",
+      "timing": "Carrot · 2 mm slices    /    Peppers · 2 cm squares",
+      "lines": [
+        "Halve 80 g peeled carrot lengthwise. Slice across into thin half-moons.",
+        "Remove stems, white ribs and seeds from red and yellow bell peppers. Cut 150 g total into squares. Keep apart from the carrot."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-04-peppers.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 41
+    },
+    {
+      "source_keys": [
+        "step:7",
+        "step:8",
+        "step:9"
+      ],
+      "title": "SEAR & CHECK THE CHICKEN",
+      "timing": "MEDIUM · 10 ml oil · 1–2 min + 3–5 min · 74°C",
+      "lines": [
+        "After chilling, heat oil in a wide pan until it shimmers. Spread chicken in one layer. Leave for 1–2 min until it lifts easily. Turn and stir for 3–5 min until golden.",
+        "Check the thickest pieces for 74°C inside. No thermometer? Cut them open. Look for steaming hot centers, clear juices and no pink. If underdone, cook and recheck every minute.",
+        "Lift onto a clean plate. Leave the oil in the pan."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-05-sear.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 45
+    },
+    {
+      "source_keys": [
+        "step:10"
+      ],
+      "title": "FRY THE GARLIC",
+      "timing": "MEDIUM · 20 g garlic · 30–45 sec",
+      "lines": [
+        "Stir the garlic halves in the same oil. As soon as they smell fragrant and turn light gold at the edges, add the mushrooms."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/frame-06-garlic.png",
+        "kind": "photo",
+        "width": 914,
+        "height": 914,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 914,
+          "height": 914
+        }
+      },
+      "photo_width_mm": 45
+    },
+    {
+      "source_keys": [
+        "step:11"
+      ],
+      "title": "BROWN THE MUSHROOMS",
+      "timing": "MEDIUM-HIGH · 200 g mushrooms · 4–6 min",
+      "lines": [
+        "Stir-fry uncovered. The mushrooms will release water. Let it cook away, then brown the cut sides.",
+        "Lower the heat if the garlic browns too fast. Add the carrot only when the pan has no puddle and the mushrooms are golden."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/frame-07-golden.png",
+        "kind": "photo",
+        "width": 880,
+        "height": 880,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 880,
+          "height": 880
+        }
+      },
+      "photo_width_mm": 45
+    },
+    {
+      "source_keys": [
+        "step:12",
+        "step:13"
+      ],
+      "title": "CARROT FIRST, THEN PEPPERS",
+      "timing": "MEDIUM-HIGH · Carrot 2 min · Peppers 1–1½ min",
+      "lines": [
+        "Drizzle 5 ml oil around the pan. Add 80 g carrot and stir-fry for about 2 min until it bends slightly. Still stiff? Give it another 30 sec and check again.",
+        "Add 150 g peppers. Toss for 1–1½ min until bright and still crisp."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-08-vegetables.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 45
+    },
+    {
+      "source_keys": [
+        "step:14"
+      ],
+      "title": "ADD CHICKEN BACK & TOSS",
+      "timing": "MEDIUM-HIGH · About 1 min after adding sauce",
+      "lines": [
+        "Return the cooked chicken. Stir the soy and sugar sauce from Step 3 and pour it in. Toss until steaming hot and lightly coated, with no sauce pooling in the pan.",
+        "Turn off the heat and serve right away."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/images/step-09-finish.png",
+        "kind": "edited_photo",
+        "width": 1254,
+        "height": 1254,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1254,
+          "height": 1254
+        }
+      },
+      "photo_width_mm": 45
+    }
+  ],
+  "image_note": "Video frames · 3, 6, 7   |   AI-edited / 示意 · 1, 2, 4, 5, 8, 9   |   Frying times are estimates.",
+  "approval": null
+}

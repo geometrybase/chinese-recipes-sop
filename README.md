@@ -36,6 +36,7 @@
 - [待安排：蒜蓉小白菜旧格式 A4 样稿](recipes/00-unassigned/garlic-bok-choy/待安排-餐次未定-蒜蓉小白菜.pdf)
 - [待安排：胡萝卜炒肉](recipes/00-unassigned/carrot-pork/待安排-餐次未定-胡萝卜炒肉.pdf)
 - [待安排：梅花肉白菜炖粉条](recipes/00-unassigned/pork-napa-cabbage-noodles/待安排-餐次未定-梅花肉白菜炖粉条.pdf)
+- [待安排：蘑菇彩椒胡萝卜炒鸡腿肉](recipes/00-unassigned/mushroom-pepper-carrot-chicken/待安排-餐次未定-蘑菇彩椒胡萝卜炒鸡腿肉.pdf)
 - [家庭 context](context/kitchen.json)
 - [周一到周六固定菜单索引](context/weekly-menu.json)
 - [菜谱整理流程与规则](docs/recipe-standard.md)：以后制作菜谱的统一规范；[试做记录模板](docs/trial-log-template.md)

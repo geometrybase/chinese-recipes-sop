@@ -1,0 +1,333 @@
+{
+  "reviewed_on": "2026-12-16",
+  "inspection": "Both supplied MP4 files reviewed from start to finish using audio, subtitles, sampling throughout at 1 fps and selected full-size frames. File names and authors follow the supplied originals. The timestamps identify the footage only.",
+  "videos": [
+    {
+      "key": "A",
+      "provided_file": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/sources/mushrooms-bell-peppers.mp4",
+      "original_filename": "【健康减脂餐】酱香蘑菇炒彩椒｜快手低脂的营养家常菜.mp4",
+      "attribution_visible_in_video": "食刻选择 · bilibili",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "has_audio": true,
+      "duration_seconds": 99.6,
+      "bytes": 37407167,
+      "sha256": "2227d3a22330cef2b04d8cb5dcf92933d1326b92439f0aee1c05f76b3298e0bb"
+    },
+    {
+      "key": "B",
+      "provided_file": "recipes/00-unassigned/mushroom-pepper-carrot-chicken/sources/garlic-mushrooms-chicken-breast.mp4",
+      "original_filename": "口蘑和鸡胸肉这样做，没想到这么好吃，蒜香浓郁，低脂又营养.mp4",
+      "attribution_visible_in_video": "大叔小厨房 · bilibili",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "has_audio": true,
+      "duration_seconds": 151.67208616780044,
+      "bytes": 51191374,
+      "sha256": "179c733bb23b5b5a0922bb70f0bca7b0c66b750ab11930606d87aea24ec5a51c"
+    }
+  ],
+  "extraction": "FFmpeg seek in seconds, one unmodified full frame and, for illustrated steps, one square view. Upper left coordinates in source pixels. Square crops omit the video text. For further edits see images/edit-record.json.",
+  "frames": [
+    {
+      "video": "B",
+      "seek_seconds": 20.4,
+      "shown": "Dice raw chicken breast after halving it horizontally.",
+      "full": {
+        "path": "images/source-frames/01-dice.png",
+        "bytes": 1527158,
+        "sha256": "e6d3f66ce6e61a65e45c520df626ecbd9a6edfaa72f369023dfddfe1eb5fc9bc"
+      },
+      "card": 1,
+      "crop_pixels": {
+        "x": 430,
+        "y": 72,
+        "width": 850,
+        "height": 850
+      },
+      "square": {
+        "path": "images/frame-01-dice.png",
+        "bytes": 479087,
+        "sha256": "06f2f51896b0e2a47a0f4f4b0e39552542e300f31ed2a8c42ca66fbd0927c1f0"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 39,
+      "shown": "Add starch to the seasoned chicken breast.",
+      "full": {
+        "path": "images/source-frames/02-starch.png",
+        "bytes": 1654078,
+        "sha256": "3c2e5ace34ac8fcc4ae469a71271c955180cbc4f8e4d4f07ea3a713dc0117741"
+      },
+      "card": 2,
+      "crop_pixels": {
+        "x": 626,
+        "y": 8,
+        "width": 900,
+        "height": 900
+      },
+      "square": {
+        "path": "images/frame-02-starch.png",
+        "bytes": 699827,
+        "sha256": "bca02b594cf8c5eaaadece70fed77065428636ca7597d8b51ad19b4f84e04367"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 57.65,
+      "shown": "Button mushrooms cut in quarters.",
+      "full": {
+        "path": "images/source-frames/03-mushrooms.png",
+        "bytes": 1511733,
+        "sha256": "6f74200e389dbe369cdfedc022cd0514adeaf4a32c56e6341fb36e316d02495f"
+      },
+      "card": 3,
+      "crop_pixels": {
+        "x": 470,
+        "y": 0,
+        "width": 900,
+        "height": 900
+      },
+      "square": {
+        "path": "images/frame-03-mushrooms.png",
+        "bytes": 465116,
+        "sha256": "27b3f940c88a4a066496c9759dee49dc1ad6fcbdda8a393e0b77e8ac4181abb8"
+      }
+    },
+    {
+      "video": "A",
+      "seek_seconds": 37.55,
+      "shown": "Cut the red and yellow bell peppers into chunks.",
+      "full": {
+        "path": "images/source-frames/04-peppers.png",
+        "bytes": 1254761,
+        "sha256": "6b5a3346faddc73ae81d36f0a75305c2a35de899bfb022047e0d273e63f3e87a"
+      },
+      "card": 4,
+      "crop_pixels": {
+        "x": 450,
+        "y": 30,
+        "width": 1042,
+        "height": 1042
+      },
+      "square": {
+        "path": "images/frame-04-peppers.png",
+        "bytes": 729748,
+        "sha256": "111f5255b1bbe84cee67f28d107e652383cf18978d06d2dfc927dcdfca091480"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 96.55,
+      "shown": "Lift golden seared chicken breast out of the pan.",
+      "full": {
+        "path": "images/source-frames/05-sear.png",
+        "bytes": 2242294,
+        "sha256": "428d5bf5a719ca1335444f4b30db2bcbb0a159d814a4c3a7fc9f1a1387fe39a9"
+      },
+      "card": 5,
+      "crop_pixels": {
+        "x": 504,
+        "y": 10,
+        "width": 900,
+        "height": 900
+      },
+      "square": {
+        "path": "images/frame-05-sear.png",
+        "bytes": 892502,
+        "sha256": "cdb4800933bb49d535355249fc29f2f9ce99b22c935b29a869bccc8b3d8000be"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 104.6,
+      "shown": "Stir the halved garlic in the oil until fragrant.",
+      "full": {
+        "path": "images/source-frames/06-garlic.png",
+        "bytes": 1927236,
+        "sha256": "a2f13f461ef1af21d92e5dc04f38cad10fa7d22b9fabed8992f4af2f2c6606b9"
+      },
+      "card": 6,
+      "crop_pixels": {
+        "x": 336,
+        "y": 0,
+        "width": 914,
+        "height": 914
+      },
+      "square": {
+        "path": "images/frame-06-garlic.png",
+        "bytes": 720822,
+        "sha256": "170c573f88a0211e42389d894547a80cd6616fe7b9f3bcdbbd3ff27e75e74258"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 119.8,
+      "shown": "Golden mushroom quarters and garlic after the water has cooked off.",
+      "full": {
+        "path": "images/source-frames/07-golden.png",
+        "bytes": 2147579,
+        "sha256": "3104636f6282063e8a46949c6e904d52ad1e80521fc92d17d644afda10ab6784"
+      },
+      "card": 7,
+      "crop_pixels": {
+        "x": 480,
+        "y": 0,
+        "width": 880,
+        "height": 880
+      },
+      "square": {
+        "path": "images/frame-07-golden.png",
+        "bytes": 811495,
+        "sha256": "1bac7b171e401f23863d87e8436a154c8841b7d9cfc722dc299515f84255317a"
+      }
+    },
+    {
+      "video": "A",
+      "seek_seconds": 52.62,
+      "shown": "Stir-fry browned mushrooms with onion, sweet peppers and green chili.",
+      "full": {
+        "path": "images/source-frames/08-vegetables.png",
+        "bytes": 1245774,
+        "sha256": "9029873c23914b80078451b344f162b08367ba3d115eadf0d709030fb94fb7ed"
+      },
+      "card": 8,
+      "crop_pixels": {
+        "x": 432,
+        "y": 0,
+        "width": 1080,
+        "height": 1080
+      },
+      "square": {
+        "path": "images/frame-08-vegetables.png",
+        "bytes": 798448,
+        "sha256": "f6a78872a7208f83dd9e5d92d97dfb9ceab5cb1ba6706a9d96f4ce6d56c9d5cd"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 127.3,
+      "shown": "Return chicken breast to the pan and toss with garlic and mushrooms.",
+      "full": {
+        "path": "images/source-frames/09-finish.png",
+        "bytes": 2264503,
+        "sha256": "3f5d74c04bfb44c56c3ab1723113e2a84f9677ecfbe89ef6506cb602bd253b51"
+      },
+      "card": 9,
+      "crop_pixels": {
+        "x": 486,
+        "y": 0,
+        "width": 896,
+        "height": 896
+      },
+      "square": {
+        "path": "images/frame-09-finish.png",
+        "bytes": 925056,
+        "sha256": "7976db0ff350068618aa683391414938a087dbcf2fd8592b3fcdee0d2f7a9e92"
+      }
+    },
+    {
+      "video": "A",
+      "seek_seconds": 97.4,
+      "shown": "Finished mushroom and pepper dish with parsley.",
+      "full": {
+        "path": "images/source-frames/a-plate.png",
+        "bytes": 2228273,
+        "sha256": "7c6dd71495bff0c0c9613950edbd8342f097a768bec491e3d7893c5a7157b227"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 142.6,
+      "shown": "Finished mushroom and chicken breast dish with scallions.",
+      "full": {
+        "path": "images/source-frames/b-plate.png",
+        "bytes": 1782029,
+        "sha256": "03b03d72e5f7a38dff17f1f7e76835d859a58eb8c955059cbffd033c0d00ba3e"
+      }
+    },
+    {
+      "video": "A",
+      "seek_seconds": 69.6,
+      "shown": "Stir the sugar, soy, rice vinegar and ketchup sauce in a separate bowl.",
+      "full": {
+        "path": "images/source-frames/a-sauce.png",
+        "bytes": 1605191,
+        "sha256": "b3f901969c510d8f941de43a98c3022c374ee6f833bd5d589a6b80421dd08fec"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 50.1,
+      "shown": "Mix the seasoned chicken with oil last and marinate for 15 minutes.",
+      "full": {
+        "path": "images/source-frames/b-marinate.png",
+        "bytes": 1259466,
+        "sha256": "76ec34779ec1186067d250ef9ed9e4cd5a82381e0721c32815c7c5a05d019b35"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 63.6,
+      "shown": "Halve the peeled garlic cloves.",
+      "full": {
+        "path": "images/source-frames/b-halve-garlic.png",
+        "bytes": 1132971,
+        "sha256": "ca7015388423f657a371bb13af30763e43ee06a3dd7f6aac6d4deb9432e6bb78"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 77.7,
+      "shown": "Spread marinated chicken breast in one layer. Let the underside set.",
+      "full": {
+        "path": "images/source-frames/b-spread.png",
+        "bytes": 2050134,
+        "sha256": "f3d5e8b4c740dfdaf99de30383592eef45300df8b32cde88502a3171379b2cc9"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 114.8,
+      "shown": "Stir-fry until the mushroom juices evaporate.",
+      "full": {
+        "path": "images/source-frames/b-mushroom-juices.png",
+        "bytes": 1957834,
+        "sha256": "547fee5a9e0188328e9ef3f7936c2851b119116a2623c0c7f3d2e659a1b55028"
+      }
+    },
+    {
+      "video": "A",
+      "seek_seconds": 78.9,
+      "shown": "Pour in the prepared sauce and stir-fry.",
+      "full": {
+        "path": "images/source-frames/a-add-sauce.png",
+        "bytes": 1381496,
+        "sha256": "2bbc0b1a6dd843b7004362c97b83076801b9a046cda0e7cfcfecbd10c72b9bb9"
+      }
+    },
+    {
+      "video": "A",
+      "seek_seconds": 44.3,
+      "shown": "Golden mushrooms before adding the peppers.",
+      "full": {
+        "path": "images/source-frames/a-golden.png",
+        "bytes": 1318081,
+        "sha256": "fa24b29b6930dacdb772671edef7b817a11ee16e530982d4d5f7617a6249cce0"
+      }
+    },
+    {
+      "video": "B",
+      "seek_seconds": 26.5,
+      "shown": "Add light soy to the seasoned chicken breast.",
+      "full": {
+        "path": "images/source-frames/b-soy.png",
+        "bytes": 1540154,
+        "sha256": "a0f21794c6b9b6b90f83fde4985fb49c3465d8758154ab36881ebc5a3ca53051"
+      }
+    }
+  ]
+}
