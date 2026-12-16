@@ -1,0 +1,58 @@
+{
+  "version": "0.2.0",
+  "date": "2026-12-16",
+  "tool": "image_gen",
+  "method": "One built-in image edit per square video frame. Paths relative to images/.",
+  "edits": [
+    {
+      "id": 1,
+      "src": "step-01-pork.png",
+      "file": "collar-01-pork.png",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic step image for a family recipe. Image 1 is the edit target. Return a single square photograph, 1:1. Replace every raw pork belly piece with uncooked boneless pork collar, rosy lean slices cut across the grain, around 6 mm thick, 3–4 cm across, irregular flattened slices with fine white flecks of intramuscular marbling. Eliminate all layered white fat caps, rind and belly stripes. Keep the amount, piles and locations as in the input, the left hand, knife cutting through a piece, round bamboo board and original sunlight and shadows unchanged. Keep everything else in this source image unchanged, including viewpoint, composition, original lighting, scale and kitchen surroundings. Honest home cooking photo, no decoration. No text, labels, collage, marks, captions, borders or logos.",
+      "source_sha256": "6486843b983500759c2424d94ee5725863cae0989107bc6adfdbcc3d283f07b2",
+      "output_sha256": "eb630cc89200a02f26790798472666cfe54f2b7dc81c5702915d0b3e75e06fc5",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": 4,
+      "src": "step-04-fry.png",
+      "file": "collar-04-fry.png",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic step image for a family recipe. Image 1 is the edit target. Return a single square photograph, 1:1. Replace all the striped raw pork belly with rosy lean raw pork collar slices, 6 mm thick, 3–4 cm across, lightly marbled with fine flecks of white fat. Remove ALL separate golden cubes of rendered fat that are on the bottom of the black wok. This is the instant when raw meat slides from the tilted white dish into a thin glistening coating of clear cooking oil. No other ingredients at all. Preserve the same tilted dish, hand and slotted metal spatula, positions and wok. Keep everything else in this source image unchanged, including viewpoint, composition, original lighting, scale and kitchen surroundings. Honest home cooking photo, no decoration. No text, labels, collage, marks, captions, borders or logos.",
+      "source_sha256": "3680f9267810961c4fc71f39ae4a63455de85e485f24ae7efd683f9603507834",
+      "output_sha256": "a27d038fca5d36e08f0f00c9aed472511222ed9ece07e244262088445a4681e5",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": 5,
+      "src": "step-05-aromatics.png",
+      "file": "collar-05-aromatics.png",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic step image for a family recipe. Image 1 is the edit target. Return a single square photograph, 1:1. Change the pork belly and its fat in this wok to pieces of boneless pork collar, irregular flat slices around 6 mm thick and 3–4 cm across. Their surface has just turned opaque beige from quick stir frying, gently curled edges, faint marbling, lean fibrous texture without white fatty stripes. Remove isolated cubes of pork fat. Only a thin coating of hot oil. Keep the same quantity, slotted metal spatula, black wok, scallion rounds, yellow ginger slices, garlic and especially the just-added dried red chilies, Sichuan peppercorns and one whole star anise in their same positions. No soy sauce, vegetables or noodles yet. Keep everything else in this source image unchanged, including viewpoint, composition, original lighting, scale and kitchen surroundings. Honest home cooking photo, no decoration. No text, labels, collage, marks, captions, borders or logos.",
+      "source_sha256": "f0602fe852472bcb23d8fbcb02794bce6291ea519b96f2e77fa638e53246ebdc",
+      "output_sha256": "4fb70a237f69e8987e665d2bb57736cea5655f71e6a87203a435e58235d7faab",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": 6,
+      "src": "step-06-cabbage.png",
+      "file": "collar-06-cabbage.png",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic step image for a family recipe. Image 1 is the edit target. Return a single square photograph, 1:1. Change only the pieces of cooked pork belly to lightly browned pork collar. They should be irregular flat slices about 6 mm thick, 3–4 cm across with a lean gently fibrous bite and fine marbling, no bands or cubes of pure fat. The pork is lightly coated with light soy sauce. Preserve the torn yellow-green and white napa cabbage exactly, aromatics and chilies, the metal slotted turner diagonally across the wok and the distinct stream of clear water pouring from upper right into the black wok as shown. No noodles yet. Keep everything else in this source image unchanged, including viewpoint, composition, original lighting, scale and kitchen surroundings. Honest home cooking photo, no decoration. No text, labels, collage, marks, captions, borders or logos.",
+      "source_sha256": "4bd066b44f3eed33698e34d03b31b2cba99debb60937f2d428a79a9ae7ec70ab",
+      "output_sha256": "c328785ba25ec1db2fb2b75adc4d00a7ff68aa2ee85bae73c777ec95ee96d73d",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": 8,
+      "src": "step-08-serve.png",
+      "file": "collar-08-serve.png",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic step image for a family recipe. Image 1 is the edit target. Return a single square photograph, 1:1. In the finished stew, replace all striped fatty pork belly chunks with the same amount of tender cooked boneless pork collar. Show irregular, gently curved, flat 6 mm thick, 3–4 cm wide slices with a lean fibrous texture, finely marbled but no broad stripes of fat or rind. Whole dried red chilies, peppercorns and star anise have been picked out: remove the red chili near the top and any whole spices. Broth is a slightly lighter warm amber-brown from light soy sauce. Keep the exact original white serving bowl, scale, view, soft pale napa cabbage, glossy translucent sweet potato glass noodles, liquid broth and sparse chopped fresh cilantro and scallion garnish, tablecloth and background. Keep everything else in this source image unchanged, including viewpoint, composition, original lighting, scale and kitchen surroundings. Honest home cooking photo, no decoration. No text, labels, collage, marks, captions, borders or logos.",
+      "source_sha256": "a3e8a298ba2219724a3de388a5c1f502de82e6c7b504ab1c51ad19f48bd3ef50",
+      "output_sha256": "2b4f3c5d5bed8b6a7e515d2b6b51e5c956f4444040cfb0212417b4d4dcd1f8e3",
+      "width": 1254,
+      "height": 1254
+    }
+  ]
+}
