@@ -1,7 +1,7 @@
 {
   "id": "mushroom-pepper-carrot-chicken",
   "weekday": "unassigned",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "status": "draft",
   "title_zh": "蘑菇彩椒胡萝卜炒鸡腿肉",
   "short_name_zh": "蘑菇彩椒胡萝卜炒鸡腿肉",
@@ -10,15 +10,15 @@
   "serving_label": "3 adults + 1 child",
   "serving_note": "One shared dish for 3 adults and 1 child, served with rice and other dishes.",
   "visual_time_note": "Allow 40–45 min, including 15 min to marinate.",
-  "equipment": "Gas stove, wide frying pan or wok large enough for one layer of chicken, spatula, separate boards for raw meat and vegetables, knife, covered bowl, refrigerator, clean plate, small sauce bowl, scale, ml measure and a clean food thermometer if available.",
+  "equipment": "Gas stove, wide frying pan or wok large enough for one layer of chicken, spatula, separate boards for raw meat and vegetables, knife, covered bowl, refrigerator, clean plate, small sauce bowl, scale and ml measure.",
   "heat_guide": "Cook the chicken and garlic on medium. Stir-fry the mushrooms on high for 2 min, then on medium for 3 min. Stay on medium for the carrot, peppers and final toss.",
   "assumptions": [
     "The household requested mushrooms, sweet bell peppers, carrot and chicken thigh in one dish using the two supplied videos. There is no assigned day or meal.",
     "Use 300 g of trimmed boneless, skinless thigh meat. This recipe requires small boneless pieces, even if chicken for other dishes comes pre-chopped with bones. Choose white button mushrooms as in both videos, and red and yellow bell peppers as in video A.",
     "This draft keeps the garlic and mushroom technique from video B and the pepper sequence and light soy-sugar finish adapted from A. Carrot goes in before the peppers. Omit the other vegetables, hot chili, garnishes, pepper, dark soy and the full sweet-and-sour sauce. See notes.md for the comparison.",
-    "All amounts and cut sizes are trial settings. The two minutes of mixing and fifteen minutes of marinating are spoken instructions in B. All frying times here are estimates for this batch and cut, independent of the edited playback times. Check doneness before setting the chicken aside.",
+    "All amounts and cut sizes are trial settings. Video B specifies 2 min of mixing, 15 min of marinating and about 2 min of frying after separating the chicken breast pieces. The frying times in this recipe are estimates for chicken thighs and vegetables, independent of the edited playback times.",
     "The household requested a conservative fixed timing for the carrot. With 80 g cut into even 2 mm slices, allow 4 min before the peppers, 1 min with the peppers and 1 min with the chicken and sauce. These 6 min on medium are a trial schedule.",
-    "Obtain fresh ingredients and verify neutral oil, scale precision, ml measure, pan capacity, thermometer access and dietary suitability before cooking. Pantry brands and salt levels are unknown.",
+    "Obtain fresh ingredients and verify neutral oil, scale precision, ml measure, pan capacity and dietary suitability before cooking. Pantry brands and salt levels are unknown.",
     "The vegetables and sauce are prepared during the 15-minute marinade. Their prep periods overlap the chill and do not add to the total.",
     "Steps 3, 6 and 7 show original square video views. Steps 1, 2, 4, 5, 8 and 9 use AI edits of the matching frames to show the ingredient changes. No household cooking trial yet."
   ],
@@ -230,12 +230,12 @@
       "uses": []
     },
     {
-      "title": "Turn and check the chicken",
+      "title": "Stir-fry the chicken",
       "heat": "medium",
       "seconds": 240,
       "timer_start": "From the first turn",
-      "action": "Separate and turn the pieces for another 3–5 min until golden. Check the centers of the thickest pieces. If underdone, cook 1 min more and recheck. Repeat until done. Lift the chicken onto a clean plate and leave the oil in the pan.",
-      "cue": "Reach 74°C in the center. Without a thermometer, cut through the thickest pieces with a clean knife and check for steaming hot centers, clear juices and no pink meat.",
+      "action": "Turn and separate the pieces. Stir-fry for 3–5 min until golden and cooked through. Transfer to a clean plate, leaving the oil in the pan.",
+      "cue": "Chicken is golden on the outside and cooked through.",
       "uses": []
     },
     {
@@ -318,7 +318,7 @@
     }
   ],
   "seasoning_note": "Salt 1 g goes only into the chicken. Divide the 20 ml of light soy equally between the chicken and a separate finishing sauce with 3 g of sugar. Divide the oil into 5 ml for the marinade, 10 ml for the pan and 5 ml for the carrot. Do not add more salt to the mushrooms.",
-  "recovery_note": "If the chicken needs more time before it goes onto the clean plate, continue over medium heat and check again every minute.",
+  "recovery_note": "If the chicken needs longer, keep stir-frying on medium until cooked through.",
   "safety_source": {
     "title": "FoodSafety.gov — Safe Minimum Internal Temperatures, poultry including thighs",
     "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
@@ -443,12 +443,10 @@
         "step:9"
       ],
       "title": "PAN-FRY THE CHICKEN",
-      "timing": "MEDIUM · 10 ml oil · Sear 1–2 min → Stir 3–5 min",
+      "timing": "MEDIUM · 10 ml oil · Sear 1–2 min → Stir-fry 3–5 min",
       "lines": [
-        "Heat oil until it shimmers. Sear in one layer. Turn and stir until golden.",
-        "Check the thickest piece for 74°C at the center.",
-        "No thermometer? Cut it open. Steaming hot, clear juices, no pink.",
-        "If underdone, cook 1 min more and recheck.",
+        "Heat the oil. Spread the chicken in one layer. Let it brown underneath.",
+        "Turn and stir-fry until golden and cooked through.",
         "Transfer to a clean plate. Leave the oil in the pan."
       ],
       "photo": {
