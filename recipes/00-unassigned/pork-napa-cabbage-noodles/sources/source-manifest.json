@@ -1,0 +1,211 @@
+{
+  "title": "【保姆级教程】小白在家怎么做出好吃的猪肉白菜炖粉条？",
+  "provided_file": "recipes/00-unassigned/garlic-bok-choy/images/【保姆级教程】小白在家怎么做出好吃的猪肉白菜炖粉条？.mp4",
+  "attribution_visible_in_video": "简简厨房 · bilibili",
+  "reviewed_on": "2026-12-16",
+  "inspection": "Mandarin audio from start to finish, video frames, on-screen amounts, subtitles and the closing recipe at 318 s.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration_seconds": 319.645,
+  "has_audio": true,
+  "bytes": 108594375,
+  "sha256": "d86a33dc2cb2de64479ea1ff8b0e89bdd2688b293bf5533befafeec9a98e890d",
+  "archive": "Concatenate the three files below in order for a byte-exact copy of the supplied MP4.",
+  "parts": [
+    {
+      "path": "sources/original-video.mp4.part001",
+      "bytes": 37748736,
+      "sha256": "8560deb7cd12e840a103a93f3d4b933e7d5452ab3c6b7e5e45b8d9c62bb50518"
+    },
+    {
+      "path": "sources/original-video.mp4.part002",
+      "bytes": 37748736,
+      "sha256": "0f2121ca58716c2a038ea03357386eb7e818cdbcd1df44c118f87d677d04358b"
+    },
+    {
+      "path": "sources/original-video.mp4.part003",
+      "bytes": 33096903,
+      "sha256": "040565e42dfce0330cf16deebcd7d32e0043bd954aef89d9bc3ef36fc59d050b"
+    }
+  ],
+  "extraction": "FFmpeg decoded the original MP4 at each timestamp. Both the full frame and a square view were saved as PNG. Coordinates in pixels from the top left. No retouching or generated content.",
+  "frames": [
+    {
+      "card": 1,
+      "timestamp_seconds": 26.3,
+      "shown": "Cut skinless pork belly into thick slices.",
+      "full": {
+        "path": "images/source-frames/01-pork.png",
+        "bytes": 1694903,
+        "sha256": "02a6c1009826e30aea4694f996e431d4dca9339839d1eb671604b5408e9f7081"
+      },
+      "square": {
+        "path": "images/step-01-pork.png",
+        "bytes": 1291695,
+        "sha256": "6486843b983500759c2424d94ee5725863cae0989107bc6adfdbcc3d283f07b2"
+      },
+      "window": {
+        "x": 0,
+        "y": 364,
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "card": 2,
+      "timestamp_seconds": 39.4,
+      "shown": "Tear firm napa leaves and white ribs into large pieces.",
+      "full": {
+        "path": "images/source-frames/02-napa.png",
+        "bytes": 820273,
+        "sha256": "4cfddbc4dd3dfc4b1629dbcc93539ed05a09deff065cae7e23bd40f1e8b75b3f"
+      },
+      "square": {
+        "path": "images/step-02-napa.png",
+        "bytes": 611108,
+        "sha256": "53f9ae9cfb7d44ab9223887f015cd1e87de207df59413909de7f6e1b0a33fbaa"
+      },
+      "window": {
+        "x": 0,
+        "y": 370,
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "card": 3,
+      "timestamp_seconds": 56.5,
+      "shown": "Dry starch noodles before a quick rinse.",
+      "full": {
+        "path": "images/source-frames/03-noodles.png",
+        "bytes": 853115,
+        "sha256": "34e89dc2d7a68cd4c8118b9064ded8b4d22ddf955be50085c5c1106f12671450"
+      },
+      "square": {
+        "path": "images/step-03-noodles.png",
+        "bytes": 727622,
+        "sha256": "c9918819925f2362afb912184460986b6296fedfaa4351c5676c1e0c5e03e197"
+      },
+      "window": {
+        "x": 0,
+        "y": 424,
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "card": 4,
+      "timestamp_seconds": 117.4,
+      "shown": "Add sliced pork belly to the hot wok after rendering the optional fat.",
+      "full": {
+        "path": "images/source-frames/04-fry.png",
+        "bytes": 981147,
+        "sha256": "8dac75b8a3f543c421c04249a71d2880e65a675d4aeaa2bf3d264e35bb7c3fb2"
+      },
+      "square": {
+        "path": "images/step-04-fry.png",
+        "bytes": 576124,
+        "sha256": "3680f9267810961c4fc71f39ae4a63455de85e485f24ae7efd683f9603507834"
+      },
+      "window": {
+        "x": 0,
+        "y": 276,
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "card": 5,
+      "timestamp_seconds": 132.2,
+      "shown": "Add star anise, Sichuan peppercorns and dried chilies after frying the aromatics.",
+      "full": {
+        "path": "images/source-frames/05-aromatics.png",
+        "bytes": 1370075,
+        "sha256": "ef1edfe2e3cb9d4f7bb014c2d574a5d63dba6b1761a431bbf2e36d2b141aa5a0"
+      },
+      "square": {
+        "path": "images/step-05-aromatics.png",
+        "bytes": 841369,
+        "sha256": "f0602fe852472bcb23d8fbcb02794bce6291ea519b96f2e77fa638e53246ebdc"
+      },
+      "window": {
+        "x": 0,
+        "y": 364,
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "card": 6,
+      "timestamp_seconds": 201.1,
+      "shown": "Pour water over the cabbage and pork after tossing.",
+      "full": {
+        "path": "images/source-frames/06-cabbage.png",
+        "bytes": 1375996,
+        "sha256": "d272bc366780a938cf7613c52b3110919aafafb6fbf8c4644cfe067ae0d7b591"
+      },
+      "square": {
+        "path": "images/step-06-cabbage.png",
+        "bytes": 929435,
+        "sha256": "4bd066b44f3eed33698e34d03b31b2cba99debb60937f2d428a79a9ae7ec70ab"
+      },
+      "window": {
+        "x": 0,
+        "y": 348,
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "card": 7,
+      "timestamp_seconds": 213,
+      "shown": "Lay the unsoaked noodles in the seasoned broth.",
+      "full": {
+        "path": "images/source-frames/07-simmer.png",
+        "bytes": 1538781,
+        "sha256": "42f39a3c8b93fd2a3366ae9c02355c66e9781249e153bda22b3dece44146bbd7"
+      },
+      "square": {
+        "path": "images/step-07-simmer.png",
+        "bytes": 1046839,
+        "sha256": "7e17f06ad843c8f4ab2a39b1fab920e6c36fa1345a1999093bc7bf4cf786422b"
+      },
+      "window": {
+        "x": 0,
+        "y": 482,
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "card": 8,
+      "timestamp_seconds": 256.8,
+      "shown": "Serve the stew with broth and fresh herbs.",
+      "full": {
+        "path": "images/source-frames/08-serve.png",
+        "bytes": 1488175,
+        "sha256": "40ce5e6870d5e2fef87aa780acb2db00e0cbfdb6d27fccb6720c5ed330386d37"
+      },
+      "square": {
+        "path": "images/step-08-serve.png",
+        "bytes": 923520,
+        "sha256": "a3e8a298ba2219724a3de388a5c1f502de82e6c7b504ab1c51ad19f48bd3ef50"
+      },
+      "window": {
+        "x": 0,
+        "y": 390,
+        "width": 1080,
+        "height": 1080
+      }
+    }
+  ],
+  "recipe_summary": {
+    "timestamp_seconds": 318,
+    "full": {
+      "path": "images/source-frames/recipe-summary.png",
+      "bytes": 663846,
+      "sha256": "25eb73dabfe7abdee9493b1d903cd68de2d1ccc4389f229480beb1de2792f533"
+    }
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "id": "pork-napa-cabbage-noodles",
+  "weekday": "unassigned",
+  "version": "0.1.0",
+  "status": "draft",
+  "title_zh": "猪肉白菜炖粉条",
+  "short_name_zh": "猪肉白菜炖粉条",
+  "title_en": "Pork, Napa Cabbage & Glass Noodle Stew",
+  "servings": 3.5,
+  "serving_label": "3 adults + 1 child",
+  "serving_note": "Share with rice and other dishes. The amounts follow the source for one family dish.",
+  "visual_time_note": "Allow about 40–45 min, including 20 min to simmer.",
+  "equipment": "Gas stove, wok with a fitted lid, spatula, chopsticks, knife, boards, bowls, strainer, ml measure and a scale that reads 0.1 g for white pepper.",
+  "heat_guide": "Heat the wok over medium-high. Fry the pork and spices over medium. Toss the cabbage over medium-high. Bring the broth and noodles to a boil over high, then simmer gently over low.",
+  "assumptions": [
+    "The user requested this video recipe without a weekday or meal and chose both 2 g dried chilies and 0.5 g ground white pepper for this dish. The choice does not establish pantry stocks.",
+    "The source specifies 200 g skinless pork belly, 200 g napa cabbage and 75 g dry noodles. The draft assumes firm starch noodles that can simmer from dry. Verify the packet before starting. Very thin or soaked noodles cook faster.",
+    "The video uses cooking wine and dark soy sauce. Both are unavailable at home. Omit them and keep the original 15 g light soy sauce. Color and flavor will differ from the source.",
+    "Oil 10 ml, extra diced fat 15 g for lean belly only, water 500 ml plus an optional 100 ml once, and 5 g each of cilantro and scallion greens are trial amounts. Cut sizes and times other than the roughly 20 min simmer are estimates.",
+    "Obtain fresh items and check oil, dry noodles, chilies and white pepper. Scale precision, wok size, lid, ingredient brands and actual timing have yet to be verified.",
+    "Images are square views of the supplied video. They show the original recipe. No household test has been carried out."
+  ],
+  "ingredients": [
+    {
+      "id": "pork",
+      "name": "Skinless pork belly",
+      "quantity": 200,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Raw, boneless, skin removed. Choose a fatty piece. Cut across into slices about 6 mm thick."
+    },
+    {
+      "id": "napa",
+      "name": "Napa cabbage, trimmed",
+      "quantity": 200,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Use a firm, tight head. Weigh after trimming, washing and draining. Tear the white ribs and leaves into large pieces."
+    },
+    {
+      "id": "noodles",
+      "name": "Dry glass noodles",
+      "quantity": 75,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "starch_noodles",
+      "prep": "Use sturdy starch noodles suitable for simmering from dry. Weigh before rinsing. Do not soak."
+    },
+    {
+      "id": "oil",
+      "name": "Cooking oil",
+      "quantity": 10,
+      "unit": "ml",
+      "kind": "pantry",
+      "pantry_id": "cooking_oil",
+      "prep": "Neutral oil to coat the hot wok once."
+    },
+    {
+      "id": "scallion",
+      "name": "Large green onion",
+      "quantity": 20,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "White and pale green parts, washed and trimmed. Cut into 1 cm rounds."
+    },
+    {
+      "id": "ginger",
+      "name": "Peeled ginger",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "ginger",
+      "prep": "Slice thinly."
+    },
+    {
+      "id": "garlic",
+      "name": "Peeled garlic",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "garlic",
+      "prep": "Slice thinly."
+    },
+    {
+      "id": "anise",
+      "name": "Whole star anise",
+      "quantity": 1,
+      "unit": "pieces",
+      "kind": "pantry",
+      "pantry_id": "star_anise",
+      "prep": "Use one whole star. Remove before serving."
+    },
+    {
+      "id": "peppercorns",
+      "name": "Sichuan peppercorns",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sichuan_peppercorns",
+      "prep": "Whole. Pick out before serving."
+    },
+    {
+      "id": "chilies",
+      "name": "Dried red chilies",
+      "quantity": 2,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "dried_chilies",
+      "prep": "Weigh dry. Keep whole and remove before serving."
+    },
+    {
+      "id": "soy",
+      "name": "Light soy sauce",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "light_soy_sauce",
+      "prep": "Weigh in grams. Pour around the edge of the wok."
+    },
+    {
+      "id": "water",
+      "name": "Water for the stew",
+      "quantity": 500,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "Initial water for the broth."
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 3,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "salt"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 3,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "sugar"
+    },
+    {
+      "id": "white_pepper",
+      "name": "Ground white pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "kind": "pantry",
+      "pantry_id": "white_pepper",
+      "prep": "Weigh on a scale that reads 0.1 g."
+    },
+    {
+      "id": "cilantro",
+      "name": "Fresh cilantro",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Washed and drained. Chop and keep for the finish."
+    },
+    {
+      "id": "greens",
+      "name": "Scallion greens",
+      "quantity": 5,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Washed and trimmed small scallion tops for the finish. Chop finely."
+    },
+    {
+      "id": "fat",
+      "name": "Extra pork fat",
+      "quantity": 15,
+      "unit": "g",
+      "kind": "fresh",
+      "prep": "Only if the belly is lean. Weigh raw, separately from the 200 g of pork belly. Dice finely.",
+      "optional": true
+    },
+    {
+      "id": "reserve",
+      "name": "Boiling water",
+      "quantity": 100,
+      "unit": "ml",
+      "kind": "water",
+      "prep": "One extra pour only if the broth runs low.",
+      "optional": true
+    }
+  ],
+  "prep_steps": [
+    {
+      "seconds": 150,
+      "action": "Choose fatty pork belly. Remove the skin and weigh 200 g boneless meat. Cut into 6 mm slices. Only for lean belly, dice 15 g extra pork fat. Wash hands, knife and board."
+    },
+    {
+      "seconds": 120,
+      "action": "Wash and drain firm napa cabbage. Trim and weigh 200 g. Tear the leaves and white ribs into pieces about 6 cm across. Keep them together."
+    },
+    {
+      "seconds": 45,
+      "action": "Weigh 75 g dry glass noodles. Use a type that can simmer from dry. Rinse briefly and drain immediately. Do not soak."
+    },
+    {
+      "seconds": 150,
+      "action": "Wash and trim the onions and cilantro. Cut 20 g large green onion into 1 cm rounds. Slice 15 g peeled ginger and 15 g peeled garlic. Chop 5 g cilantro and 5 g scallion greens for the finish."
+    },
+    {
+      "seconds": 105,
+      "action": "Measure the seasonings separately. Weigh the light soy sauce in grams. Have a lid ready."
+    }
+  ],
+  "steps": [
+    {
+      "title": "Coat the wok",
+      "heat": "medium-high",
+      "seconds": 45,
+      "timer_start": "When the heat goes on",
+      "action": "Heat the wok. Swirl 10 ml oil around the hot wok and add the fat or pork straight away.",
+      "cue": "A thin film of oil coats the cooking surface.",
+      "uses": [
+        {
+          "ingredient_id": "oil",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "title": "Only for lean pork",
+      "heat": "medium",
+      "seconds": 90,
+      "timer_start": "When the diced fat goes in, if used",
+      "action": "If the belly is lean, fry 15 g extra diced pork fat first for about 1–2 min. For fatty belly skip this step.",
+      "cue": "The pieces have shrunk by about half and released fat.",
+      "uses": [
+        {
+          "ingredient_id": "fat",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Fry the pork",
+      "heat": "medium",
+      "seconds": 150,
+      "timer_start": "When the pork slices go in",
+      "action": "Add all 200 g sliced pork belly. Stir-fry briskly for 2–3 min.",
+      "cue": "All surfaces are opaque. The pork will finish cooking in the broth.",
+      "uses": [
+        {
+          "ingredient_id": "pork",
+          "quantity": 200
+        }
+      ]
+    },
+    {
+      "title": "Fry the aromatics",
+      "heat": "medium",
+      "seconds": 45,
+      "timer_start": "When the onion, ginger and garlic go in",
+      "action": "Add 20 g large green onion, 15 g ginger and 15 g garlic. Stir-fry for 30–45 sec.",
+      "cue": "The aromatics smell fragrant.",
+      "uses": [
+        {
+          "ingredient_id": "scallion",
+          "quantity": 20
+        },
+        {
+          "ingredient_id": "ginger",
+          "quantity": 15
+        },
+        {
+          "ingredient_id": "garlic",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Fry the spices",
+      "heat": "medium",
+      "seconds": 75,
+      "timer_start": "When the spices go in",
+      "action": "Add 1 whole star anise, 2 g Sichuan peppercorns and 2 g dried chilies. Stir for 1–2 min. Lower heat if the spices darken too fast.",
+      "cue": "Pork and aromatics are lightly golden. Fat has started to melt out.",
+      "uses": [
+        {
+          "ingredient_id": "anise",
+          "quantity": 1
+        },
+        {
+          "ingredient_id": "peppercorns",
+          "quantity": 2
+        },
+        {
+          "ingredient_id": "chilies",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "title": "Season the pork",
+      "heat": "medium",
+      "seconds": 15,
+      "timer_start": "As the sauce hits the wok",
+      "action": "Pour 15 g light soy sauce around the hot edge. Toss for about 15 sec.",
+      "cue": "The pork is coated and the soy smells fragrant.",
+      "uses": [
+        {
+          "ingredient_id": "soy",
+          "quantity": 15
+        }
+      ]
+    },
+    {
+      "title": "Toss in the cabbage",
+      "heat": "medium-high",
+      "seconds": 60,
+      "timer_start": "When the cabbage goes in",
+      "action": "Add all 200 g napa cabbage, ribs and leaves together. Toss in the pork fat for about 1 min.",
+      "cue": "The leaves start to soften and look glossy.",
+      "uses": [
+        {
+          "ingredient_id": "napa",
+          "quantity": 200
+        }
+      ]
+    },
+    {
+      "title": "Season the broth",
+      "heat": "high",
+      "seconds": 60,
+      "timer_start": "When the water goes in",
+      "action": "Pour in 500 ml water. Stir in 3 g salt, 3 g sugar and 0.5 g ground white pepper as the broth heats up.",
+      "cue": "Salt and sugar have dissolved and the pepper is mixed in.",
+      "uses": [
+        {
+          "ingredient_id": "water",
+          "quantity": 500
+        },
+        {
+          "ingredient_id": "salt",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "sugar",
+          "quantity": 3
+        },
+        {
+          "ingredient_id": "white_pepper",
+          "quantity": 0.5
+        }
+      ]
+    },
+    {
+      "title": "Add the noodles",
+      "heat": "high",
+      "seconds": 180,
+      "timer_start": "When the rinsed noodles go in",
+      "action": "Lay all the rinsed noodles (75 g dry weight) in the broth. Cover and bring to a full boil.",
+      "cue": "The broth bubbles all over. Turn heat to low.",
+      "uses": [
+        {
+          "ingredient_id": "noodles",
+          "quantity": 75
+        }
+      ]
+    },
+    {
+      "title": "Simmer covered",
+      "heat": "low",
+      "seconds": 1200,
+      "timer_start": "When the broth boils with the noodles in and the heat goes to low",
+      "action": "Simmer gently, covered, for about 20 min total. At 10 min, separate the strands with chopsticks, spread them through the broth and cover again. If the liquid runs low, add 100 ml boiling water once. Check earlier for faster-cooking noodles.",
+      "cue": "Noodles bend easily with no hard center. The white ribs are tender and there is still broth.",
+      "uses": [
+        {
+          "ingredient_id": "reserve",
+          "quantity": 100
+        }
+      ]
+    },
+    {
+      "title": "Check before serving",
+      "heat": "low",
+      "seconds": 30,
+      "timer_start": "When checking the thickest pork slice",
+      "action": "Cut the thickest slice with a clean knife. Check for steam throughout, no raw pink meat and clear juices. If pork or noodles are not ready, cover and simmer in 2 min rounds, then check again.",
+      "cue": "Pork is steaming hot through the center, with clear juices and no pink meat. Noodles are tender.",
+      "uses": []
+    },
+    {
+      "title": "Garnish and serve",
+      "heat": "off",
+      "seconds": 45,
+      "timer_start": "After all checks pass",
+      "action": "Turn off the heat. Pick out the star anise, chilies and peppercorns. Sprinkle on 5 g cilantro and 5 g scallion greens. Toss once and serve with the broth.",
+      "cue": "Whole spices removed, herbs scattered over the stew.",
+      "uses": [
+        {
+          "ingredient_id": "cilantro",
+          "quantity": 5
+        },
+        {
+          "ingredient_id": "greens",
+          "quantity": 5
+        }
+      ]
+    }
+  ],
+  "seasoning_note": "Weigh 15 g light soy sauce and add it once before the cabbage. Add salt, sugar and ground white pepper only after adding water. Dried chilies and Sichuan peppercorns go in earlier, with the star anise.",
+  "recovery_note": "If the broth runs low, add the reserved 100 ml boiling water once. Loosen the noodles and keep the heat low. If the pork or noodles need longer, cover and check every 2 min. Keep the stew moist.",
+  "safety_source": {
+    "title": "UK Food Standards Agency — Cooking your food, sections 2 to 4",
+    "url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+  },
+  "image": {
+    "kind": "photo",
+    "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-08-serve.png",
+    "alt": "A bowl of stewed pork belly, napa cabbage and glass noodles in broth."
+  },
+  "visual_layout": "rows",
+  "visual_page_sizes": [
+    3,
+    5
+  ],
+  "visual_photo_width_mm": 44,
+  "show_prep_note": false,
+  "visual_cards": [
+    {
+      "source_keys": [
+        "prep:1"
+      ],
+      "title": "SLICE THE PORK",
+      "timing": "200 g skinless belly · 6 mm thick",
+      "lines": [
+        "Choose a fatty piece. Weigh it without skin or bones, then slice.",
+        "If the belly is lean, dice 15 g extra pork fat.",
+        "Wash your hands, knife and board."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-01-pork.png",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1080,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "photo_width_mm": 43
+    },
+    {
+      "source_keys": [
+        "prep:2"
+      ],
+      "title": "TEAR THE CABBAGE",
+      "timing": "200 g trimmed · Pieces about 6 cm wide",
+      "lines": [
+        "Choose a firm head. Trim, wash and drain before weighing.",
+        "Tear the leaves and white ribs into large pieces. Keep them together."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-02-napa.png",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1080,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "photo_width_mm": 43
+    },
+    {
+      "source_keys": [
+        "prep:3",
+        "prep:4",
+        "prep:5"
+      ],
+      "title": "RINSE NOODLES & PREP HERBS",
+      "timing": "75 g dry · Rinse and drain. Do not soak.",
+      "lines": [
+        "Use wide or thin starch noodles that can cook from dry. Check thin noodles early during the simmer.",
+        "Wash the onions and cilantro. Cut the large green onion into 1 cm rounds. Slice the ginger and garlic.",
+        "Chop the cilantro and scallion greens for later. Weigh the seasonings."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-03-noodles.png",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1080,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "photo_width_mm": 43
+    },
+    {
+      "source_keys": [
+        "step:1",
+        "step:2",
+        "step:3"
+      ],
+      "title": "FRY THE PORK",
+      "timing": "10 ml oil · MEDIUM-HIGH, then MEDIUM",
+      "lines": [
+        "Heat the wok. Swirl in the oil and turn down to medium.",
+        "For lean belly only, fry the 15 g diced fat first for 1–2 min until the pieces shrink by half.",
+        "Add 200 g pork. Stir-fry for 2–3 min until all sides turn pale."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-04-fry.png",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1080,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1080
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:4",
+        "step:5",
+        "step:6"
+      ],
+      "title": "FRY THE SPICES",
+      "timing": "MEDIUM · Onion, ginger and garlic first",
+      "lines": [
+        "Fry 20 g large green onion, 15 g ginger and 15 g garlic for 30–45 sec until fragrant.",
+        "Add 1 star anise, 2 g Sichuan peppercorns and 2 g dried chilies. Fry 1–2 min until the pork and garlic turn light gold and fat melts out.",
+        "Pour 15 g light soy sauce around the edge. Toss for 15 sec."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-05-aromatics.png",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1080,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1080
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:7",
+        "step:8"
+      ],
+      "title": "ADD CABBAGE & WATER",
+      "timing": "MEDIUM-HIGH · 1 min, then 500 ml water",
+      "lines": [
+        "Toss all 200 g cabbage in the pork fat until glossy.",
+        "Pour in the water and turn the heat to high.",
+        "Stir in 3 g salt, 3 g sugar and 0.5 g white pepper. Mix until the salt and sugar dissolve."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-06-cabbage.png",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1080,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1080
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:9",
+        "step:10"
+      ],
+      "title": "SIMMER THE NOODLES",
+      "timing": "HIGH to boil, then LOW · About 20 min",
+      "lines": [
+        "Add the rinsed noodles (75 g dry). Cover. When the broth boils, turn to low and start the timer.",
+        "At 10 min, loosen the noodles with chopsticks. Spread them through the broth and cover again.",
+        "If broth runs low, add 100 ml boiling water once.",
+        "Look for soft cabbage ribs and noodles with no hard center."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-07-simmer.png",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1080,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1080
+        }
+      }
+    },
+    {
+      "source_keys": [
+        "step:11",
+        "step:12"
+      ],
+      "title": "CHECK & SERVE",
+      "timing": "Check the thickest pork slice",
+      "lines": [
+        "Cut it open with a clean knife. Look for a steaming hot center, clear juices and no pink meat.",
+        "If pork, cabbage or noodles need more time, cover and simmer on low. Check every 2 min.",
+        "Turn off the heat. Remove the star anise, chilies and peppercorns. Add 5 g cilantro and 5 g scallion greens. Toss and serve with the broth."
+      ],
+      "photo": {
+        "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-08-serve.png",
+        "kind": "photo",
+        "width": 1080,
+        "height": 1080,
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1080
+        }
+      }
+    }
+  ],
+  "image_note": "Video frames · 简简厨房   |   This version skips cooking wine and dark soy sauce. The broth will look lighter.",
+  "approval": null
+}

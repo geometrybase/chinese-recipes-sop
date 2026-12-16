@@ -34,6 +34,7 @@
 - [周六晚饭：蒜苔炒肉丝 A4 样稿](recipes/06-saturday/02-dinner-garlic-scape-pork/周六-晚饭-蒜苔炒肉丝.pdf)
 - [周六晚饭：三鲜汤（煎蛋、虾仁、蘑菇、豆腐、皱皮包菜）A4 样稿](recipes/06-saturday/02-dinner-three-fresh-soup/周六-晚饭-三鲜汤.pdf)
 - [待安排：蒜蓉小白菜旧格式 A4 样稿](recipes/00-unassigned/garlic-bok-choy/待安排-餐次未定-蒜蓉小白菜.pdf)
+- [待安排：猪肉白菜炖粉条](recipes/00-unassigned/pork-napa-cabbage-noodles/待安排-餐次未定-猪肉白菜炖粉条.pdf)
 - [家庭 context](context/kitchen.json)
 - [周一到周六固定菜单索引](context/weekly-menu.json)
 - [菜谱整理流程与规则](docs/recipe-standard.md)：以后制作菜谱的统一规范；[试做记录模板](docs/trial-log-template.md)
@@ -59,6 +60,7 @@ recipes/
       images/                  写实配图与生成记录
       card.html                可保留的 HTML 中间文件
       待安排-餐次未定-蒜蓉小白菜.pdf  旧格式一页 A4
+    pork-napa-cabbage-noodles/  猪肉白菜炖粉条
   01-monday/                   周一
     01-lunch-red-braised-pork-ribs/  中饭：红烧排骨，750 g
   02-tuesday/                  周二
