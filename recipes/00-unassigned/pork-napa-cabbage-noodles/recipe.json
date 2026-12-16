@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -661,7 +661,8 @@
       "timing": "Turn off the heat",
       "lines": [
         "Remove the star anise, chilies and peppercorns.",
-        "Stir in the herbs if available. Serve with the broth."
+        "Stir in cilantro, scallion greens or both if available.",
+        "Serve with the broth."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/collar-08-serve.png",
