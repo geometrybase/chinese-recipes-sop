@@ -14,7 +14,7 @@
 
 ## 片源与操作对照
 
-原片为用户提供的《【保姆级教程】小白在家怎么做出好吃的猪肉白菜炖粉条？》，画面署名“简简厨房 · bilibili”。原文件仍在 `recipes/00-unassigned/garlic-bok-choy/images/`。已核对从开头到片尾的普通话讲解、画面、字幕用量及 [05:18 配方总表](images/source-frames/recipe-summary.png)。未推断视频网址或发布时间。
+原片为用户提供的《【保姆级教程】小白在家怎么做出好吃的猪肉白菜炖粉条？》，画面署名“简简厨房 · bilibili”。2026-12-16 已将完整原片移至本菜的 `sources/original-video.mp4`，原始文件名保存在来源清单。已核对从开头到片尾的普通话讲解、画面、字幕用量及 [05:18 配方总表](images/source-frames/recipe-summary.png)。未推断视频网址或发布时间。
 
 **用户指出视频经过剪辑。下表时间码仅作定位。** 原片没有给出炒肉、炒葱姜蒜或炒香料的实际用时。切片厚度、炒制时间和中途检查时点均为试做起点，未用镜头时差推算。按家用燃气灶、中火、200 g 梅花肉、约 6 mm 厚片先试，实际依次看肉片表面变色、葱姜蒜出香、肉和葱姜蒜都微黄。状态提前达到就提前转入下一步。粉条约 20 分钟来自作者明确口述和片尾配方。
 
@@ -41,7 +41,7 @@
 
 ## 归档与检查
 
-原 MP4 共 108,594,375 字节，超过 [GitHub 普通仓库的单文件上限](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github#file-size-limits)（2026-12-16 查阅）。新菜目录保留三段原始字节，无转码，顺序合并后已与用户原件逐字节比对。可在本菜目录执行以下命令还原到临时目录，并对照 [来源清单](sources/source-manifest.json) 中的 SHA-256。
+原 MP4 共 108,594,375 字节，超过 [GitHub 普通仓库的单文件上限](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github#file-size-limits)（2026-12-16 查阅）。本地保留可直接播放的完整文件，Git 只跟踪三段原始字节，无转码，已与原件逐字节比对。新克隆的仓库可在本菜目录执行以下命令还原到临时目录，并对照[来源清单](sources/source-manifest.json)中的 SHA-256。
 
 ```bash
 out=$(mktemp -d)
