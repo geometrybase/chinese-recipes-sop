@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -10,16 +10,16 @@
   "serving_label": "3 adults + 1 child",
   "serving_note": "For three adults and one child, shared with rice and other dishes.",
   "visual_time_note": "Allow about 45–50 min, including a 10 min soak.",
-  "equipment": "Gas stove, wok with a fitted lid, spatula, chopsticks, knife, boards, large IKEA metal bowl, three small plates, strainer, kitchen scissors, ml measure and a scale that reads 0.1 g for white pepper.",
+  "equipment": "Gas stove, wok with a fitted lid, spatula, chopsticks, knife, boards, large IKEA metal bowl, strainer, kitchen scissors, ml measure and a scale that reads 0.1 g for white pepper.",
   "heat_guide": "Soak the noodles off the heat in the large IKEA metal bowl. Pour off the hot water. Cool the noodles in cold water before lifting by hand and cutting over the bowl. Use medium heat for the pork, aromatics, spices, soy and cabbage. Add fresh water and seasonings. Cover and bring to a boil on high. Simmer the pork and cabbage on low for 15 min, then add the softened, cut noodles and simmer on low for 5 min once bubbling resumes.",
   "assumptions": [
     "The user requested this video recipe without a weekday or meal and chose both 2 g dried chilies and 0.5 g ground white pepper for this dish. The choice does not establish pantry stocks.",
     "Use the household pork collar (梅花肉) and the napa cabbage already purchased. The source amounts of 200 g each are portion guides only. Neither needs weighing. The user specified the large IKEA metal bowl. Soak the noodles in boiling water for 10 min. Pour off the hot water and add cold water. Once cool, lift the noodles by hand over the same bowl and snip them to 10 cm. The bowl's model and capacity are unknown.",
     "The video uses cooking wine and dark soy sauce. Both are unavailable at home. Omit them and keep the original 15 g light soy sauce. Color and flavor will differ from the source.",
     "Use 10 ml cooking oil once. No separate fat or rendering stage. Add aromatics as soon as the pork surface turns pale. Fry until the pork and aromatics are fragrant and lightly golden before adding soy. Frying times are trial estimates for 200 g of pork collar sliced 6 mm thick on a home gas stove. Edited footage provides no elapsed frying times.",
-    "Use 75 g of dry starch noodles suitable for a hot soak and a short simmer. The source simmers unsoaked noodles for about 20 min and advises less time for soaked noodles. For this household version, try 800 ml boiling water for soaking, then discard it. Allow 800 ml cold water to cool the noodles in the same bowl and drain after cutting. Both water volumes are trial amounts. Prepare the three plates during the soak. Simmer pork and cabbage for 15 min before the noodles go in, then cook the noodles for 5 min from the return to a simmer. These times depend on noodle thickness and have not been tested. Keep 500 ml fresh stew water, 100 ml optional top-up and 5 g each of cilantro and scallion greens as trial amounts.",
+    "Use 75 g of dry starch noodles suitable for a hot soak and a short simmer. The source simmers unsoaked noodles for about 20 min and advises less time for soaked noodles. For this household version, try 800 ml boiling water for soaking, then discard it. Allow 800 ml cold water to cool the noodles in the same bowl and drain after cutting. Both water volumes are trial amounts. Simmer pork and cabbage for 15 min before the noodles go in, then cook the noodles for 5 min from the return to a simmer. These times depend on noodle thickness and have not been tested. Keep 500 ml fresh stew water, 100 ml optional top-up and 5 g each of cilantro and scallion greens as trial amounts.",
     "Obtain fresh items and check oil, dry noodles, chilies and white pepper. Scale precision, wok size, lid, ingredient brands and actual timing have yet to be verified.",
-    "Steps 2 and 8 are source video frames. Step 3 is an AI edit illustrating how to lift the cooled noodles and snip them over a metal bowl. Step 4 is an AI edit of the source dishes with sliced garlic and a separate garnish plate added. Steps 1, 5, 6, 7 and 9 use AI edits for pork collar. The source and adaptations are compared in notes.md. No household cooking trial yet."
+    "Steps 2 and 8 are source video frames. Step 3 is an AI edit illustrating how to lift the cooled noodles and snip them over a metal bowl. Step 4 is an AI edit showing the prepared ingredients, including the missing garlic slices and the garnish. Steps 1, 5, 6, 7 and 9 use AI edits for pork collar. The source and adaptations are compared in notes.md. No household cooking trial yet."
   ],
   "ingredients": [
     {
@@ -244,8 +244,8 @@
       "heat": "off",
       "seconds": 180,
       "timer_start": "While the noodles soak in Step 3",
-      "action": "Wash the onions and cilantro. Cut 20 g large green onion into 1 cm rounds. Slice 15 g peeled ginger and 15 g peeled garlic. Put all three together. On a second plate, set out 1 star anise, 2 g Sichuan peppercorns and 2 g dried chilies. Chop 5 g cilantro and 5 g scallion greens and keep them together on a third plate for serving. Set out the remaining seasonings.",
-      "cue": "Three plates are ready for Steps 5, 6 and 9.",
+      "action": "Wash the onions and cilantro. Cut 20 g large green onion into 1 cm rounds. Slice 15 g peeled ginger and 15 g peeled garlic. Set out 1 star anise, 2 g Sichuan peppercorns and 2 g dried chilies. Chop 5 g cilantro and 5 g scallion greens for serving.",
+      "cue": "Aromatics, spices and garnish are ready for Steps 5, 6 and 9.",
       "uses": []
     },
     {
@@ -530,11 +530,10 @@
         "step:3"
       ],
       "title": "PREP HERBS & SPICES",
-      "timing": "While the noodles soak · Use 3 small plates",
+      "timing": "While the noodles soak",
       "lines": [
-        "Cut the large green onion into 1 cm rounds. Slice the ginger and garlic.",
-        "Put the star anise, peppercorns and dried chilies on a second plate.",
-        "Chop the cilantro and scallion greens. Save them for serving."
+        "Cut the large green onion into 1 cm rounds. Slice ginger and garlic.",
+        "Chop cilantro and scallion greens for serving."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-04-three-dishes.png",
