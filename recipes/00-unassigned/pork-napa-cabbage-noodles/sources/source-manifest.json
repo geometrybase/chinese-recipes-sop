@@ -30,7 +30,7 @@
       "sha256": "040565e42dfce0330cf16deebcd7d32e0043bd954aef89d9bc3ef36fc59d050b"
     }
   ],
-  "extraction": "FFmpeg decoded the original MP4 at each timestamp. Both the full frame and a square view were saved as PNG. Coordinates in pixels from the top left. No retouching or generated content.",
+  "extraction": "FFmpeg decoded the original MP4 at each timestamp. Card numbers follow v0.5.0. The full frames and the listed square crops are original video images. Crop coordinates start at the top left. Step 4 uses its full frame as the edit source. The edited step images and prompts are documented separately under images/.",
   "frames": [
     {
       "card": 1,
@@ -97,6 +97,17 @@
     },
     {
       "card": 4,
+      "timestamp_seconds": 66.3,
+      "shown": "Green onion and ginger on one plate, whole spices on a second plate. Garlic is missing from the filmed plate. The printed illustration includes it and a third plate for garnish.",
+      "full": {
+        "path": "images/source-frames/04-prep-aromatics.png",
+        "bytes": 1067520,
+        "sha256": "b4224704b462d5fdb4d525fe709cddbdf8e9b48bf9e680ed6542e963af0f3751"
+      },
+      "edit_record": "images/edit-record-bowl-and-aromatics.json"
+    },
+    {
+      "card": 5,
       "timestamp_seconds": 117.4,
       "shown": "Add sliced pork belly to the hot wok after rendering the optional fat.",
       "full": {
@@ -117,7 +128,7 @@
       }
     },
     {
-      "card": 5,
+      "card": 6,
       "timestamp_seconds": 132.2,
       "shown": "Add star anise, Sichuan peppercorns and dried chilies after frying the aromatics.",
       "full": {
@@ -138,7 +149,7 @@
       }
     },
     {
-      "card": 6,
+      "card": 7,
       "timestamp_seconds": 201.1,
       "shown": "Pour water over the cabbage and pork after tossing.",
       "full": {
@@ -159,7 +170,7 @@
       }
     },
     {
-      "card": 7,
+      "card": 8,
       "timestamp_seconds": 225.3,
       "shown": "Use chopsticks to separate softened noodles in the broth. This source frame illustrates the action only. The household soak, cut length and timings differ from the video.",
       "full": {
@@ -180,7 +191,7 @@
       }
     },
     {
-      "card": 8,
+      "card": 9,
       "timestamp_seconds": 256.8,
       "shown": "Serve the stew with broth and fresh herbs.",
       "full": {

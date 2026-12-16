@@ -1,0 +1,28 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-16",
+  "tool": "image_gen",
+  "method": "One square AI edit per card. Paths relative to images/. Step 3 uses the prior cutting illustration from edit-record-noodles.json. Only the household use of a large IKEA metal bowl is confirmed. Its exact appearance is illustrative. Step 4 uses the full frame at 66.3 s. The video omits sliced garlic from the dish on camera, though the narration and recipe call for it. Add it and show the garnish separately.",
+  "edits": [
+    {
+      "id": 3,
+      "src": "step-03-snip-noodles.png",
+      "file": "step-03-metal-bowl.png",
+      "prompt": "Use case: precise-object-edit. Asset: square realistic household cookbook step photo. Image 1 is the edit target. Update the bowl and hand action to illustrate this household's noodle preparation. Replace the white rectangular dish with ONE large deep round silver metal mixing bowl, plain thin rolled rim, gently curved polished silver sides, no handles, no logos. The large bowl fills the composition and contains cool clear water and the same soft translucent pale beige glass noodles. No steam. The left hand enters from top left and visibly lifts a small bundle of these long wet flexible noodles well up from the cold water by hand. Several long parallel strands hang from the fingers vertically down into the center of the bowl. The right hand enters from the right, holding the same ordinary black-handled kitchen scissors open horizontally across the hanging noodles with one blade behind and the other in front of the strands. The blades are mid-way down the long dangling noodles, well separated from the left fingers by about a hand's length (15 cm). Show the moment just before snipping; the strands above and below the blade extend a long way, no short pieces. The lower ends drape back into the bowl water. Make the two hands and lifting and cutting action very clear so it reads even when printed small. Realistic anatomy. Preserve the warm side sunlight, cream countertop, natural textures, casually photographed home-cooking look. Use a slightly oblique overhead angle to show the lift and the curved silver bowl rim. Keep the action and water entirely inside the picture, square 1:1 aspect ratio. No writing, branding, text, numbers, collage, arrows, extra utensils or other food.",
+      "source_sha256": "89fa474883c844beb82b1085f84d3d53a1e795997c0ed534dd37d7a68d410836",
+      "output_sha256": "52610ff2f08f798f5cacafcf35a85951e0c57939a53ed79034a951a94957c37b",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "id": 4,
+      "src": "source-frames/04-prep-aromatics.png",
+      "file": "step-04-three-dishes.png",
+      "prompt": "Use case: precise-object-edit. Asset type: one square 1:1 home cooking prep photo. Image 1 is the edit target. Show the same two white shallow bowls on the original cream countertop, overhead view in the same strong warm side sunlight. Arrange as a tight triangle to add one small white saucer of garnish. Lower center in the largest bowl: retain the exact large green onion rounds and thin yellow ginger slices from the bottom bowl of the input and add a distinct third small pile of thin ivory sliced raw garlic cloves beside the ginger. Upper left: the original smaller white dish with the same one whole star anise, Sichuan peppercorns and dried whole red chilies, no other items. Upper right: one new small white saucer with two small separate piles of freshly chopped green cilantro leaves and finely chopped green scallion tops. This clearly illustrates three separate groups to add at different times. Keep the original white ceramics, ingredients, genuine textures and morning light, crisp directional shadows. Fill the square with all three dishes seen fully within the frame. Exclude the area above the bowls with captions and platform branding. No text, labels, logos, hands, extra food, props, icons, numbers, watermarks or collage.",
+      "source_sha256": "b4224704b462d5fdb4d525fe709cddbdf8e9b48bf9e680ed6542e963af0f3751",
+      "output_sha256": "54337f568b00ff7d53a5adb133f678e52e4eae16c3942423ec12bd8fd2ddbd1d",
+      "width": 1254,
+      "height": 1254
+    }
+  ]
+}
