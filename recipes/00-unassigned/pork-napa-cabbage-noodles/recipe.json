@@ -1,7 +1,7 @@
 {
   "id": "pork-napa-cabbage-noodles",
   "weekday": "unassigned",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "status": "draft",
   "title_zh": "梅花肉白菜炖粉条",
   "short_name_zh": "梅花肉白菜炖粉条",
@@ -505,12 +505,11 @@
         "step:1",
         "step:2"
       ],
-      "title": "SOAK, COOL & CUT NOODLES",
-      "timing": "Soak for 10 min · Cut into 10 cm lengths",
+      "title": "PREP THE NOODLES",
+      "timing": "Soak 10 min → Cool → Cut to 10 cm",
       "lines": [
-        "In the large IKEA metal bowl, cover 75 g dry noodles with 800 ml boiling water.",
-        "After 10 min, pour off the hot water. Stir in 800 ml cold water to cool.",
-        "Lift the cooled noodles by hand over the bowl. Snip to 10 cm, then drain."
+        "Large IKEA metal bowl · 75 g noodles · 800 ml boiling water",
+        "Drain. Add 800 ml cold water. Lift by hand when cool. Snip and drain."
       ],
       "photo": {
         "path": "recipes/00-unassigned/pork-napa-cabbage-noodles/images/step-03-metal-bowl.png",
