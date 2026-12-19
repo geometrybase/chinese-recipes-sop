@@ -27,6 +27,7 @@ LINKS.update({
     "sesame oil": CAMBRIDGE + "sesame",
     "chicken bouillon powder": CAMBRIDGE + "bouillon",
     "pea shoots": "https://www.trainchinese.com/v2/wordDetails.php?rAp=0&tcLanguage=en&wordId=53451",
+    "tender pea tips": "https://en.wiktionary.org/wiki/%E8%B1%86%E8%83%9A",
     "enoki mushrooms": CAMBRIDGE + "enoki",
     "glutinous rice flour": CAMBRIDGE + "glutinous",
     "beef brisket": CAMBRIDGE + "brisket",

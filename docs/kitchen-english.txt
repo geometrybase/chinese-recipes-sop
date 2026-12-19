@@ -609,7 +609,8 @@ broccoli|ˈbrɑːkəli|西兰花
 cauliflower|ˈkɑːləflaʊɚ|花椰菜、菜花
 green beans|ɡriːn biːnz|四季豆
 green peas|ɡriːn piːz|青豌豆（豆粒）
-pea shoots|piː ʃuːts|豌豆苗（Dou Miao）
+pea shoots|piː ʃuːts|豌豆苗（豆苗）
+tender pea tips|ˈtɛndɚ piː tɪps|豆胚／豆杯（豆苗嫩尖）
 soybean sprouts|ˈsɔɪbiːn spraʊts|黄豆芽
 ## 根茎与瓜类
 onion|ˈʌnjən|洋葱
