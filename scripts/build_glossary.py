@@ -26,6 +26,7 @@ LINKS.update({
     "hoisin sauce": "https://dictionary.cambridge.org/dictionary/english/hoisin",
     "sesame oil": CAMBRIDGE + "sesame",
     "chicken bouillon powder": CAMBRIDGE + "bouillon",
+    "pea shoots": "https://www.trainchinese.com/v2/wordDetails.php?rAp=0&tcLanguage=en&wordId=53451",
     "enoki mushrooms": CAMBRIDGE + "enoki",
     "glutinous rice flour": CAMBRIDGE + "glutinous",
     "beef brisket": CAMBRIDGE + "brisket",

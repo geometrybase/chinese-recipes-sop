@@ -600,7 +600,7 @@ garlic chives|ˈɡɑːrlɪk tʃaɪvz|韭菜
 >Add a clove of garlic.|æd ə kloʊv əv ˈɡɑːrlɪk|放一瓣蒜。
 
 # 常见蔬菜与菌菇|More vegetables
-## 叶菜、花菜与豆角
+## 叶菜、花菜与豆类
 spinach|ˈspɪnɪtʃ|菠菜
 lettuce|ˈlɛtɪs|生菜
 romaine lettuce|roʊˈmeɪn ˈlɛtɪs|罗马生菜
@@ -608,7 +608,9 @@ celery|ˈsɛləri|芹菜
 broccoli|ˈbrɑːkəli|西兰花
 cauliflower|ˈkɑːləflaʊɚ|花椰菜、菜花
 green beans|ɡriːn biːnz|四季豆
-green peas|ɡriːn piːz|青豌豆
+green peas|ɡriːn piːz|青豌豆（豆粒）
+pea shoots|piː ʃuːts|豌豆苗（Dou Miao）
+soybean sprouts|ˈsɔɪbiːn spraʊts|黄豆芽
 ## 根茎与瓜类
 onion|ˈʌnjən|洋葱
 shallot|ʃəˈlɑːt|红葱头
