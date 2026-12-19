@@ -39,9 +39,13 @@ h1 span { font:italic 14pt "Liberation Serif",serif; margin-left:3mm; color:#865
 .example .en { font-size:12pt; }
 .example .ipa { font-size:11.3pt; }
 .example .zh { font-size:11pt; }
-.menu .line { grid-template-columns:7mm 119mm 1fr; }
-.menu .ipa { display:block; font-size:11.8pt; margin-top:.5mm; }
-.menu .zh { font-size:11.5pt; }
+.wide .line { grid-template-columns:7mm 119mm 1fr; }
+.wide .ipa { display:block; font-size:11.8pt; margin-top:.5mm; }
+.wide .zh { font-size:11.5pt; }
+.dialogue .entry { grid-template-columns:7mm 7mm 112mm 1fr; }
+.role { font-size:10.5pt; font-weight:bold; color:#895420; }
+.reply { background:#f5f8f5; }
+.reply .role { color:#28533f; }
 .note { padding:2mm 3mm; font-size:10.5pt; }
 footer { display:flex; align-items:center; justify-content:space-between; border-top:.35mm solid #60806b; color:#44584d; font-size:9pt; }
 footer b { color:#28523d; margin-right:1mm; font-size:10pt; }
@@ -49,11 +53,13 @@ footer .current { color:#81501f; font-weight:bold; }
 </style>
 </head>
 <body>
-{% set index = [(1,'食材调料'),(5,'厨具餐具'),(7,'备菜刀工'),(10,'烹调'),(13,'火候出锅'),(16,'用量'),(17,'菜名')] %}
+{% set base = [(1,'食材调料'),(5,'厨具餐具'),(7,'备菜刀工'),(10,'烹调'),(13,'火候出锅'),(16,'用量'),(17,'菜名'),(19,'拓展')] %}
+{% set extra = [(1,'基础'),(19,'调料'),(21,'食材'),(25,'用具'),(27,'烹调'),(28,'口味'),(29,'口语')] %}
 {% for page in pages %}
 {% set num = loop.index %}
-{% set menu = not page.example %}
-<section id="p{{num}}" class="sheet{{ ' menu' if menu else '' }}" style="--groups:{{page.groups|length}};--rows:{{page.count}}">
+{% set wide = page.kind != 'words' %}
+{% set dialogue = page.kind == 'dialogue' %}
+<section id="p{{num}}" class="sheet {{page.kind}}{{ ' wide' if wide else '' }}" style="--groups:{{page.groups|length}};--rows:{{page.count}}">
   <header>
     <div><div class="brand">家庭厨房英语词表<span class="hint">遮住右栏自测，记住后打勾。{% if page.links %}点击带下划线的音标可查词典。{% endif %}</span></div>
     <h1>{{page.title}}<span lang="en">{{page.subtitle}}</span></h1></div>
@@ -61,17 +67,19 @@ footer .current { color:#81501f; font-weight:bold; }
   </header>
   <div class="line labels">
     <span>✓</span>
-    {% if menu %}<span>菜谱英文标题与美式音标 <small>标题中的 &amp; 读作 and，连读时常读 /ən/</small></span>
+    {% if dialogue %}<span>日常对话与美式音标 <small>每两句一组，读完互换 A、B 角色。</small></span>
+    {% elif wide %}<span>菜谱英文标题与美式音标 <small>标题中的 &amp; 读作 and，连读时常读 /ən/</small></span>
     {% else %}<span>英文单词与短语</span><span>美式音标 IPA <small><b>ˈ</b> 主重音　<b>ˌ</b> 次重音</small></span>{% endif %}
-    <span class="zh">{{'对应菜名' if menu else '中文释义'}}</span>
+    <span class="zh">{{'对应菜名' if page.kind == 'menu' else '中文释义'}}</span>
   </div>
   <main>
   {% for group in page.groups %}
     <div class="group"><i></i>{{group.name}}</div>
     {% for en, ipa, zh in group.rows %}
-    <div class="line entry">
+    <div class="line entry{{ ' reply' if dialogue and loop.index is even else '' }}">
       <i class="box"></i>
-      {% if menu %}
+      {% if dialogue %}<span class="role">{{loop.cycle('A','B')}}</span>{% endif %}
+      {% if wide %}
       <div><span lang="en" class="en">{{en}}</span><span class="ipa">/{{ipa}}/</span></div>
       {% else %}
       <span lang="en" class="en">{{en}}</span>
@@ -82,14 +90,14 @@ footer .current { color:#81501f; font-weight:bold; }
     {% endfor %}
   {% endfor %}
   </main>
-  {% if menu %}
-  <div class="example note">{{'对照读　snow peas 是扁荚的荷兰豆，snap peas 是豆荚饱满的甜豆。' if num==17 else '对照读　Poached Tiger Prawns 是白灼虾，Blanched Squid 是白灼鱿鱼。'}}</div>
+  {% if wide %}
+  <div class="example note">{{page.note}}</div>
   {% else %}
   {% set en,ipa,zh=page.example %}
   <div class="line example"><strong>读</strong><span lang="en" class="en">{{en}}</span><span class="ipa">/{{ipa}}/</span><span class="zh">{{zh}}</span></div>
   {% endif %}
   <footer>
-    {% for start, label in index %}
+    {% for start, label in (base if num < 19 else extra) %}
     <a href="#p{{start}}" class="{{ 'current' if start <= num and (loop.last or num < loop.nextitem[0]) else '' }}"><b>{{'%02d'|format(start)}}</b>{{label}}</a>
     {% endfor %}
   </footer>
